@@ -30,7 +30,7 @@
         "Oriente: o que muda hoje?",
         "Depois, ore."
       ],
-      "isca": "Vamos testar juntos"
+      "isca": "Um versículo para começar"
     },
     {
       "tipo": "versiculo",
@@ -39,7 +39,7 @@
       "ref": "Salmos 119:105",
       "destaque": "Uma lâmpada mostra *o próximo passo,* não a estrada inteira.",
       "isca": "O que ler primeiro",
-      "foto": "https://cdn.pixabay.com/photo/2020/08/13/16/41/a-fairy-tale-5485812_1280.jpg"
+      "foto": "https://cdn.pixabay.com/photo/2018/10/08/21/28/street-3733516_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -47,7 +47,7 @@
       "itens": [
         "Semana 1: Marcos, um capítulo por dia.",
         "Semana 2: Salmos 1 a 7.",
-        "Semana 3: um capítulo de Provérbios."
+        "Semana 3: Provérbios, um capítulo por dia."
       ],
       "isca": "E se eu falhar?"
     },
@@ -57,7 +57,7 @@
       "titulo": "Perdeu um dia?",
       "texto": "Não tente compensar. *Volte amanhã,* com a mesma simplicidade.",
       "isca": "Uma oração para começar",
-      "foto": "https://cdn.pixabay.com/photo/2013/01/31/02/36/tree-76893_1280.jpg"
+      "foto": "https://cdn.pixabay.com/photo/2026/07/21/14/37/14-37-15-237_1280.jpg"
     },
     {
       "tipo": "oracao",
@@ -65,7 +65,7 @@
       "titulo": "Ore antes de ler",
       "texto": "Senhor, abre os meus olhos para entender o que vou ler e o meu coração para obedecer. Ajuda-me a ser constante, sem pressa e sem culpa. Amém.",
       "isca": "Último passo",
-      "foto": "https://cdn.pixabay.com/photo/2020/07/03/14/28/hands-5366493_1280.jpg"
+      "foto": "https://cdn.pixabay.com/photo/2023/05/17/10/26/woman-7999748_1280.jpg"
     },
     {
       "tipo": "final",

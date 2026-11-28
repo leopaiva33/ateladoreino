@@ -9,7 +9,7 @@
 ## Slide 2 (versiculo)
 - citacao: Não vos assemelheis, pois, a eles, porque vosso Pai sabe o que vos é necessário antes de vós lho pedirdes.
 - ref: Mateus 6:8
-- destaque: Orar não é impressionar. É *se aproximar* de quem já te conhece.
+- destaque: Jesus falava de quem acha que será ouvido *pelo muito falar.* Orar é se aproximar de quem já te conhece.
 - isca: Então, o dia todo?
 
 ## Slide 3 (versiculo)

@@ -3,7 +3,7 @@
 ## Slide 1 (capa)
 - chapeu: Plano de 4 semanas
 - titulo: Advento 2026: *4 semanas* para preparar o coração
-- apoio: Começa domingo, 29 de novembro. Uma leitura e uma prática por semana.
+- apoio: De 29/11 a 24/12. Uma leitura e uma prática por semana.
 - isca: Deslize
 
 ## Slide 2 (texto)

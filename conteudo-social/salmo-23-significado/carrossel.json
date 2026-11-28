@@ -9,7 +9,8 @@
       "chapeu": "6 versículos",
       "titulo": "Salmo 23: o que *cada imagem* quer dizer",
       "apoio": "O pastor, o vale, a mesa. E como transformar o salmo em oração.",
-      "isca": "Deslize"
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2022/08/23/09/19/sheep-7405422_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -17,14 +18,16 @@
       "citacao": "O Senhor é o meu pastor, nada me faltará.",
       "ref": "Salmos 23:1",
       "destaque": "Não é um Deus distante: o pastor é *“meu”.*",
-      "isca": "O que “nada me faltará” não é"
+      "isca": "O que “nada me faltará” não é",
+      "foto": "https://cdn.pixabay.com/photo/2019/09/16/10/06/mountain-4480552_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "green pasture calm",
       "titulo": "“Nada me faltará”",
       "texto": "Não promete riqueza nem vida sem perdas. Promete *o essencial:* cuidado, direção e presença.",
-      "isca": "Descanso e direção"
+      "isca": "Descanso e direção",
+      "foto": "https://cdn.pixabay.com/photo/2020/05/21/18/38/flora-5202057_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -32,7 +35,8 @@
       "citacao": "Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas.",
       "ref": "Salmos 23:2",
       "destaque": "A ovelha só deita *quando está segura.*",
-      "isca": "E o vale?"
+      "isca": "E o vale?",
+      "foto": "https://cdn.pixabay.com/photo/2019/06/15/12/51/tree-4275513_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -40,7 +44,8 @@
       "citacao": "Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.",
       "ref": "Salmos 23:4",
       "destaque": "O vale continua lá. O que muda é *a companhia.*",
-      "isca": "Depois do vale, uma mesa"
+      "isca": "Depois do vale, uma mesa",
+      "foto": "https://cdn.pixabay.com/photo/2022/05/03/02/06/fantasy-7170666_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -58,21 +63,24 @@
       "busca": "open bible window light",
       "titulo": "Troque “ele” por “tu”",
       "texto": "Em vez de “o Senhor é o meu pastor”, diga: *“Senhor, tu és o meu pastor.”*",
-      "isca": "Uma oração pronta"
+      "isca": "Uma oração pronta",
+      "foto": "https://cdn.pixabay.com/photo/2022/09/14/14/36/window-7454482_1280.jpg"
     },
     {
       "tipo": "oracao",
       "busca": "sunrise hills soft light",
       "titulo": "Ore agora, com estas palavras",
       "texto": "Senhor, tu és o meu pastor. Leva-me a um lugar de descanso e segura a minha mão no vale que estou atravessando. Amém.",
-      "isca": "Último passo"
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2020/03/31/12/01/sunset-4987390_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "golden meadow sunset",
       "titulo": "Salve e ore *um versículo por dia.*",
       "texto": "Envie para alguém que está atravessando um vale.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2020/01/04/20/30/tree-4741598_1280.jpg"
     }
   ],
   "clima": "calma"

@@ -1,45 +1,55 @@
-# Carrossel do Instagram: Salmo 23
+# Carrossel: salmo-23-significado
 
-Artigo de origem: `src/content/blog/salmo-23-significado.md`
-Formato: 10 slides. Cada ponto tem no máximo 25 palavras. Citações na ARC.
+## Slide 1 (capa)
+- chapeu: 6 versículos
+- titulo: Salmo 23: o que *cada imagem* quer dizer
+- apoio: O pastor, o vale, a mesa. E como transformar o salmo em oração.
+- isca: Deslize
 
-## Slides
+## Slide 2 (versiculo)
+- citacao: O Senhor é o meu pastor, nada me faltará.
+- ref: Salmos 23:1
+- destaque: Não é um Deus distante: o pastor é *“meu”.*
+- isca: O que “nada me faltará” não é
 
-**Slide 1 (capa):**
-Salmo 23: o significado das imagens do pastor
+## Slide 3 (texto)
+- titulo: “Nada me faltará”
+- texto: Não promete riqueza nem vida sem perdas. Promete *o essencial:* cuidado, direção e presença.
+- isca: Descanso e direção
 
-**Slide 2:**
-Atribuído a Davi, que foi pastor de ovelhas antes de ser rei. Ele fala de Deus como quem sabe o que um pastor faz.
+## Slide 4 (versiculo)
+- citacao: Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas.
+- ref: Salmos 23:2
+- destaque: A ovelha só deita *quando está segura.*
+- isca: E o vale?
 
-**Slide 3:**
-"O Senhor é o meu pastor, nada me faltará." (Salmos 23:1)
-Não é uma vida sem perdas. É não ficar sem cuidado, direção e presença.
+## Slide 5 (versiculo)
+- citacao: Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.
+- ref: Salmos 23:4
+- destaque: O vale continua lá. O que muda é *a companhia.*
+- isca: Depois do vale, uma mesa
 
-**Slide 4:**
-"Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas." (Salmos 23:2)
-Deus leva você a um lugar de descanso.
+## Slide 6 (lista)
+- titulo: As imagens do salmo
+  - Pastor: quem guia e protege.
+  - Vale: qualquer travessia difícil.
+  - Mesa: acolhida e honra.
+  - Casa: presença para sempre.
+- isca: Como orar o salmo
 
-**Slide 5:**
-"Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo." (Salmos 23:4)
-O vale é passagem.
+## Slide 7 (texto)
+- titulo: Troque “ele” por “tu”
+- texto: Em vez de “o Senhor é o meu pastor”, diga: *“Senhor, tu és o meu pastor.”*
+- isca: Uma oração pronta
 
-**Slide 6:**
-"Preparas uma mesa perante mim na presença dos meus inimigos." (Salmos 23:5)
-Deus acolhe você com honra.
+## Slide 8 (oracao)
+- titulo: Ore agora, com estas palavras
+- texto: Senhor, tu és o meu pastor. Leva-me a um lugar de descanso e segura a minha mão no vale que estou atravessando. Amém.
+- isca: Último passo
 
-**Slide 7:**
-"…a bondade e a misericórdia me seguirão todos os dias da minha vida." (Salmos 23:6)
-A bondade de Deus vai atrás de você.
-
-**Slide 8:**
-O que o Salmo 23 não promete: uma vida sem dor nem prosperidade garantida. Ele aponta para presença, cuidado e direção.
-
-**Slide 9:**
-Como orar com ele: 1. Leia devagar. 2. Escolha um versículo. 3. Troque "ele" por "tu". 4. Conte a Deus qual é o seu vale.
-
-**Slide 10 (final):**
-Salve este post e leia o texto completo em ateladoreino.com (link na bio).
-Leonardo Paiva, A Tela do Reino.
+## Slide 9 (final)
+- titulo: Salve e ore *um versículo por dia.*
+- texto: Envie para alguém que está atravessando um vale.
 
 ## Legenda
 

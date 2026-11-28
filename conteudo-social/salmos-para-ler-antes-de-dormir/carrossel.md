@@ -27,7 +27,7 @@
 ## Slide 5 (lista)
 - titulo: Para outras noites
   - Salmo 23: o pastor que cuida.
-  - Salmo 91: abrigo em Deus.
+  - Salmo 91: abrigo, não amuleto.
   - Salmo 127: descansar sem culpa.
 - isca: Como ler
 
@@ -54,7 +54,7 @@ Qual salmo você vai ler hoje antes de dormir? Conte nos comentários.
 
 Envie para alguém que anda dormindo mal.
 
-Este conteúdo é devocional. Se a insônia durar semanas, procure também um médico.
+Este conteúdo é devocional e não substitui ajuda médica, psicológica ou pastoral. Se a insônia durar semanas ou vier com muita ansiedade ou tristeza, procure um médico ou psicólogo; o CVV atende pelo 188, 24 horas.
 
 Leia os 6 salmos explicados em ateladoreino.com (link na bio).
 

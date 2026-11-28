@@ -3,7 +3,7 @@
 ## Slide 1 (capa)
 - chapeu: Sem fórmula mágica
 - titulo: Como ter fé *segundo a Bíblia*
-- apoio: O que é fé, e 5 passos práticos para fortalecê-la.
+- apoio: O que é fé e 5 passos práticos para fortalecê-la.
 - isca: Deslize
 
 ## Slide 2 (versiculo)
@@ -30,7 +30,7 @@
   - Lembre o que Deus já fez.
   - Viva em comunidade.
   - Dê um passo de obediência.
-- isca: O que a fé não é
+- isca: E o que não é?
 
 ## Slide 6 (lista)
 - titulo: O que a fé não é
@@ -53,6 +53,8 @@
 Qual destes passos você quer praticar nesta semana? Conte nos comentários.
 
 Envie para alguém que sente que a fé anda pequena.
+
+Se a dor estiver grande demais, procure ajuda; o CVV atende pelo 188, 24 horas.
 
 Leia o texto completo em ateladoreino.com (link na bio).
 

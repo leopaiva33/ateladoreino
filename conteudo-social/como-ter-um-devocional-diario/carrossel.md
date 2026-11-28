@@ -17,7 +17,7 @@
   - Explique: com suas palavras.
   - Oriente: o que muda hoje?
   - Depois, ore.
-- isca: Vamos testar juntos
+- isca: Um versículo para começar
 
 ## Slide 4 (versiculo)
 - citacao: Lâmpada para os meus pés é tua palavra e luz, para o meu caminho.
@@ -29,7 +29,7 @@
 - titulo: As 3 primeiras semanas
   - Semana 1: Marcos, um capítulo por dia.
   - Semana 2: Salmos 1 a 7.
-  - Semana 3: um capítulo de Provérbios.
+  - Semana 3: Provérbios, um capítulo por dia.
 - isca: E se eu falhar?
 
 ## Slide 6 (texto)

@@ -13,16 +13,16 @@
 - isca: Passo 1
 
 ## Slide 3 (versiculo)
-- citacao: Aquietai-vos e sabei que eu sou Deus; serei exaltado entre as nações; serei exaltado sobre a terra.
-- ref: Salmos 46:10
-- destaque: Passo 1: *silencie.* Diga só: “Deus, estou aqui.”
+- citacao: Mas tu, quando orares, entra no teu aposento e, fechando a tua porta, ora a teu Pai, que vê o que está oculto; e teu Pai, que vê o que está oculto, te recompensará.
+- ref: Mateus 6:6
+- destaque: Passo 1: *um lugar a sós.* Diga só: “Deus, estou aqui.”
 - isca: Passo 2
 
 ## Slide 4 (versiculo)
 - citacao: Não estejais inquietos por coisa alguma; antes, as vossas petições sejam em tudo conhecidas diante de Deus, pela oração e súplicas, com ação de graças.
 - ref: Filipenses 4:6
 - destaque: Passo 2: comece *agradecendo.*
-- isca: Os passos 3, 4 e 5
+- isca: Mais 3 passos
 
 ## Slide 5 (lista)
 - titulo: Os passos 3, 4 e 5
