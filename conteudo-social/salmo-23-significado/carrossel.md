@@ -7,7 +7,7 @@
 - isca: Deslize
 
 ## Slide 2 (versiculo)
-- citacao: O Senhor é o meu pastor, nada me faltará.
+- citacao: O Senhor é o meu pastor; nada me faltará.
 - ref: Salmos 23:1
 - destaque: Não é um Deus distante: o pastor é *“meu”.*
 - isca: O que “nada me faltará” não é
@@ -20,14 +20,14 @@
 ## Slide 4 (versiculo)
 - citacao: Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas.
 - ref: Salmos 23:2
-- destaque: A ovelha só deita *quando está segura.*
+- destaque: A ovelha deita *quando está segura* e alimentada.
 - isca: E o vale?
 
 ## Slide 5 (versiculo)
 - citacao: Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.
 - ref: Salmos 23:4
 - destaque: O vale continua lá. O que muda é *a companhia.*
-- isca: Depois do vale, uma mesa
+- isca: As imagens do salmo
 
 ## Slide 6 (lista)
 - titulo: As imagens do salmo
@@ -59,6 +59,6 @@ Compartilhe com alguém que está atravessando um vale.
 
 Leia o texto completo, com o plano de 6 dias para meditar no salmo, em ateladoreino.com (link na bio).
 
-Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral.
+Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. Se o peso estiver grande demais, o CVV atende pelo 188, 24 horas.
 
 #Salmo23 #Bíblia #Devocional #Fé #Oração #ATelaDoReino

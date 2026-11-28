@@ -54,7 +54,7 @@ Qual destes passos você quer praticar nesta semana? Conte nos comentários.
 
 Envie para alguém que sente que a fé anda pequena.
 
-Se a dor estiver grande demais, procure ajuda; o CVV atende pelo 188, 24 horas.
+Este conteúdo é devocional e não substitui ajuda profissional. Se a dor estiver grande demais, procure ajuda; o CVV atende pelo 188, 24 horas.
 
 Leia o texto completo em ateladoreino.com (link na bio).
 
