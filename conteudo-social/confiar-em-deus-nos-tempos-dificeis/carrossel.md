@@ -1,57 +1,61 @@
-# Carrossel do Instagram: Confiar em Deus nos tempos difíceis
+# Carrossel: confiar-em-deus-nos-tempos-dificeis
 
-Artigo de origem: `src/content/blog/confiar-em-deus-nos-tempos-dificeis.md`
-Formato: 10 slides. Cada ponto tem no máximo 25 palavras. Citações na ARC.
+## Slide 1 (capa)
+- chapeu: Para dias difíceis
+- titulo: Fé não é *nunca* ter medo
+- apoio: O que a Bíblia mostra sobre confiar em Deus quando a vida foge do controle.
+- isca: Deslize
 
-## Slides
+## Slide 2 (versiculo)
+- citacao: Eu creio, Senhor! Ajuda a minha incredulidade.
+- ref: Marcos 9:24
+- destaque: Fé e dúvida *na mesma frase.* E Jesus não o rejeitou.
+- isca: Deus está perto
 
-**Slide 1 (capa):**
-Confiar em Deus nos tempos difíceis
+## Slide 3 (versiculo)
+- citacao: Perto está o Senhor dos que têm o coração quebrantado e salva os contritos de espírito.
+- ref: Salmos 34:18
+- destaque: Você não atravessa a dor *sozinho.*
+- isca: 3 passos para hoje
 
-**Slide 2:**
-Confiar não é fingir que a dor não existe. É entregar a Deus o que pesa e dar o próximo passo.
+## Slide 4 (lista)
+- titulo: 3 passos para hoje
+  - Escreva o que está pesando.
+  - Lembre o que Deus já fez.
+  - Dê um passo pequeno.
+- isca: Comece pela manhã
 
-**Slide 3:**
-"…molho o meu leito com as minhas lágrimas." (Salmos 6:6)
-Davi chorou noites inteiras. A Bíblia não esconde a angústia de quem tem fé.
+## Slide 5 (versiculo)
+- citacao: As misericórdias do Senhor são a causa de não sermos consumidos; porque as suas misericórdias não têm fim. Novas são cada manhã; grande é a tua fidelidade.
+- ref: Lamentações 3:22-23
+- destaque: Escrito no meio de uma tragédia: *novas são cada manhã.*
+- isca: E se faltar palavra?
 
-**Slide 4:**
-"…não se faça a minha vontade, mas a tua." (Lucas 22:42)
-Jesus sentiu tristeza no Getsêmani e, ainda assim, entregou o momento ao Pai.
+## Slide 6 (lista)
+- titulo: Quando é difícil até orar
+  - Respire e fique em silêncio.
+  - Leia o Salmo 46, devagar.
+  - Diga o peso numa frase.
+  - Peça oração a alguém.
+- isca: Uma oração pronta
 
-**Slide 5:**
-"Eu creio, Senhor! Ajuda a minha incredulidade." (Marcos 9:24)
-Fé e dúvida na mesma frase. E Jesus não rejeitou aquele pai.
+## Slide 7 (oracao)
+- titulo: Ore agora, com estas palavras
+- texto: Senhor, eu não entendo tudo, mas escolho confiar em ti. Dá-me coragem para o próximo passo e humildade para pedir ajuda. Amém.
+- isca: Um lembrete
 
-**Slide 6:**
-"Perto está o Senhor dos que têm o coração quebrantado…" (Salmos 34:18)
-Não apaga a dor de imediato, mas você não a atravessa sozinho.
-
-**Slide 7:**
-Três passos práticos
-1. Nomeie o que está pesando. 2. Lembre-se do que Deus já fez. 3. Dê um passo pequeno de obediência.
-
-**Slide 8:**
-"…o mesmo Espírito intercede por nós com gemidos inexprimíveis." (Romanos 8:26)
-Faltam palavras? Diga a Deus, em uma frase, o que pesa.
-
-**Slide 9:**
-Se o sofrimento é grande
-Este conteúdo é devocional e não substitui ajuda profissional, médica ou pastoral. CVV: 188, 24 horas.
-
-**Slide 10 (final):**
-Salve este post
-Leia o texto completo, com uma oração para hoje, em ateladoreino.com (link na bio).
-Leonardo Paiva, A Tela do Reino.
+## Slide 8 (final)
+- titulo: Um passo *de cada vez.*
+- texto: Salve para reler e envie para quem precisa ouvir isso hoje.
 
 ## Legenda
 
-Qual destes três passos você vai dar hoje? Conte nos comentários.
+O que tem ajudado você a confiar em Deus nesta fase? Conte nos comentários.
 
-Compartilhe com alguém que está passando por um tempo difícil.
+Envie para alguém que está passando por um tempo difícil.
+
+Este conteúdo é devocional e não substitui ajuda médica, psicológica ou pastoral. Se o peso estiver grande demais, procure ajuda; o CVV atende pelo 188, 24 horas.
 
 Leia o texto completo em ateladoreino.com (link na bio).
 
-Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. Se você está em sofrimento intenso, ligue 188 (CVV), 24 horas.
-
-#ConfiarEmDeus #Fé #Esperança #Devocional #Bíblia #ATelaDoReino
+#Fé #Confiança #TemposDifíceis #Esperança #Bíblia #ATelaDoReino

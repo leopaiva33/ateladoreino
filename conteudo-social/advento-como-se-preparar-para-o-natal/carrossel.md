@@ -1,55 +1,61 @@
-# Carrossel do Instagram: Advento: o que é e como se preparar para o Natal em 4 semanas
+# Carrossel: advento-como-se-preparar-para-o-natal
 
-Artigo de origem: `src/content/blog/advento-como-se-preparar-para-o-natal.md`
-Formato: 10 slides. Cada ponto tem no máximo 25 palavras. Citações na ARC.
+## Slide 1 (capa)
+- chapeu: Plano de 4 semanas
+- titulo: Advento 2026: *4 semanas* para preparar o coração
+- apoio: De 29/11 a 24/12. Uma leitura e uma prática por semana.
+- isca: Deslize
 
-## Slides
+## Slide 2 (texto)
+- titulo: O que é o Advento?
+- texto: Vem do latim *adventus*, “vinda”. Quatro semanas de espera: lembrando Belém e esperando a volta de Jesus.
+- isca: As datas de 2026
 
-**Slide 1 (capa):**
-Advento: como se preparar para o Natal em 4 semanas
+## Slide 3 (lista)
+- titulo: Os 4 domingos
+  - 29/11: esperança
+  - 6/12: paz
+  - 13/12: alegria
+  - 20/12: amor
+- isca: Semana 1: esperança
 
-**Slide 2:**
-Advento vem do latim adventus, “vinda”. São as quatro semanas antes do Natal: um tempo de espera e esperança.
+## Slide 4 (versiculo)
+- citacao: O povo que andava em trevas viu uma grande luz, e sobre os que habitavam na região da sombra de morte resplandeceu a luz.
+- ref: Isaías 9:2
+- destaque: Semana 1: *esperança.* Escreva o que você espera de Deus.
+- isca: Semana 2: paz
 
-**Slide 3:**
-Em 2026
-Começa no domingo, 29 de novembro, e vai até 24 de dezembro, véspera de Natal.
+## Slide 5 (texto)
+- titulo: Semana 2: paz
+- texto: Leia Isaías 11:1-10. Mande *uma mensagem de paz* a alguém de quem você se afastou.
+- isca: Semana 3: alegria
 
-**Slide 4:**
-"E a luz resplandece nas trevas…" (João 1:5)
-Cada vela acesa na coroa lembra que Cristo é a luz que brilha nas trevas.
+## Slide 6 (texto)
+- titulo: Semana 3: alegria
+- texto: Leia Lucas 1:39-56, o cântico de Maria. Liste *motivos de gratidão* e divida a alegria com alguém.
+- isca: Semana 4: amor
 
-**Slide 5:**
-"O povo que andava em trevas viu uma grande luz…" (Isaías 9:2)
-Semana 1, esperança: escreva o que espera de Deus e ore por isso.
+## Slide 7 (versiculo)
+- citacao: Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.
+- ref: João 3:16
+- destaque: Semana 4: *amor.* Faça um gesto concreto por alguém.
+- isca: Uma oração para domingo
 
-**Slide 6:**
-Semana 2: paz
-Leia Isaías 11:1-10. Reconcilie-se com alguém ou ore por quem você tem dificuldade em perdoar.
+## Slide 8 (oracao)
+- titulo: Ore no domingo, com estas palavras
+- texto: Senhor Jesus, ensina-me a esperar. Que esta semana eu desacelere, abra o coração e te receba de novo. Amém.
+- isca: Último passo
 
-**Slide 7:**
-Semana 3: alegria
-Leia Lucas 1:39-56: Maria visita Isabel e canta de alegria. Liste motivos de gratidão e compartilhe sua alegria com alguém.
-
-**Slide 8:**
-"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito…" (João 3:16)
-Semana 4, amor: faça um gesto concreto de amor.
-
-**Slide 9:**
-Na véspera
-Leia Lucas 2:1-20 em família antes da ceia. É a história de Belém, contada de forma simples.
-
-**Slide 10 (final):**
-Salve este post
-Leia o plano completo do Advento em ateladoreino.com (link na bio).
-Leonardo Paiva, A Tela do Reino.
+## Slide 9 (final)
+- titulo: Salve e acenda a vela *no domingo.*
+- texto: Envie para alguém com quem você quer viver o Advento.
 
 ## Legenda
 
-Você costuma viver o Advento em casa ou na igreja? Conte nos comentários.
+Qual vai ser o seu gesto de paz neste Advento? Conte nos comentários.
 
-Compartilhe com quem quer chegar ao Natal com menos correria e mais esperança.
+Compartilhe com quem vai viver estas 4 semanas com você.
 
-Leia o texto completo, com o plano de leituras e ideias para viver o Advento com crianças, em ateladoreino.com (link na bio).
+Leia o plano completo, com as leituras, a coroa e ideias para crianças, em ateladoreino.com (link na bio).
 
 #Advento #Natal #Esperança #Devocional #Bíblia #ATelaDoReino

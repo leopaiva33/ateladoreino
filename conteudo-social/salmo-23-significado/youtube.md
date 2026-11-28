@@ -32,7 +32,7 @@ O título do salmo o atribui a Davi: "Salmo de Davi". Antes de ser rei, Davi cui
 ### 3. Versículo 1 (1:35 a 2:05)
 
 **Narração:**
-Versículo 1: "O Senhor é o meu pastor, nada me faltará." Repare na palavra "meu". Davi não fala de um Deus distante, e sim de alguém que conhece e cuida. E "nada me faltará" não promete uma vida sem perdas, nem abundância de bens. Quer dizer que, com o pastor por perto, você não fica sem o essencial: cuidado, direção e presença.
+Versículo 1: "O Senhor é o meu pastor; nada me faltará." Repare na palavra "meu". Davi não fala de um Deus distante, e sim de alguém que conhece e cuida. E "nada me faltará" não promete uma vida sem perdas, nem abundância de bens. Quer dizer que, com o pastor por perto, você não fica sem o essencial: cuidado, direção e presença.
 
 **Na tela:** versículo em letras grandes com a referência "Salmos 23:1". A palavra "meu" destacada em dourado. Depois, três palavras surgindo: "cuidado", "direção", "presença".
 

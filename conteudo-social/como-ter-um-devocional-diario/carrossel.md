@@ -1,55 +1,57 @@
-# Carrossel do Instagram: Como ter um devocional diário que realmente funciona
+# Carrossel: como-ter-um-devocional-diario
 
-Artigo de origem: `src/content/blog/como-ter-um-devocional-diario.md`
-Formato: 10 slides. Cada ponto tem no máximo 25 palavras. Citações na ARC.
+## Slide 1 (capa)
+- chapeu: 10 minutos por dia
+- titulo: Um devocional que *cabe* no seu dia
+- apoio: Um método simples em 3 passos, para começar amanhã.
+- isca: Deslize
 
-## Slides
+## Slide 2 (texto)
+- titulo: Comece pequeno.
+- texto: Dez minutos, *no mesmo horário*, valem mais do que uma hora de vez em quando.
+- isca: O método LEO
 
-**Slide 1 (capa):**
-Devocional diário em 10 minutos
+## Slide 3 (lista)
+- titulo: O método LEO
+  - Leia: a passagem, duas vezes.
+  - Explique: com suas palavras.
+  - Oriente: o que muda hoje?
+  - Depois, ore.
+- isca: Um versículo para começar
 
-**Slide 2:**
-Devocional é um tempo curto, todos os dias, para ler a Bíblia, pensar no que ela diz e orar.
+## Slide 4 (versiculo)
+- citacao: Lâmpada para os meus pés é tua palavra e luz, para o meu caminho.
+- ref: Salmos 119:105
+- destaque: Uma lâmpada mostra *o próximo passo,* não a estrada inteira.
+- isca: O que ler primeiro
 
-**Slide 3:**
-"…entra no teu aposento e, fechando a tua porta, ora a teu Pai…" (Mateus 6:6)
-Não é estudo teológico nem tarefa a cumprir.
+## Slide 5 (lista)
+- titulo: As 3 primeiras semanas
+  - Semana 1: Marcos, um capítulo por dia.
+  - Semana 2: Salmos 1 a 7.
+  - Semana 3: Provérbios, um capítulo por dia.
+- isca: E se eu falhar?
 
-**Slide 4:**
-10 minutos bastam
-1 minuto de silêncio, 4 de leitura, 3 de reflexão e 2 de oração, com uma anotação.
+## Slide 6 (texto)
+- titulo: Perdeu um dia?
+- texto: Não tente compensar. *Volte amanhã,* com a mesma simplicidade.
+- isca: Uma oração para começar
 
-**Slide 5:**
-"…levantando-se de manhã muito cedo… foi para um lugar deserto, e ali orava." (Marcos 1:35)
-Escolha um horário fixo e deixe tudo pronto.
+## Slide 7 (oracao)
+- titulo: Ore antes de ler
+- texto: Senhor, abre os meus olhos para entender o que vou ler e o meu coração para obedecer. Ajuda-me a ser constante, sem pressa e sem culpa. Amém.
+- isca: Último passo
 
-**Slide 6:**
-Método LEO
-1. Leia a passagem duas vezes. 2. Explique com suas palavras. 3. Oriente: como isso se aplica hoje?
-
-**Slide 7:**
-"Lâmpada para os meus pés é tua palavra…" (Salmos 119:105)
-A lâmpada ilumina o próximo passo, não a estrada inteira.
-
-**Slide 8:**
-Primeiras semanas
-Semana 1: Marcos. Semana 2: Salmos 1 a 7. Semana 3: Provérbios, um capítulo por dia.
-
-**Slide 9:**
-"…novas são cada manhã; grande é a tua fidelidade." (Lamentações 3:23)
-Falhou um dia? Não tente compensar. Volte amanhã, com a mesma simplicidade.
-
-**Slide 10 (final):**
-Salve este post
-Leia o texto completo, com um exemplo do método LEO, em ateladoreino.com (link na bio).
-Leonardo Paiva, A Tela do Reino.
+## Slide 8 (final)
+- titulo: Salve e comece *amanhã.*
+- texto: Envie para alguém que quer começar junto com você.
 
 ## Legenda
 
-Qual horário funciona melhor para o seu devocional? Conte nos comentários.
+Qual é o melhor horário do seu dia para estar com Deus? Conte nos comentários.
 
-Compartilhe com alguém que quer começar um devocional.
+Envie para alguém que quer começar junto com você.
 
-Leia o texto completo, com um exemplo do método LEO e uma oração para começar, em ateladoreino.com (link na bio).
+Leia o passo a passo completo, com um plano para as primeiras semanas, em ateladoreino.com (link na bio).
 
-#Devocional #DevocionalDiário #Bíblia #Oração #VidaCristã #ATelaDoReino
+#Devocional #Bíblia #Oração #VidaCristã #Fé #ATelaDoReino

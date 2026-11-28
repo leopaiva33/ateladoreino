@@ -55,8 +55,12 @@ for (const file of (await readdir(DIR)).filter((f) => f.endsWith('.md'))) {
 }
 
 // Carrosséis de artigos antigos (anteriores a INICIO) agendados à mão: { "slug": "AAAA-MM-DDTHH:MM:SS-03:00" }.
-const AGENDA = 'conteudo-social/agenda-instagram.json';
-if (await existe(AGENDA)) {
+// Com --short, também conteudo-social/agenda-shorts.json: Reels de artigos antigos que vão só para o
+// YouTube Shorts (sem repetir no Instagram), um por data, no mesmo formato.
+const AGENDAS = ['conteudo-social/agenda-instagram.json', ...(short ? ['conteudo-social/agenda-shorts.json'] : [])];
+for (const AGENDA of AGENDAS) {
+  if (!(await existe(AGENDA))) continue;
+  const soShorts = AGENDA.endsWith('agenda-shorts.json');
   const agenda = JSON.parse(await readFile(AGENDA, 'utf8'));
   for (const [slug, quando] of Object.entries(agenda)) {
     const data = Date.parse(quando);
@@ -64,7 +68,7 @@ if (await existe(AGENDA)) {
       console.log(`::warning::Data inválida em ${AGENDA} para "${slug}": ${quando}`);
       continue;
     }
-    if (data > agora || ((reel || facebook || pinterest) && data < INICIO) || vencidos.some((v) => v.slug === slug)) continue;
+    if (data > agora || (!soShorts && (reel || facebook || pinterest) && data < INICIO) || vencidos.some((v) => v.slug === slug)) continue;
     vencidos.push({ slug, data });
   }
 }

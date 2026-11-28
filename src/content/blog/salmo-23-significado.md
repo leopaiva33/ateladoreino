@@ -2,6 +2,7 @@
 title: "Salmo 23: significado de cada versículo e como orá-lo"
 description: "Entenda o Salmo 23 versículo a versículo: o contexto de Davi, o significado das imagens do pastor, um passo a passo para orar e uma oração pronta."
 pubDate: 2026-11-05T21:50:00-03:00
+updatedDate: 2026-11-28T12:00:00-03:00
 image: "/images/posts/salmo-23-significado.png"
 imageAlt: "Ilustração de colinas verdes ao amanhecer, com um curso de água claro, três ovelhas e um cajado de pastor sob a luz dourada do sol"
 category: "Esperança"
@@ -26,7 +27,7 @@ O salmo tem seis versículos e duas cenas. Nos versículos 1 a 4, Deus é o **pa
 
 ### Versículo 1: o Senhor é o meu pastor
 
-"O Senhor é o meu pastor, nada me faltará" (Salmos 23:1). A frase começa com uma relação: o pastor é "meu". Davi não fala de um Deus distante, e sim de alguém que conhece e cuida.
+"O Senhor é o meu pastor; nada me faltará" (Salmos 23:1). A frase começa com uma relação: o pastor é "meu". Davi não fala de um Deus distante, e sim de alguém que conhece e cuida.
 
 "Nada me faltará" não promete uma vida sem perdas nem abundância de bens. Quer dizer que, com o pastor por perto, a pessoa não fica sem o essencial: cuidado, direção e presença.
 

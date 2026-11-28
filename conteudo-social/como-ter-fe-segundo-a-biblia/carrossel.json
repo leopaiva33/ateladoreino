@@ -1,17 +1,81 @@
 {
   "slug": "como-ter-fe-segundo-a-biblia",
   "arte": "public/images/posts/como-ter-fe-segundo-a-biblia.png",
-  "legenda": "O que tem ajudado a sua fé a crescer? Conte nos comentários.\n\nCompartilhe com alguém que está com a fé cansada.\n\nLeia o texto completo, com 5 passos práticos para fortalecer a fé, em ateladoreino.com (link na bio).\n\nConteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. Fé não garante cura: doença se trata com cuidado médico, e a fé acompanha.\n\n#Fé #ConfiançaEmDeus #Devocional #Bíblia #VidaCristã #ATelaDoReino",
+  "legenda": "Qual destes passos você quer praticar nesta semana? Conte nos comentários.\n\nEnvie para alguém que sente que a fé anda pequena.\n\nEste conteúdo é devocional e não substitui ajuda profissional. Se a dor estiver grande demais, procure ajuda; o CVV atende pelo 188, 24 horas.\n\nLeia o texto completo em ateladoreino.com (link na bio).\n\n#Fé #ComoTerFé #Bíblia #Confiança #VidaCristã #ATelaDoReino",
+  "clima": "esperanca",
   "slides": [
-    { "tipo": "capa", "titulo": "Como ter fé segundo a Bíblia" },
-    { "tipo": "versiculo", "citacao": "Ora, a fé é o firme fundamento das coisas que se esperam e a prova das coisas que se não veem.", "ref": "Hebreus 11:1", "comentario": "Fé é confiança." },
-    { "tipo": "texto", "titulo": "Fé não é fórmula", "texto": "Não é uma força que você fabrica, nem um jeito de conseguir o que quer. É confiar em Deus." },
-    { "tipo": "versiculo", "citacao": "Eu creio, Senhor! Ajuda a minha incredulidade.", "ref": "Marcos 9:24", "comentario": "Fé e dúvida podem aparecer juntas. Você pode pedir ajuda para confiar mais." },
-    { "tipo": "texto", "titulo": "Do tamanho de um grão de mostarda", "texto": "Jesus ensinou que até uma fé pequena pode muito (Mateus 17:20). Importa mais em quem você confia." },
-    { "tipo": "versiculo", "citacao": "De sorte que a fé é pelo ouvir, e o ouvir pela palavra de Deus.", "ref": "Romanos 10:17", "comentario": "Reserve um tempo diário para a Bíblia." },
-    { "tipo": "lista", "titulo": "Outros passos", "itens": ["Ore com sinceridade.", "Lembre e anote o que Deus já fez (Salmos 77:11).", "Viva em comunidade.", "Dê um passo de obediência."] },
-    { "tipo": "versiculo", "citacao": "Assim também a fé, se não tiver as obras, é morta em si mesma.", "ref": "Tiago 2:17", "comentario": "Quem confia vive de acordo com o que confia." },
-    { "tipo": "versiculo", "citacao": "Todavia, eu me alegrarei no Senhor, exultarei no Deus da minha salvação.", "ref": "Habacuque 3:18", "comentario": "Mesmo sem colheita (v. 17), Habacuque confiou. Sofrer não é falta de fé." },
-    { "tipo": "final", "titulo": "Salve este post", "texto": "Leia o texto completo em ateladoreino.com (link na bio).", "rodape": "Leonardo Paiva, A Tela do Reino" }
+    {
+      "tipo": "capa",
+      "busca": "small plant sprout sunlight",
+      "chapeu": "Sem fórmula mágica",
+      "titulo": "Como ter fé *segundo a Bíblia*",
+      "apoio": "O que é fé e 5 passos práticos para fortalecê-la.",
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2020/06/17/17/01/plant-5310423_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "horizon sunrise sea",
+      "citacao": "Ora, a fé é o firme fundamento das coisas que se esperam e a prova das coisas que se não veem.",
+      "ref": "Hebreus 11:1",
+      "destaque": "Fé é *confiança,* não sentimento.",
+      "isca": "E se ela for pequena?",
+      "foto": "https://cdn.pixabay.com/photo/2020/05/17/23/59/sunrise-5183917_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "seeds hand",
+      "citacao": "Disseram, então, os apóstolos ao Senhor: Acrescenta-nos a fé.",
+      "ref": "Lucas 17:5",
+      "destaque": "Jesus respondeu falando de um *grão de mostarda.*",
+      "isca": "De onde vem a fé",
+      "foto": "https://cdn.pixabay.com/photo/2016/02/23/08/48/seeds-1217133_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "bible reading light",
+      "citacao": "De sorte que a fé é pelo ouvir, e o ouvir pela palavra de Deus.",
+      "ref": "Romanos 10:17",
+      "destaque": "Passo 1: *ouvir* a Palavra, todo dia.",
+      "isca": "Os outros 4 passos",
+      "foto": "https://cdn.pixabay.com/photo/2023/08/06/12/37/book-8172862_1280.jpg"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Mais 4 passos",
+      "itens": [
+        "Ore com sinceridade.",
+        "Lembre o que Deus já fez.",
+        "Viva em comunidade.",
+        "Dê um passo de obediência."
+      ],
+      "isca": "E o que não é?"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que a fé não é",
+      "itens": [
+        "Fórmula para conseguir tudo.",
+        "Ausência de dúvida.",
+        "Motivo de culpa na dor."
+      ],
+      "isca": "Uma oração honesta"
+    },
+    {
+      "tipo": "oracao",
+      "busca": "hands open light",
+      "titulo": "Ore agora, com estas palavras",
+      "texto": "Senhor, eu confio um pouco. Acrescenta-me a fé, e ajuda-me a dar hoje um passo de confiança em ti. Amém.",
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2021/01/29/17/24/hand-5961661_1280.jpg"
+    },
+    {
+      "tipo": "final",
+      "busca": "sunrise field path",
+      "titulo": "Salve e dê *um passo* hoje.",
+      "texto": "Envie para alguém que sente que a fé anda pequena.",
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2015/01/19/15/28/colorful-604100_1280.jpg"
+    }
   ]
 }

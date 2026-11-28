@@ -1,17 +1,81 @@
 {
   "slug": "salmos-para-ler-antes-de-dormir",
   "arte": "public/images/posts/salmos-para-ler-antes-de-dormir.png",
-  "legenda": "Qual salmo você costuma ler à noite? Conte nos comentários.\n\nCompartilhe com alguém que anda dormindo preocupado.\n\nLeia o texto completo, com o contexto de cada salmo e uma oração para antes de dormir, em ateladoreino.com (link na bio).\n\nConteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. Se a dificuldade para dormir se repete por semanas, procure um médico ou psicólogo.\n\n#Salmos #OraçãoDaNoite #Descanso #Devocional #Bíblia #ATelaDoReino",
+  "legenda": "Qual salmo você vai ler hoje antes de dormir? Conte nos comentários.\n\nEnvie para alguém que anda dormindo mal.\n\nEste conteúdo é devocional e não substitui ajuda médica, psicológica ou pastoral. Se a insônia durar semanas ou vier com muita ansiedade ou tristeza, procure um médico ou psicólogo; o CVV atende pelo 188, 24 horas.\n\nLeia os 6 salmos explicados em ateladoreino.com (link na bio).\n\n#Salmos #Oração #Noite #Descanso #Bíblia #ATelaDoReino",
+  "clima": "calma",
   "slides": [
-    { "tipo": "capa", "titulo": "6 salmos para ler antes de dormir" },
-    { "tipo": "versiculo", "citacao": "…quando me lembrar de ti na minha cama e meditar em ti nas vigílias da noite.", "ref": "Salmos 63:6", "comentario": "Um salmo à noite é entrega." },
-    { "tipo": "versiculo", "citacao": "Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.", "ref": "Salmos 4:8", "comentario": "Para quando o dia foi tenso." },
-    { "tipo": "versiculo", "citacao": "Eu me deitei e dormi; acordei, porque o Senhor me sustentou.", "ref": "Salmos 3:5", "comentario": "Davi escreveu fugindo de Absalão. Para noites de medo." },
-    { "tipo": "texto", "titulo": "Salmo 23", "texto": "Deus como pastor que nos guia a águas tranquilas e acompanha até no vale escuro (Salmos 23:2-4). Para quem precisa de consolo." },
-    { "tipo": "versiculo", "citacao": "Aquele que habita no esconderijo do Altíssimo, à sombra do Onipotente descansará.", "ref": "Salmos 91:1", "comentario": "Um texto de confiança em Deus, não um amuleto." },
-    { "tipo": "versiculo", "citacao": "Eis que não tosquenejará nem dormirá o guarda de Israel.", "ref": "Salmos 121:4", "comentario": "Tosquenejar é cochilar: Deus continua atento." },
-    { "tipo": "versiculo", "citacao": "…pois assim dá ele aos seus amados o sono.", "ref": "Salmos 127:2", "comentario": "Descansar também é uma forma de confiar." },
-    { "tipo": "lista", "titulo": "Como ler", "itens": ["Escolha um salmo só.", "Leia devagar, em voz baixa.", "Deixe o celular de lado.", "Termine com uma oração curta."] },
-    { "tipo": "final", "titulo": "Salve este post", "texto": "Leia o texto completo, com uma oração para antes de dormir, em ateladoreino.com (link na bio).", "rodape": "Leonardo Paiva, A Tela do Reino" }
+    {
+      "tipo": "capa",
+      "busca": "night sky stars calm",
+      "chapeu": "Para hoje à noite",
+      "titulo": "Salmos para ler *antes de dormir*",
+      "apoio": "Textos curtos para entregar o dia a Deus e descansar.",
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2016/03/04/00/01/background-1235270_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "moon night clouds",
+      "citacao": "Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.",
+      "ref": "Salmos 4:8",
+      "destaque": "O salmo 4 termina *na cama.*",
+      "isca": "Outro salmo da noite",
+      "foto": "https://cdn.pixabay.com/photo/2022/09/10/15/13/sky-7445243_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "morning bedroom window light",
+      "citacao": "Eu me deitei e dormi; acordei, porque o Senhor me sustentou.",
+      "ref": "Salmos 3:5",
+      "destaque": "Escrito *em fuga,* com inimigos ao redor.",
+      "isca": "Quem fica acordado?",
+      "foto": "https://cdn.pixabay.com/photo/2023/12/12/16/08/room-8445532_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "lighthouse night",
+      "citacao": "Eis que não tosquenejará nem dormirá o guarda de Israel.",
+      "ref": "Salmos 121:4",
+      "destaque": "Você pode dormir. *Deus continua acordado.*",
+      "isca": "Mais 3 salmos",
+      "foto": "https://cdn.pixabay.com/photo/2020/07/25/16/58/lighthouse-5437283_1280.jpg"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Para outras noites",
+      "itens": [
+        "Salmo 23: o pastor que cuida.",
+        "Salmo 91: abrigo, não amuleto.",
+        "Salmo 127: descansar sem culpa."
+      ],
+      "isca": "Como ler"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como ler",
+      "itens": [
+        "Um salmo só.",
+        "Devagar, em voz baixa.",
+        "Celular longe.",
+        "Anote uma frase."
+      ],
+      "isca": "Uma oração para hoje"
+    },
+    {
+      "tipo": "oracao",
+      "busca": "candle night bedside",
+      "titulo": "Ore antes de dormir",
+      "texto": "Senhor, entrego a ti o que fiz e o que deixei de fazer, as pessoas que amo e as preocupações de hoje. Dá-me descanso. Amém.",
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2021/11/28/11/54/furniture-6830012_1280.jpg"
+    },
+    {
+      "tipo": "final",
+      "busca": "night sky stars hills",
+      "titulo": "Salve e leia *hoje à noite.*",
+      "texto": "Envie para alguém que anda dormindo mal.",
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2015/08/17/01/04/milkyway-891888_1280.jpg"
+    }
   ]
 }
