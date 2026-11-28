@@ -1,6 +1,6 @@
 ---
-title: "Avivamento dos morávios (1727): a oração de 100 anos"
-description: "O avivamento dos morávios em Herrnhut, 1727: reconciliação, uma corrente de oração de cerca de 100 anos e missionários enviados ao mundo."
+title: "Avivamento dos morávios: 100 anos de oração sem parar?"
+description: "Em 1727, uma vila dividida na Alemanha se reconciliou e começou uma oração em turnos que durou cerca de 100 anos e marcou John Wesley. Veja como foi."
 pubDate: 2026-11-22T07:00:00-03:00
 updatedDate: 2026-11-25T07:00:00-03:00
 image: "/images/posts/avivamento-dos-moravianos.png"

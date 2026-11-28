@@ -1,58 +1,61 @@
-# Carrossel do Instagram: Salmos para ler antes de dormir: 6 textos explicados
+# Carrossel: salmos-para-ler-antes-de-dormir
 
-Artigo de origem: `src/content/blog/salmos-para-ler-antes-de-dormir.md`
-Formato: 10 slides. Cada ponto tem no máximo 25 palavras. Citações na ARC.
+## Slide 1 (capa)
+- chapeu: Para hoje à noite
+- titulo: Salmos para ler *antes de dormir*
+- apoio: Textos curtos para entregar o dia a Deus e descansar.
+- isca: Deslize
 
-## Slides
+## Slide 2 (versiculo)
+- citacao: Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.
+- ref: Salmos 4:8
+- destaque: O salmo 4 termina *na cama.*
+- isca: Outro salmo da noite
 
-**Slide 1 (capa):**
-6 salmos para ler antes de dormir
+## Slide 3 (versiculo)
+- citacao: Eu me deitei e dormi; acordei, porque o Senhor me sustentou.
+- ref: Salmos 3:5
+- destaque: Escrito *em fuga,* com inimigos ao redor.
+- isca: Quem fica acordado?
 
-**Slide 2:**
-"…quando me lembrar de ti na minha cama e meditar em ti nas vigílias da noite." (Salmos 63:6)
-Um salmo à noite é entrega.
+## Slide 4 (versiculo)
+- citacao: Eis que não tosquenejará nem dormirá o guarda de Israel.
+- ref: Salmos 121:4
+- destaque: Você pode dormir. *Deus continua acordado.*
+- isca: Mais 3 salmos
 
-**Slide 3:**
-"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança." (Salmos 4:8)
-Para quando o dia foi tenso.
+## Slide 5 (lista)
+- titulo: Para outras noites
+  - Salmo 23: o pastor que cuida.
+  - Salmo 91: abrigo em Deus.
+  - Salmo 127: descansar sem culpa.
+- isca: Como ler
 
-**Slide 4:**
-"Eu me deitei e dormi; acordei, porque o Senhor me sustentou." (Salmos 3:5)
-Davi escreveu fugindo de Absalão. Para noites de medo.
+## Slide 6 (lista)
+- titulo: Como ler
+  - Um salmo só.
+  - Devagar, em voz baixa.
+  - Celular longe.
+  - Anote uma frase.
+- isca: Uma oração para hoje
 
-**Slide 5:**
-Salmo 23
-Deus como pastor que nos guia a águas tranquilas e acompanha até no vale escuro (Salmos 23:2-4). Para quem precisa de consolo.
+## Slide 7 (oracao)
+- titulo: Ore antes de dormir
+- texto: Senhor, entrego a ti o que fiz e o que deixei de fazer, as pessoas que amo e as preocupações de hoje. Dá-me descanso. Amém.
+- isca: Último passo
 
-**Slide 6:**
-"Aquele que habita no esconderijo do Altíssimo, à sombra do Onipotente descansará." (Salmos 91:1)
-Um texto de confiança em Deus, não um amuleto.
-
-**Slide 7:**
-"Eis que não tosquenejará nem dormirá o guarda de Israel." (Salmos 121:4)
-Tosquenejar é cochilar: Deus continua atento.
-
-**Slide 8:**
-"…pois assim dá ele aos seus amados o sono." (Salmos 127:2)
-Descansar também é uma forma de confiar.
-
-**Slide 9:**
-Como ler
-1. Escolha um salmo só. 2. Leia devagar, em voz baixa. 3. Deixe o celular de lado. 4. Termine com uma oração curta.
-
-**Slide 10 (final):**
-Salve este post
-Leia o texto completo, com uma oração para antes de dormir, em ateladoreino.com (link na bio).
-Leonardo Paiva, A Tela do Reino.
+## Slide 8 (final)
+- titulo: Salve e leia *hoje à noite.*
+- texto: Envie para alguém que anda dormindo mal.
 
 ## Legenda
 
-Qual salmo você costuma ler à noite? Conte nos comentários.
+Qual salmo você vai ler hoje antes de dormir? Conte nos comentários.
 
-Compartilhe com alguém que anda dormindo preocupado.
+Envie para alguém que anda dormindo mal.
 
-Leia o texto completo, com o contexto de cada salmo e uma oração para antes de dormir, em ateladoreino.com (link na bio).
+Este conteúdo é devocional. Se a insônia durar semanas, procure também um médico.
 
-Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. Se a dificuldade para dormir se repete por semanas, procure um médico ou psicólogo.
+Leia os 6 salmos explicados em ateladoreino.com (link na bio).
 
-#Salmos #OraçãoDaNoite #Descanso #Devocional #Bíblia #ATelaDoReino
+#Salmos #Oração #Noite #Descanso #Bíblia #ATelaDoReino

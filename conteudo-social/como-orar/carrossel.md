@@ -1,57 +1,56 @@
-# Carrossel do Instagram: Como orar: guia passo a passo para iniciantes
+# Carrossel: como-orar
 
-Artigo de origem: `src/content/blog/como-orar.md`
-Formato: 10 slides. Cada ponto tem no máximo 25 palavras. Citações na ARC.
+## Slide 1 (capa)
+- chapeu: Guia para iniciantes
+- titulo: Como orar em *5 passos*
+- apoio: Sem fórmula e sem palavras difíceis. Só uma conversa sincera.
+- isca: Deslize
 
-## Slides
+## Slide 2 (versiculo)
+- citacao: Senhor, ensina-nos a orar, como também João ensinou aos seus discípulos.
+- ref: Lucas 11:1
+- destaque: Até os discípulos pediram. Orar *se aprende* aos poucos.
+- isca: Passo 1
 
-**Slide 1 (capa):**
-Como orar: 5 passos simples para começar
+## Slide 3 (versiculo)
+- citacao: Aquietai-vos e sabei que eu sou Deus; serei exaltado entre as nações; serei exaltado sobre a terra.
+- ref: Salmos 46:10
+- destaque: Passo 1: *silencie.* Diga só: “Deus, estou aqui.”
+- isca: Passo 2
 
-**Slide 2:**
-Orar é conversar com Deus com as suas próprias palavras. Não existe fórmula obrigatória nem palavras mágicas.
+## Slide 4 (versiculo)
+- citacao: Não estejais inquietos por coisa alguma; antes, as vossas petições sejam em tudo conhecidas diante de Deus, pela oração e súplicas, com ação de graças.
+- ref: Filipenses 4:6
+- destaque: Passo 2: comece *agradecendo.*
+- isca: Os passos 3, 4 e 5
 
-**Slide 3:**
-"Senhor, ensina-nos a orar…" (Lucas 11:1)
-Até os discípulos de Jesus precisaram aprender. Não há vergonha em começar do zero.
+## Slide 5 (lista)
+- titulo: Depois, mais 3 passos
+  - 3. Seja honesto sobre suas falhas.
+  - 4. Peça por você e pelos outros.
+  - 5. Fique um minuto em silêncio.
+- isca: Um exemplo pronto
 
-**Slide 4:**
-"Aquietai-vos e sabei que eu sou Deus…" (Salmos 46:10)
-Passo 1: silencie. Desligue as notificações e diga: “Deus, estou aqui”.
+## Slide 6 (oracao)
+- titulo: Ore agora, com estas palavras
+- texto: Deus, obrigado por este dia. Perdoa onde errei. Dá-me sabedoria para hoje e cuida de quem eu amo. Amém.
+- isca: Não sabe o que dizer?
 
-**Slide 5:**
-"…as vossas petições sejam em tudo conhecidas diante de Deus, pela oração e súplicas, com ação de graças." (Filipenses 4:6)
-Passo 2: peça agradecendo.
+## Slide 7 (texto)
+- titulo: Não sabe o que dizer?
+- texto: Comece com uma frase honesta: *“Deus, não sei como orar.”* Ele ouve.
+- isca: Último passo
 
-**Slide 6:**
-"Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar…" (1 João 1:9)
-Passo 3: seja honesto sobre as suas falhas.
-
-**Slide 7:**
-Passo 4: peça
-Fale das suas necessidades reais. Depois ore pela família, pelos amigos e por quem passa por um momento difícil.
-
-**Slide 8:**
-Passo 5: escute
-Fique um minuto em silêncio, sem falar. Depois encerre agradecendo. “Amém” significa “assim seja”.
-
-**Slide 9:**
-Dúvidas comuns
-1. Olhos fechados? Não é obrigatório. 2. Palavras difíceis? Não precisa. 3. Só em pensamento? Também vale. 4. Travou? Diga: “Deus, não sei orar”.
-
-**Slide 10 (final):**
-Salve este post
-Leia o guia completo, com um exemplo de oração, em ateladoreino.com (link na bio).
-Leonardo Paiva, A Tela do Reino.
+## Slide 8 (final)
+- titulo: Salve e ore *hoje à noite.*
+- texto: Envie para alguém que está começando.
 
 ## Legenda
 
-Qual desses passos é o mais difícil para você? Conte nos comentários.
+Qual destes passos é o mais difícil para você? Conte nos comentários.
 
-Compartilhe com alguém que quer começar a orar.
+Envie para alguém que está começando a orar.
 
-Leia o texto completo, com o Pai Nosso como roteiro e um exemplo de oração, em ateladoreino.com (link na bio).
+Leia o guia completo, com o Pai Nosso como modelo, em ateladoreino.com (link na bio).
 
-Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. Se você está em sofrimento intenso, ligue 188 (CVV), 24 horas.
-
-#ComoOrar #Oração #Devocional #Fé #Bíblia #ATelaDoReino
+#ComoOrar #Oração #Fé #PaiNosso #Bíblia #ATelaDoReino

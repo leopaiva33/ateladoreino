@@ -1,17 +1,73 @@
 {
   "slug": "como-ter-um-devocional-diario",
   "arte": "public/images/posts/como-ter-um-devocional-diario.png",
-  "legenda": "Qual horário funciona melhor para o seu devocional? Conte nos comentários.\n\nCompartilhe com alguém que quer começar um devocional.\n\nLeia o texto completo, com um exemplo do método LEO e uma oração para começar, em ateladoreino.com (link na bio).\n\n#Devocional #DevocionalDiário #Bíblia #Oração #VidaCristã #ATelaDoReino",
+  "legenda": "Qual é o melhor horário do seu dia para estar com Deus? Conte nos comentários.\n\nEnvie para alguém que quer começar junto com você.\n\nLeia o passo a passo completo, com um plano para as primeiras semanas, em ateladoreino.com (link na bio).\n\n#Devocional #Bíblia #Oração #VidaCristã #Fé #ATelaDoReino",
+  "clima": "calma",
   "slides": [
-    { "tipo": "capa", "titulo": "Devocional diário em 10 minutos" },
-    { "tipo": "texto", "texto": "Devocional é um tempo curto, todos os dias, para ler a Bíblia, pensar no que ela diz e orar." },
-    { "tipo": "versiculo", "citacao": "…entra no teu aposento e, fechando a tua porta, ora a teu Pai…", "ref": "Mateus 6:6", "comentario": "Não é estudo teológico nem tarefa a cumprir." },
-    { "tipo": "texto", "titulo": "10 minutos bastam", "texto": "1 minuto de silêncio, 4 de leitura, 3 de reflexão e 2 de oração, com uma anotação." },
-    { "tipo": "versiculo", "citacao": "…levantando-se de manhã muito cedo… foi para um lugar deserto, e ali orava.", "ref": "Marcos 1:35", "comentario": "Escolha um horário fixo e deixe tudo pronto." },
-    { "tipo": "lista", "titulo": "Método LEO", "itens": ["Leia a passagem duas vezes.", "Explique com suas palavras.", "Oriente: como isso se aplica hoje?"] },
-    { "tipo": "versiculo", "citacao": "Lâmpada para os meus pés é tua palavra…", "ref": "Salmos 119:105", "comentario": "A lâmpada ilumina o próximo passo, não a estrada inteira." },
-    { "tipo": "texto", "titulo": "Primeiras semanas", "texto": "Semana 1: Marcos. Semana 2: Salmos 1 a 7. Semana 3: Provérbios, um capítulo por dia." },
-    { "tipo": "versiculo", "citacao": "…novas são cada manhã; grande é a tua fidelidade.", "ref": "Lamentações 3:23", "comentario": "Falhou um dia? Não tente compensar. Volte amanhã, com a mesma simplicidade." },
-    { "tipo": "final", "titulo": "Salve este post", "texto": "Leia o texto completo, com um exemplo do método LEO, em ateladoreino.com (link na bio).", "rodape": "Leonardo Paiva, A Tela do Reino" }
+    {
+      "tipo": "capa",
+      "busca": "coffee bible morning table",
+      "chapeu": "10 minutos por dia",
+      "titulo": "Um devocional que *cabe* no seu dia",
+      "apoio": "Um método simples em 3 passos, para começar amanhã.",
+      "isca": "Deslize"
+    },
+    {
+      "tipo": "texto",
+      "busca": "notebook pen window light",
+      "titulo": "Comece pequeno.",
+      "texto": "Dez minutos, *no mesmo horário*, valem mais do que uma hora de vez em quando.",
+      "isca": "O método LEO"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O método LEO",
+      "itens": [
+        "Leia: a passagem, duas vezes.",
+        "Explique: com suas palavras.",
+        "Oriente: o que muda hoje?",
+        "Depois, ore."
+      ],
+      "isca": "Vamos testar juntos"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "lantern path night",
+      "citacao": "Lâmpada para os meus pés é tua palavra e luz, para o meu caminho.",
+      "ref": "Salmos 119:105",
+      "destaque": "Uma lâmpada mostra *o próximo passo,* não a estrada inteira.",
+      "isca": "O que ler primeiro"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "As 3 primeiras semanas",
+      "itens": [
+        "Semana 1: Marcos, um capítulo por dia.",
+        "Semana 2: Salmos 1 a 7.",
+        "Semana 3: um capítulo de Provérbios."
+      ],
+      "isca": "E se eu falhar?"
+    },
+    {
+      "tipo": "texto",
+      "busca": "sunrise new day field",
+      "titulo": "Perdeu um dia?",
+      "texto": "Não tente compensar. *Volte amanhã,* com a mesma simplicidade.",
+      "isca": "Uma oração para começar"
+    },
+    {
+      "tipo": "oracao",
+      "busca": "hands bible soft light",
+      "titulo": "Ore antes de ler",
+      "texto": "Senhor, abre os meus olhos para entender o que vou ler e o meu coração para obedecer. Ajuda-me a ser constante, sem pressa e sem culpa. Amém.",
+      "isca": "Último passo"
+    },
+    {
+      "tipo": "final",
+      "busca": "sunrise mountains warm",
+      "titulo": "Salve e comece *amanhã.*",
+      "texto": "Envie para alguém que quer começar junto com você.",
+      "rodape": "Texto completo: ateladoreino.com · link na bio"
+    }
   ]
 }
