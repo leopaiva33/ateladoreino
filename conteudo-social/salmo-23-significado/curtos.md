@@ -13,7 +13,7 @@ O que "nada me faltará" quer dizer de verdade?
 **Narração (cerca de 30 segundos):**
 "Nada me faltará" não quer dizer que você nunca vai perder nada. Quer dizer que, com o pastor por perto, você não fica sem o essencial: cuidado, direção e presença. Davi sabia disso. Antes de ser rei, ele cuidava de ovelhas. Ele está dizendo que Deus cuida dele como ele cuidava do rebanho, e com ainda mais zelo.
 
-**Versículo:** "O Senhor é o meu pastor, nada me faltará." (Salmos 23:1)
+**Versículo:** "O Senhor é o meu pastor; nada me faltará." (Salmos 23:1)
 
 **Chamada final:** Salve este vídeo para ler de novo quando precisar. Leia o texto completo em ateladoreino.com.
 
