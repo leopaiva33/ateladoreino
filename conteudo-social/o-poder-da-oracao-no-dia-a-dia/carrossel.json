@@ -10,7 +10,8 @@
       "chapeu": "Orações de uma frase",
       "titulo": "Como orar *no meio* da correria",
       "apoio": "Orações curtas para o dia inteiro, do despertador à hora de dormir.",
-      "isca": "Deslize"
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2023/11/08/18/05/clock-8375477_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -18,7 +19,8 @@
       "citacao": "Não vos assemelheis, pois, a eles, porque vosso Pai sabe o que vos é necessário antes de vós lho pedirdes.",
       "ref": "Mateus 6:8",
       "destaque": "Orar não é impressionar. É *se aproximar* de quem já te conhece.",
-      "isca": "Então, o dia todo?"
+      "isca": "Então, o dia todo?",
+      "foto": "https://cdn.pixabay.com/photo/2021/01/18/18/03/trees-5928982_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -26,7 +28,8 @@
       "citacao": "Orai sem cessar.",
       "ref": "1 Tessalonicenses 5:17",
       "destaque": "Não é ficar de joelhos o dia inteiro. É *manter o coração* voltado para Deus.",
-      "isca": "4 momentos do dia"
+      "isca": "4 momentos do dia",
+      "foto": "https://cdn.pixabay.com/photo/2019/09/17/16/05/avenue-4483931_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -44,28 +47,32 @@
       "busca": "sunrise window bedroom",
       "titulo": "Ao acordar",
       "texto": "“Senhor, este dia é teu. *Guia os meus passos.*”",
-      "isca": "E na tensão?"
+      "isca": "E na tensão?",
+      "foto": "https://cdn.pixabay.com/photo/2016/08/05/10/43/sunrise-1572010_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "calm sea horizon",
       "titulo": "Num momento de tensão",
       "texto": "“Senhor, acalma o meu coração e ajuda-me a responder *com paciência.*”",
-      "isca": "E à noite?"
+      "isca": "E à noite?",
+      "foto": "https://cdn.pixabay.com/photo/2017/08/01/08/07/sea-2563389_1280.jpg"
     },
     {
       "tipo": "oracao",
       "busca": "night lamp window",
       "titulo": "À noite, com estas palavras",
       "texto": "Obrigado, Senhor, por este dia. Perdoa o que falhei e guarda o meu descanso. Amém.",
-      "isca": "Último passo"
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2012/04/26/21/50/kerosene-lamp-43267_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "sunset field golden",
       "titulo": "Escolha uma e ore *hoje.*",
       "texto": "Salve para lembrar e envie para quem diz que não sabe orar.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2026/08/12/09/55/09-55-47-721_1280.jpg"
     }
   ]
 }

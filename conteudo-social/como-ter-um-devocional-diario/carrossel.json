@@ -10,14 +10,16 @@
       "chapeu": "10 minutos por dia",
       "titulo": "Um devocional que *cabe* no seu dia",
       "apoio": "Um método simples em 3 passos, para começar amanhã.",
-      "isca": "Deslize"
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2020/03/07/05/18/coffee-4908764_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "notebook pen window light",
       "titulo": "Comece pequeno.",
       "texto": "Dez minutos, *no mesmo horário*, valem mais do que uma hora de vez em quando.",
-      "isca": "O método LEO"
+      "isca": "O método LEO",
+      "foto": "https://cdn.pixabay.com/photo/2022/03/09/05/47/business-7057063_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -36,7 +38,8 @@
       "citacao": "Lâmpada para os meus pés é tua palavra e luz, para o meu caminho.",
       "ref": "Salmos 119:105",
       "destaque": "Uma lâmpada mostra *o próximo passo,* não a estrada inteira.",
-      "isca": "O que ler primeiro"
+      "isca": "O que ler primeiro",
+      "foto": "https://cdn.pixabay.com/photo/2020/08/13/16/41/a-fairy-tale-5485812_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -53,21 +56,24 @@
       "busca": "sunrise new day field",
       "titulo": "Perdeu um dia?",
       "texto": "Não tente compensar. *Volte amanhã,* com a mesma simplicidade.",
-      "isca": "Uma oração para começar"
+      "isca": "Uma oração para começar",
+      "foto": "https://cdn.pixabay.com/photo/2013/01/31/02/36/tree-76893_1280.jpg"
     },
     {
       "tipo": "oracao",
       "busca": "hands bible soft light",
       "titulo": "Ore antes de ler",
       "texto": "Senhor, abre os meus olhos para entender o que vou ler e o meu coração para obedecer. Ajuda-me a ser constante, sem pressa e sem culpa. Amém.",
-      "isca": "Último passo"
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2020/07/03/14/28/hands-5366493_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "sunrise mountains warm",
       "titulo": "Salve e comece *amanhã.*",
       "texto": "Envie para alguém que quer começar junto com você.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2023/11/21/17/00/mountains-8403772_1280.jpg"
     }
   ]
 }

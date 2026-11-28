@@ -10,7 +10,8 @@
       "chapeu": "Para hoje à noite",
       "titulo": "Salmos para ler *antes de dormir*",
       "apoio": "Textos curtos para entregar o dia a Deus e descansar.",
-      "isca": "Deslize"
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2016/03/04/00/01/background-1235270_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -18,7 +19,8 @@
       "citacao": "Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.",
       "ref": "Salmos 4:8",
       "destaque": "O salmo 4 termina *na cama.*",
-      "isca": "Outro salmo da noite"
+      "isca": "Outro salmo da noite",
+      "foto": "https://cdn.pixabay.com/photo/2022/09/10/15/13/sky-7445243_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -26,7 +28,8 @@
       "citacao": "Eu me deitei e dormi; acordei, porque o Senhor me sustentou.",
       "ref": "Salmos 3:5",
       "destaque": "Escrito *em fuga,* com inimigos ao redor.",
-      "isca": "Quem fica acordado?"
+      "isca": "Quem fica acordado?",
+      "foto": "https://cdn.pixabay.com/photo/2023/12/12/16/08/room-8445532_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -34,7 +37,8 @@
       "citacao": "Eis que não tosquenejará nem dormirá o guarda de Israel.",
       "ref": "Salmos 121:4",
       "destaque": "Você pode dormir. *Deus continua acordado.*",
-      "isca": "Mais 3 salmos"
+      "isca": "Mais 3 salmos",
+      "foto": "https://cdn.pixabay.com/photo/2015/06/24/16/54/lighthouse-820431_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -62,14 +66,16 @@
       "busca": "candle night bedside",
       "titulo": "Ore antes de dormir",
       "texto": "Senhor, entrego a ti o que fiz e o que deixei de fazer, as pessoas que amo e as preocupações de hoje. Dá-me descanso. Amém.",
-      "isca": "Último passo"
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2022/01/16/19/01/candle-6942931_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "night sky stars hills",
       "titulo": "Salve e leia *hoje à noite.*",
       "texto": "Envie para alguém que anda dormindo mal.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2015/08/17/01/04/milkyway-891888_1280.jpg"
     }
   ]
 }

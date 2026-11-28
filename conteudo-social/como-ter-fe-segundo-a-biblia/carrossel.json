@@ -10,7 +10,8 @@
       "chapeu": "Sem fórmula mágica",
       "titulo": "Como ter fé *segundo a Bíblia*",
       "apoio": "O que é fé, e 5 passos práticos para fortalecê-la.",
-      "isca": "Deslize"
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2023/11/21/14/28/ai-generated-8403513_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -18,7 +19,8 @@
       "citacao": "Ora, a fé é o firme fundamento das coisas que se esperam e a prova das coisas que se não veem.",
       "ref": "Hebreus 11:1",
       "destaque": "Fé é *confiança,* não sentimento.",
-      "isca": "E se ela for pequena?"
+      "isca": "E se ela for pequena?",
+      "foto": "https://cdn.pixabay.com/photo/2020/05/17/23/59/sunrise-5183917_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -26,7 +28,8 @@
       "citacao": "Disseram, então, os apóstolos ao Senhor: Acrescenta-nos a fé.",
       "ref": "Lucas 17:5",
       "destaque": "Jesus respondeu falando de um *grão de mostarda.*",
-      "isca": "De onde vem a fé"
+      "isca": "De onde vem a fé",
+      "foto": "https://cdn.pixabay.com/photo/2017/08/02/20/38/dirty-2573292_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -34,7 +37,8 @@
       "citacao": "De sorte que a fé é pelo ouvir, e o ouvir pela palavra de Deus.",
       "ref": "Romanos 10:17",
       "destaque": "Passo 1: *ouvir* a Palavra, todo dia.",
-      "isca": "Os outros 4 passos"
+      "isca": "Os outros 4 passos",
+      "foto": "https://cdn.pixabay.com/photo/2023/08/06/12/37/book-8172862_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -62,14 +66,16 @@
       "busca": "hands open light",
       "titulo": "Ore agora, com estas palavras",
       "texto": "Senhor, eu confio um pouco. Acrescenta-me a fé, e ajuda-me a dar hoje um passo de confiança em ti. Amém.",
-      "isca": "Último passo"
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2021/01/29/17/24/hand-5961661_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "sunrise field path",
       "titulo": "Salve e dê *um passo* hoje.",
       "texto": "Envie para alguém que sente que a fé anda pequena.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2015/01/19/15/28/colorful-604100_1280.jpg"
     }
   ]
 }

@@ -25,10 +25,10 @@
 - isca: Os passos 3, 4 e 5
 
 ## Slide 5 (lista)
-- titulo: Depois, mais 3 passos
-  - 3. Seja honesto sobre suas falhas.
-  - 4. Peça por você e pelos outros.
-  - 5. Fique um minuto em silêncio.
+- titulo: Os passos 3, 4 e 5
+  - Seja honesto sobre suas falhas.
+  - Peça por você e pelos outros.
+  - Fique um minuto em silêncio.
 - isca: Um exemplo pronto
 
 ## Slide 6 (oracao)

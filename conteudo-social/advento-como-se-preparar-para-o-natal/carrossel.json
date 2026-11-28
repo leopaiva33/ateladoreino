@@ -10,14 +10,16 @@
       "chapeu": "Plano de 4 semanas",
       "titulo": "Advento 2026: *4 semanas* para preparar o coração",
       "apoio": "Começa domingo, 29 de novembro. Uma leitura e uma prática por semana.",
-      "isca": "Deslize"
+      "isca": "Deslize",
+      "foto": "https://cdn.pixabay.com/photo/2017/08/29/09/22/tealight-2692556_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "window evening light winter",
       "titulo": "O que é o Advento?",
       "texto": "Vem do latim *adventus*, “vinda”. Quatro semanas de espera: lembrando Belém e esperando a volta de Jesus.",
-      "isca": "As datas de 2026"
+      "isca": "As datas de 2026",
+      "foto": "https://cdn.pixabay.com/photo/2017/12/05/20/29/christmas-3000311_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -36,21 +38,24 @@
       "citacao": "O povo que andava em trevas viu uma grande luz, e sobre os que habitavam na região da sombra de morte resplandeceu a luz.",
       "ref": "Isaías 9:2",
       "destaque": "Semana 1: *esperança.* Escreva o que você espera de Deus.",
-      "isca": "Semana 2: paz"
+      "isca": "Semana 2: paz",
+      "foto": "https://cdn.pixabay.com/photo/2014/10/09/17/16/sunset-482160_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "calm lake morning mist",
       "titulo": "Semana 2: paz",
       "texto": "Leia Isaías 11:1-10. Mande *uma mensagem de paz* a alguém de quem você se afastou.",
-      "isca": "Semana 3: alegria"
+      "isca": "Semana 3: alegria",
+      "foto": "https://cdn.pixabay.com/photo/2019/10/20/06/29/water-4562797_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "coffee cups table warm light",
       "titulo": "Semana 3: alegria",
       "texto": "Leia Lucas 1:39-56, o cântico de Maria. Liste *motivos de gratidão* e divida a alegria com alguém.",
-      "isca": "Semana 4: amor"
+      "isca": "Semana 4: amor",
+      "foto": "https://cdn.pixabay.com/photo/2025/05/14/09/56/artisan-coffee-9599155_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -58,21 +63,24 @@
       "citacao": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
       "ref": "João 3:16",
       "destaque": "Semana 4: *amor.* Faça um gesto concreto por alguém.",
-      "isca": "Uma oração para domingo"
+      "isca": "Uma oração para domingo",
+      "foto": "https://cdn.pixabay.com/photo/2019/06/17/13/06/candle-4279864_1280.jpg"
     },
     {
       "tipo": "oracao",
       "busca": "candle light table night",
       "titulo": "Ore no domingo, com estas palavras",
       "texto": "Senhor Jesus, ensina-me a esperar. Que esta semana eu desacelere, abra o coração e te receba de novo. Amém.",
-      "isca": "Último passo"
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2022/01/16/19/01/candle-6942931_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "sunrise hills golden",
       "titulo": "Salve e acenda a vela *no domingo.*",
       "texto": "Envie para alguém com quem você quer viver o Advento.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2018/06/01/23/08/lusen-3447465_1280.jpg"
     }
   ]
 }
