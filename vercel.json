@@ -43,12 +43,12 @@
     },
     {
       "source": "/o-que-e-intimidade-com-deus",
-      "destination": "/blog/o-poder-da-oracao-no-dia-a-dia/",
+      "destination": "/blog/o-que-e-intimidade-com-deus/",
       "permanent": true
     },
     {
       "source": "/o-que-e-intimidade-com-deus/",
-      "destination": "/blog/o-poder-da-oracao-no-dia-a-dia/",
+      "destination": "/blog/o-que-e-intimidade-com-deus/",
       "permanent": true
     },
     {
