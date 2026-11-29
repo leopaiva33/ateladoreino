@@ -4,6 +4,7 @@ description: "Um modelo simples de devocional para jovens, em 4 passos e 10 minu
 pubDate: 2026-11-21T07:00:00-03:00
 image: "/images/posts/devocional-para-jovens.png"
 imageAlt: "Ilustração de um banco de parque ao nascer do sol, com uma Bíblia aberta e fones de ouvido ao lado de uma árvore"
+video: "3yceAKPlpio"
 category: "Vida cristã"
 tags: ["devocional", "jovens", "hábito", "Bíblia"]
 ---
