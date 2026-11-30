@@ -38,7 +38,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Páginas HTML avulsas em public/ não entram no sitemap automático.
-      customPages: ['https://ateladoreino.com/plano-de-leitura-tora/'],
+      customPages: ['https://ateladoreino.com/plano-de-leitura-tora/', 'https://ateladoreino.com/plano-de-leitura-tora/estudo/'],
       filter: (pagina) => !FORA_DO_SITEMAP.some((c) => pagina.endsWith(c)),
       serialize(item) {
         const data = DATAS.get(new URL(item.url).pathname);
