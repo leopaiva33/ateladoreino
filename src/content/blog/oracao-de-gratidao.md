@@ -4,6 +4,7 @@ description: "Aprenda a fazer uma oração de gratidão: o que a Bíblia ensina 
 pubDate: 2026-11-19T07:00:00-03:00
 image: "/images/posts/oracao-de-gratidao.png"
 imageAlt: "Ilustração de uma mesa com pão, tigela de frutas, copo e espigas de trigo sob a luz do sol"
+video: "k0X26nNOJig"
 category: "Oração"
 tags: ["gratidão", "oração", "agradecimento", "fim de ano"]
 ---
