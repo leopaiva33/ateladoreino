@@ -4,6 +4,7 @@ description: "Como orar pelo casamento: o que a Bíblia diz sobre o matrimônio,
 pubDate: 2026-11-23T07:00:00-03:00
 image: "/images/posts/oracao-pelo-casamento.png"
 imageAlt: "Ilustração de duas alianças de ouro entrelaçadas sobre um fundo vinho iluminado"
+video: "ZEVFU0wdySY"
 category: "Vida cristã"
 tags: ["casamento", "oração", "família", "relacionamento"]
 ---
