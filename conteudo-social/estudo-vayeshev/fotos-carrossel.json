@@ -77,25 +77,61 @@
     ]
   },
   "2": {
-    "busca": "colorful woven fabric",
+    "busca": "wool fabric dark texture",
     "candidatas": [
       {
-        "id": "pixabay-6380757",
+        "id": "pixabay-6651051",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/culture-traditional-costume-6380757/",
-        "fotografo": "HAROLDPH",
-        "tags": "culture, traditional costume, guatemalan, seller, vendor, souvenir, textiles, fabric, bag, portrait, culture, seller, seller, seller, seller, seller, vendor, fabric, fabric, bag, bag, bag",
-        "src": "https://cdn.pixabay.com/photo/2021/07/02/03/18/culture-6380757_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2021/07/02/03/18/culture-6380757_640.jpg"
+        "pagina": "https://pixabay.com/photos/macro-black-and-white-bokeh-dust-6651051/",
+        "fotografo": "xandrix1911",
+        "tags": "macro, black and white, bokeh, dust",
+        "src": "https://cdn.pixabay.com/photo/2021/09/23/23/42/macro-6651051_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/09/23/23/42/macro-6651051_640.jpg"
       },
       {
-        "id": "pixabay-43315",
+        "id": "pixabay-4623898",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fabrics-multicoloured-coloured-43315/",
-        "fotografo": "LoggaWiggler",
-        "tags": "fabrics, multicoloured, coloured, colorful, template, coloring, dyeing, fabrics, fabrics, colorful, colorful, colorful, colorful, colorful, dyeing, dyeing, dyeing, dyeing",
-        "src": "https://cdn.pixabay.com/photo/2012/04/26/22/10/substances-43315_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2012/04/26/22/10/substances-43315_640.jpg"
+        "pagina": "https://pixabay.com/photos/woman-girl-portrait-face-human-4623898/",
+        "fotografo": "Engin_Akyurt",
+        "tags": "woman, girl, portrait, face, human, pose, model, expression, beautiful, youth, people, beauty, fashion, eyes, color, eyelash, view, make-up, hair, head, fabric, winter, art, fiction",
+        "src": "https://cdn.pixabay.com/photo/2019/11/13/14/46/woman-4623898_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/11/13/14/46/woman-4623898_640.jpg"
+      },
+      {
+        "id": "pixabay-1335487",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/woman-girl-secret-headscarf-arabic-1335487/",
+        "fotografo": "Walkerssk",
+        "tags": "woman, girl, secret, headscarf, arabic, islam, islamic, hidden, orient, mystery, eyes, beauty, black beauty, black eye, islam, islamic, islamic, islamic, islamic, islamic, eyes",
+        "src": "https://cdn.pixabay.com/photo/2016/04/17/20/19/woman-1335487_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/04/17/20/19/woman-1335487_640.jpg"
+      },
+      {
+        "id": "pixabay-590490",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/woman-girl-eye-model-scarf-arabic-590490/",
+        "fotografo": "CristiYor",
+        "tags": "woman, girl, eye, model, scarf, arabic, veil, hidden, portrait, female eyes, profile, woman, woman, woman, girl, girl, girl, girl, girl, eye, eye, model, portrait, portrait, profile, profile",
+        "src": "https://cdn.pixabay.com/photo/2015/01/06/16/14/woman-590490_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2015/01/06/16/14/woman-590490_640.jpg"
+      },
+      {
+        "id": "pixabay-2634134",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fabric-texture-crochet-pattern-2634134/",
+        "fotografo": "BlazingFirebug",
+        "tags": "fabric, texture, crochet, pattern, thread, fashion, textile, handmade, yarn, material, design, craft, cloth, fiber, knit, knitted, knitting, hobby, soft, crochet, crochet, crochet, crochet, crochet, yarn",
+        "src": "https://cdn.pixabay.com/photo/2017/08/12/11/39/fabric-2634134_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/08/12/11/39/fabric-2634134_640.jpg"
+      },
+      {
+        "id": "pixabay-1648127",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fabric-texture-tartan-color-1648127/",
+        "fotografo": "Hannibal8height",
+        "tags": "fabric, texture, tartan, color, the framework, artistic, historical, tartan, tartan, tartan, tartan, tartan",
+        "src": "https://cdn.pixabay.com/photo/2016/09/06/00/44/fabric-1648127_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/09/06/00/44/fabric-1648127_640.jpg"
       },
       {
         "id": "pixabay-1353407",
@@ -107,158 +143,131 @@
         "miniatura": "https://cdn.pixabay.com/photo/2016/04/25/23/45/colours-1353407_640.jpg"
       },
       {
-        "id": "pixabay-3107009",
+        "id": "pixabay-10173249",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fabric-desktop-cotton-pattern-3107009/",
-        "fotografo": "masatisc",
-        "tags": "fabric, desktop, cotton, pattern, abstract, textile, catalog, fiber, closeup, fabric, cotton, cotton, textile, catalog, catalog, catalog, catalog, catalog, fiber",
-        "src": "https://cdn.pixabay.com/photo/2018/01/25/20/39/fabric-3107009_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2018/01/25/20/39/fabric-3107009_640.jpg"
-      },
-      {
-        "id": "pixabay-2367043",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/santa-fe-new-mexico-rugs-2367043/",
-        "fotografo": "herrema51",
-        "tags": "santa fe, new mexico, rugs, colorful rugs, santa fe, santa fe, santa fe, santa fe, santa fe, new mexico, new mexico, new mexico, rugs, rugs",
-        "src": "https://cdn.pixabay.com/photo/2017/06/02/18/29/santa-fe-2367043_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/06/02/18/29/santa-fe-2367043_640.jpg"
-      },
-      {
-        "id": "pixabay-7260522",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/morocco-pillows-handicraft-7260522/",
-        "fotografo": "Badrdins8",
-        "tags": "morocco, pillows, handicraft, casablanca, sofa, couch, moroccan prints, morocco, morocco, morocco, casablanca, casablanca, casablanca, casablanca, casablanca",
-        "src": "https://cdn.pixabay.com/photo/2022/06/13/18/42/morocco-7260522_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/06/13/18/42/morocco-7260522_640.jpg"
-      },
-      {
-        "id": "pixabay-10377556",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/textiles-carpet-market-handmade-10377556/",
-        "fotografo": "u_7fkecmyddg",
-        "tags": "textiles, carpet, market, handmade, woman, traditional clothing, smiling, oriental, aroma, oriental rug, embroidery, tourist, indoor, cultural market, arts and crafts, colorful, fabric, traditional market, ethnic, folk culture, traditional patterns",
-        "src": "https://cdn.pixabay.com/photo/2026/07/14/11/18/11-18-36-262_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2026/07/14/11/18/11-18-36-262_640.jpg"
-      },
-      {
-        "id": "pixabay-7331313",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/culture-national-costume-woman-7331313/",
-        "fotografo": "thoanhhanhphuc",
-        "tags": "culture, national costume, woman, stilt house, thai ethnic group, thai girl, beauty, national identity, fashion, beautiful, pretty, attractive, girl, female, pose, model, portrait",
-        "src": "https://cdn.pixabay.com/photo/2022/07/19/05/24/culture-7331313_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/07/19/05/24/culture-7331313_640.jpg"
+        "pagina": "https://pixabay.com/photos/thoroughbred-arabian-horse-animal-10173249/",
+        "fotografo": "Oliver_Seitz",
+        "tags": "thoroughbred arabian, horse, nature, animal, horse head, arab, orient, arabic, horses, mare, rap, portrait, equidae, black",
+        "src": "https://cdn.pixabay.com/photo/2026/03/14/09/33/arabervollblut-thoroughbred-arabian-10173249_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/03/14/09/33/arabervollblut-thoroughbred-arabian-10173249_640.jpg"
       }
     ]
   },
   "3": {
-    "busca": "old stone well",
+    "busca": "dry stone cistern desert",
     "candidatas": [
       {
-        "id": "pixabay-2635412",
+        "id": "pixabay-10217381",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fountain-draw-well-stone-fountain-2635412/",
-        "fotografo": "Momentmal",
-        "tags": "fountain, draw well, stone fountain, historical, middle ages, story, castle complex, court, sightseeing, old, masonry, isolated, fountain, fountain, fountain, fountain, fountain, draw well, court, court, isolated, isolated",
-        "src": "https://cdn.pixabay.com/photo/2017/08/12/21/21/fountain-2635412_1280.png",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/08/12/21/21/fountain-2635412_640.png"
+        "pagina": "https://pixabay.com/photos/namibia-desert-nature-namib-africa-10217381/",
+        "fotografo": "Rudi_Va_Denel",
+        "tags": "namibia, desert, nature, namib, africa, sossusvlei, landscape, sand, dune, dry, hot, tree, sandy, deadvlei, vegetation, dryness",
+        "src": "https://cdn.pixabay.com/photo/2026/04/09/10/19/rudi_nel-namibia-10217381_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/04/09/10/19/rudi_nel-namibia-10217381_640.jpg"
       },
       {
-        "id": "pixabay-2643789",
+        "id": "pixabay-10129034",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fountain-old-middle-ages-old-well-2643789/",
-        "fotografo": "Momentmal",
-        "tags": "fountain, old, middle ages, old well, stone, wood, fetch water, castle well, architecture, stone wall, isolated, fountain, fountain, fountain, fountain, fountain, old well, old well",
-        "src": "https://cdn.pixabay.com/photo/2017/08/15/12/48/fountain-2643789_1280.png",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/08/15/12/48/fountain-2643789_640.png"
+        "pagina": "https://pixabay.com/photos/aral-sea-cemetery-ships-uzbekistan-10129034/",
+        "fotografo": "xusenru",
+        "tags": "aral sea, cemetery, ships, uzbekistan, muynaq, ecology, disaster, nature, usr, rust, metal, dark uzbekistan, khusen rustamov, documentary, central asia, 2025, desert",
+        "src": "https://cdn.pixabay.com/photo/2026/02/17/14/46/xusenru-aral-sea-10129034_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/02/17/14/46/xusenru-aral-sea-10129034_640.jpg"
       },
       {
-        "id": "pixabay-2580329",
+        "id": "pixabay-1839616",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fountain-cistern-water-roof-truss-2580329/",
-        "fotografo": "Momentmal",
-        "tags": "fountain, cistern, water, nature, roof, truss, old, middle ages, isolated",
-        "src": "https://cdn.pixabay.com/photo/2017/08/04/15/20/fountain-2580329_1280.png",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/08/04/15/20/fountain-2580329_640.png"
+        "pagina": "https://pixabay.com/photos/camel-desert-pyramids-egypt-person-1839616/",
+        "fotografo": "Pexels",
+        "tags": "camel, desert, pyramids, egypt, person, cameleer, travel, sand, sky, giza, dry, arid, barren, landscape, nature, phone wallpaper, iphone wallpaper, pyramids, egypt, egypt, egypt, egypt, egypt",
+        "src": "https://cdn.pixabay.com/photo/2016/11/19/14/38/camel-1839616_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/11/19/14/38/camel-1839616_640.jpg"
       },
       {
-        "id": "pixabay-420025",
+        "id": "pixabay-9442958",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fountain-castle-complex-draw-well-420025/",
-        "fotografo": "avantrend",
-        "tags": "fountain, castle complex, draw well, stone fountain, historical, middle ages, story, castle, sightseeing",
-        "src": "https://cdn.pixabay.com/photo/2014/08/17/16/37/fountain-420025_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2014/08/17/16/37/fountain-420025_640.jpg"
+        "pagina": "https://pixabay.com/photos/desert-dunes-road-nature-namibia-9442958/",
+        "fotografo": "Haim_Charbit",
+        "tags": "desert, dunes, road, nature, namibia, landscape, sand, mountains, cactus, travel, horizon, drought, earth",
+        "src": "https://cdn.pixabay.com/photo/2025/03/02/22/49/desert-9442958_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2025/03/02/22/49/desert-9442958_640.jpg"
       },
       {
-        "id": "pixabay-4940072",
+        "id": "pixabay-4965456",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/vietnam-cute-girl-beautiful-4940072/",
-        "fotografo": "Toan_Le",
-        "tags": "vietnam, cute, girl, beautiful, classic, countryside, nature, trees, ancient, rice flower, communal house, water well",
-        "src": "https://cdn.pixabay.com/photo/2020/03/17/12/02/vietnam-4940072_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2020/03/17/12/02/vietnam-4940072_640.jpg"
+        "pagina": "https://pixabay.com/photos/namibia-africa-desert-nature-4965456/",
+        "fotografo": "KevinSchmid",
+        "tags": "namibia, africa, desert, nature, sahara, national park, safari, antelope, dry, sand, dune, etosha, tree, heaven, sunset, mood, nobel, phone wallpaper, aesthetic wallpaper, iphone wallpaper",
+        "src": "https://cdn.pixabay.com/photo/2020/03/24/20/41/namibia-4965456_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/03/24/20/41/namibia-4965456_640.jpg"
       },
       {
-        "id": "pixabay-1054841",
+        "id": "pixabay-4965457",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/france-vosges-source-water-1054841/",
-        "fotografo": "dheuser",
-        "tags": "france, vosges, source, water, nature, front yard",
-        "src": "https://cdn.pixabay.com/photo/2015/11/21/12/59/france-1054841_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2015/11/21/12/59/france-1054841_640.jpg"
+        "pagina": "https://pixabay.com/photos/namibia-desert-sand-dune-dunes-4965457/",
+        "fotografo": "KevinSchmid",
+        "tags": "namibia, desert, sand, dune, dunes, sossusvlei, sahara, dry, nature, tree, sand dunes, namib desert, sandy, hot, chameleon, automobile, scrap metal, stone desert, heaven, landscape, dryness, desert, desert, desert, desert, desert",
+        "src": "https://cdn.pixabay.com/photo/2020/03/24/20/42/namibia-4965457_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/03/24/20/42/namibia-4965457_640.jpg"
       },
       {
-        "id": "pixabay-3729477",
+        "id": "pixabay-6885229",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/beaune-the-hospices-de-beaune-bucket-3729477/",
-        "fotografo": "Etienne-F59",
-        "tags": "beaune, the hospices de beaune, bucket, well, bucket copper",
-        "src": "https://cdn.pixabay.com/photo/2018/10/07/09/17/beaune-3729477_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2018/10/07/09/17/beaune-3729477_640.jpg"
+        "pagina": "https://pixabay.com/photos/desert-nature-golden-landscape-6885229/",
+        "fotografo": "mokhaladmusavi",
+        "tags": "desert, nature, golden, landscape, contrast, shadow, sunset, earth, desert, desert, desert, shadow, earth, earth, earth, earth, earth",
+        "src": "https://cdn.pixabay.com/photo/2021/12/21/13/10/desert-6885229_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/12/21/13/10/desert-6885229_640.jpg"
       },
       {
-        "id": "pixabay-1975674",
+        "id": "pixabay-7529634",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/broom-door-alley-china-nanping-1975674/",
-        "fotografo": "christels",
-        "tags": "broom, door, alley, china, nanping, broom, broom, china, china, china, china, china, nanping",
-        "src": "https://cdn.pixabay.com/photo/2017/01/12/21/07/broom-1975674_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/01/12/21/07/broom-1975674_640.jpg"
+        "pagina": "https://pixabay.com/photos/desert-acacia-bush-grass-shrubs-7529634/",
+        "fotografo": "Pix-Off",
+        "tags": "desert, acacia, bush, grass, nature, shrubs, fog, fall, minimalism, tran thang nhat, 5 plus english",
+        "src": "https://cdn.pixabay.com/photo/2022/10/18/08/42/desert-7529634_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/10/18/08/42/desert-7529634_640.jpg"
       }
     ]
   },
   "4": {
-    "busca": "candle flames window night",
+    "busca": "single candle flame dark",
     "candidatas": [
       {
-        "id": "pixabay-6942931",
+        "id": "pixabay-3502292",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/candle-book-read-study-fiction-6942931/",
-        "fotografo": "Arturo_Anez",
-        "tags": "candle, book, read, study, fiction, story, pages, candle, candle, candle, candle, book, study, study, study, study, study, story",
-        "src": "https://cdn.pixabay.com/photo/2022/01/16/19/01/candle-6942931_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/01/16/19/01/candle-6942931_640.jpg"
+        "pagina": "https://pixabay.com/photos/bokeh-cupcake-birthday-3502292/",
+        "fotografo": "bridgetneff1979",
+        "tags": "bokeh, cupcake, black birthday, happy birthday, black bokeh",
+        "src": "https://cdn.pixabay.com/photo/2018/06/27/18/11/bokeh-3502292_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2018/06/27/18/11/bokeh-3502292_640.jpg"
       },
       {
-        "id": "pixabay-7581472",
+        "id": "pixabay-7715631",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/candle-pine-christmas-tree-holidays-7581472/",
-        "fotografo": "Edyttka1388",
-        "tags": "candle, pine, christmas tree, holidays, decoration, the background, pictures, image, burn, fire, heat, light, symbol, cozy, wax, night, black, hot, religion, meditation, ornament, candle, christmas tree, christmas tree, cozy, meditation, meditation, meditation, meditation, meditation",
-        "src": "https://cdn.pixabay.com/photo/2022/11/09/21/12/candle-7581472_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/11/09/21/12/candle-7581472_640.jpg"
+        "pagina": "https://pixabay.com/photos/cake-candle-celebration-flame-7715631/",
+        "fotografo": "Engin_Akyurt",
+        "tags": "cake, candle, celebration, flame, chocolate, anniversary, traditional, culture, beautiful wallpaper, beautiful, night, dark, fun, belief, happy birthday, sweet, food, light, background",
+        "src": "https://cdn.pixabay.com/photo/2023/01/13/09/37/cake-7715631_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2023/01/13/09/37/cake-7715631_640.jpg"
       },
       {
-        "id": "pixabay-10321791",
+        "id": "pixabay-166864",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/",
-        "fotografo": "Couleur",
-        "tags": "candles, fire, lighting, atmosphere, cozy, candle holder, warmth, darkness, interior, glass, meditation, quiet, peace, relaxation, prayer, calm, evening, spirituality, silence, harmony",
-        "src": "https://cdn.pixabay.com/photo/2026/06/09/07/41/07-41-28-589_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2026/06/09/07/41/07-41-28-589_640.jpg"
+        "pagina": "https://pixabay.com/photos/candles-lights-flame-166864/",
+        "fotografo": "PDPics",
+        "tags": "candles, lights, flame, black background, fire, lighting, darkness, burning, glowing, glows, yellow, candle light, wax, black fire, black candle, black candles, iphone wallpaper",
+        "src": "https://cdn.pixabay.com/photo/2013/07/25/11/52/candles-166864_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2013/07/25/11/52/candles-166864_640.jpg"
+      },
+      {
+        "id": "pixabay-1425821",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/candle-flame-wax-light-fire-dark-1425821/",
+        "fotografo": "leonimullett",
+        "tags": "candle, flame, wax, light, fire, dark, burn, darkness, heat, illuminate, night, bright, burning, hot, wick, lighting, illuminating, candlelight, romance, glow, prayer, warm, warmth, romantic, belief, believe, finger, hope, black, protection, protect, faith, time, single, power, energy, danger, black hope, black time, black energy, black prayer, black power",
+        "src": "https://cdn.pixabay.com/photo/2016/05/30/21/26/candle-1425821_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/05/30/21/26/candle-1425821_640.jpg"
       },
       {
         "id": "pixabay-2692556",
@@ -270,33 +279,6 @@
         "miniatura": "https://cdn.pixabay.com/photo/2017/08/29/09/22/tealight-2692556_640.jpg"
       },
       {
-        "id": "pixabay-10528343",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/lights-candles-darkness-10528343/",
-        "fotografo": "Couleur",
-        "tags": "lights, candles, darkness, warm light tone, atmosphere, meditation, calmness, esoteric, festive, spiritual, contemplate, hope, reflect, peaceful, accent, celebration, intimate, tranquility, mental",
-        "src": "https://cdn.pixabay.com/photo/2026/10/17/15/17/15-17-29-29_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2026/10/17/15/17/15-17-29-29_640.jpg"
-      },
-      {
-        "id": "pixabay-7304948",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/candles-massage-spa-relaxation-7304948/",
-        "fotografo": "Darya-Greengrey",
-        "tags": "candles, massage, spa, relaxation, candlelight, candles, candles, spa, spa, spa, spa, spa",
-        "src": "https://cdn.pixabay.com/photo/2022/07/06/12/04/candles-7304948_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/07/06/12/04/candles-7304948_640.jpg"
-      },
-      {
-        "id": "pixabay-10533552",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/candle-autumn-flame-candle-holder-10533552/",
-        "fotografo": "Christina9999",
-        "tags": "candle, autumn, flame, candle holder, metal, decoration, light, cozy, autumn decoration, peace, fireplace, bulbs, rustic, evening, medieval, shadow, retro, prayer, warmth, calm",
-        "src": "https://cdn.pixabay.com/photo/2026/10/20/12/32/12-32-25-132_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2026/10/20/12/32/12-32-25-132_640.jpg"
-      },
-      {
         "id": "pixabay-9874140",
         "banco": "Pixabay",
         "pagina": "https://pixabay.com/photos/candles-candlelight-tea-lights-9874140/",
@@ -304,6 +286,24 @@
         "tags": "candles, candlelight, tea lights, church, prayer, faith, religion, light, burn, all saints, advent",
         "src": "https://cdn.pixabay.com/photo/2025/10/05/07/11/candles-9874140_1280.jpg",
         "miniatura": "https://cdn.pixabay.com/photo/2025/10/05/07/11/candles-9874140_640.jpg"
+      },
+      {
+        "id": "pixabay-10321791",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/",
+        "fotografo": "Couleur",
+        "tags": "candles, fire, lighting, atmosphere, cozy, candle holder, warmth, darkness, interior, glass, meditation, quiet, peace, relaxation, prayer, calm, evening, spirituality, silence, harmony",
+        "src": "https://cdn.pixabay.com/photo/2026/06/09/07/41/07-41-28-589_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/06/09/07/41/07-41-28-589_640.jpg"
+      },
+      {
+        "id": "pixabay-10528343",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lights-candles-darkness-10528343/",
+        "fotografo": "Couleur",
+        "tags": "lights, candles, darkness, warm light tone, atmosphere, meditation, calmness, esoteric, festive, spiritual, contemplate, hope, reflect, peaceful, accent, celebration, intimate, tranquility, mental",
+        "src": "https://cdn.pixabay.com/photo/2026/10/17/15/17/15-17-29-29_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/10/17/15/17/15-17-29-29_640.jpg"
       }
     ]
   },
@@ -462,7 +462,7 @@
     ]
   },
   "8": {
-    "busca": "oil lamp flame dark",
+    "busca": "ancient oil lamp clay",
     "candidatas": [
       {
         "id": "pixabay-574504",
@@ -474,6 +474,15 @@
         "miniatura": "https://cdn.pixabay.com/photo/2014/12/20/22/35/kerosene-lamp-574504_640.jpg"
       },
       {
+        "id": "pixabay-203959",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lamp-flame-glass-bottle-flacon-203959/",
+        "fotografo": "stux",
+        "tags": "lamp, flame, glass bottle, flacon, wick, burn, fire, hot, glass, incandescent, burning, lamp, lamp, flame, flame, fire, fire, fire, fire, fire",
+        "src": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_640.jpg"
+      },
+      {
         "id": "pixabay-3819905",
         "banco": "Pixabay",
         "pagina": "https://pixabay.com/photos/diya-flame-india-deepawali-lamp-3819905/",
@@ -483,22 +492,13 @@
         "miniatura": "https://cdn.pixabay.com/photo/2018/11/16/17/38/diya-3819905_640.jpg"
       },
       {
-        "id": "pixabay-2865412",
+        "id": "pixabay-10100389",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/happy-diwali-diya-deepavali-2865412/",
-        "fotografo": "ask2sam",
-        "tags": "happy diwali, diya, deepavali, black happy, black happiness, happy diwali, happy diwali, happy diwali, diya, diya, diya, diya, diya, deepavali",
-        "src": "https://cdn.pixabay.com/photo/2017/10/18/20/36/happy-diwali-2865412_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/10/18/20/36/happy-diwali-2865412_640.jpg"
-      },
-      {
-        "id": "pixabay-3819887",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/diya-flame-india-deepawali-lamp-3819887/",
-        "fotografo": "shantanukashyap",
-        "tags": "diya, flame, india, deepawali, lamp, hinduism, light, decoration, indian, celebration, spiritual, happy, fire, traditional, glowing, decorative, rural india, rural, traditional lamp, sparkle, shine, vivid, winter, brown fire, brown celebrate, brown lamp, diya, diya, diya, diya, diya, rural india, rural india, rural india",
-        "src": "https://cdn.pixabay.com/photo/2018/11/16/17/26/diya-3819887_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2018/11/16/17/26/diya-3819887_640.jpg"
+        "pagina": "https://pixabay.com/photos/background-beautiful-celebrate-10100389/",
+        "fotografo": "kumarsu6745_",
+        "tags": "background, beautiful, celebrate, celebration, cultural, decoration, deepak, deepavali, deepawali, dipawali, diwali, diya, festival, festive, fire, beautiful wallpaper, hindu, india, indian, lamp, occasion, pooja, religion, spiritual, traditional, worship",
+        "src": "https://cdn.pixabay.com/photo/2026/02/02/04/27/background-10100389_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/02/02/04/27/background-10100389_640.jpg"
       },
       {
         "id": "pixabay-166490",
@@ -510,31 +510,31 @@
         "miniatura": "https://cdn.pixabay.com/photo/2013/07/23/23/24/lamp-166490_640.jpg"
       },
       {
-        "id": "pixabay-3178133",
+        "id": "pixabay-3819907",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/night-dark-light-lighting-lantern-3178133/",
-        "fotografo": "Bru-nO",
-        "tags": "night, dark, light, lighting, lantern, lamp, oil lamp, storm lamp, seem, orientation, waypoint, hope, lantern, lantern, oil lamp, oil lamp, oil lamp, oil lamp, oil lamp",
-        "src": "https://cdn.pixabay.com/photo/2018/02/24/13/57/night-3178133_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2018/02/24/13/57/night-3178133_640.jpg"
+        "pagina": "https://pixabay.com/photos/diya-flame-india-deepawali-lamp-3819907/",
+        "fotografo": "shantanukashyap",
+        "tags": "diya, flame, india, deepawali, lamp, hinduism, light, decoration, indian, celebration, spiritual, happy, fire, traditional, glowing, decorative, traditional lamp, sparkle, shine, holiday, backgrounds, indian culture, mud lamp, earth lamp, antique, black happy, black earth, black fire, black culture, black happiness, black celebrate, black lamp, iphone wallpaper, diya, diya, diya, diya, diya",
+        "src": "https://cdn.pixabay.com/photo/2018/11/16/17/40/diya-3819907_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2018/11/16/17/40/diya-3819907_640.jpg"
       },
       {
-        "id": "pixabay-185365",
+        "id": "pixabay-6766071",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/flame-temple-lamp-oil-lamp-oil-185365/",
-        "fotografo": "nuzree",
-        "tags": "flame, temple lamp, oil lamp, oil, light, reflexion sri lanka, mawanella, sculpture, ceylon, black lamp, temple lamp, oil lamp, oil lamp, oil lamp, oil lamp, oil lamp",
-        "src": "https://cdn.pixabay.com/photo/2013/09/23/17/37/flame-185365_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2013/09/23/17/37/flame-185365_640.jpg"
+        "pagina": "https://pixabay.com/photos/diya-light-diwali-festival-6766071/",
+        "fotografo": "FindingSR",
+        "tags": "diya, light, diwali, festival, diya, diwali, diwali, diwali, diwali, diwali",
+        "src": "https://cdn.pixabay.com/photo/2021/11/03/15/10/diya-6766071_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/11/03/15/10/diya-6766071_640.jpg"
       },
       {
-        "id": "pixabay-1415327",
+        "id": "pixabay-2950463",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/oil-lamp-wick-flame-illuminate-oil-1415327/",
-        "fotografo": "sandrapetersen",
-        "tags": "oil lamp, wick, flame, illuminate, oil, light, glass, fuel, lantern, fire, glow, burn, black fire, black glass, black glasses, black lamp, oil lamp, oil lamp, oil lamp, oil lamp, oil lamp",
-        "src": "https://cdn.pixabay.com/photo/2016/05/25/16/41/oil-lamp-1415327_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2016/05/25/16/41/oil-lamp-1415327_640.jpg"
+        "pagina": "https://pixabay.com/photos/kerosene-lamp-lamp-old-wire-mesh-2950463/",
+        "fotografo": "Momentmal",
+        "tags": "kerosene lamp, lamp, old, wire mesh, light, lantern, lighting, glass cylinder, at that time, lighten up, wick, wick lamp, oil lamp, tank, antique, nostalgic, ancient, rust, miner's lamp, rusted, iron, rusty, weathered, metal, corrosion, isolated, lamp, lantern, lantern, lantern, lantern, lantern, oil lamp",
+        "src": "https://cdn.pixabay.com/photo/2017/11/15/01/30/kerosene-lamp-2950463_1280.png",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/11/15/01/30/kerosene-lamp-2950463_640.png"
       }
     ]
   },
