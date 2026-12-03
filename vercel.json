@@ -90,6 +90,26 @@
       "source": "/avivamento-dos-moravianos/",
       "destination": "/blog/avivamento-dos-moravianos/",
       "permanent": true
+    },
+    {
+      "source": "/avivamento-wesleyano",
+      "destination": "/blog/avivamento-wesleyano/",
+      "permanent": true
+    },
+    {
+      "source": "/avivamento-wesleyano/",
+      "destination": "/blog/avivamento-wesleyano/",
+      "permanent": true
+    },
+    {
+      "source": "/cronologia-da-vida-de-jesus",
+      "destination": "/blog/cronologia-da-vida-de-jesus/",
+      "permanent": true
+    },
+    {
+      "source": "/cronologia-da-vida-de-jesus/",
+      "destination": "/blog/cronologia-da-vida-de-jesus/",
+      "permanent": true
     }
   ]
 }

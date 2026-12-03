@@ -66,5 +66,73 @@
         "viewsReelsSemana": 4
       }
     }
+  },
+  {
+    "data": "2026-11-30",
+    "dados": {
+      "site": {
+        "dias": 7,
+        "usuarios": 18,
+        "novos": 16,
+        "sessoes": 34,
+        "visualizacoes": 58,
+        "origem": {
+          "google": 6,
+          "instagram": 2,
+          "youtube": 1,
+          "facebook": 9,
+          "newsletter": 11,
+          "direto": 5
+        },
+        "paginaTopo": {
+          "pagina": "/",
+          "visualizacoes": 24
+        }
+      },
+      "google": {
+        "dias": 28,
+        "cliques": 20,
+        "impressoes": 1426,
+        "ctr": 0.014025245441795231,
+        "posicao": 18.194249649368864,
+        "buscaTopo": {
+          "busca": "como manter a fé em tempos difíceis",
+          "cliques": 1,
+          "impressoes": 4
+        }
+      },
+      "youtube": {
+        "inscritos": 18,
+        "visualizacoes": 2624,
+        "videos": 27,
+        "publicadosSemana": 10,
+        "melhorRecente": {
+          "titulo": "Versículos sobre o poder da oração (com contexto) #Shorts",
+          "views": 141
+        }
+      },
+      "instagram": {
+        "seguidores": 360,
+        "seguindo": 1744,
+        "alcance28": 133,
+        "toquesLink28": 0,
+        "postsSemana": 9,
+        "alcanceSemana": 51,
+        "salvamentosSemana": 0,
+        "compartilhamentosSemana": 1,
+        "melhorPost": {
+          "legenda": "Como orar pelo seu casamento.",
+          "tipo": "Reel",
+          "alcance": 21,
+          "link": "https://www.instagram.com/reel/DgVUV2yhYHX/"
+        }
+      },
+      "facebook": {
+        "seguidores": 5,
+        "curtidas": 5,
+        "reelsSemana": 2,
+        "viewsReelsSemana": 3
+      }
+    }
   }
 ]
