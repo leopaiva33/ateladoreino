@@ -90,29 +90,35 @@ os irmãos, cheios de ódio, o jogam num poço e o vendem para o Egito.
 - **A missão (37:12-17).** Jacó manda José ver como estão os irmãos, que
   pastoreiam em Siquém. José se perde no campo; um homem o encontra e o orienta
   até Dotã (37:15-17).
-- **O complô (37:18-24).** Os irmãos o veem de longe e dizem: lá vem o
-  sonhador; vamos matá-lo e ver o que será dos seus sonhos (37:19-20). Rúben
-  propõe que o joguem num poço, com a intenção de salvá-lo depois (37:22). Eles
-  tiram a túnica de José e o jogam num poço vazio, sem água (37:24).
+- **O complô (37:18-24).** Os irmãos o veem de longe e dizem uns aos outros: "Eis lá vem o
+  sonhador-mor!" (37:19). Combinam matá-lo, dizer que uma fera o comeu "e
+  veremos que será dos seus sonhos" (37:20). Rúben propõe que o joguem numa
+  cova, com a intenção de salvá-lo depois (37:22). Eles tiram a túnica de José
+  e o lançam na cova, "porém a cova estava vazia, não havia água nela" (37:24).
+  A ARC diz "cova"; neste estudo, como em muitas traduções, também se fala em
+  poço.
 - **A venda (37:25-28).** Passa uma caravana de ismaelitas vinda de Gileade.
   Judá argumenta que não há proveito em matar o irmão (37:26-27). José é tirado
   do poço e vendido "por vinte moedas de prata" (37:28).
 - **A túnica no sangue (37:29-36).** Rúben volta e não encontra José. Os
-  irmãos mergulham a túnica no sangue de um bode e a levam ao pai com uma
-  pergunta: reconhece se é ou não a túnica do teu filho (37:32). Jacó rasga as
-  vestes, recusa ser consolado e diz que descerá chorando até a sepultura
-  (37:34-35). Enquanto isso, José é vendido a Potifar, oficial do faraó
+  irmãos mergulham a túnica no sangue de um bode e a levam ao pai: "Temos achado esta túnica; conhece agora se esta será ou não a
+  túnica de teu filho" (37:32). Jacó rasga as vestes e recusa ser consolado:
+
+  > "Na verdade, com choro hei de descer ao meu filho até à sepultura."
+  > (Gênesis 37:35)
+ Enquanto isso, José é vendido a Potifar, oficial do faraó
   (37:36).
 
 ### Palavras-chave
 
-- **Ketonet passim** (כְּתֹנֶת פַּסִּים, 37:3) — a túnica de José. A ARC fala em túnica de várias cores, seguindo a tradução grega antiga; outros entendem
+- **Ketonet passim** (כְּתֹנֶת פַּסִּים, 37:3) — a túnica de José. A ARC diz que Jacó "fez-lhe uma túnica de várias cores" (37:3), seguindo a tradução grega antiga; outros entendem
   uma túnica longa, de mangas compridas. A mesma expressão volta num só outro episódio da Bíblia, na roupa das filhas do rei (2 Samuel 13:18-19): era roupa de
   honra.
 - **Chalom** (חֲלוֹם) — "sonho". A palavra domina a história de José: os dois
   sonhos dele, os dois do copeiro e do padeiro, os dois do faraó. Os irmãos o
   chamam, com desprezo, de *ba'al ha-chalomot*, "o senhor dos sonhos" (37:19).
-- **Hakker na** (הַכֶּר־נָא, 37:32) — "reconhece, por favor". É a pergunta que
+- **Hakker na** (הַכֶּר־נָא, 37:32) — "reconhece, por favor" (na ARC,
+  "conhece agora"). É a pergunta que
   os irmãos fazem a Jacó com a túnica ensanguentada. Guarde essa expressão: no
   capítulo seguinte, ela vai ser dita a Judá.
 
@@ -202,13 +208,15 @@ ser condenada, reconhece publicamente: ela é mais justa do que eu.
   também morre. Judá manda Tamar esperar até que Selá cresça, porque teme que ele também morra (38:11), e acaba não cumprindo a promessa (38:14).
 - **O disfarce (38:12-23).** Anos depois, Tamar percebe que foi esquecida. Ela
   se disfarça e se senta no caminho por onde Judá vai passar. Judá a toma por
-  uma prostituta e deixa como garantia o seu selo, o cordão (na ARC, "lenço") e o cajado
-  (38:18).
+  uma prostituta e deixa como garantia o seu selo, o cordão e o cajado (38:18). A ARC diz "o teu selo, e o teu
+  lenço, e o cajado", com a nota "ou cordão".
 - **O julgamento (38:24-26).** Três meses depois, contam a Judá que Tamar está
-  grávida, e ele manda queimá-la. Ela envia os objetos com um recado: estou
-  grávida do homem a quem estas coisas pertencem; reconhece, por favor, de quem
-  são (38:25). Judá reconhece e diz que ela é mais justa do que ele, porque ele
-  não a deu ao filho Selá (38:26).
+  grávida, e ele manda queimá-la. Ela envia os objetos com um recado: "Do varão de quem são estas coisas eu
+  concebi" (38:25). Judá os reconhece e diz:
+
+  > "Mais justa é ela do que eu, porquanto não a tenho dado a Selá, meu
+  > filho." (Gênesis 38:26)
+
 - **Os gêmeos (38:27-30).** Tamar dá à luz gêmeos. Um põe a mão para fora e
   recebe um fio vermelho, mas é o outro que nasce primeiro: Perez, que quer
   dizer "brecha" (38:29). Depois nasce Zerá.
@@ -217,7 +225,8 @@ ser condenada, reconhece publicamente: ela é mais justa do que eu.
 
 - **Vayered** (וַיֵּרֶד, 38:1) — "e desceu". José desce ao Egito (39:1); Judá
   desce de junto dos irmãos. Os dois capítulos começam com a mesma descida.
-- **Hakker na** (הַכֶּר־נָא, 38:25) — "reconhece, por favor". É a mesma
+- **Hakker na** (הַכֶּר־נָא, 38:25) — "reconhece, por favor" (na ARC,
+  "Conhece, peço-te"). É a mesma
   expressão que os irmãos usaram com Jacó diante da túnica (37:32). Quem
   enganou o pai com uma peça de roupa é confrontado agora com objetos que o
   denunciam.
@@ -322,7 +331,7 @@ lembra dele.
 ### O texto
 
 - **Na casa de Potifar (39:1-6).** José é comprado por Potifar, oficial do
-  faraó. O Senhor está com José, e tudo o que ele faz prospera (39:2-3). Potifar
+  faraó. O texto diz: "E o Senhor estava com José, e foi varão próspero" (39:2). Potifar
   entrega a casa inteira nas mãos dele e não se preocupa com mais nada (39:6).
 - **A tentação (39:7-12).** A mulher de Potifar insiste dia após dia. José
   recusa, por lealdade ao senhor e por temor a Deus:
@@ -330,8 +339,8 @@ lembra dele.
   > "como, pois, faria eu este tamanho mal e pecaria contra Deus?"
   > (Gênesis 39:9)
 
-  Um dia, ela o agarra pela roupa; ele foge e deixa a roupa na mão dela
-  (39:12).
+  Um dia, ela o agarra pela roupa: "E ele deixou a sua veste na mão dela, e
+  fugiu, e saiu para fora" (39:12).
 - **A falsa acusação (39:13-20).** Ela usa a roupa como prova e o acusa de
   tentar violentá-la. Potifar manda José para a prisão onde ficavam os presos
   do rei (39:20).
@@ -342,9 +351,8 @@ lembra dele.
 
   O carcereiro entrega a José o cuidado de todos os presos.
 - **O copeiro e o padeiro (40:1-19).** Dois oficiais do faraó caem presos e têm
-  sonhos. José pergunta se as interpretações não pertencem a Deus (40:8) e
-  explica: o copeiro voltará ao cargo em três dias; o padeiro será executado.
-  José pede ao copeiro que se lembre dele diante do faraó (40:14).
+  sonhos. José responde: "Não são de Deus as interpretações?" (40:8). E explica: o copeiro voltará ao cargo em três dias; o padeiro será executado.
+  José pede ao copeiro: "Porém lembra-te de mim, quando te for bem" (40:14).
 - **Esquecido (40:20-23).** Tudo acontece como José disse. Mas o copeiro-mor
   "não se lembrou de José; antes, se esqueceu dele" (Gênesis 40:23).
 
@@ -451,25 +459,24 @@ alimentado pelo seu Espírito.
 
 ### O texto
 
-- **Deus habitará no meio do povo (2:10-13).** Deus chama a filha de Sião a cantar
-  e se alegrar, porque ele vem habitar no meio dela; muitas nações se juntarão
-  ao Senhor (2:10-11). Toda carne deve se calar diante dele (2:13).
+- **"Habitarei no meio de ti" (2:10-13).** Deus chama a filha de Sião a
+  cantar e se alegrar, "porque eis que venho e habitarei no meio de ti, diz o
+  Senhor" (2:10). Muitas nações se juntarão ao Senhor (2:11). Toda carne deve se calar diante dele (2:13).
 - **O sumo sacerdote (3:1-5).** Zacarias vê o sumo sacerdote Josué diante do
-  anjo do Senhor, e o acusador (*ha-satan*) à sua direita. O Senhor repreende o
-  acusador e chama Josué de tição tirado do fogo (3:2). As vestes sujas de
-  Josué são trocadas por vestes de festa: a sua culpa é tirada (3:4).
-- **O Renovo (3:6-10).** Deus promete trazer o seu servo, o Renovo (3:8), e
-  tirar a culpa da terra num só dia (3:9).
-- **O candelabro (4:1-7).** O anjo mostra a Zacarias um candelabro todo de
-  ouro, com um reservatório em cima, sete lâmpadas e duas oliveiras ao lado
-  (4:2-3). A explicação é a palavra do Senhor a Zorobabel, o governador que
+  anjo do Senhor, e o acusador (*ha-satan*) à sua direita. O Senhor repreende o acusador e pergunta: "não é este um tição tirado do
+  fogo?" (3:2). Manda tirar as vestes sujas de Josué e lhe diz: "Eis que tenho
+  feito com que passe de ti a tua iniquidade e te vestirei de vestes novas"
+  (3:4).
+- **O Renovo (3:6-10).** Deus promete: "eis que eu farei vir o meu servo, o Renovo" (3:8),
+  e diz que tirará a iniquidade da terra "em um dia" (3:9).
+- **O candelabro (4:1-7).** O anjo mostra a Zacarias "um castiçal todo de ouro, e um vaso de azeite no
+  cimo, com as suas sete lâmpadas" (4:2), e duas oliveiras ao lado (4:3). A explicação é a palavra do Senhor a Zorobabel, o governador que
   reconstruía o Templo:
 
   > "Não por força, nem por violência, mas pelo meu Espírito, diz o Senhor dos
   > Exércitos" (Zacarias 4:6)
 
-  O grande monte diante de Zorobabel será aplanado, e ele colocará a pedra
-  principal sob aclamações de graça (4:7).
+  O grande monte diante de Zorobabel será aplanado, e ele trará a primeira pedra "com aclamações: Graça, graça a ela" (4:7).
 
 ### Palavras-chave
 
@@ -478,7 +485,8 @@ alimentado pelo seu Espírito.
   Hanucá.
 - **Ruach** (רוּחַ, 4:6) — "Espírito", também "vento, sopro". O azeite que nunca
   falta na visão é o Espírito de Deus.
-- **Tsemach** (צֶמַח, 3:8) — "Renovo, rebento". Um título messiânico, ligado ao Renovo justo prometido à casa de Davi (Jeremias 23:5).
+- **Tsemach** (צֶמַח, 3:8) — "Renovo, rebento". Um título messiânico, ligado à promessa de Jeremias: "levantarei a Davi um Renovo justo" (Jeremias
+  23:5).
 - **Shachen** (שָׁכַן, 2:10) — "habitar". Da mesma raiz vem *Shechiná*, a
   presença de Deus que habita no meio do povo.
 
@@ -521,7 +529,7 @@ alimentado pelo seu Espírito.
 - Os primeiros cristãos leram o Renovo de Zacarias, sacerdote e rei ao mesmo
   tempo (Zacarias 6:12-13), como uma promessa cumprida em Jesus. A Carta aos
   Hebreus o apresenta como sumo sacerdote que tira o pecado de uma vez por
-  todas (Hebreus 9:26), o que lembra a culpa tirada num só dia de Zacarias 3:9.
+  todas (Hebreus 9:26), o que lembra a iniquidade tirada "em um dia" de Zacarias 3:9.
 - Jesus, na mesma festa das luzes, ouve os judeus pedirem que ele diga claramente se é o Cristo (João 10:24). Para os discípulos judeus, Hanucá não era só a
   memória de uma vitória: era a esperança de um Templo onde Deus habitasse de
   verdade.
@@ -579,14 +587,13 @@ Jesus.
 
 - Deus o livra das tribulações, dá-lhe graça e sabedoria diante do faraó, e ele
   se torna governador do Egito (7:10). Na fome, os irmãos descem ao Egito, José
-  se dá a conhecer e manda buscar a família inteira, setenta e cinco pessoas
-  (7:13-14). Jacó e os patriarcas morrem e são levados a Siquém (7:15-16).
+  se dá a conhecer e manda buscar a família inteira, "que era de setenta e cinco almas" (7:14). Jacó e os patriarcas morrem e são levados a Siquém (7:15-16).
 
 **Mateus 1:18-25.**
 
 - Maria está prometida em casamento a José e aparece grávida antes de viverem
-  juntos. José, que era justo, decide deixá-la em segredo, para não a expor
-  (1:19).
+  juntos. Mateus escreve: "Então, José, seu marido, como era justo e a não queria
+  infamar, intentou deixá-la secretamente" (1:19).
 - Em sonho, um anjo lhe diz que não tema receber Maria, porque o que nela foi
   gerado é do Espírito Santo, e que o menino se chamará Jesus, porque salvará o
   seu povo dos seus pecados (1:20-21). Mateus lembra a profecia de Isaías: "ele
@@ -761,18 +768,19 @@ ouvir bem vale mais do que concluir depressa.
 
 ## Referências
 
-Fontes consultadas na preparação deste estudo, em dezembro de 2026. As
-citações bíblicas entre aspas são da ARC e foram conferidas no texto publicado
-pela Sociedade Bíblica do Brasil quando prepararam outros materiais do site;
-os demais versículos estão resumidos com outras palavras. Cada fonte judaica
+Fontes consultadas na preparação deste estudo, em dezembro de 2026. As citações bíblicas entre aspas foram conferidas no texto da ARC; os demais
+versículos estão resumidos com outras palavras. Cada fonte judaica
 abaixo foi lida no trecho indicado (em tradução inglesa e, no caso do Targum,
 no original aramaico).
 
 **Texto bíblico**
 - Bíblia Almeida Revista e Corrigida (ARC), Sociedade Bíblica do Brasil, em
-  [bibliaonline.com.br/arc](https://www.bibliaonline.com.br/arc/gn/39):
-  Gênesis 37:28; 39:9; 39:21; 40:23; 50:20; Zacarias 4:6; Atos 7:9;
-  João 10:22-23; Mateus 1:23 e 26:15.
+  [bible.com (versão 212)](https://www.bible.com/pt/bible/212/GEN.37.ARC),
+  consultada em 3 de dezembro de 2026: Gênesis 37, 38, 39 e 40, Zacarias 2, 3
+  e 4, Jeremias 23, Atos 7 e Mateus 1.
+- A mesma ARC em
+  [bibliaonline.com.br/arc](https://www.bibliaonline.com.br/arc/gn/39), em
+  consultas anteriores: Gênesis 50:20, João 10:22-23 e Mateus 26:15.
 
 **Talmude**
 - [Shabbat 10b](https://www.sefaria.org/Shabbat.10b) — não distinguir um filho
