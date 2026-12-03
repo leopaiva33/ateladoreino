@@ -10,14 +10,16 @@
       "chapeu": "Estudo da Torá",
       "titulo": "José, Judá e Hanucá: *5 detalhes* da porção",
       "apoio": "O que o texto hebraico e os sábios judeus mostram em Gênesis 37 a 40.",
-      "isca": "Deslize"
+      "isca": "Deslize",
+      "foto": ""
     },
     {
       "tipo": "texto",
       "busca": "colorful woven fabric",
       "titulo": "1. Uma túnica que custou caro",
       "texto": "O Talmude tira daqui uma regra para os pais: não *distinguir um filho* entre os outros. Por um pouco de lã fina, veio a inveja.",
-      "isca": "2. Um poço vazio"
+      "isca": "2. Um poço vazio",
+      "foto": "https://cdn.pixabay.com/photo/2012/04/26/22/10/substances-43315_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -25,14 +27,16 @@
       "citacao": "E tomaram-no e lançaram-no na cova; porém a cova estava vazia, não havia água nela.",
       "ref": "Gênesis 37:24",
       "destaque": "Sem água, mas, dizem os sábios, *com serpentes e escorpiões.*",
-      "isca": "E o que isso tem com Hanucá?"
+      "isca": "E o que isso tem com Hanucá?",
+      "foto": "https://cdn.pixabay.com/photo/2017/08/12/21/21/fountain-2635412_1280.png"
     },
     {
       "tipo": "texto",
       "busca": "candle flames window night",
       "titulo": "Ao lado das luzes de Hanucá",
       "texto": "O Talmude explica esse poço na *mesma página* em que fala da lâmpada de Hanucá. E a porção é lida justamente na festa.",
-      "isca": "3. Uma palavra que volta"
+      "isca": "3. Uma palavra que volta",
+      "foto": "https://cdn.pixabay.com/photo/2022/11/09/21/12/candle-7581472_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -50,14 +54,16 @@
       "citacao": "Mais justa é ela do que eu, porquanto não a tenho dado a Selá, meu filho.",
       "ref": "Gênesis 38:26",
       "destaque": "A primeira *confissão* clara de culpa na família de Jacó.",
-      "isca": "4. Tamar não acusou"
+      "isca": "4. Tamar não acusou",
+      "foto": ""
     },
     {
       "tipo": "texto",
       "busca": "glowing embers fire",
       "titulo": "4. Melhor a fornalha",
       "texto": "Tamar não expôs Judá diante de todos. O Talmude ensina: melhor ser lançado numa fornalha do que *envergonhar alguém em público.*",
-      "isca": "5. Uma luz no sábado"
+      "isca": "5. Uma luz no sábado",
+      "foto": "https://cdn.pixabay.com/photo/2023/09/03/11/30/fire-8230528_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -65,21 +71,24 @@
       "citacao": "Não por força, nem por violência, mas pelo meu Espírito, diz o Senhor dos Exércitos",
       "ref": "Zacarias 4:6",
       "destaque": "Neste sábado de Hanucá, a sinagoga lê a visão do *castiçal todo de ouro.*",
-      "isca": "E os dois Josés?"
+      "isca": "E os dois Josés?",
+      "foto": "https://cdn.pixabay.com/photo/2018/11/16/17/38/diya-3819905_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "starry night sky desert",
       "titulo": "Dois Josés",
       "texto": "Os dois são filhos de um Jacó, guiados por *sonhos*, e levam a família ao Egito (Gênesis 37; Mateus 1:16; 2:13).",
-      "isca": "Último passo"
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2015/09/05/22/18/galaxy-925703_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "sunrise hills golden",
       "titulo": "Salve para estudar *em grupo.*",
       "texto": "O estudo completo tem perguntas para cada parte. Envie para o seu grupo.",
-      "rodape": "Estudo completo: ateladoreino.com · link na bio"
+      "rodape": "Estudo completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2021/05/04/06/14/mountains-6227809_1280.jpg"
     }
   ]
 }
