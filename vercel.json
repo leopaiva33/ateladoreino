@@ -102,6 +102,16 @@
       "permanent": true
     },
     {
+      "source": "/principios-cristaos-na-educacao-infantil",
+      "destination": "/blog/principios-cristaos-na-educacao-infantil/",
+      "permanent": true
+    },
+    {
+      "source": "/principios-cristaos-na-educacao-infantil/",
+      "destination": "/blog/principios-cristaos-na-educacao-infantil/",
+      "permanent": true
+    },
+    {
       "source": "/cronologia-da-vida-de-jesus",
       "destination": "/blog/cronologia-da-vida-de-jesus/",
       "permanent": true
