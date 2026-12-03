@@ -38,7 +38,7 @@
 ## Slide 7 (texto)
 - titulo: 4. Melhor a fornalha
 - texto: Tamar não expôs Judá diante de todos. O Talmude ensina: melhor se lançar numa fornalha do que *envergonhar alguém em público.*
-- isca: 5. Uma luz no sábado
+- isca: 5. Uma luz em Hanucá
 
 ## Slide 8 (versiculo)
 - citacao: Não por força, nem por violência, mas pelo meu Espírito, diz o Senhor dos Exércitos

@@ -18,7 +18,8 @@
       "busca": "wool fabric dark texture",
       "titulo": "1. Uma túnica que custou caro",
       "texto": "O Talmude tira daqui uma regra: não *distinguir um filho* entre os outros. Por um pouco de lã, veio a inveja.",
-      "isca": "2. Um poço vazio"
+      "isca": "2. Um poço vazio",
+      "foto": "https://cdn.pixabay.com/photo/2021/09/23/23/42/macro-6651051_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -26,14 +27,16 @@
       "citacao": "E tomaram-no e lançaram-no na cova; porém a cova estava vazia, não havia água nela.",
       "ref": "Gênesis 37:24",
       "destaque": "Sem água, mas, dizem os sábios, *com serpentes e escorpiões.*",
-      "isca": "O poço e Hanucá"
+      "isca": "O poço e Hanucá",
+      "foto": "https://cdn.pixabay.com/photo/2026/04/09/10/19/rudi_nel-namibia-10217381_1280.jpg"
     },
     {
       "tipo": "texto",
       "busca": "single candle flame dark",
       "titulo": "Ao lado das luzes de Hanucá",
       "texto": "O Talmude explica esse poço na *mesma página* da lâmpada de Hanucá. Em 2026, a leitura cai no primeiro dia da festa.",
-      "isca": "3. Uma palavra que volta"
+      "isca": "3. Uma palavra que volta",
+      "foto": "https://cdn.pixabay.com/photo/2016/05/30/21/26/candle-1425821_1280.jpg"
     },
     {
       "tipo": "lista",
@@ -59,7 +62,7 @@
       "busca": "glowing embers fire",
       "titulo": "4. Melhor a fornalha",
       "texto": "Tamar não expôs Judá diante de todos. O Talmude ensina: melhor se lançar numa fornalha do que *envergonhar alguém em público.*",
-      "isca": "5. Uma luz no sábado",
+      "isca": "5. Uma luz em Hanucá",
       "foto": "https://cdn.pixabay.com/photo/2023/09/03/11/30/fire-8230528_1280.jpg"
     },
     {
@@ -68,7 +71,8 @@
       "citacao": "Não por força, nem por violência, mas pelo meu Espírito, diz o Senhor dos Exércitos",
       "ref": "Zacarias 4:6",
       "destaque": "Em Hanucá, a sinagoga lê a visão do *castiçal todo de ouro* (4:2).",
-      "isca": "E os dois Josés?"
+      "isca": "E os dois Josés?",
+      "foto": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_1280.jpg"
     },
     {
       "tipo": "texto",
