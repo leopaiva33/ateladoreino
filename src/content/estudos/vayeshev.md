@@ -62,7 +62,9 @@ o estudo: **onde está Deus quando a história desce?**
 
 > **Atenção:** os capítulos 38 e 39 tratam de prostituição, de assédio sexual
 > e de uma falsa acusação. Se você passou por violência ou assédio, não fique
-> em silêncio: no Brasil, o Ligue 180 atende mulheres gratuitamente, 24 horas.
+> em silêncio: no Brasil, o Ligue 180 atende mulheres gratuitamente, 24 horas;
+> o Disque 100 recebe denúncias de violações de direitos de qualquer pessoa e,
+> em emergência, ligue 190.
 > Este estudo é devocional e não substitui ajuda profissional ou pastoral.
 
 ---
@@ -104,10 +106,8 @@ os irmãos, cheios de ódio, o jogam num poço e o vendem para o Egito.
 
 ### Palavras-chave
 
-- **Ketonet passim** (כְּתֹנֶת פַּסִּים, 37:3) — a túnica de José. A ARC diz
-  "túnica de várias cores", seguindo a tradução grega antiga; outros entendem
-  uma túnica longa, de mangas compridas. A mesma expressão volta só mais uma
-  vez na Bíblia, na roupa das filhas do rei (2 Samuel 13:18): era roupa de
+- **Ketonet passim** (כְּתֹנֶת פַּסִּים, 37:3) — a túnica de José. A ARC fala em túnica de várias cores, seguindo a tradução grega antiga; outros entendem
+  uma túnica longa, de mangas compridas. A mesma expressão volta num só outro episódio da Bíblia, na roupa das filhas do rei (2 Samuel 13:18-19): era roupa de
   honra.
 - **Chalom** (חֲלוֹם) — "sonho". A palavra domina a história de José: os dois
   sonhos dele, os dois do copeiro e do padeiro, os dois do faraó. Os irmãos o
@@ -121,13 +121,11 @@ os irmãos, cheios de ódio, o jogam num poço e o vendem para o Egito.
 - **"E habitou."** Rashi (França, séc. XI), seguindo o Midrash (*Bereshit Rabá*
   84:3), comenta que Jacó quis habitar em tranquilidade, mas logo lhe veio a
   angústia por causa de José. Quando os justos querem viver tranquilos neste
-  mundo, diz o Midrash, Deus lhes pergunta se não basta o que está guardado
-  para eles no mundo vindouro.
+  mundo, diz Rashi, Deus lhes pergunta se não basta o que está guardado para eles no mundo vindouro. No Midrash, quem faz essa pergunta é o acusador.
 - **O preço da preferência.** O Talmude (*Shabbat* 10b) tira desta porção uma
   regra para os pais: ninguém deve distinguir um filho entre os outros. Por
   causa de um pouco de lã fina, o peso de dois *selaim* que Jacó deu a José a
-  mais que aos outros, os irmãos tiveram inveja, e a história terminou com os
-  pais descendo ao Egito.
+  mais que aos outros, os irmãos tiveram inveja, e os nossos antepassados acabaram descendo ao Egito.
 - **O homem no campo.** Rashi (sobre 37:15), com o Midrash, diz que o homem que
   encontrou José perdido era o anjo Gabriel. A tradição vê ali um sinal: até o
   caminho para a desgraça estava sob o cuidado de Deus.
@@ -201,11 +199,10 @@ ser condenada, reconhece publicamente: ela é mais justa do que eu.
 - **Judá se afasta (38:1-11).** Judá desce de junto dos irmãos, casa-se com uma
   cananeia e tem três filhos: Er, Onã e Selá. Er se casa com Tamar e morre. Pela
   lei do levirato, Onã deveria dar descendência ao irmão, mas se recusa, e
-  também morre. Judá manda Tamar esperar até que Selá cresça, mas não pretende
-  cumprir a promessa (38:11).
+  também morre. Judá manda Tamar esperar até que Selá cresça, porque teme que ele também morra (38:11), e acaba não cumprindo a promessa (38:14).
 - **O disfarce (38:12-23).** Anos depois, Tamar percebe que foi esquecida. Ela
   se disfarça e se senta no caminho por onde Judá vai passar. Judá a toma por
-  uma prostituta e deixa como garantia o seu selo, o cordão e o cajado
+  uma prostituta e deixa como garantia o seu selo, o cordão (na ARC, "lenço") e o cajado
   (38:18).
 - **O julgamento (38:24-26).** Três meses depois, contam a Judá que Tamar está
   grávida, e ele manda queimá-la. Ela envia os objetos com um recado: estou
@@ -356,7 +353,7 @@ lembra dele.
 - **Vayehi Adonai et Yosef** (וַיְהִי יְהוָה אֶת־יוֹסֵף, 39:2) — "e o Senhor
   estava com José". A frase, ou uma variação dela, aparece quatro vezes no
   capítulo 39 (39:2, 3, 21, 23): na casa e na prisão.
-- **Matslíach** (מַצְלִיחַ, 39:2-3) — "próspero, bem-sucedido". José prospera
+- **Matsliach** (מַצְלִיחַ, 39:2-3) — "próspero, bem-sucedido". José prospera
   como escravo e como preso. O sucesso aqui não depende do lugar.
 - **Chesed** (חֶסֶד, 39:21) — "benignidade": o amor leal de Deus, o mesmo que
   Jacó reconheceu em Gênesis 32:10. Ele não tira José da prisão naquele dia, mas
@@ -373,11 +370,10 @@ lembra dele.
 - **O rosto do pai.** O Talmude (*Sotá* 36b), citado por Rashi (sobre 39:11),
   conta que, no momento da tentação, José viu na janela a imagem do rosto do
   pai. A imagem lhe lembrou que o seu nome estava destinado a ser gravado com o
-  dos irmãos nas pedras do peitoral do sumo sacerdote. José resistiu.
+  dos irmãos nas pedras do éfode do sumo sacerdote (Êxodo 28:9-12). José resistiu.
 - **Dois anos a mais.** Rashi (sobre 40:23), com o Midrash (*Bereshit Rabá*
   89:3), diz que, por ter posto a sua esperança no copeiro, José ficou mais dois
-  anos na prisão. Os sábios citam o Salmo 40:4: bem-aventurado o homem que põe
-  no Senhor a sua confiança. É uma leitura dura; muitos leitores preferem ver no
+  anos na prisão. Os sábios citam o Salmo 40:4, que chama de feliz quem faz de Deus a sua esperança. É uma leitura dura; muitos leitores preferem ver no
   pedido de José um gesto legítimo, não uma falta de fé.
 
 ### No contexto histórico
@@ -385,13 +381,13 @@ lembra dele.
 - **Potifar.** O nome lembra o egípcio *Pa-di-pa-Ra*, "aquele que Rá deu".
   Nomes desse tipo são bem documentados no Egito, sobretudo em épocas mais
   tardias, o que alimenta o debate sobre a data em que a história foi escrita.
-- **O conto dos dois irmãos.** Um texto egípcio do século XIII a.C., conhecido
+- **O conto dos dois irmãos.** Um texto egípcio de cerca de 1200 a.C., conhecido
   como Papiro d'Orbiney (hoje no Museu Britânico), conta a história de uma
   mulher que tenta seduzir o irmão mais novo do marido e, rejeitada, o acusa
   falsamente. O tema era conhecido no Egito.
 - **Os sonhos no Egito.** Os egípcios levavam os sonhos muito a sério. O
   Papiro Chester Beatty III, do mesmo período, é um "livro dos sonhos" com
-  dezenas de interpretações prontas. José faz diferente: diz que a
+  mais de cem sonhos com as suas interpretações. José faz diferente: diz que a
   interpretação pertence a Deus (40:8).
 - **O copeiro.** O copeiro do rei não só servia o vinho: era um homem de
   confiança, que tinha acesso diário ao soberano. Séculos depois, Neemias terá
@@ -455,7 +451,7 @@ alimentado pelo seu Espírito.
 
 ### O texto
 
-- **"Habitarei no meio de ti" (2:10-13).** Deus chama a filha de Sião a cantar
+- **Deus habitará no meio do povo (2:10-13).** Deus chama a filha de Sião a cantar
   e se alegrar, porque ele vem habitar no meio dela; muitas nações se juntarão
   ao Senhor (2:10-11). Toda carne deve se calar diante dele (2:13).
 - **O sumo sacerdote (3:1-5).** Zacarias vê o sumo sacerdote Josué diante do
@@ -482,8 +478,7 @@ alimentado pelo seu Espírito.
   Hanucá.
 - **Ruach** (רוּחַ, 4:6) — "Espírito", também "vento, sopro". O azeite que nunca
   falta na visão é o Espírito de Deus.
-- **Tsemach** (צֶמַח, 3:8) — "Renovo, rebento". Um título messiânico, ligado ao
-  "Renovo justo" da casa de Davi (Jeremias 23:5).
+- **Tsemach** (צֶמַח, 3:8) — "Renovo, rebento". Um título messiânico, ligado ao Renovo justo prometido à casa de Davi (Jeremias 23:5).
 - **Shachen** (שָׁכַן, 2:10) — "habitar". Da mesma raiz vem *Shechiná*, a
   presença de Deus que habita no meio do povo.
 
@@ -491,7 +486,7 @@ alimentado pelo seu Espírito.
 
 - **Por que esta haftará?** O Talmude (*Meguilá* 31a) diz que, em Hanucá, se lê
   "a porção das lâmpadas de Zacarias"; se a festa tiver dois sábados, no
-  segundo se lê "as lâmpadas de Salomão" (1 Reis 7:40-50). O candelabro de
+  segundo se lê "as lâmpadas de Salomão" (1 Reis 7:40-50). É o que acontece em 2026: em 12 de dezembro, oitavo dia da festa, a porção Miketz terá essa segunda haftará. O candelabro de
   Zacarias fala do Templo restaurado, exatamente o que Hanucá celebra.
 - **O milagre do azeite.** O Talmude (*Shabbat* 21b) conta que, quando os
   hasmoneus retomaram o Templo, encontraram um único frasco de azeite puro,
@@ -507,7 +502,7 @@ alimentado pelo seu Espírito.
 
 - **Um recomeço pequeno.** Zacarias profetiza no segundo ano do rei persa Dario
   I, por volta de 520 a.C. (Zacarias 1:1). Os judeus tinham voltado do exílio na
-  Babilônia, mas a reconstrução do Templo estava parada havia anos. Zorobabel,
+  Babilônia; a reconstrução do Templo, parada por anos, tinha acabado de ser retomada, e o povo estava desanimado (Ageu 1:14-15; 2:3). Zorobabel,
   da família de Davi, era o governador; Josué, o sumo sacerdote. O Templo foi
   concluído em 515 a.C. (Esdras 6:15).
 - **Hanucá.** Mais de três séculos depois, em 167 a.C., o rei selêucida Antíoco
@@ -526,9 +521,8 @@ alimentado pelo seu Espírito.
 - Os primeiros cristãos leram o Renovo de Zacarias, sacerdote e rei ao mesmo
   tempo (Zacarias 6:12-13), como uma promessa cumprida em Jesus. A Carta aos
   Hebreus o apresenta como sumo sacerdote que tira o pecado de uma vez por
-  todas (Hebreus 9:26), como a culpa tirada "num só dia" de Zacarias 3:9.
-- Jesus, na mesma festa das luzes, ouve a pergunta: se és o Cristo, dize-o
-  abertamente (João 10:24). Para os discípulos judeus, Hanucá não era só a
+  todas (Hebreus 9:26), o que lembra a culpa tirada num só dia de Zacarias 3:9.
+- Jesus, na mesma festa das luzes, ouve os judeus pedirem que ele diga claramente se é o Cristo (João 10:24). Para os discípulos judeus, Hanucá não era só a
   memória de uma vitória: era a esperança de um Templo onde Deus habitasse de
   verdade.
 
@@ -651,7 +645,7 @@ Jesus.
 
 - Em Gênesis 37, os irmãos venderam José "por vinte moedas de prata" (37:28).
   Nos Evangelhos, Judas recebe trinta moedas de prata para entregar Jesus
-  (Mateus 26:15). E é um Judá, *Yehudá*, quem propõe vender José.
+  (Mateus 26:15).
 - Em Gênesis 38, Judá reconhece que Tamar é mais justa do que ele. Em Mateus 1,
   Tamar está na genealogia, e um José justo poupa Maria da vergonha pública.
 - Em Gênesis 39, o Senhor estava com José. Em Mateus 1, o menino se chama
@@ -768,16 +762,17 @@ ouvir bem vale mais do que concluir depressa.
 ## Referências
 
 Fontes consultadas na preparação deste estudo, em dezembro de 2026. As
-citações bíblicas entre aspas são da ARC e já tinham sido comparadas com o
-texto publicado pela Sociedade Bíblica do Brasil em outros materiais do site;
-os demais versículos estão resumidos com outras palavras. Cada fonte judaica abaixo foi
-lida no trecho indicado (em tradução inglesa e, no caso do Targum, no
-original aramaico).
+citações bíblicas entre aspas são da ARC e foram conferidas no texto publicado
+pela Sociedade Bíblica do Brasil quando prepararam outros materiais do site;
+os demais versículos estão resumidos com outras palavras. Cada fonte judaica
+abaixo foi lida no trecho indicado (em tradução inglesa e, no caso do Targum,
+no original aramaico).
 
 **Texto bíblico**
 - Bíblia Almeida Revista e Corrigida (ARC), Sociedade Bíblica do Brasil, em
-  [bibliaonline.com.br/arc](https://www.bibliaonline.com.br/arc/gn/37):
-  Gênesis 37–40, Zacarias 2–4, Atos 7, Mateus 1 e João 10.
+  [bibliaonline.com.br/arc](https://www.bibliaonline.com.br/arc/gn/39):
+  Gênesis 37:28; 39:9; 39:21; 40:23; 50:20; Zacarias 4:6; Atos 7:9;
+  João 10:22-23; Mateus 1:23 e 26:15.
 
 **Talmude**
 - [Shabbat 10b](https://www.sefaria.org/Shabbat.10b) — não distinguir um filho
@@ -820,15 +815,16 @@ original aramaico).
 - [Calendário de leituras da Sefaria](https://www.sefaria.org/calendars) — a
   porção e a haftará de Hanucá de 5 de dezembro de 2026.
 
-**História e obras de referência**
+**Obras de referência citadas no estudo (não consultadas diretamente nesta preparação)**
 - 1 Macabeus 4:52-59 — a nova dedicação do Templo.
-- Josefo, [*Antiguidades Judaicas* XII, 7.7](https://www.sefaria.org/The_Antiquities_of_the_Jews.12.7.7)
-  — a festa chamada "Luzes".
+- Josefo, *Antiguidades Judaicas* XII, 7.7 — a festa chamada "Luzes".
 - Kenneth A. Kitchen, *On the Reliability of the Old Testament* (2003) — o preço
   de vinte siclos e o contexto egípcio.
 - Museu Britânico, Papiro d'Orbiney (EA 10183) — o *Conto dos dois irmãos*.
 - Papiro Chester Beatty III (Museu Britânico, EA 10683) — o livro egípcio dos
   sonhos.
+- Ambrósio de Milão, *Sobre José* (*De Ioseph*, séc. IV) — José como figura de
+  Cristo.
 
 Os pontos de história do Egito (o nome de Potifar, os papiros e a data da
 narrativa) estão apresentados como discussão entre estudiosos, não como
