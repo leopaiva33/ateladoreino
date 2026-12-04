@@ -1,0 +1,94 @@
+{
+  "slug": "estudo-vayeshev",
+  "arte": "public/images/posts/parasha-da-semana.png",
+  "clima": "calma",
+  "legenda": "Qual desses detalhes você ainda não conhecia? Conte nos comentários.\n\nEnvie para o seu grupo de estudo bíblico.\n\nO estudo tem perguntas para cada parte. Leia o texto completo em ateladoreino.com (link na bio).\n\n#ParashaDaSemana #Torá #EstudoBíblico #Hanucá #Bíblia #ATelaDoReino",
+  "slides": [
+    {
+      "tipo": "capa",
+      "busca": "old scroll candle light",
+      "chapeu": "Estudo da Torá",
+      "titulo": "José, Judá e Hanucá: *5 detalhes* da leitura da semana",
+      "apoio": "O que o texto hebraico e os sábios judeus mostram em Gênesis 37 e 38.",
+      "isca": "Deslize",
+      "foto": ""
+    },
+    {
+      "tipo": "texto",
+      "busca": "wool fabric dark texture",
+      "titulo": "1. Uma túnica que custou caro",
+      "texto": "O Talmude tira daqui uma regra: não *distinguir um filho* entre os outros. Por um pouco de lã, veio a inveja.",
+      "isca": "2. Um poço vazio",
+      "foto": "https://cdn.pixabay.com/photo/2021/09/23/23/42/macro-6651051_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "dry stone cistern desert",
+      "citacao": "E tomaram-no e lançaram-no na cova; porém a cova estava vazia, não havia água nela.",
+      "ref": "Gênesis 37:24",
+      "destaque": "Sem água, mas, dizem os sábios, *com serpentes e escorpiões.*",
+      "isca": "O poço e Hanucá",
+      "foto": "https://cdn.pixabay.com/photo/2020/03/24/20/42/namibia-4965457_1280.jpg"
+    },
+    {
+      "tipo": "texto",
+      "busca": "single candle flame dark",
+      "titulo": "Ao lado das luzes de Hanucá",
+      "texto": "O Talmude explica esse poço na *mesma página* da lâmpada de Hanucá. Em 2026, a leitura cai no primeiro dia da festa.",
+      "isca": "3. Uma palavra que volta",
+      "foto": "https://cdn.pixabay.com/photo/2016/05/30/21/26/candle-1425821_1280.jpg"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "3. A mesma palavra, duas vezes",
+      "itens": [
+        "Os irmãos ao pai: “conhece agora” (37:32).",
+        "Tamar a Judá: “Conhece, peço-te” (38:25).",
+        "Judá, que ajudou a enganar o pai, é desmascarado pelo selo."
+      ],
+      "isca": "O que Judá respondeu?"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "open bible soft light",
+      "citacao": "Mais justa é ela do que eu, porquanto não a tenho dado a Selá, meu filho.",
+      "ref": "Gênesis 38:26",
+      "destaque": "A primeira *confissão* clara de culpa na família de Jacó.",
+      "isca": "4. Tamar não acusou",
+      "foto": ""
+    },
+    {
+      "tipo": "texto",
+      "busca": "glowing embers fire",
+      "titulo": "4. Melhor a fornalha",
+      "texto": "Tamar não expôs Judá diante de todos. O Talmude ensina: melhor se lançar numa fornalha do que *envergonhar alguém em público.*",
+      "isca": "5. Uma luz em Hanucá",
+      "foto": "https://cdn.pixabay.com/photo/2023/09/03/11/30/fire-8230528_1280.jpg"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "ancient oil lamp clay",
+      "citacao": "Não por força, nem por violência, mas pelo meu Espírito, diz o Senhor dos Exércitos",
+      "ref": "Zacarias 4:6",
+      "destaque": "Em Hanucá, a sinagoga lê a visão do *castiçal todo de ouro* (4:2).",
+      "isca": "E os dois Josés?",
+      "foto": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_1280.jpg"
+    },
+    {
+      "tipo": "texto",
+      "busca": "starry night sky desert",
+      "titulo": "E mais: dois Josés",
+      "texto": "Os dois são filhos de um Jacó, homens de *sonhos*, e vão ao Egito (Gênesis 37; Mateus 1:16; 2:13-14).",
+      "isca": "Último passo",
+      "foto": "https://cdn.pixabay.com/photo/2015/09/05/22/18/galaxy-925703_1280.jpg"
+    },
+    {
+      "tipo": "final",
+      "busca": "sunrise hills golden",
+      "titulo": "Salve para estudar *em grupo.*",
+      "texto": "O estudo completo tem perguntas para cada parte. Envie para o seu grupo.",
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2021/05/04/06/14/mountains-6227809_1280.jpg"
+    }
+  ]
+}
