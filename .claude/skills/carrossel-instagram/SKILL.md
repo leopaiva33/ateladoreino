@@ -34,9 +34,15 @@ Modelo completo e aprovado: `.claude/skills/carrossel-instagram/exemplo-carrosse
 - **Ritmo:** alterne foto (texto, versículo, oração) e fundo vinho (listas).
   Uma lista de 3 a 4 itens curtos a cada 4 ou 5 slides.
 - **Slide de ação no meio** quando couber: uma oração pronta (`oracao`).
-- **Final = pedido de ação** para salvar e enviar ("Salve e ore de novo
-  *amanhã.*", "Envie para alguém por quem você é grato hoje."), mais o
-  `rodape` com "Texto completo: ateladoreino.com · link na bio".
+- **Final = um pedido de ação só.** Escolha conforme o tema (veja a skill
+  `redes-sociais`, arquivo `instagram.md`):
+  - **Guia grátis**, quando o artigo tem isca de tema em `src/data/iscas.json`
+    (tag em comum ou campo `isca`; a isca `padrao` sozinha não conta): "Baixe
+    grátis o *<oferta>*" + `rodape` "Guia grátis: link na bio". É o pedido
+    que gera inscrito; use sempre que houver isca do tema.
+  - **Salvar e enviar** nos demais ("Salve e ore de novo *amanhã.*", "Envie
+    para alguém por quem você é grato hoje."), com o `rodape` "Texto
+    completo: ateladoreino.com · link na bio".
 
 ## `carrossel.json`
 ```json
@@ -93,6 +99,10 @@ Modelo completo e aprovado: `.claude/skills/carrossel-instagram/exemplo-carrosse
 A legenda é usada no carrossel e no Reel, então não escreva "deslize" nem
 "carrossel" nela. Legenda: pergunta para engajamento, convite para compartilhar,
 "Leia o texto completo em ateladoreino.com (link na bio)" e até 6 hashtags.
+Quando o final oferece o guia, a legenda repete a oferta numa frase com a palavra
+"grátis" ("O guia grátis com as 8 leituras está no link da bio."): no Facebook e
+no Short, os scripts trocam "(link na bio)" pelo link do artigo e só acrescentam a
+linha do guia quando a legenda ainda não fala em "grátis".
 Na publicação (`scripts/legenda-instagram.mjs`), o gancho da capa vira a primeira
 linha, a pergunta vai para o fim e o Reel recebe uma versão mais curta; não repita
 o título da capa na legenda.

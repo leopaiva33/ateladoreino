@@ -12,6 +12,8 @@ if (!/^\d{4}-\d{2}$/.test(mes ?? '')) {
   process.exit(1);
 }
 const SITE = 'https://ateladoreino.com';
+// UTM para o relatório separar as visitas do grupo das visitas diretas.
+const UTM = '?utm_source=whatsapp&utm_medium=social&utm_campaign=grupo';
 const SEMANA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
 const campo = (fm, nome) => fm.match(new RegExp(`^${nome}:\\s*"?(.*?)"?\\s*$`, 'm'))?.[1];
 
@@ -45,25 +47,23 @@ for (const p of posts) {
     '',
     p.descricao,
     '',
-    `📖 Leia: ${SITE}/blog/${p.slug}/`,
+    `📖 Leia: ${SITE}/blog/${p.slug}/${UTM}`,
     '```',
     '',
   );
 }
-L.push(
-  '## Lembrete dos guias (use 1 vez por semana, no domingo)',
-  '',
-  '```',
-  '*Guias grátis da A Tela do Reino*',
-  '',
-  '📅 Plano de leitura da Bíblia 2027: a Bíblia toda em 365 dias, com uma nota de contexto judaico por mês.',
-  `${SITE}/guias/plano-2027/`,
-  '',
-  '🕯️ Hanucá e Jesus: 8 leituras para as 8 noites (até 12/12).',
-  `${SITE}/guias/hanuca/`,
-  '```',
-  '',
+// Guias grátis válidos no mês (catálogo src/data/iscas.json): um guia novo entra sozinho.
+const inicioDoMes = Date.parse(`${mes}-01T00:00:00-03:00`);
+const guias = Object.entries(JSON.parse(await readFile('src/data/iscas.json', 'utf8'))).filter(
+  ([nome, e]) => !nome.startsWith('_') && (!e.ate || Date.parse(e.ate) > inicioDoMes),
 );
+if (guias.length) {
+  L.push('## Lembrete dos guias (use 1 vez por semana, no domingo)', '', '```', '*Guias grátis da A Tela do Reino*', '');
+  for (const [nome, e] of guias) {
+    L.push(`📥 ${e.oferta ?? e.titulo.replace(/^Grátis:\s*/i, '')}${e.ate ? ` (até ${new Date(e.ate).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })})` : ''}`, `${SITE}/guias/${nome}/${UTM}`, '');
+  }
+  L.push('```', '');
+}
 await mkdir('conteudo-social/whatsapp', { recursive: true });
 const saida = join('conteudo-social/whatsapp', `${mes}.md`);
 await writeFile(saida, L.join('\n'));

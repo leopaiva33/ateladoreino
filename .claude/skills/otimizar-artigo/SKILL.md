@@ -69,7 +69,7 @@ mais simples, sem copiar ninguém.
   apareceu) como ideia de artigo novo.
 
 **Em todos os tipos**
-- Se o artigo combina com a isca em destaque (`SITE.iscaDestaque` em `src/config.ts`) ou
+- Se o artigo combina com a isca de `src/data/iscas.json` (a `padrao` ou uma de tema) ou
   com um guia de `src/pages/guias/`, coloque uma chamada curta no meio do texto com
   link para a página do guia (`/guias/<isca>/`), no ponto em que ele ajuda de verdade.
   É isso que transforma a visita em inscrito.

@@ -12,6 +12,7 @@
 //   node scripts/publicar-threads.mjs <slug>              simula
 //   node scripts/publicar-threads.mjs <slug> --publicar
 //   node scripts/publicar-threads.mjs --renovar
+import { linkComUtm } from './lib/divulgacao.mjs';
 import { readFile, writeFile, access } from 'node:fs/promises';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -84,7 +85,7 @@ if (await existe(REGISTRO)) {
   process.exit(publicar ? 1 : 0);
 }
 const spec = JSON.parse(await readFile(join('conteudo-social', slug, 'carrossel.json'), 'utf8'));
-const texto = textoDoPost(spec, `${SITE}/blog/${slug}/`);
+const texto = textoDoPost(spec, linkComUtm(SITE, `/blog/${slug}/`, 'threads', 'post'));
 console.log(`Threads: ${slug} (${texto.length} caracteres)\n\n${texto}\n`);
 if (!publicar) {
   console.log('Simulação: nada foi publicado. Use --publicar.');

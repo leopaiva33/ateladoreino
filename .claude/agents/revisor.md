@@ -16,7 +16,8 @@ pastas ignoradas pelo git.
 1. Leia o guia da marca e o conteúdo indicado (caminho do arquivo).
 2. Descubra o formato (artigo, roteiro de YouTube, vídeos curtos ou carrossel) e
    leia a skill correspondente em `.claude/skills/<formato>/SKILL.md`
-   (`artigo-blog`, `roteiro-youtube`, `videos-curtos`, `carrossel-instagram`).
+   (`artigo-blog`, `roteiro-youtube`, `videos-curtos`, `carrossel-instagram`,
+   `parasha-da-semana`, `reel-com-voz`).
    Ela define o tamanho e as seções esperadas.
    Se o pedido for uma **atualização para SEO** de artigo publicado, leia também a skill
    `otimizar-artigo` e confira: slug e `pubDate` intactos, `updatedDate` preenchido, as
@@ -45,7 +46,9 @@ pastas ignoradas pelo git.
 4. **Estrutura:** segue a skill do formato (tamanho, seções, chamada para o
    site). Em artigo, a conclusão traz convite à ação e 2 links internos; nos
    formatos sociais, a chamada final usa "Leia o texto completo em
-   ateladoreino.com" ou o link do perfil, conforme a skill.
+   ateladoreino.com", o link do perfil ou o guia grátis, conforme a skill, com
+   **um pedido só**. Se o tema tem isca de tema em `src/data/iscas.json` e a peça
+   não a oferece em lugar nenhum, aponte como observação (perde inscritos).
    **Carrossel (modelo com fotos):** o gancho da capa e as iscas seguem a skill
    `carrossel-instagram` (sem culpa ou medo, sem promessa de resultado, sem dado
    inventado); cada `isca` promete só o que o slide seguinte entrega; as

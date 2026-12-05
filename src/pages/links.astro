@@ -5,14 +5,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getPublishedPosts } from '../utils/posts';
 import { SITE } from '../config';
+import catalogo from '../data/iscas.json';
 
 const posts = (await getPublishedPosts()).slice(0, 8);
 // Guia em destaque (isca da newsletter) enquanto fizer sentido; some sozinho depois da data.
 const agora = Date.now();
-const destaques = [
-  { ate: '2026-12-12T23:59:00-03:00', href: '/guias/hanuca/', texto: 'Guia grátis: Hanucá e Jesus em 8 noites (PDF)' },
-  { ate: '2027-02-28T23:59:00-03:00', href: '/guias/plano-2027/', texto: 'Grátis: Plano de leitura da Bíblia 2027 (PDF)' },
-].filter((d) => agora < Date.parse(d.ate));
+// Guias grátis (iscas) ainda válidos, do catálogo src/data/iscas.json: um guia novo aparece aqui sozinho.
+const destaques = Object.entries(catalogo)
+  .filter(([nome, e]) => !nome.startsWith('_') && (!(e as { ate?: string }).ate || agora < Date.parse((e as { ate: string }).ate)))
+  .map(([nome, e]) => ({ href: `/guias/${nome}/`, texto: `Grátis: ${(e as { oferta?: string; titulo: string }).oferta ?? (e as { titulo: string }).titulo.replace(/^Grátis:\s*/i, '')}` }));
 const utm = '?utm_source=instagram&utm_medium=bio';
 const thumbOf = (image?: string) =>
   image ? image.replace(/\/([^/]+)\.\w+$/, '/thumbs/$1.webp') : undefined;

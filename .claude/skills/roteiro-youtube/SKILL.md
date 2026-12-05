@@ -24,8 +24,11 @@ Entregue em `conteudo-social/<slug-do-artigo>/youtube.md`:
   1:30 e 2:30), uma frase curta e sem pressão, ligada ao conteúdo, por exemplo:
   "Se este passo já ajudou, inscreva-se no canal A Tela do Reino: toda semana
   tem um vídeo novo sobre oração e Bíblia." Uma vez só no meio.
-- **Encerramento que leva ao próximo vídeo:** antes da despedida, diga "Leia o
-  texto completo em ateladoreino.com" e o pedido de inscrição; a última frase
+- **Encerramento que leva ao próximo vídeo:** antes da despedida, um pedido
+  para o site: se o tema tem isca em `src/data/iscas.json`, ofereça o guia
+  grátis ("O guia grátis com <o que tem nele> está no primeiro link da
+  descrição"); senão, "Leia o texto completo em ateladoreino.com, no primeiro
+  link da descrição". Depois, o pedido de inscrição; a última frase
   convida para um vídeo do canal sobre tema vizinho ("No próximo vídeo, …"),
   que vai na tela final (configurada à mão no YouTube Studio). Deixe 20
   segundos finais com imagem calma, sem texto importante, para a tela final.
@@ -37,7 +40,12 @@ Entregue em `conteudo-social/<slug-do-artigo>/youtube.md`:
 - **Playlist:** indique em qual playlist de `conteudo-social/youtube-canal.json`
   o vídeo entra (ou proponha uma nova) e acrescente o id lá depois do envio.
 - Indicação de imagens e textos na tela para cada trecho.
-- Descrição com link do artigo e capítulos com marcação de tempo.
+- Descrição com um resumo de 2 frases e capítulos com marcação de tempo. Não
+  precisa pôr o link do artigo nem o do guia: `npm run video` coloca os dois
+  nas primeiras linhas, com UTM (as únicas visíveis sem tocar em "mais").
+- **Comentário fixado:** uma frase útil sobre o tema + o link do guia grátis do
+  tema (ou do artigo), com `?utm_source=youtube&utm_medium=social&utm_campaign=comentario`.
+  O usuário fixa à mão depois de publicar.
 - Ideia de miniatura (texto curto e imagem).
 
 Dicas de medida: narração falada rende cerca de 130 a 150 palavras por minuto,
@@ -52,6 +60,7 @@ nem push sem o usuário pedir.
 ## Depois de publicar (YouTube Studio, à mão)
 A API não faz estas partes; lembre o usuário no fim:
 - **Tela final:** o vídeo citado no encerramento e o botão de inscrição.
+- **Comentário fixado:** publicar e fixar o texto do roteiro.
 - **Shorts do mesmo tema:** em cada Short, "Vídeo relacionado" apontando para
-  este vídeo longo.
+  este vídeo longo (é o único link clicável de um Short).
 - **Miniatura:** "Testar e comparar" com 3 versões (texto curto diferente).

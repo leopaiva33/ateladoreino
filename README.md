@@ -80,7 +80,8 @@ Para um post novo: crie `art/<slug>.svg`, rode `npm run images` e preencha `imag
 
 Cada guia troca o e-mail do leitor por um PDF e o inscreve na newsletter. O catálogo fica em
 `src/data/iscas.json`: o fim de cada artigo mostra a isca do campo `isca` do artigo, senão a
-primeira com tag em comum, senão a `SITE.iscaDestaque` (`src/utils/iscas.ts`). Para criar uma,
+primeira com tag em comum, senão a marcada com `padrao` (`src/utils/escolher-isca.mjs`). A mesma
+regra escolhe o guia oferecido no `/links`, no WhatsApp, nos Shorts, nos vídeos longos e no Facebook. Para criar uma,
 use a skill `isca-digital` (PDF em `assets/guias/`, páginas em `src/pages/guias/<nome>/` e o
 endereço de obrigado em `ISCAS`, no `api/newsletter.js`).
 

@@ -82,6 +82,8 @@ const linhasResumo = [
   ['Site: visitas vindas do YouTube (7 dias)', 'site.origem.youtube'],
   ['Site: visitas vindas do Facebook (7 dias)', 'site.origem.facebook'],
   ['Site: visitas vindas da newsletter (7 dias)', 'site.origem.newsletter'],
+  ['Site: visitas vindas do Pinterest (7 dias)', 'site.origem.pinterest'],
+  ['Site: visitas vindas do WhatsApp (7 dias)', 'site.origem.whatsapp'],
   ['Google: impressões (28 dias)', 'google.impressoes'],
   ['Google: cliques (28 dias)', 'google.cliques'],
   ['Google: posição média', 'google.posicao', true, 1],

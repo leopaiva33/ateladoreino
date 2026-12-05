@@ -18,6 +18,7 @@
 // Música de fundo opcional: assets/musica/fundo.mp3 (abaixa sozinha durante a narração).
 //
 // Uso: npm run video -- <slug> [--so-cenas | --so-textos]
+import { linkComUtm, linhaIsca } from './lib/divulgacao.mjs';
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -424,6 +425,16 @@ const blocoCapitulos = `Capítulos:\n${capitulos.map((c) => `${mmss(c.inicio)} $
 descricao = /Capítulos:\n(?:\d+:\d\d .*\n?)+/.test(descricao)
   ? descricao.replace(/Capítulos:\n(?:\d+:\d\d .*\n?)+/, `${blocoCapitulos}\n`)
   : `${descricao}\n\n${blocoCapitulos}`;
+// As 2 ou 3 primeiras linhas são as únicas visíveis sem tocar em "mais": nelas vão o link do
+// artigo (com UTM, para o relatório) e o guia grátis do tema (isca). O link que o roteiro já
+// trazia sai do meio, para não repetir.
+{
+  const SITE_URL = (process.env.SITE_URL || 'https://ateladoreino.com').replace(/\/$/, '');
+  const linkArtigo = linkComUtm(SITE_URL, `/blog/${slug}/`, 'youtube', 'video');
+  const isca = await linhaIsca(SITE_URL, slug, 'youtube');
+  descricao = descricao.replace(/^.*https?:\/\/(www\.)?ateladoreino\.com\/blog\/[^\s]*.*\n?/gim, '').replace(/\n{3,}/g, '\n\n').trim();
+  descricao = [`Texto completo: ${linkArtigo}`, isca, descricao].filter(Boolean).join('\n\n');
+}
 if (Object.keys(fotos).length && !/Fotos:/.test(descricao)) {
   descricao = descricao.replace(/(Citações bíblicas:[^\n]*)/, `$1\nFotos: Pixabay. Música original.`);
 }

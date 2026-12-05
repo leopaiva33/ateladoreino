@@ -16,7 +16,9 @@ Leia antes: `.claude/guia-da-marca.md` e o episódio da semana da skill `parasha
 3. **A Bíblia (20 a 30 s):** um versículo curto na ARC, com a referência dita em voz alta.
    Se não tiver certeza da redação, diga com as próprias palavras e cite a referência.
 4. **Para a vida (30 a 40 s):** uma aplicação concreta para a semana.
-5. **Chamada (40 a 45 s):** "O texto completo está no link da bio" ou "Salve para ler no sábado".
+5. **Chamada (40 a 45 s), um pedido só:** "O texto completo está no link da bio", "Salve para
+   ler no sábado" ou, quando o tema tem isca em `src/data/iscas.json`, "O guia grátis está no
+   link da bio". Alterne entre as semanas do mês.
 
 Regras do guia valem: nada de relato pessoal inventado (só o que o Leonardo viveu de
 verdade, e ele decide), nada de promessa de resultado, tom de amigo, sem jargão.
@@ -26,7 +28,9 @@ verdade, e ele decide), nada de promessa de resultado, tom de amigo, sem jargão
 - data sugerida de gravação (quinta) e de publicação (sábado ou domingo, depois do carrossel);
 - o roteiro em frases curtas, uma por linha, para ler no teleprompter do celular;
 - o texto na tela (3 a 5 palavras por cena);
-- a legenda curta e 3 a 5 hashtags.
+- a legenda curta e 3 a 5 hashtags;
+- o texto do Story que divulga o Reel, com o adesivo de link para o artigo ou o guia
+  (veja a skill `redes-sociais`, `instagram.md`).
 
 Dica de gravação para o Leonardo: luz de janela de frente, celular na altura dos olhos,
 gravar 2 ou 3 vezes e escolher a mais natural; errar uma palavra não estraga o vídeo.

@@ -54,10 +54,12 @@ de uma isca já no ar: `assets/guias/hanuca.html` (PDF), `src/pages/guias/hanuca
    (`download`), uma frase de como começar a usar e um link para um artigo.
 5. `api/newsletter.js`: acrescente `'<nome>': '/guias/<nome>/obrigado/'` em `ISCAS`. Sem
    isso, quem confirma o e-mail cai na página genérica e não recebe o guia.
-6. `src/data/iscas.json`: a entrada com `titulo` (começa com "Grátis:"), `texto` (o que é,
-   o que a pessoa recebe, e que também recebe a reflexão de domingo), `botao`, `tags`
-   (reaproveite as **existentes** nos artigos) e `ate` só se for de data. A ordem do catálogo
-   é a prioridade quando um artigo combina com mais de uma isca.
+6. `src/data/iscas.json`: a entrada com `titulo` (começa com "Grátis:"), `oferta` (o nome
+   curto do guia, usado nas redes, no `/links` e no WhatsApp), `texto` (o que é, o que a
+   pessoa recebe, e que também recebe a reflexão de domingo), `botao`, `tags` (reaproveite
+   as **existentes** nos artigos) e `ate` só se for de data. `padrao: true` marca a isca que
+   aparece nos artigos sem isca de tema (uma só). A ordem do catálogo é a prioridade quando
+   um artigo combina com mais de uma isca.
 
 ## 4. Ligar aos artigos
 - O fim de cada artigo já mostra sozinho a isca com tag em comum
@@ -69,8 +71,8 @@ de uma isca já no ar: `assets/guias/hanuca.html` (PDF), `src/pages/guias/hanuca
   Nesses artigos não mude `updatedDate` (o texto do artigo não mudou de verdade).
 
 ## 5. Divulgação
-- `src/pages/links.astro` (o link da bio): acrescente a isca em `destaques`, com `ate` se for
-  de data.
+- O `/links` (link da bio), o lembrete do WhatsApp, a descrição dos Shorts e vídeos longos e
+  os posts do Facebook já leem o catálogo: a isca nova aparece neles sozinha.
 - Proponha ao usuário (não publique sozinho): um carrossel com a skill `carrossel-instagram`
   cujo slide final chama para o guia ("Guia grátis no link da bio"), uma menção na próxima
   newsletter e uma mensagem para o grupo do WhatsApp.

@@ -14,6 +14,7 @@
 //   node scripts/publicar-facebook.mjs --diagnostico          confere token, permissões e Página
 //   node scripts/publicar-facebook.mjs <slug> [--reel]        simula
 //   node scripts/publicar-facebook.mjs <slug> [--reel] --publicar
+import { linkComUtm, linhaIsca } from './lib/divulgacao.mjs';
 import { existsSync } from 'node:fs';
 import { readFile, writeFile, access } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -82,9 +83,11 @@ if (await existe(REGISTRO)) {
 const spec = JSON.parse(await readFile(join('conteudo-social', slug, 'carrossel.json'), 'utf8'));
 // Modelo novo: slides em JPEG (slide-NN.jpg); carrosséis antigos: PNG.
 const extSlides = existsSync(join('public', 'social', slug, 'slide-01.jpg')) ? 'jpg' : 'png';
-const link = `${SITE}/blog/${slug}/`;
+const link = linkComUtm(SITE, `/blog/${slug}/`, 'facebook', reel ? 'reel' : 'post');
 let legenda = spec.legenda.replace(/\s*\(link na bio\)\.?/gi, `:\n${link}`);
 if (!legenda.includes(link)) legenda += `\n\nLeia o texto completo: ${link}`;
+const isca = await linhaIsca(SITE, slug, 'facebook');
+if (isca && !/grátis/i.test(legenda)) legenda += `\n\n${isca}`;
 
 const urls = reel
   ? [`${SITE}/social/${slug}/reel.mp4`]
