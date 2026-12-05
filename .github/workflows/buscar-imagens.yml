@@ -40,5 +40,4 @@ jobs:
           git add conteudo-social/*/imagens.json
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "chore: fotos dos bancos de imagens para os vídeos"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh

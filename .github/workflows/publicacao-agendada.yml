@@ -44,4 +44,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add vercel.json
           git commit --allow-empty -m "chore: publicação agendada (${{ steps.check.outputs.slugs || 'redirecionamentos' }})"
-          git push
+          bash scripts/git-push.sh

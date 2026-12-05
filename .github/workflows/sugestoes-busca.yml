@@ -37,5 +37,4 @@ jobs:
           git add pesquisas/sugestoes
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "chore: sugestões de busca do Google"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh

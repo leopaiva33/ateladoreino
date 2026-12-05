@@ -36,5 +36,4 @@ jobs:
           git add conteudo-social/amostras-voz || true
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "chore: amostras de voz do Azure"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh

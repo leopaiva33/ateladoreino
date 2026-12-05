@@ -43,5 +43,4 @@ jobs:
           git add conteudo-social/*/fotos-carrossel.json
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "chore: fotos candidatas para os carrosséis"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh

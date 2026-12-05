@@ -54,5 +54,4 @@ jobs:
           if [ "$REEL" = "true" ]; then arq=reel.json; tipo=Reel; else arq=instagram.json; tipo=carrossel; fi
           git add "conteudo-social/$SLUG/$arq"
           git commit -m "chore: $tipo de $SLUG publicado no Instagram"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh

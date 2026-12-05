@@ -32,5 +32,4 @@ jobs:
           git add conteudo-social/*/youtube.json src/content/blog
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "chore: vídeos publicados no YouTube nos artigos"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh
