@@ -74,5 +74,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "conteudo-social/$SLUG/pinterest-$N.json"
           git commit -m "chore: pin $N de $SLUG publicado no Pinterest"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh

@@ -121,8 +121,7 @@ jobs:
           git add conteudo-social/*/youtube.json
           if git diff --cached --quiet; then echo "Nenhum envio novo."; exit 0; fi
           git commit -m "chore: vídeos enviados ao YouTube (privados)"
-          git pull --rebase
-          git push
+          bash scripts/git-push.sh
       - name: Avisar vídeos que falharam
         if: steps.gerar.outputs.falhou != ''
         env:
