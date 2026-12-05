@@ -16,9 +16,15 @@ consulte `~/.claude/skills/blog-adsense-expert/references/checklist-qa.md`.
 3. Defina em uma frase o **tema central** e o **ângulo único**: "Este artigo
    ajuda mais que os existentes porque ___". Se não conseguir completar a frase,
    mude o ângulo ou o tema.
-4. Se houver `pesquisas/palavras-chave-nicho-cristao.xlsx`, use-o para escolher
-   a palavra-chave principal. Sem planilha, escolha a expressão que o leitor
-   digitaria no Google.
+4. Se o usuário não indicou o tema, pegue o primeiro item de `pesquisas/pauta.md`
+   (mantida pela skill `pauta-seo`) e use a busca principal dele como
+   palavra-chave. Sem pauta, escolha a expressão que o leitor digitaria no
+   Google e confira em `relatorios/semanal/oportunidades-seo.json` se ela já não
+   pertence a um artigo existente (nesse caso, use a skill `otimizar-artigo`).
+5. Se o tema combina com uma isca de `src/data/iscas.json`, inclua no meio do
+   texto uma chamada curta para a página do guia (`/guias/<isca>/`), no ponto em
+   que ela ajuda (veja a skill `isca-digital`). É o que transforma a visita em
+   inscrito na newsletter.
 
 ## Estrutura do artigo
 - **1.000 a 1.500 palavras** (conte só o corpo, sem o cabeçalho).
@@ -129,5 +135,7 @@ página `/blog/<slug>/` foi gerada e que os links internos e a imagem existem.
    resultado do revisor e pendências que dependem de uma pessoa (por exemplo,
    conferir as citações bíblicas na ARC). Lembre que o texto foi redigido com
    apoio de IA e merece uma leitura final do autor.
-5. **Não faça commit nem push** sem o usuário pedir. Os artigos agendados
+5. Se o artigo veio de `pesquisas/pauta.md`, tire o item de "Próximos artigos"
+   e atualize o grupo dele em "Grupos de artigos".
+6. **Não faça commit nem push** sem o usuário pedir. Os artigos agendados
    são publicados pelo workflow `publicacao-agendada` depois do push.

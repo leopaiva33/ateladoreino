@@ -1,10 +1,12 @@
-// Relatório semanal único: site (Google Analytics), Google (Search Console), YouTube, Instagram
-// e Facebook, com um resumo no topo comparando com a semana anterior.
+// Relatório semanal único: site (Google Analytics), Google (Search Console), newsletter (Brevo),
+// YouTube, Instagram e Facebook, com um resumo no topo comparando com a semana anterior.
 //
 // Roda cada relatório (scripts/relatorio-*.mjs) e junta tudo:
 // - no resumo da execução do GitHub Actions;
 // - em relatorios/semanal/AAAA-MM-DD.md (fica no repositório, para consultar depois);
-// - em relatorios/semanal/historico.json (os números-chave de cada semana, para comparar).
+// - em relatorios/semanal/historico.json (os números-chave de cada semana, para comparar);
+// - em relatorios/semanal/oportunidades-seo.json (página × busca do Search Console, lido pela
+//   skill `otimizar-artigo`).
 // Um relatório que falhar (credencial vencida, API fora do ar) não impede os outros.
 //
 // Uso: node scripts/relatorio-semanal.mjs   (credenciais nas variáveis de ambiente, como no workflow)
@@ -22,11 +24,13 @@ const hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Pau
 const fontes = [
   { chave: 'site', nome: 'Site (Google Analytics, 7 dias)', script: 'relatorio-analytics.mjs', args: ['7'] },
   { chave: 'google', nome: 'Busca no Google (Search Console, 28 dias)', script: 'relatorio-search-console.mjs', args: ['28'] },
+  { chave: 'leads', nome: 'Newsletter e leads (Brevo, 7 dias)', script: 'relatorio-newsletter.mjs', args: ['7'] },
   { chave: 'youtube', nome: 'YouTube', script: 'relatorio-youtube.mjs', args: [] },
   { chave: 'instagram', nome: 'Instagram', script: 'relatorio-instagram.mjs', args: [] },
   { chave: 'facebook', nome: 'Facebook', script: 'relatorio-facebook.mjs', args: [] },
 ];
 
+await mkdir(PASTA, { recursive: true });
 const tmp = await mkdtemp(join(tmpdir(), 'semanal-'));
 const dados = {};
 const secoes = [];
@@ -36,7 +40,7 @@ for (const f of fontes) {
   await writeFile(md, '');
   try {
     await run('node', [join('scripts', f.script), ...f.args], {
-      env: { ...process.env, GITHUB_STEP_SUMMARY: md, RESUMO_JSON: js },
+      env: { ...process.env, GITHUB_STEP_SUMMARY: md, RESUMO_JSON: js, OPORTUNIDADES_JSON: join(PASTA, 'oportunidades-seo.json') },
       maxBuffer: 20 * 1024 * 1024,
     });
     dados[f.chave] = JSON.parse(await readFile(js, 'utf8').catch(() => 'null'));
@@ -49,6 +53,9 @@ for (const f of fontes) {
     console.log(`::warning::${f.nome}: ${erro.slice(0, 200)}`);
   }
 }
+
+// Em porcentagem, para o resumo mostrar "4,2" e não "0,042".
+if (dados.leads?.edicao?.taxaCliques != null) dados.leads.edicao.taxaCliquesPct = dados.leads.edicao.taxaCliques * 100;
 
 // Semana anterior (a última entrada do histórico com data diferente de hoje).
 const historico = await readFile(HIST, 'utf8').then(JSON.parse, () => []);
@@ -75,9 +82,15 @@ const linhasResumo = [
   ['Site: visitas vindas do YouTube (7 dias)', 'site.origem.youtube'],
   ['Site: visitas vindas do Facebook (7 dias)', 'site.origem.facebook'],
   ['Site: visitas vindas da newsletter (7 dias)', 'site.origem.newsletter'],
+  ['Site: visitas vindas do Pinterest (7 dias)', 'site.origem.pinterest'],
+  ['Site: visitas vindas do WhatsApp (7 dias)', 'site.origem.whatsapp'],
   ['Google: impressões (28 dias)', 'google.impressoes'],
   ['Google: cliques (28 dias)', 'google.cliques'],
   ['Google: posição média', 'google.posicao', true, 1],
+  ['Newsletter: inscritos na lista', 'leads.inscritos'],
+  ['Newsletter: inscrições novas (7 dias)', 'leads.novos'],
+  ['Site: chegadas às páginas de obrigado das iscas (7 dias)', 'site.inscricoes.total'],
+  ['Newsletter: taxa de cliques da última edição (%)', 'leads.edicao.taxaCliquesPct', false, 1],
   ['YouTube: inscritos', 'youtube.inscritos'],
   ['YouTube: visualizações (total do canal)', 'youtube.visualizacoes'],
   ['Instagram: seguidores', 'instagram.seguidores'],
@@ -94,6 +107,10 @@ if (dados.site?.paginaTopo) destaques.push(`Página mais vista no site: \`${dado
 if (dados.google?.buscaTopo) destaques.push(`Busca que mais trouxe o site no Google: "${dados.google.buscaTopo.busca}" (${num(dados.google.buscaTopo.cliques)} cliques, ${num(dados.google.buscaTopo.impressoes)} impressões).`);
 if (dados.youtube?.melhorRecente) destaques.push(`Vídeo mais visto do último mês no YouTube: "${dados.youtube.melhorRecente.titulo}" (${num(dados.youtube.melhorRecente.views)} visualizações).`);
 if (dados.instagram?.melhorPost) destaques.push(`Melhor post da semana no Instagram: ${dados.instagram.melhorPost.tipo} "${dados.instagram.melhorPost.legenda}" (alcance ${num(dados.instagram.melhorPost.alcance)}): ${dados.instagram.melhorPost.link}`);
+if (dados.site?.inscricoes?.total) {
+  const top = Object.entries(dados.site.inscricoes.porIsca).sort((a, b) => b[1] - a[1])[0];
+  destaques.push(`Isca que mais gerou inscrições no site: ${top[0] === 'newsletter' ? 'newsletter (sem guia)' : `guia ${top[0]}`} (${num(top[1])} pessoas).`);
+}
 const falhas = fontes.filter((f) => !dados[f.chave]).map((f) => f.nome);
 
 const md = [

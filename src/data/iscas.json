@@ -1,0 +1,30 @@
+{
+  "_sobre": "Catálogo das iscas (guias em PDF trocados pelo e-mail). O fim de cada artigo e as publicações nas redes (descrição do Short, post do Facebook e do Threads) oferecem a isca mais ligada ao tema: a do campo `isca` do artigo, senão a primeira daqui cujas `tags` batem com as do artigo, senão a marcada com `padrao: true` (src/utils/escolher-isca.mjs). Sem nenhuma, a caixa genérica da newsletter. Uma isca com `ate` vencido deixa de aparecer sozinha. `oferta` (opcional) é o nome curto do guia nas redes. Ao criar uma isca, acrescente também o endereço de obrigado em ISCAS (api/newsletter.js). Veja a skill isca-digital.",
+  "plano-2027": {
+    "titulo": "Grátis: Plano de leitura da Bíblia 2027",
+    "texto": "A Bíblia toda em 365 dias, cerca de 3 capítulos por dia, com uma nota de contexto judaico por mês. Deixe o seu e-mail, confirme e o PDF abre na hora. Você também recebe a reflexão da semana, todo domingo.",
+    "botao": "Quero o plano grátis",
+    "ate": "2027-02-28T23:59:00-03:00",
+    "tags": [
+      "plano de leitura",
+      "leitura bíblica",
+      "bíblia",
+      "Bíblia",
+      "disciplina espiritual",
+      "iniciantes"
+    ],
+    "padrao": true,
+    "oferta": "Plano de leitura da Bíblia 2027 em PDF"
+  },
+  "hanuca": {
+    "titulo": "Grátis: Hanucá e Jesus em 8 noites",
+    "texto": "Um roteiro em PDF para os dias de Hanucá: o que é a festa da Dedicação, Jesus em João 10 e uma leitura bíblica por noite. Deixe o seu e-mail, confirme e o guia abre na hora.",
+    "botao": "Quero o guia grátis",
+    "ate": "2026-12-11T23:59:00-03:00",
+    "tags": [
+      "hanucá",
+      "festas bíblicas"
+    ],
+    "oferta": "Guia Hanucá e Jesus em 8 noites (PDF)"
+  }
+}

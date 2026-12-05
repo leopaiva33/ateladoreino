@@ -120,6 +120,16 @@
       "source": "/cronologia-da-vida-de-jesus/",
       "destination": "/blog/cronologia-da-vida-de-jesus/",
       "permanent": true
+    },
+    {
+      "source": "/ebook-como-estudar-a-biblia-sozinho",
+      "destination": "/blog/estudo-biblico-para-iniciantes/",
+      "permanent": true
+    },
+    {
+      "source": "/ebook-como-estudar-a-biblia-sozinho/",
+      "destination": "/blog/estudo-biblico-para-iniciantes/",
+      "permanent": true
     }
   ]
 }

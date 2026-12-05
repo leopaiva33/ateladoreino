@@ -11,6 +11,7 @@
 // de scripts/publicar-youtube.mjs). Cada envio custa cerca de 1.600 das 10.000 unidades diárias.
 //
 // Uso: node scripts/publicar-shorts.mjs <slug> [--publicar]   (sem --publicar, só simula)
+import { linkComUtm, linhaIsca } from './lib/divulgacao.mjs';
 import { readFile, writeFile, access, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 
@@ -40,13 +41,15 @@ const spec = JSON.parse(await readFile(join('conteudo-social', slug, 'carrossel.
 
 // O YouTube não aceita < e > no título nem na descrição.
 const limpa = (t) => t.replace(/[<>]/g, '');
-const link = `${SITE}/blog/${slug}/`;
+const link = linkComUtm(SITE, `/blog/${slug}/`, 'youtube', 'short');
 let titulo = `${tituloArtigo} #Shorts`;
 if (titulo.length > 100) titulo = `${tituloArtigo.slice(0, 100 - 9).trim()} #Shorts`;
 let descricao = spec.legenda.replace(/\s*\(link na bio\)\.?/gi, `:\n${link}`);
 if (!descricao.includes(link)) descricao += `\n\nLeia o texto completo: ${link}`;
 descricao = descricao.replace(/(#ATelaDoReino)/, '#Shorts $1');
 if (!descricao.includes('#Shorts')) descricao += ' #Shorts';
+const isca = await linhaIsca(SITE, slug, 'youtube');
+if (isca && !/grátis/i.test(descricao)) descricao += `\n\n${isca}`;
 descricao += '\n\nLeonardo Paiva, A Tela do Reino. Citações bíblicas: Almeida Revista e Corrigida (ARC).';
 
 console.log(`Short: ${slug}\nTítulo: ${limpa(titulo)}\n\n${limpa(descricao)}\n`);

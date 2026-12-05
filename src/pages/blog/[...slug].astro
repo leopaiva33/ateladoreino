@@ -13,6 +13,7 @@ import NewsletterForm from '../../components/NewsletterForm.astro';
 import { getPublishedPosts, getRelatedPosts, formatDate } from '../../utils/posts';
 import { jsonLdArtigo, jsonLdTrilha } from '../../utils/jsonld';
 import { versaoWebp } from '../../utils/imagens';
+import { escolherIsca } from '../../utils/iscas';
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
@@ -24,6 +25,7 @@ const { Content } = await render(post);
 const relacionados = await getRelatedPosts(post, 3);
 const { title, description, pubDate, updatedDate, category, tags, image, imageAlt, video } = post.data;
 const caminho = `/blog/${post.id}/`;
+const isca = escolherIsca(tags, post.data.isca);
 const imagemWebp = versaoWebp(image);
 const urlCompleta = new URL(caminho, SITE.url).href;
 const jsonLd = jsonLdArtigo({
@@ -105,13 +107,8 @@ const jsonLd = jsonLdArtigo({
     <AutorBox />
 
     {
-      SITE.iscaDestaque && Date.now() < Date.parse(SITE.iscaDestaque.ate) ? (
-        <NewsletterForm
-          isca={SITE.iscaDestaque.isca}
-          titulo={SITE.iscaDestaque.titulo}
-          texto={SITE.iscaDestaque.texto}
-          botao={SITE.iscaDestaque.botao}
-        />
+      isca ? (
+        <NewsletterForm isca={isca.isca} titulo={isca.titulo} texto={isca.texto} botao={isca.botao} />
       ) : (
         <NewsletterForm />
       )

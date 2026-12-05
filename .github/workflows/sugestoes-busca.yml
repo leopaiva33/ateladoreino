@@ -1,0 +1,41 @@
+name: Sugestões de busca
+
+# Coleta o autocompletar do Google para os termos informados e grava
+# pesquisas/sugestoes/<termo>.json no mesmo branch. É a pesquisa de palavras-chave da skill
+# pauta-seo. Só manual: Actions > Sugestões de busca > Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      termos:
+        description: 'Termos separados por vírgula (ex.: como orar, salmo 91, festas bíblicas)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sugestoes-busca
+  cancel-in-progress: false
+
+jobs:
+  sugestoes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Coletar sugestões
+        env:
+          TERMOS: ${{ inputs.termos }}
+        run: node scripts/sugestoes-busca.mjs
+      - name: Gravar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pesquisas/sugestoes
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "chore: sugestões de busca do Google"
+          git pull --rebase
+          git push

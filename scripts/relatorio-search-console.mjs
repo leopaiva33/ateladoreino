@@ -83,6 +83,46 @@ else {
   );
 }
 
+// Oportunidades de SEO (página × busca): matéria-prima da skill `otimizar-artigo`.
+// OPORTUNIDADES_JSON = caminho do arquivo a gravar (o relatório semanal grava em
+// relatorios/semanal/oportunidades-seo.json). Só entram pares com pelo menos 5 impressões.
+// Tipos:
+//   ctr    — já na 1ª página (posição até 10), mas a CTR está abaixo do esperado: mexer em
+//            título, descrição e primeiro parágrafo.
+//   quase  — posição entre 10 e 20 (2ª página): fortalecer o texto para essa busca.
+//   lacuna — posição acima de 20: o artigo não responde bem a essa busca; ampliar ou criar outro.
+// CTR esperada aproximada por posição (curva média de busca orgânica).
+const ctrEsperada = (p) => (p <= 1.5 ? 0.25 : p <= 3 ? 0.12 : p <= 5 ? 0.07 : p <= 10 ? 0.03 : 0.01);
+let oportunidades = [];
+if (tot) {
+  oportunidades = (await consulta(['page', 'query'], 1000))
+    .filter((r) => r.impressions >= 5)
+    .map((r) => {
+      const tipo = r.position <= 10 ? (r.ctr < ctrEsperada(r.position) ? 'ctr' : null) : r.position <= 20 ? 'quase' : 'lacuna';
+      // Cliques que faltam para chegar à CTR esperada da posição em que já está: ordena o que rende mais.
+      const ganho = Math.max(0, r.impressions * ctrEsperada(Math.min(r.position, 10)) - r.clicks);
+      return { pagina: curto(r.keys[0]), busca: r.keys[1], cliques: r.clicks, impressoes: r.impressions, ctr: +r.ctr.toFixed(4), posicao: +r.position.toFixed(1), tipo, ganho: +ganho.toFixed(1) };
+    })
+    .filter((o) => o.tipo)
+    .sort((a, b) => b.ganho - a.ganho || b.impressoes - a.impressoes);
+  const top = oportunidades.slice(0, 10);
+  saida.push(
+    '',
+    '## Oportunidades (página × busca)',
+    top.length
+      ? tabela(['Página', 'Busca', 'Impressões', 'CTR', 'Posição', 'Tipo'], top.map((o) => [o.pagina, o.busca, n(o.impressoes), pct(o.ctr), pos(o.posicao), o.tipo]))
+      : 'Nenhuma oportunidade com 5 impressões ou mais no período.',
+    '',
+    '_ctr: já na 1ª página, mas pouca gente clica (rever título e descrição). quase: 2ª página (fortalecer o texto). lacuna: o artigo não responde bem à busca. Use a skill `otimizar-artigo`._',
+  );
+}
+if (process.env.OPORTUNIDADES_JSON) {
+  await writeFile(
+    process.env.OPORTUNIDADES_JSON,
+    JSON.stringify({ geradoEm: new Date().toISOString(), periodo: { inicio: iso(inicio), fim: iso(fim) }, site, oportunidades }, null, 2) + '\n',
+  );
+}
+
 if (process.env.RESUMO_JSON) {
   const [busca] = tot ? (await consulta(['query'], 25)).sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions) : [];
   await writeFile(
