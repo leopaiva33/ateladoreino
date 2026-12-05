@@ -1,7 +1,7 @@
 name: Relatório semanal
 
 # Toda segunda-feira: um relatório só com o site (Google Analytics), a busca no Google
-# (Search Console), o YouTube, o Instagram e o Facebook, com um resumo no topo comparando com
+# (Search Console), a newsletter (Brevo), o YouTube, o Instagram e o Facebook, com um resumo no topo comparando com
 # a semana anterior. Aparece no resumo da execução e fica em relatorios/semanal/AAAA-MM-DD.md.
 # O GitHub costuma atrasar os agendamentos em algumas horas; o relatório sai na segunda de qualquer jeito.
 on:
@@ -34,6 +34,8 @@ jobs:
           GSC_SITE: ${{ vars.GSC_SITE }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
         run: node scripts/relatorio-semanal.mjs
       # Só a execução de segunda fica no histórico (é com ela que a semana seguinte se compara);
       # as execuções à mão aparecem só no resumo da execução.

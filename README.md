@@ -97,3 +97,6 @@ A Vercel faz o build a cada push na branch principal (`npm run build`, saída `d
   `conteudo-social/newsletter/<data>.json`. No GitHub: segredo `BREVO_API_KEY` e variáveis
   `BREVO_LIST_ID`, `BREVO_SENDER_EMAIL` e `BREVO_TEST_EMAIL`.
 - **Prévia local:** `node scripts/newsletter.mjs --previa newsletter-previa.html`.
+- **Medição:** o relatório semanal traz o total de inscritos, as inscrições novas da semana,
+  a abertura e os cliques da última edição (`scripts/relatorio-newsletter.mjs`) e, pelo Google
+  Analytics, quantas pessoas chegaram à página de obrigado de cada guia.

@@ -18,6 +18,10 @@ pastas ignoradas pelo git.
    leia a skill correspondente em `.claude/skills/<formato>/SKILL.md`
    (`artigo-blog`, `roteiro-youtube`, `videos-curtos`, `carrossel-instagram`).
    Ela define o tamanho e as seções esperadas.
+   Se o pedido for uma **atualização para SEO** de artigo publicado, leia também a skill
+   `otimizar-artigo` e confira: slug e `pubDate` intactos, `updatedDate` preenchido, as
+   buscas-alvo respondidas no começo do texto e em um H2, e nenhum trecho inventado só
+   para encaixar palavra-chave.
    Para um estudo (`src/content/estudos/`), use a skill `professor-judaico`
    como referência de conteúdo; os itens de acessibilidade, SEO e performance
    abaixo valem do mesmo jeito.

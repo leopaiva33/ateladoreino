@@ -81,6 +81,31 @@ else {
     tabela(['Cidade', 'Usuários'], (await relatorio({ dimensoes: ['city'], metricas: ['activeUsers'], ordem: 'activeUsers', limite: 10 })).map(([c, u]) => [c, fmt(u)])),
   );
 }
+
+// Inscrições pelo site: quem chegou à página de obrigado de cada isca (guia em PDF) ou à de
+// confirmação da newsletter. Só se chega a elas pelo link do e-mail de confirmação (ou, quem já
+// era inscrito, direto pelo formulário do guia), então medem leads, não visitas comuns.
+const DESTINOS = [
+  [/^\/newsletter\/confirmada\/?$/, 'newsletter'],
+  [/^\/guias\/([^/]+)\/obrigado\/?$/, null],
+];
+const inscricoes = {};
+if (tot) {
+  for (const [p, u] of await relatorio({ dimensoes: ['pagePath'], metricas: ['activeUsers'], ordem: 'activeUsers', limite: 500 })) {
+    for (const [re, nome] of DESTINOS) {
+      const m = p.match(re);
+      if (m) inscricoes[nome ?? m[1]] = (inscricoes[nome ?? m[1]] ?? 0) + Number(u);
+    }
+  }
+  const linhas = Object.entries(inscricoes).sort((a, b) => b[1] - a[1]);
+  saida.push(
+    '',
+    '## Inscrições pelo site (páginas de obrigado)',
+    linhas.length
+      ? tabela(['Isca', 'Pessoas'], linhas.map(([n, u]) => [n === 'newsletter' ? 'newsletter (sem guia)' : `guia ${n}`, fmt(u)]))
+      : 'Ninguém chegou a uma página de obrigado no período.',
+  );
+}
 saida.push('', '_Conta apenas visitantes que aceitaram os cookies do Google Analytics._');
 
 // Números-chave para o relatório semanal (scripts/relatorio-semanal.mjs).
@@ -105,6 +130,7 @@ if (process.env.RESUMO_JSON) {
         direto: grupo(/\(direct\)/i),
       },
       paginaTopo: topo ? { pagina: topo[0], visualizacoes: Number(topo[1]) } : null,
+      inscricoes: { total: Object.values(inscricoes).reduce((a, b) => a + b, 0), porIsca: inscricoes },
     }),
   );
 }
