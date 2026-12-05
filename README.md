@@ -87,7 +87,7 @@ endereço de obrigado em `ISCAS`, no `api/newsletter.js`).
 
 ## Pauta e palavras-chave
 
-A pauta priorizada fica em `pesquisas/pauta.md` (skill `pauta-seo`). O workflow *Sugestões de
+A pauta priorizada fica em `relatorios/seo/pauta.md` (skill `pauta-seo`). O workflow *Sugestões de
 busca* (manual) grava o autocompletar do Google para os termos informados em
 `pesquisas/sugestoes/`. As oportunidades do Search Console saem toda segunda em
 `relatorios/semanal/oportunidades-seo.json` (skill `otimizar-artigo`).

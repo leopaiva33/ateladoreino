@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#150c1c"/>
+      <stop offset=".35" stop-color="#2e2f5e"/>
+      <stop offset=".62" stop-color="#97323f"/>
+      <stop offset=".78" stop-color="#f1cfae"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4de"/>
+      <stop offset=".4" stop-color="#f6c97a" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#f6c97a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="longe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#97323f"/>
+      <stop offset="1" stop-color="#7a1f2b"/>
+    </linearGradient>
+    <linearGradient id="perto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c1a26"/>
+      <stop offset="1" stop-color="#3b0f18"/>
+    </linearGradient>
+    <linearGradient id="caminho" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9dc9b"/>
+      <stop offset="1" stop-color="#e6d4b8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#ceu)"/>
+
+  <!-- últimas estrelas da noite -->
+  <g fill="#fbf1dc">
+    <circle cx="110" cy="70" r="2.5" opacity=".9"/><circle cx="240" cy="140" r="2" opacity=".7"/>
+    <circle cx="380" cy="60" r="2.5" opacity=".8"/><circle cx="520" cy="120" r="1.8" opacity=".6"/>
+    <circle cx="700" cy="70" r="2.2" opacity=".7"/><circle cx="860" cy="130" r="2" opacity=".6"/>
+    <circle cx="990" cy="60" r="2.5" opacity=".9"/><circle cx="1110" cy="150" r="2" opacity=".7"/>
+  </g>
+
+  <!-- primeiro sol do ano, nascendo atrás das colinas -->
+  <circle cx="600" cy="390" r="260" fill="url(#halo)"/>
+  <circle cx="600" cy="390" r="64" fill="#e9b45f"/>
+  <circle cx="600" cy="390" r="50" fill="#f9e4b0"/>
+
+  <!-- colinas -->
+  <path d="M0 410 Q180 360 380 400 T760 395 T1200 385 V630 H0 Z" fill="url(#longe)"/>
+  <path d="M0 470 Q240 420 520 465 T1200 450 V630 H0 Z" fill="url(#perto)"/>
+
+  <!-- caminho que segue até o sol -->
+  <path d="M560 630 Q575 560 610 520 Q640 488 604 466 Q590 458 600 452 L612 452 Q624 462 630 472 Q668 505 640 545 Q615 590 700 630 Z" fill="url(#caminho)" opacity=".9"/>
+
+  <!-- memorial de pedras (Ebenézer) à beira do caminho: pedras chatas empilhadas -->
+  <g stroke="#3b0f18" stroke-width="2" stroke-linejoin="round">
+    <ellipse cx="452" cy="552" rx="78" ry="12" fill="#3b0f18" opacity=".6" stroke="none"/>
+    <path d="M382 552 L392 528 L438 520 L498 524 L522 540 L516 552 Z" fill="#d9c3a0"/>
+    <path d="M404 520 L412 502 L460 496 L496 504 L500 520 L452 524 Z" fill="#e6d4b8"/>
+    <path d="M420 496 L434 480 L476 478 L488 492 L462 498 Z" fill="#f3e6d3"/>
+    <path d="M436 478 L446 462 L470 460 L478 474 Z" fill="#fff7e8"/>
+  </g>
+  <!-- luz do sol batendo nas pedras -->
+  <g fill="#f9e4b0" opacity=".55">
+    <path d="M470 526 L498 528 L516 540 L500 541 Z"/>
+    <path d="M462 500 L494 506 L496 517 L476 512 Z"/>
+  </g>
+
+  <!-- pássaros indo em direção ao amanhecer -->
+  <g stroke="#2a1d36" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M780 250 q14 -14 28 0 q14 -14 28 0"/>
+    <path d="M860 205 q11 -11 22 0 q11 -11 22 0"/>
+  </g>
+</svg>
