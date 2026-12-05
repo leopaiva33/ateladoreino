@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="parede" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2a48"/>
+      <stop offset="1" stop-color="#5c1a26"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4de"/>
+      <stop offset=".35" stop-color="#f6c97a" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#f6c97a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pedra" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9c3a0"/>
+      <stop offset=".5" stop-color="#f3e6d3"/>
+      <stop offset="1" stop-color="#d9c3a0"/>
+    </linearGradient>
+    <g id="talha">
+      <path d="M-44 0 Q-52 -60 -40 -120 Q-36 -140 -30 -150 H30 Q36 -140 40 -120 Q52 -60 44 0 Z" fill="url(#pedra)"/>
+      <rect x="-36" y="-162" width="72" height="14" rx="5" fill="#e6d4b8"/>
+      <path d="M-40 -100 H40 M-46 -50 H46" stroke="#d9c3a0" stroke-width="4"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#parede)"/>
+
+  <!-- arcos do pátio de Caná -->
+  <g fill="#2a1d36" opacity=".7">
+    <path d="M120 360 V170 Q120 90 220 90 Q320 90 320 170 V360 Z"/>
+    <path d="M880 360 V170 Q880 90 980 90 Q1080 90 1080 170 V360 Z"/>
+  </g>
+  <g fill="#fbf1dc"><circle cx="180" cy="150" r="2"/><circle cx="260" cy="200" r="2"/><circle cx="960" cy="140" r="2.2"/><circle cx="1030" cy="210" r="1.8"/></g>
+
+  <!-- luz sobre as talhas -->
+  <circle cx="600" cy="330" r="300" fill="url(#halo)"/>
+
+  <!-- chão -->
+  <rect y="470" width="1200" height="160" fill="#3b0f18"/>
+  <path d="M0 470 H1200" stroke="#7a1f2b" stroke-width="6"/>
+
+  <!-- seis talhas de pedra (João 2:6) -->
+  <use href="#talha" x="290" y="480"/>
+  <use href="#talha" x="410" y="490"/>
+  <use href="#talha" x="530" y="480"/>
+  <use href="#talha" x="670" y="480"/>
+  <use href="#talha" x="790" y="490"/>
+  <use href="#talha" x="910" y="480"/>
+
+  <!-- vinho na boca das talhas -->
+  <g fill="#97323f">
+    <ellipse cx="290" cy="320" rx="30" ry="6"/><ellipse cx="410" cy="330" rx="30" ry="6"/>
+    <ellipse cx="530" cy="320" rx="30" ry="6"/><ellipse cx="670" cy="320" rx="30" ry="6"/>
+    <ellipse cx="790" cy="330" rx="30" ry="6"/><ellipse cx="910" cy="320" rx="30" ry="6"/>
+  </g>
+
+  <!-- jarro servindo -->
+  <path d="M560 560 Q556 520 580 510 L620 510 Q644 520 640 560 Z" fill="#e6d4b8"/>
+  <path d="M640 520 Q672 520 666 548" stroke="#e6d4b8" stroke-width="8" fill="none"/>
+  <ellipse cx="600" cy="512" rx="20" ry="4" fill="#97323f"/>
+</svg>

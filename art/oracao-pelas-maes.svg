@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b3a6e"/>
+      <stop offset=".5" stop-color="#f1cfae"/>
+      <stop offset="1" stop-color="#fbe6cb"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4de"/>
+      <stop offset=".35" stop-color="#f6c97a" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#f6c97a" stop-opacity="0"/>
+    </radialGradient>
+    <g id="pinto">
+      <ellipse cx="0" cy="0" rx="22" ry="18" fill="#f6d28f"/>
+      <circle cx="16" cy="-16" r="12" fill="#f9dc9b"/>
+      <path d="M27 -17 L36 -14 L27 -11 Z" fill="#e9b45f"/>
+      <path d="M-6 18 V28 M6 18 V28" stroke="#e9b45f" stroke-width="3"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#ceu)"/>
+  <circle cx="600" cy="360" r="280" fill="url(#halo)"/>
+  <circle cx="600" cy="380" r="56" fill="#f9e4b0"/>
+
+  <!-- colinas -->
+  <path d="M0 420 Q300 370 600 400 T1200 390 V630 H0 Z" fill="#97323f"/>
+  <path d="M0 480 Q300 440 600 465 T1200 455 V630 H0 Z" fill="#7a1f2b"/>
+
+  <!-- galinha acolhendo os pintinhos sob as asas (Mateus 23:37) -->
+  <g>
+    <!-- cauda em penas -->
+    <path d="M500 470 Q470 400 500 360 Q520 410 530 430 Q520 380 548 352 Q552 410 556 440 Z" fill="#d9c3a0"/>
+    <!-- corpo arredondado com cabeça -->
+    <path d="M480 540 Q470 450 560 430 Q620 420 650 440 Q660 400 690 392 Q730 388 734 420 Q738 450 716 470 Q740 500 724 540 Z" fill="#e6d4b8"/>
+    <!-- crista e barbela -->
+    <path d="M676 398 Q682 376 692 392 Q698 372 708 390 Q716 374 722 396 Z" fill="#97323f"/>
+    <path d="M736 426 Q746 448 734 452 Q726 444 732 426 Z" fill="#97323f"/>
+    <circle cx="712" cy="410" r="3.5" fill="#3b0f18"/>
+    <path d="M734 412 L756 418 L734 426 Z" fill="#e9b45f"/>
+    <!-- asas abertas cobrindo os pintinhos -->
+    <path d="M560 470 Q470 470 420 540 Q470 528 500 548 Q530 530 570 540 Z" fill="#d9c3a0"/>
+    <path d="M660 476 Q740 480 790 546 Q744 532 716 552 Q690 534 650 540 Z" fill="#d9c3a0"/>
+  </g>
+
+  <!-- pintinhos -->
+  <use href="#pinto" transform="translate(440 530)"/>
+  <use href="#pinto" transform="translate(770 535) scale(-1 1)"/>
+  <use href="#pinto" transform="translate(545 550)"/>
+  <use href="#pinto" transform="translate(660 552) scale(-1 1)"/>
+</svg>

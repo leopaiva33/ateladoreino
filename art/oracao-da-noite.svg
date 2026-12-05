@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#150c1c"/>
+      <stop offset="1" stop-color="#3b3a6e"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4de"/>
+      <stop offset=".35" stop-color="#f6c97a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#f6c97a" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="lua"><rect width="1200" height="630" fill="#fff"/><circle cx="708" cy="196" r="44" fill="#000"/></mask>
+  </defs>
+
+  <!-- parede do quarto -->
+  <rect width="1200" height="630" fill="#2a1d36"/>
+
+  <!-- janela em arco com o céu -->
+  <path d="M380 440 V230 Q380 90 600 90 Q820 90 820 230 V440 Z" fill="url(#ceu)"/>
+  <g fill="#fbf1dc">
+    <circle cx="470" cy="200" r="2.5"/><circle cx="540" cy="140" r="2"/><circle cx="520" cy="280" r="2.2"/>
+    <circle cx="770" cy="300" r="2"/><circle cx="460" cy="350" r="1.8"/><circle cx="640" cy="300" r="1.8"/>
+  </g>
+  <circle cx="690" cy="210" r="48" fill="#fbf1dc" mask="url(#lua)"/>
+  <!-- telhados ao longe -->
+  <path d="M380 440 V380 H450 V360 H520 V395 H600 V370 H680 V390 H760 V365 H820 V440 Z" fill="#150c1c"/>
+  <!-- moldura -->
+  <path d="M380 440 V230 Q380 90 600 90 Q820 90 820 230 V440" fill="none" stroke="#5c1a26" stroke-width="18"/>
+  <path d="M600 92 V440" stroke="#5c1a26" stroke-width="8"/>
+
+  <!-- peitoril -->
+  <rect x="350" y="440" width="500" height="22" fill="#7a1f2b"/>
+  <rect x="0" y="462" width="1200" height="168" fill="#3b0f18"/>
+
+  <!-- lamparina no peitoril -->
+  <circle cx="512" cy="420" r="150" fill="url(#halo)"/>
+  <path d="M440 440 Q442 414 478 410 Q516 412 520 426 L540 420 Q542 434 520 440 Z" fill="#e6d4b8"/>
+  <path d="M536 420 Q530 392 542 376 Q556 396 544 420 Z" fill="#f6c97a"/>
+  <path d="M538 418 Q536 400 542 390 Q550 402 544 418 Z" fill="#fff4de"/>
+
+  <!-- Bíblia fechada e cobertor dobrado -->
+  <rect x="660" y="420" width="110" height="20" rx="3" fill="#97323f"/>
+  <rect x="664" y="424" width="102" height="4" fill="#f3e6d3"/>
+  <path d="M0 520 Q300 495 600 520 T1200 515 V630 H0 Z" fill="#5c1a26"/>
+  <path d="M0 560 Q300 540 600 560 T1200 556" stroke="#7a1f2b" stroke-width="6" fill="none"/>
+</svg>
