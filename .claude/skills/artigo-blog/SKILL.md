@@ -7,7 +7,7 @@ Antes de começar, leia `.claude/guia-da-marca.md` e siga tudo o que ele diz.
 Este formato foi adaptado da skill global `blog-adsense-expert` (qualidade para
 Google e AdSense). O que ela já faz bem continua valendo e está resumido em
 "Regras de qualidade" abaixo; em dúvida sobre políticas do Google ou do AdSense,
-consulte `~/.claude/skills/blog-adsense-expert/references/checklist-qa.md`.
+consulte a skill `adsense` deste repositório (seção "Políticas").
 
 ## Antes de escrever
 1. Liste `src/content/blog/` e leia o título e a descrição dos posts existentes:
@@ -58,7 +58,7 @@ consulte `~/.claude/skills/blog-adsense-expert/references/checklist-qa.md`.
   doméstica, o Ligue 180.
 - Nunca prometa cura, prosperidade ou resultado garantido.
 
-## Regras de qualidade (herdadas de `blog-adsense-expert`)
+## Regras de qualidade (para o Google e o AdSense)
 - **People-first:** escreva para quem lê, não para encaixar anúncio.
 - **Nada inventado:** sem relato pessoal, testemunho, estatística, estudo ou
   fonte que você não tenha conseguido confirmar. **Sem marcadores ou blocos de
