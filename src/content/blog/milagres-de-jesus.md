@@ -1,6 +1,6 @@
 ---
 title: "Os milagres de Jesus: o que cada um revela sobre ele"
-description: "Os principais milagres de Jesus explicados: os sete sinais do Evangelho de João, curas, natureza e ressurreições, com o contexto judaico de cada um."
+description: "Os principais milagres de Jesus explicados: os sete sinais do Evangelho de João, curas, natureza e ressurreições, com o contexto judaico dos principais."
 pubDate: 2027-02-15T07:00:00-03:00
 image: "/images/posts/milagres-de-jesus.png"
 imageAlt: "Ilustração de seis talhas de pedra enfileiradas num pátio iluminado, com vinho na boca de cada uma e um jarro no chão, lembrando as bodas de Caná"
@@ -122,8 +122,8 @@ Para continuar, veja as [parábolas de Jesus explicadas](/blog/parabolas-de-jesu
 
 ## Referências
 - Levítico 13:45-46; 15:25
-- Deuteronômio 4:34
 - Números 15:38-39
+- Deuteronômio 4:34
 - Jó 9:8
 - Isaías 35:5-6
 - Amós 9:13

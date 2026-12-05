@@ -43,8 +43,8 @@
   </g>
 
   <!-- pintinhos -->
-  <use href="#pinto" transform="translate(440 560)"/>
-  <use href="#pinto" transform="translate(770 565) scale(-1 1)"/>
-  <use href="#pinto" transform="translate(545 580)"/>
-  <use href="#pinto" transform="translate(660 582) scale(-1 1)"/>
+  <use href="#pinto" transform="translate(440 530)"/>
+  <use href="#pinto" transform="translate(770 535) scale(-1 1)"/>
+  <use href="#pinto" transform="translate(545 550)"/>
+  <use href="#pinto" transform="translate(660 552) scale(-1 1)"/>
 </svg>
