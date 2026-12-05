@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#150c1c"/>
+      <stop offset=".55" stop-color="#2e2f5e"/>
+      <stop offset="1" stop-color="#3b3a6e"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4de"/>
+      <stop offset=".35" stop-color="#f6c97a" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#f6c97a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="muro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#97323f"/>
+      <stop offset="1" stop-color="#5c1a26"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#ceu)"/>
+
+  <!-- estrelas -->
+  <g fill="#fbf1dc">
+    <circle cx="140" cy="80" r="2.5"/><circle cx="300" cy="150" r="2" opacity=".7"/>
+    <circle cx="470" cy="70" r="2" opacity=".8"/><circle cx="760" cy="110" r="2.2" opacity=".7"/>
+    <circle cx="1080" cy="170" r="2" opacity=".7"/><circle cx="1130" cy="60" r="2.5"/>
+  </g>
+
+  <!-- lua crescente -->
+  <mask id="lua"><rect width="1200" height="630" fill="#fff"/><circle cx="948" cy="118" r="38" fill="#000"/></mask>
+  <circle cx="930" cy="130" r="42" fill="#fbf1dc" mask="url(#lua)"/>
+
+  <!-- o vento que sopra onde quer (João 3:8) -->
+  <g fill="none" stroke="#fbf1dc" stroke-width="4" stroke-linecap="round" opacity=".35">
+    <path d="M190 250 q120 -40 240 0 t240 -10"/>
+    <path d="M300 300 q100 -30 200 0 t200 -6"/>
+    <path d="M760 220 q90 -26 180 0"/>
+  </g>
+
+  <!-- casario de Jerusalém ao longe -->
+  <g fill="#2a1d36">
+    <path d="M0 420 V360 H90 V330 H170 V370 H250 V340 H330 V380 H420 V350 H520 V390 H640 V345 H720 V375 H820 V335 H900 V365 H1000 V340 H1080 V372 H1200 V420 Z"/>
+  </g>
+  <g fill="#f6d28f" opacity=".7">
+    <rect x="120" y="345" width="10" height="14"/><rect x="360" y="392" width="10" height="14"/>
+    <rect x="845" y="350" width="10" height="14"/><rect x="1030" y="355" width="10" height="14"/>
+  </g>
+
+  <!-- terraço de pedra -->
+  <path d="M0 470 H1200 V630 H0 Z" fill="#3b0f18"/>
+  <g stroke="#5c1a26" stroke-width="3" opacity=".7">
+    <path d="M0 530 H1200 M0 590 H1200 M160 478 V530 M520 478 V530 M880 478 V530 M340 530 V590 M700 530 V590 M1060 530 V590"/>
+  </g>
+  <path d="M0 430 H1200 V478 H0 Z" fill="url(#muro)"/>
+  <g stroke="#5c1a26" stroke-width="3">
+    <path d="M0 454 H1200"/>
+    <path d="M120 430 V454 M300 430 V454 M480 430 V454 M720 430 V454 M900 430 V454 M1080 430 V454"/>
+    <path d="M210 454 V478 M390 454 V478 M810 454 V478 M990 454 V478"/>
+  </g>
+
+  <!-- rolo das Escrituras aberto sobre o muro -->
+  <g>
+    <rect x="470" y="412" width="150" height="22" rx="3" fill="#f3e6d3"/>
+    <rect x="460" y="404" width="20" height="36" rx="9" fill="#d9c3a0"/>
+    <rect x="610" y="404" width="20" height="36" rx="9" fill="#d9c3a0"/>
+    <g stroke="#d9c3a0" stroke-width="2"><path d="M495 419 H595 M495 427 H585"/></g>
+  </g>
+
+  <!-- lamparina de barro acesa -->
+  <circle cx="770" cy="392" r="170" fill="url(#halo)"/>
+  <path d="M660 430 Q662 404 700 400 Q742 402 748 416 L770 410 Q772 424 748 430 Z" fill="#e6d4b8"/>
+  <ellipse cx="700" cy="431" rx="44" ry="6" fill="#d9c3a0"/>
+  <path d="M766 410 Q760 380 772 364 Q786 384 774 410 Z" fill="#f6c97a"/>
+  <path d="M768 408 Q766 390 772 380 Q780 392 774 408 Z" fill="#fff4de"/>
+</svg>

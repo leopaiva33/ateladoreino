@@ -42,7 +42,7 @@ A parábola do fariseu e do publicano vai na mesma direção. O problema do fari
 
 O Novo Testamento também mostra outros fariseus:
 
-- **Nicodemos.** "Havia entre os fariseus um homem chamado Nicodemos, príncipe dos judeus" (João 3:1). Ele pede que Jesus seja ouvido antes de ser julgado, diante dos principais sacerdotes e fariseus (João 7:50-51), e ajuda a sepultá-lo (João 19:39).
+- **Nicodemos.** "E havia entre os fariseus um homem chamado Nicodemos, príncipe dos judeus" (João 3:1). Ele pede que Jesus seja ouvido antes de ser julgado, diante dos principais sacerdotes e fariseus (João 7:50-51), e ajuda a sepultá-lo (João 19:39).
 - **Os que convidam Jesus para comer.** "E rogou-lhe um dos fariseus que comesse com ele" (Lucas 7:36).
 - **Os que o avisam do perigo.** "Chegaram uns fariseus, dizendo-lhe: Sai e retira-te daqui, porque Herodes quer matar-te" (Lucas 13:31).
 - **Gamaliel.** Não se tornou discípulo, mas, sendo um fariseu "venerado por todo o povo", no conselho pede cautela com os apóstolos (Atos 5:34). Ele diz que, se a obra fosse de Deus, não poderiam desfazê-la (Atos 5:39).

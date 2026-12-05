@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b3a6e"/>
+      <stop offset=".5" stop-color="#f1cfae"/>
+      <stop offset="1" stop-color="#fbe6cb"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4de"/>
+      <stop offset=".35" stop-color="#f6c97a" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#f6c97a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rocha" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#97323f"/>
+      <stop offset="1" stop-color="#5c1a26"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#ceu)"/>
+
+  <!-- colinas ao longe -->
+  <path d="M0 400 Q250 340 520 380 T1200 360 V630 H0 Z" fill="#d9c3a0" opacity=".6"/>
+
+  <!-- rocha do sepulcro -->
+  <path d="M440 470 Q450 300 560 260 Q650 225 760 250 Q880 280 900 400 L905 470 Z" fill="url(#rocha)"/>
+
+  <!-- luz saindo do túmulo vazio -->
+  <circle cx="650" cy="390" r="200" fill="url(#halo)"/>
+  <path d="M600 470 V390 Q600 340 650 340 Q700 340 700 390 V470 Z" fill="#fff4de"/>
+  <path d="M612 470 V394 Q612 354 650 354 Q688 354 688 394 V470 Z" fill="#f9e4b0"/>
+
+  <!-- pedra removida -->
+  <circle cx="790" cy="420" r="56" fill="#e6d4b8"/>
+  <circle cx="790" cy="420" r="40" fill="none" stroke="#d9c3a0" stroke-width="6"/>
+
+  <!-- chão e caminho -->
+  <path d="M0 470 H1200 V630 H0 Z" fill="#7a1f2b"/>
+  <path d="M560 630 Q600 540 630 470 H670 Q700 540 760 630 Z" fill="#e6d4b8"/>
+
+  <!-- ramos de palmeira no caminho (Domingo de Ramos) -->
+  <g>
+    <path d="M300 560 L538 527" stroke="#66794d" stroke-width="4" fill="none"/>
+    <path d="M830 585 L1024 537" stroke="#66794d" stroke-width="4" fill="none"/>
+
+    <path d="M320 557 Q336 559 352 577 M320 557 Q333 535 345 529 M340 554 Q358 558 376 577 M340 554 Q354 530 368 522 M359 552 Q380 556 400 577 M359 552 Q375 526 392 516 M379 549 Q402 555 424 577 M379 549 Q397 521 415 509 M399 546 Q424 553 448 577 M399 546 Q418 517 438 503 M419 543 Q443 550 467 574 M419 543 Q438 514 457 501 M439 541 Q461 546 483 568 M439 541 Q456 513 473 502 M458 538 Q478 542 498 563 M458 538 Q474 512 490 503 M478 535 Q496 538 514 557 M478 535 Q492 511 506 504 M498 532 Q514 534 529 552 M498 532 Q510 510 523 505 M518 529 Q531 530 545 546 M518 529 Q529 509 539 506 M849 580 Q867 581 884 597 M849 580 Q861 556 872 549 M869 575 Q889 577 909 595 M869 575 Q882 549 895 539 M888 570 Q911 574 934 593 M888 570 Q903 542 918 529 M908 566 Q933 570 959 591 M908 566 Q924 535 941 520 M927 561 Q953 565 978 586 M927 561 Q944 530 961 515 M946 556 Q969 559 992 578 M946 556 Q961 527 976 515 M966 551 Q986 553 1006 571 M966 551 Q979 525 992 515 M985 546 Q1003 547 1020 563 M985 546 Q997 523 1008 515 M1005 541 Q1019 541 1034 556 M1005 541 Q1014 520 1024 515" stroke="#9aa56b" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

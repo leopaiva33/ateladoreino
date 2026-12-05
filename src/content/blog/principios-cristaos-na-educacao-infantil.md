@@ -36,7 +36,7 @@ A Bíblia fala em corrigir os filhos, mas também alerta os pais: "não provoque
 
 Pais também erram. Pedir perdão a um filho ensina mais sobre o evangelho do que muitos sermões. A casa cristã é o lugar onde se aprende que o amor de Deus não depende de desempenho.
 
-### 5. Oração pelos filhos e com os filhos
+### 5. Oração em família
 
 Ore pelos seus filhos pelo nome, pelas fases que estão vivendo e pelo futuro deles. E ore com eles: orações curtas, com as palavras da criança, ensinam que Deus ouve de verdade.
 
@@ -61,7 +61,7 @@ Se você suspeita que uma criança sofre violência, ligue para o **Disque 100**
 - **De 10 a 12 anos:** ler um Evangelho junto, conversar sobre dúvidas sem medo e dar espaço para a criança orar com as próprias palavras.
 - **Na escola dominical e na escola cristã:** ligar a história bíblica ao dia a dia da turma e incentivar a participação das famílias.
 
-## Oração pelos filhos
+## Oração dos pais
 
 > *Senhor, obrigado pelos filhos que confiaste a nós. Dá-nos paciência, sabedoria e amor para educá-los no teu caminho. Que eles vejam em nós um exemplo verdadeiro de fé e encontrem em ti um Pai que nunca os abandona. Em nome de Jesus, amém.*
 

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="parede" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2a48"/>
+      <stop offset="1" stop-color="#2a1d36"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4de"/>
+      <stop offset=".35" stop-color="#f6c97a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#f6c97a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mesa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#97323f"/>
+      <stop offset="1" stop-color="#7a1f2b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#parede)"/>
+
+  <!-- janela com o céu de noite -->
+  <rect x="820" y="90" width="220" height="250" rx="110" fill="#2e2f5e"/>
+  <g fill="#fbf1dc"><circle cx="880" cy="170" r="2.5"/><circle cx="960" cy="140" r="2"/><circle cx="990" cy="230" r="2.2"/><circle cx="900" cy="270" r="1.8"/></g>
+  <path d="M930 90 V340 M820 220 H1040" stroke="#3b2a48" stroke-width="10"/>
+  <rect x="820" y="90" width="220" height="250" rx="110" fill="none" stroke="#5c1a26" stroke-width="12"/>
+
+  <!-- luz da lamparina -->
+  <circle cx="668" cy="380" r="260" fill="url(#halo)"/>
+
+  <!-- mesa -->
+  <path d="M120 430 H1080 L1060 456 H140 Z" fill="url(#mesa)"/>
+  <rect x="180" y="456" width="26" height="174" fill="#5c1a26"/>
+  <rect x="994" y="456" width="26" height="174" fill="#5c1a26"/>
+  <rect x="0" y="600" width="1200" height="30" fill="#3b0f18"/>
+
+  <!-- lamparina -->
+  <path d="M560 430 Q562 402 600 398 Q640 400 646 414 L668 408 Q670 422 646 430 Z" fill="#e6d4b8"/>
+  <path d="M664 408 Q658 376 670 358 Q684 380 672 408 Z" fill="#f6c97a"/>
+  <path d="M666 406 Q664 386 670 374 Q678 388 672 406 Z" fill="#fff4de"/>
+
+  <!-- três mudas de oliveira em vasos de barro (Salmos 128:3) -->
+  <g>
+    <path d="M300 430 L292 380 H368 L360 430 Z" fill="#d9c3a0"/>
+    <rect x="286" y="372" width="88" height="12" rx="4" fill="#e6d4b8"/>
+    <path d="M330 372 V290" stroke="#66794d" stroke-width="5"/>
+    <g fill="#9aa56b"><ellipse cx="312" cy="300" rx="20" ry="8" transform="rotate(-30 312 300)"/><ellipse cx="350" cy="312" rx="20" ry="8" transform="rotate(30 350 312)"/><ellipse cx="314" cy="336" rx="18" ry="7" transform="rotate(-25 314 336)"/><ellipse cx="348" cy="346" rx="18" ry="7" transform="rotate(25 348 346)"/><ellipse cx="330" cy="282" rx="8" ry="18"/></g>
+  </g>
+  <g>
+    <path d="M430 430 L424 394 H476 L470 430 Z" fill="#d9c3a0"/>
+    <rect x="420" y="388" width="60" height="10" rx="4" fill="#e6d4b8"/>
+    <path d="M450 388 V330" stroke="#66794d" stroke-width="4"/>
+    <g fill="#c9bf8c"><ellipse cx="436" cy="340" rx="15" ry="6" transform="rotate(-30 436 340)"/><ellipse cx="464" cy="352" rx="15" ry="6" transform="rotate(30 464 352)"/><ellipse cx="450" cy="324" rx="6" ry="14"/></g>
+  </g>
+  <g>
+    <path d="M770 430 L764 402 H806 L800 430 Z" fill="#d9c3a0"/>
+    <rect x="760" y="396" width="50" height="9" rx="4" fill="#e6d4b8"/>
+    <path d="M785 396 V352" stroke="#66794d" stroke-width="4"/>
+    <g fill="#9aa56b"><ellipse cx="773" cy="362" rx="12" ry="5" transform="rotate(-30 773 362)"/><ellipse cx="797" cy="372" rx="12" ry="5" transform="rotate(30 797 372)"/><ellipse cx="785" cy="346" rx="5" ry="11"/></g>
+  </g>
+
+  <!-- Bíblia aberta -->
+  <path d="M860 428 Q900 412 940 424 Q980 412 1020 428 L1016 436 Q980 424 940 434 Q900 424 864 436 Z" fill="#f3e6d3"/>
+  <path d="M940 424 V434" stroke="#d9c3a0" stroke-width="2"/>
+</svg>
