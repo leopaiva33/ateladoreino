@@ -91,6 +91,8 @@ const linhasResumo = [
   ['Newsletter: inscrições novas (7 dias)', 'leads.novos'],
   ['Site: chegadas às páginas de obrigado das iscas (7 dias)', 'site.inscricoes.total'],
   ['Newsletter: taxa de cliques da última edição (%)', 'leads.edicao.taxaCliquesPct', false, 1],
+  ['AdSense: receita estimada (7 dias)', 'site.adsense.receita', false, 2],
+  ['AdSense: RPM da página', 'site.adsense.rpm', false, 2],
   ['YouTube: inscritos', 'youtube.inscritos'],
   ['YouTube: visualizações (total do canal)', 'youtube.visualizacoes'],
   ['Instagram: seguidores', 'instagram.seguidores'],

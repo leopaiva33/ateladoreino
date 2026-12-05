@@ -106,6 +106,42 @@ if (tot) {
       : 'Ninguém chegou a uma página de obrigado no período.',
   );
 }
+// AdSense: receita e anúncios, pelo Google Analytics. Só funciona com o AdSense vinculado à
+// propriedade (Administrador > Vinculações de produtos > AdSense); sem o vínculo, a API recusa as
+// métricas ou devolve zero, e o relatório só mostra como vincular.
+let adsense = null;
+if (tot) {
+  try {
+    const [ad] = await relatorio({ metricas: ['totalAdRevenue', 'publisherAdImpressions', 'publisherAdClicks'] });
+    const receita = Number(ad?.[0] ?? 0);
+    const impressoes = Number(ad?.[1] ?? 0);
+    if (impressoes > 0 || receita > 0) {
+      const visualizacoes = Number(tot[3]);
+      adsense = { receita, impressoes, cliques: Number(ad?.[2] ?? 0), rpm: visualizacoes ? (receita / visualizacoes) * 1000 : 0 };
+      const din = (v) => Number(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const porPagina = await relatorio({ dimensoes: ['pagePath'], metricas: ['totalAdRevenue', 'screenPageViews'], ordem: 'totalAdRevenue', limite: 10 });
+      saida.push(
+        '',
+        '## AdSense (receita estimada)',
+        tabela(
+          ['Receita', 'Impressões de anúncio', 'Cliques', 'RPM da página (receita por mil visualizações)'],
+          [[din(receita), fmt(impressoes), fmt(adsense.cliques), din(adsense.rpm)]],
+        ),
+        '',
+        tabela(
+          ['Página', 'Receita', 'Visualizações', 'RPM'],
+          porPagina.filter(([, r]) => Number(r) > 0).map(([p, r, v]) => [p, din(r), fmt(v), din((Number(r) / Math.max(1, Number(v))) * 1000)]),
+        ),
+        '',
+        '_Valores na moeda da propriedade do Analytics (em geral, reais) e estimados; o valor final é o do painel do AdSense._',
+      );
+    } else {
+      saida.push('', '## AdSense', 'Sem dados de anúncios no Analytics. Se o AdSense já está aprovado, vincule-o: Analytics > Administrador > Vinculações de produtos > AdSense.');
+    }
+  } catch (e) {
+    saida.push('', '## AdSense', `Não foi possível ler os dados de anúncios (${String(e.message).slice(0, 120)}). Vincule o AdSense ao Analytics: Administrador > Vinculações de produtos > AdSense.`);
+  }
+}
 saida.push('', '_Conta apenas visitantes que aceitaram os cookies do Google Analytics._');
 
 // Números-chave para o relatório semanal (scripts/relatorio-semanal.mjs).
@@ -133,6 +169,7 @@ if (process.env.RESUMO_JSON) {
         direto: grupo(/\(direct\)/i),
       },
       paginaTopo: topo ? { pagina: topo[0], visualizacoes: Number(topo[1]) } : null,
+      adsense,
       inscricoes: { total: Object.values(inscricoes).reduce((a, b) => a + b, 0), porIsca: inscricoes },
     }),
   );

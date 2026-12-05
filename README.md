@@ -92,11 +92,27 @@ busca* (manual) grava o autocompletar do Google para os termos informados em
 `pesquisas/sugestoes/`. As oportunidades do Search Console saem toda segunda em
 `relatorios/semanal/oportunidades-seo.json` (skill `otimizar-artigo`).
 
+## Skills do Claude (`.claude/skills/`)
+
+| Objetivo | Skills |
+|---|---|
+| Produzir conteúdo | `artigo-blog`, `parasha-da-semana`, `professor-judaico`, `ilustracao`, `carrossel-instagram`, `videos-curtos`, `reel-com-voz`, `roteiro-youtube` |
+| Visitas do Google | `pauta-seo` (o que escrever), `otimizar-artigo` (melhorar o que já está no ar) |
+| Redes levando ao site | `redes-sociais` (um arquivo por rede) |
+| Leads | `isca-digital` (guias grátis em PDF) |
+| Receita | `adsense` |
+| Decidir a semana | `analise-semanal` (lê o relatório de segunda e propõe de 3 a 5 ações) |
+
+Todo conteúdo passa pelo agente `revisor` (`.claude/agents/revisor.md`) antes de publicar.
+
 ## AdSense
 
 - O ID do editor e os IDs dos blocos de anúncio ficam em `src/config.ts`.
 - **Os IDs de bloco atuais (`2222222222` e `3333333333`) parecem placeholders.** Substitua pelos IDs reais do painel do AdSense.
 - `public/ads.txt` deve conter a mesma linha de editor do painel.
+- **Receita no relatório semanal:** vincule o AdSense ao Google Analytics (Administrador >
+  Vinculações de produtos > AdSense). Sem o vínculo, a seção AdSense do relatório só explica como vincular.
+- Aprovação, políticas, blocos manuais e análise de RPM: skill `adsense`.
 
 ## Deploy
 
