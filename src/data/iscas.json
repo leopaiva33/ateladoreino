@@ -1,0 +1,17 @@
+{
+  "_sobre": "Catálogo das iscas (guias em PDF trocados pelo e-mail). Cada artigo do blog mostra no fim o formulário da isca mais ligada ao tema dele: primeiro a do campo `isca` do artigo, depois a primeira daqui cujas `tags` batem com as do artigo, depois a SITE.iscaDestaque e, sem nenhuma, a caixa genérica da newsletter. Uma isca com `ate` vencido deixa de aparecer sozinha. Ao criar uma isca, acrescente também o endereço de obrigado em ISCAS (api/newsletter.js). Veja a skill isca-digital.",
+  "plano-2027": {
+    "titulo": "Grátis: Plano de leitura da Bíblia 2027",
+    "texto": "A Bíblia toda em 365 dias, cerca de 3 capítulos por dia, com uma nota de contexto judaico por mês. Deixe o seu e-mail, confirme e o PDF abre na hora. Você também recebe a reflexão da semana, todo domingo.",
+    "botao": "Quero o plano grátis",
+    "ate": "2027-02-28T23:59:00-03:00",
+    "tags": ["plano de leitura", "leitura bíblica", "bíblia", "Bíblia", "disciplina espiritual", "iniciantes"]
+  },
+  "hanuca": {
+    "titulo": "Grátis: Hanucá e Jesus em 8 noites",
+    "texto": "Um roteiro em PDF para os dias de Hanucá: o que é a festa da Dedicação, Jesus em João 10 e uma leitura bíblica por noite. Deixe o seu e-mail, confirme e o guia abre na hora.",
+    "botao": "Quero o guia grátis",
+    "ate": "2026-12-11T23:59:00-03:00",
+    "tags": ["hanucá", "festas bíblicas"]
+  }
+}

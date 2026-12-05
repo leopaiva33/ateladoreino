@@ -59,8 +59,9 @@ export const SITE = {
   // Liga o formulário da newsletter (Brevo) quando a conta estiver configurada.
   newsletter: true as boolean,
   /**
-   * Isca em destaque no fim dos artigos: no lugar da caixa genérica da newsletter, o formulário
-   * entrega um guia (ver ISCAS em api/newsletter.js). Vale até a data `ate` (o site é reconstruído
+   * Isca em destaque no fim dos artigos que não têm isca própria (campo `isca` ou tag em comum com
+   * uma isca de src/data/iscas.json, ver src/utils/iscas.ts): no lugar da caixa genérica da
+   * newsletter, o formulário entrega um guia (ver ISCAS em api/newsletter.js). Vale até a data `ate` (o site é reconstruído
    * todo dia, então volta sozinho à caixa genérica depois). Sem isca: `null`.
    */
   iscaDestaque: {

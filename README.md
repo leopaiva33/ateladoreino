@@ -76,6 +76,21 @@ npm run images
 
 Para um post novo: crie `art/<slug>.svg`, rode `npm run images` e preencha `image` e `imageAlt` (texto alternativo descritivo) no frontmatter. A mesma imagem é usada no topo do post e no compartilhamento (Open Graph). Posts sem `image` usam `public/og-default.png`.
 
+## Iscas (guias grátis em PDF)
+
+Cada guia troca o e-mail do leitor por um PDF e o inscreve na newsletter. O catálogo fica em
+`src/data/iscas.json`: o fim de cada artigo mostra a isca do campo `isca` do artigo, senão a
+primeira com tag em comum, senão a `SITE.iscaDestaque` (`src/utils/iscas.ts`). Para criar uma,
+use a skill `isca-digital` (PDF em `assets/guias/`, páginas em `src/pages/guias/<nome>/` e o
+endereço de obrigado em `ISCAS`, no `api/newsletter.js`).
+
+## Pauta e palavras-chave
+
+A pauta priorizada fica em `pesquisas/pauta.md` (skill `pauta-seo`). O workflow *Sugestões de
+busca* (manual) grava o autocompletar do Google para os termos informados em
+`pesquisas/sugestoes/`. As oportunidades do Search Console saem toda segunda em
+`relatorios/semanal/oportunidades-seo.json` (skill `otimizar-artigo`).
+
 ## AdSense
 
 - O ID do editor e os IDs dos blocos de anúncio ficam em `src/config.ts`.

@@ -20,6 +20,8 @@ const blog = defineCollection({
       .optional(),
     category: z.string(),
     tags: z.array(z.string()).default([]),
+    /** Isca (guia em PDF) do fim do artigo, um nome de src/data/iscas.json. Sem ela, vale a de tag em comum. */
+    isca: z.string().optional(),
     draft: z.boolean().default(false),
   }),
 });
