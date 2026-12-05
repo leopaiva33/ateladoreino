@@ -1,6 +1,6 @@
 ---
 name: pauta-seo
-description: Planeja o que a A Tela do Reino vai escrever, com base no que as pessoas buscam no Google. Pesquisa palavras-chave (autocompletar do Google e Search Console), agrupa os temas em grupos de artigos ligados entre si, encaixa as datas do ano (Páscoa, festas bíblicas, Advento) e mantém a pauta priorizada em pesquisas/pauta.md, que a skill artigo-blog usa para escolher o próximo artigo. Use quando pedirem pauta, calendário editorial, ideias de artigos, palavras-chave, "sobre o que escrever" ou o planejamento do mês ou do trimestre.
+description: Planeja o que a A Tela do Reino vai escrever, com base no que as pessoas buscam no Google. Pesquisa palavras-chave (autocompletar do Google e Search Console), agrupa os temas em grupos de artigos ligados entre si, encaixa as datas do ano (Páscoa, festas bíblicas, Advento) e mantém a pauta priorizada em relatorios/seo/pauta.md, que a skill artigo-blog usa para escolher o próximo artigo. Use quando pedirem pauta, calendário editorial, ideias de artigos, palavras-chave, "sobre o que escrever" ou o planejamento do mês ou do trimestre.
 ---
 
 Objetivo: cada artigo novo mirar **uma busca real**, com chance de aparecer na 1ª página, e
@@ -8,7 +8,7 @@ fazer parte de um grupo de artigos que se ligam entre si. Isso traz visitas do G
 anos (e com elas anúncios vistos e inscrições), em vez de um pico de um dia nas redes.
 
 Leia antes: `.claude/guia-da-marca.md` (temas e limites da marca) e a pauta atual,
-`pesquisas/pauta.md`.
+`relatorios/seo/pauta.md`.
 
 ## 1. O que já existe
 - Liste os artigos (`src/content/blog/`) com título, `category`, `tags` e `pubDate`,
@@ -65,7 +65,7 @@ Para cada busca candidata, decida:
   `pubDate` agendados antes de propor datas.
 
 ## 5. Entregar a pauta
-Atualize `pesquisas/pauta.md` (crie se não existir), mantendo o que ainda vale:
+Atualize `relatorios/seo/pauta.md` (crie se não existir), mantendo o que ainda vale:
 
 ```md
 # Pauta da A Tela do Reino

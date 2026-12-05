@@ -16,7 +16,7 @@ consulte a skill `adsense` deste repositório (seção "Políticas").
 3. Defina em uma frase o **tema central** e o **ângulo único**: "Este artigo
    ajuda mais que os existentes porque ___". Se não conseguir completar a frase,
    mude o ângulo ou o tema.
-4. Se o usuário não indicou o tema, pegue o primeiro item de `pesquisas/pauta.md`
+4. Se o usuário não indicou o tema, pegue o primeiro item de `relatorios/seo/pauta.md`
    (mantida pela skill `pauta-seo`) e use a busca principal dele como
    palavra-chave. Sem pauta, escolha a expressão que o leitor digitaria no
    Google e confira em `relatorios/semanal/oportunidades-seo.json` se ela já não
@@ -135,7 +135,7 @@ página `/blog/<slug>/` foi gerada e que os links internos e a imagem existem.
    resultado do revisor e pendências que dependem de uma pessoa (por exemplo,
    conferir as citações bíblicas na ARC). Lembre que o texto foi redigido com
    apoio de IA e merece uma leitura final do autor.
-5. Se o artigo veio de `pesquisas/pauta.md`, tire o item de "Próximos artigos"
+5. Se o artigo veio de `relatorios/seo/pauta.md`, tire o item de "Próximos artigos"
    e atualize o grupo dele em "Grupos de artigos".
 6. **Não faça commit nem push** sem o usuário pedir. Os artigos agendados
    são publicados pelo workflow `publicacao-agendada` depois do push.

@@ -81,7 +81,7 @@ Hoje só os anúncios automáticos estão ativos; os IDs de `slots` são provis�
 Com a seção AdSense do relatório semanal:
 - **RPM por página:** liste as 5 páginas que mais rendem e as 5 com mais visitas e RPM
   baixo. Temas que rendem mais (em geral família, casamento, educação dos filhos) entram como
-  prioridade de desempate na `pauta-seo`: anote em `pesquisas/pauta.md`.
+  prioridade de desempate na `pauta-seo`: anote em `relatorios/seo/pauta.md`.
 - **Páginas por visita:** se a média for perto de 1, reforce os links internos dos artigos
   mais lidos (skill `otimizar-artigo`).
 - Compare semana a semana, sem conclusões com poucos dias: com tráfego pequeno, a receita
