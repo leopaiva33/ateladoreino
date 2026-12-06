@@ -92,6 +92,16 @@
       "permanent": true
     },
     {
+      "source": "/avivamento-rua-azusa",
+      "destination": "/blog/avivamento-da-rua-azusa/",
+      "permanent": true
+    },
+    {
+      "source": "/avivamento-rua-azusa/",
+      "destination": "/blog/avivamento-da-rua-azusa/",
+      "permanent": true
+    },
+    {
       "source": "/avivamento-wesleyano",
       "destination": "/blog/avivamento-wesleyano/",
       "permanent": true
