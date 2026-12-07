@@ -1,0 +1,78 @@
+{
+  "slug": "quem-foi-nicodemos",
+  "arte": "public/images/posts/quem-foi-nicodemos.png",
+  "legenda": "Em qual dos três momentos de Nicodemos você está hoje: na conversa à noite, na defesa discreta ou no gesto público? Conte nos comentários.\n\nEnvie para alguém que tem perguntas sobre a fé.\n\nLeia o texto completo, com o contexto judaico de João 3, em ateladoreino.com (link na bio).\n\n#Nicodemos #Jesus #EstudoBíblico #ContextoJudaico #Bíblia #ATelaDoReino",
+  "clima": "calma",
+  "slides": [
+    {
+      "tipo": "capa",
+      "busca": "oil lamp night old city",
+      "chapeu": "Contexto judaico",
+      "titulo": "Nicodemos: da *noite* à luz",
+      "apoio": "O fariseu que procurou Jesus às escondidas e terminou ao lado dele na cruz.",
+      "isca": "Deslize"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "old scroll lamp night",
+      "citacao": "E havia entre os fariseus um homem chamado Nicodemos, príncipe dos judeus.",
+      "ref": "João 3:1",
+      "destaque": "Fariseu, líder e *mestre de Israel*: alguém que conhecia as Escrituras.",
+      "isca": "Por que à noite?"
+    },
+    {
+      "tipo": "texto",
+      "busca": "night city lights quiet",
+      "titulo": "Por que à noite?",
+      "texto": "Talvez por *cautela*, talvez para conversar com calma. Em João, a noite também lembra quem ainda está *no escuro.*",
+      "isca": "O que Jesus disse"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "night sky moon clouds",
+      "citacao": "Jesus respondeu e disse-lhe: Na verdade, na verdade te digo que aquele que não nascer de novo não pode ver o Reino de Deus.",
+      "ref": "João 3:3",
+      "destaque": "A palavra grega quer dizer *de novo* e também *do alto.*",
+      "isca": "Até um mestre?"
+    },
+    {
+      "tipo": "texto",
+      "busca": "ancient stone wall jerusalem",
+      "titulo": "Até um mestre de Israel",
+      "texto": "Para um judeu, “nascer de novo” lembrava quem vinha de fora. Jesus diz que *até um mestre* precisa de vida nova que vem de Deus.",
+      "isca": "O vento"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "wind grass field",
+      "citacao": "O vento assopra onde quer, e ouves a sua voz, mas não sabes donde vem, nem para onde vai; assim é todo aquele que é nascido do Espírito.",
+      "ref": "João 3:8",
+      "destaque": "O novo nascimento é *obra do Espírito*, não esforço humano.",
+      "isca": "E depois da conversa?"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Três passos de Nicodemos",
+      "itens": [
+        "À noite, com perguntas (João 3).",
+        "Defende Jesus no conselho (João 7:51).",
+        "Leva mirra e aloés ao sepultamento (João 19:39)."
+      ],
+      "isca": "Uma oração"
+    },
+    {
+      "tipo": "oracao",
+      "busca": "sunrise light window",
+      "titulo": "Ore agora, com estas palavras",
+      "texto": "Senhor Jesus, como Nicodemos eu também tenho perguntas. Faz em mim o novo nascimento e me dá coragem para te seguir à luz do dia. Amém.",
+      "isca": "Último passo"
+    },
+    {
+      "tipo": "final",
+      "busca": "dawn light hills",
+      "titulo": "Salve e leia *João 3* hoje.",
+      "texto": "Envie para alguém que tem perguntas sobre a fé.",
+      "rodape": "Texto completo: ateladoreino.com · link na bio"
+    }
+  ]
+}
