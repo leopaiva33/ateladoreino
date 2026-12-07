@@ -49,6 +49,7 @@
 ## Slide 9 (final)
 - titulo: Salve e leia *João 3* hoje.
 - texto: Envie para alguém que tem perguntas sobre a fé.
+- rodape: Texto completo: ateladoreino.com · link na bio
 
 ## Legenda
 

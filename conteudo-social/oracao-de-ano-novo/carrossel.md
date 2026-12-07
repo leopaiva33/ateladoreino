@@ -50,6 +50,7 @@
 - titulo: Baixe grátis o *Plano de leitura da Bíblia 2027 em PDF*
 - texto: A Bíblia toda em 365 dias, cerca de 3 capítulos por dia.
 - rodape: Guia grátis: link na bio
+- botoes: Baixar grátis
 
 ## Legenda
 
