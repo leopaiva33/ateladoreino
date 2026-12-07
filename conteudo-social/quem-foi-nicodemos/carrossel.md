@@ -3,13 +3,13 @@
 ## Slide 1 (capa)
 - chapeu: Contexto judaico
 - titulo: Nicodemos: da *noite* à luz
-- apoio: O fariseu que procurou Jesus às escondidas e terminou ao lado dele na cruz.
+- apoio: O fariseu que procurou Jesus à noite e terminou cuidando do seu sepultamento.
 - isca: Deslize
 
 ## Slide 2 (versiculo)
 - citacao: E havia entre os fariseus um homem chamado Nicodemos, príncipe dos judeus.
 - ref: João 3:1
-- destaque: Fariseu, líder e *mestre de Israel*: alguém que conhecia as Escrituras.
+- destaque: Fariseu, líder e *mestre de Israel* (Jo 3:10): alguém que conhecia as Escrituras.
 - isca: Por que à noite?
 
 ## Slide 3 (texto)
@@ -25,14 +25,14 @@
 
 ## Slide 5 (texto)
 - titulo: Até um mestre de Israel
-- texto: Para um judeu, “nascer de novo” lembrava quem vinha de fora. Jesus diz que *até um mestre* precisa de vida nova que vem de Deus.
+- texto: Para um judeu, “nascer de novo” *provavelmente* lembrava quem se convertia, vindo de fora. Jesus diz que *até um mestre* precisa de vida nova.
 - isca: O vento
 
 ## Slide 6 (versiculo)
 - citacao: O vento assopra onde quer, e ouves a sua voz, mas não sabes donde vem, nem para onde vai; assim é todo aquele que é nascido do Espírito.
 - ref: João 3:8
 - destaque: O novo nascimento é *obra do Espírito*, não esforço humano.
-- isca: E depois da conversa?
+- isca: Os três passos dele
 
 ## Slide 7 (lista)
 - titulo: Três passos de Nicodemos
@@ -43,8 +43,8 @@
 
 ## Slide 8 (oracao)
 - titulo: Ore agora, com estas palavras
-- texto: Senhor Jesus, como Nicodemos eu também tenho perguntas. Faz em mim o novo nascimento e me dá coragem para te seguir à luz do dia. Amém.
-- isca: Último passo
+- texto: Senhor Jesus, como Nicodemos eu também tenho perguntas. Faz em mim o novo nascimento e dá-me coragem de te seguir à luz do dia. Amém.
+- isca: Para levar com você
 
 ## Slide 9 (final)
 - titulo: Salve e leia *João 3* hoje.

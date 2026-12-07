@@ -21,12 +21,12 @@
 - citacao: Confia ao Senhor as tuas obras, e teus pensamentos serão estabelecidos.
 - ref: Provérbios 16:3
 - destaque: Passo 2: leia os seus planos *diante de Deus.*
-- isca: E se não der certo?
+- isca: Planejar com humildade
 
 ## Slide 5 (versiculo)
 - citacao: Em lugar do que devíeis dizer: Se o Senhor quiser, e se vivermos, faremos isto ou aquilo.
 - ref: Tiago 4:15
-- destaque: Planejar não é falta de fé. *Falta de fé é contar com o amanhã.*
+- destaque: Planeje *com humildade*: o amanhã está nas mãos de Deus.
 - isca: Passo 3: pedir sabedoria
 
 ## Slide 6 (versiculo)
@@ -43,18 +43,19 @@
 
 ## Slide 8 (oracao)
 - titulo: Ore na virada, com estas palavras
-- texto: Senhor, até aqui me ajudaste. Perdoa o que fiz de errado. Coloco em tuas mãos o ano que começa e peço: ensina-me a contar os meus dias. Amém.
-- isca: Último passo
+- texto: Senhor, até aqui me ajudaste. Coloco em tuas mãos o ano que começa e peço: ensina-me a contar os meus dias. Amém.
+- isca: Para levar com você
 
 ## Slide 9 (final)
-- titulo: Salve e ore *na virada.*
-- texto: Envie para quem vai começar o ano com você.
+- titulo: Baixe grátis o *Plano de leitura da Bíblia 2027 em PDF*
+- texto: A Bíblia toda em 365 dias, cerca de 3 capítulos por dia.
+- rodape: Guia grátis: link na bio
 
 ## Legenda
 
 Qual vai ser a primeira pedra do seu “Ebenézer” deste ano? Conte nos comentários.
 
-Envie para alguém com quem você vai orar na virada.
+O plano de leitura da Bíblia 2027 está grátis, em PDF, no link da bio.
 
 Leia o texto completo, com orações para a noite da virada, para a manhã de 1º de janeiro e para a família, em ateladoreino.com (link na bio).
 
