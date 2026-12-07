@@ -2,7 +2,8 @@ name: Relatório semanal
 
 # Toda segunda-feira: um relatório só com o site (Google Analytics), a busca no Google
 # (Search Console), a newsletter (Brevo), o YouTube, o Instagram e o Facebook, com um resumo no topo comparando com
-# a semana anterior. Aparece no resumo da execução e fica em relatorios/semanal/AAAA-MM-DD.md.
+# a semana anterior. Aparece no resumo da execução, fica em relatorios/semanal/AAAA-MM-DD.md e é
+# enviado por e-mail (Brevo) para RELATORIO_EMAIL (ou BREVO_TEST_EMAIL).
 # O GitHub costuma atrasar os agendamentos em algumas horas; o relatório sai na segunda de qualquer jeito.
 on:
   schedule:
@@ -37,6 +38,16 @@ jobs:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
         run: node scripts/relatorio-semanal.mjs
+      # Envia o relatório por e-mail (Brevo). Destinatário: variável RELATORIO_EMAIL; sem ela,
+      # BREVO_TEST_EMAIL. Uma falha no envio não impede guardar o relatório.
+      - name: Enviar por e-mail
+        continue-on-error: true
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL }}
+          BREVO_TEST_EMAIL: ${{ vars.BREVO_TEST_EMAIL }}
+          RELATORIO_EMAIL: ${{ vars.RELATORIO_EMAIL }}
+        run: node scripts/enviar-relatorio-email.mjs
       # Só a execução de segunda fica no histórico (é com ela que a semana seguinte se compara);
       # as execuções à mão aparecem só no resumo da execução.
       - name: Guardar no repositório
