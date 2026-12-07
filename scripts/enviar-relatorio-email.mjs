@@ -1,7 +1,7 @@
 // Envia por e-mail o relatório semanal mais recente (relatorios/semanal/AAAA-MM-DD.md), pelo Brevo
 // (e-mail transacional). Usado por .github/workflows/relatorio-semanal.yml depois de gerar o relatório.
 //
-// Variáveis: BREVO_API_KEY (segredo), BREVO_SENDER_EMAIL (remetente verificado no Brevo) e o
+// Variáveis: BREVO_API_KEY (segredo), BREVO_SENDER_EMAIL (e-mail ou ID do remetente no Brevo) e o
 // destinatário em RELATORIO_EMAIL; sem ela, usa BREVO_TEST_EMAIL (o mesmo do teste da newsletter).
 // Vários destinatários: separados por vírgula. Sem configuração, só avisa e não falha.
 import { readdir, readFile } from 'node:fs/promises';
@@ -15,6 +15,12 @@ if (!BREVO_API_KEY || !BREVO_SENDER_EMAIL || !destino.length) {
   console.log('E-mail do relatório não configurado (BREVO_API_KEY, BREVO_SENDER_EMAIL e RELATORIO_EMAIL ou BREVO_TEST_EMAIL). Nada enviado.');
   process.exit(0);
 }
+
+// Remetente como na newsletter: o e-mail verificado no Brevo ou o número (ID) do remetente.
+const remetenteBruto = BREVO_SENDER_EMAIL.trim();
+const remetente = remetenteBruto.includes('@')
+  ? { name: 'A Tela do Reino', email: remetenteBruto }
+  : { name: 'A Tela do Reino', id: Number(remetenteBruto.replace(/[^0-9]/g, '')) };
 
 const arquivos = (await readdir(PASTA)).filter((f) => /^\d{4}-\d{2}-\d{2}\.md$/.test(f)).sort();
 if (!arquivos.length) throw new Error(`Nenhum relatório em ${PASTA}.`);
@@ -64,7 +70,7 @@ const r = await fetch('https://api.brevo.com/v3/smtp/email', {
   method: 'POST',
   headers: { 'api-key': BREVO_API_KEY, 'content-type': 'application/json', accept: 'application/json' },
   body: JSON.stringify({
-    sender: { name: 'A Tela do Reino', email: BREVO_SENDER_EMAIL.trim() },
+    sender: remetente,
     to: destino.map((email) => ({ email })),
     subject: `Relatório semanal da A Tela do Reino: ${d}/${m}/${a}`,
     htmlContent: html,
