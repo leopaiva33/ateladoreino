@@ -750,77 +750,77 @@
     ]
   },
   "6.1": {
-    "busca": "stones ancient ruins",
+    "busca": "old stone wall path",
     "escolhida": {
-      "id": "pixabay-10460078",
+      "id": "pixabay-2998779",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/banteay-srei-pink-sandstone-10460078/",
-      "fotografo": "ahmetyuksek",
-      "fotografo_url": "https://pixabay.com/users/ahmetyuksek-45995253/",
-      "alt": "banteay srei, windows wallpaper, pink sandstone, temple towers, laptop wallpaper, angkor temples, siem reap, cambodia, sunrise light, desktop backgrounds, ancient architecture, wallpaper 4k, free background, stone carvings, close up, cool backgrounds, warm tones, historic monument, hd wallpaper, 4k wallpaper, mac wallpaper, iphone wallpaper, phone wallpaper, 4k wallpaper 1920x1080, wallpaper, background, beautiful wallpaper, background images, full hd wallpaper, 4k, free wallpaper, wallpaper hd, pictures, desktop background",
-      "src": "https://pixabay.com/get/gb882e7d89954a1f897576ea47e4e60ba905f450295f82c7f0e87f8c2da261d5210781a5f16fb729d055e73732f575fd3413919912be8b41597493f60994b0854_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g3e54d62b0eead1544eb07dda67be26315556b5aaea1054b72a81281f978601ef664de0d3bc634ecbe845a23d4d8f28555283e0762593b4b39b34d73a74b47486_640.jpg"
+      "pagina": "https://pixabay.com/photos/fantasy-gate-arch-portal-magic-2998779/",
+      "fotografo": "Sunriseforever",
+      "fotografo_url": "https://pixabay.com/users/Sunriseforever-6314823/",
+      "alt": "fantasy, gate, arch, portal, magic, art, architecture, old man, stone wall, stone arch, trail in the mountains, road to the mountains, fantasy, fantasy, gate, gate, arch, portal, portal, portal, portal, portal",
+      "src": "https://pixabay.com/get/g39d9c14866c475bc4444b8d2f55c9b0690334a7f9b0556fce0a644b52c2c12bbd219b38df75a43ad31b73190556c7e9c3633d976aa05cd06675cb71aab8add43_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gb2047db566f9858bcd5c9747a19e2da0836540b9e0a02fb017929b85ed31de1ec990d469773f01af51770340c35b781e7bc27335f27d4a0d2dad9bb1729b10ed_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-10460078",
+        "id": "pixabay-2998779",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/banteay-srei-pink-sandstone-10460078/",
-        "fotografo": "ahmetyuksek",
-        "fotografo_url": "https://pixabay.com/users/ahmetyuksek-45995253/",
-        "alt": "banteay srei, windows wallpaper, pink sandstone, temple towers, laptop wallpaper, angkor temples, siem reap, cambodia, sunrise light, desktop backgrounds, ancient architecture, wallpaper 4k, free background, stone carvings, close up, cool backgrounds, warm tones, historic monument, hd wallpaper, 4k wallpaper, mac wallpaper, iphone wallpaper, phone wallpaper, 4k wallpaper 1920x1080, wallpaper, background, beautiful wallpaper, background images, full hd wallpaper, 4k, free wallpaper, wallpaper hd, pictures, desktop background",
-        "src": "https://pixabay.com/get/gb882e7d89954a1f897576ea47e4e60ba905f450295f82c7f0e87f8c2da261d5210781a5f16fb729d055e73732f575fd3413919912be8b41597493f60994b0854_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g3e54d62b0eead1544eb07dda67be26315556b5aaea1054b72a81281f978601ef664de0d3bc634ecbe845a23d4d8f28555283e0762593b4b39b34d73a74b47486_640.jpg"
+        "pagina": "https://pixabay.com/photos/fantasy-gate-arch-portal-magic-2998779/",
+        "fotografo": "Sunriseforever",
+        "fotografo_url": "https://pixabay.com/users/Sunriseforever-6314823/",
+        "alt": "fantasy, gate, arch, portal, magic, art, architecture, old man, stone wall, stone arch, trail in the mountains, road to the mountains, fantasy, fantasy, gate, gate, arch, portal, portal, portal, portal, portal",
+        "src": "https://pixabay.com/get/g39d9c14866c475bc4444b8d2f55c9b0690334a7f9b0556fce0a644b52c2c12bbd219b38df75a43ad31b73190556c7e9c3633d976aa05cd06675cb71aab8add43_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gb2047db566f9858bcd5c9747a19e2da0836540b9e0a02fb017929b85ed31de1ec990d469773f01af51770340c35b781e7bc27335f27d4a0d2dad9bb1729b10ed_640.jpg"
       },
       {
-        "id": "pixabay-9869855",
+        "id": "pixabay-4957521",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/historical-ruins-ancient-wall-city-9869855/",
-        "fotografo": "Engin_Akyurt",
-        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
-        "alt": "historical, ruins, ancient, wall, city, history, nature, old, archaeological, caliper, novel, culture, heritage, greek, marble, hellenistic, beauty, travel, stone, rock, building, structure, past, antalya, turkey, summer",
-        "src": "https://pixabay.com/get/g2254143cf5463e6b3d9991d4f1a2680ef24d330d512510da7ca7b696b11b18897d3aa9286f9ca8d274385c1dc80248b596fee6c4635a42364f0a3d9ada70efa2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g87b595b8ebcc39bfacca06575868d95076df0dcf800f18b7087cfda8cf1bd3cb8e5b5a70a1157072de534dca5c14eca599c9f8462f826bd84fdfc9ec358f10b0_640.jpg"
+        "pagina": "https://pixabay.com/photos/fortress-building-castle-4957521/",
+        "fotografo": "analogicus",
+        "fotografo_url": "https://pixabay.com/users/analogicus-8164369/",
+        "alt": "fortress, building, castle, middle ages, architecture, stone, ancient, sightseeing, landscape, medieval, old, historical, greece, steinweg, nature, path, rise, orange, atmospheric, clouds, archway, pavement",
+        "src": "https://pixabay.com/get/g04e0fd1acc2802c2b80861439ac8ceefa04504a80a8c2639adb89b5a8d36dedd4f9d40bdb20be1b21541bba899134689fa682bdcc950d92a960b850d5bbc439a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g773bff8d72aaa9fad51d0f921324498b3ae28a2f8840deec759f3d8d3a9739f3205338c564db9894e0ad0ea3fda142a7be04d9cf16c35fbda7cf67d28bab8aae_640.jpg"
       },
       {
-        "id": "pixabay-9505450",
+        "id": "pixabay-507284",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/italy-rome-colosseum-sunset-9505450/",
-        "fotografo": "MARTINOPHUC",
-        "fotografo_url": "https://pixabay.com/users/MARTINOPHUC-13713779/",
-        "alt": "italy, rome, colosseum, sunset, ancient architecture, travel, nature, roman arena, tourists",
-        "src": "https://pixabay.com/get/g0cad625091573f04e861c4ed78f9c35adb86b8eb6c68c086f82fd45f0c82a7e4dd38792690989e01512b1a752504c1ef581dc72e34978973eeb0433c47cd47ab_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g50f86b0c6496647e08fb65863ee356fe1c7ae14c2d0bf4bc660be0e89941de96d030532d627cbd29449d5f904415d5564693284ae2dab79cbd55f80d96683197_640.jpg"
+        "pagina": "https://pixabay.com/photos/garden-england-estate-mansion-507284/",
+        "fotografo": "Dielmann",
+        "fotografo_url": "https://pixabay.com/users/Dielmann-494523/",
+        "alt": "garden, england, estate, mansion, nature, country house, gardens, house, united kingdom, english, ruin",
+        "src": "https://pixabay.com/get/g4604bd9fdb585c4237be9f46fdea5a73203e0205fcc9ab1ea830f1379946f3668a834889eef7d0f5ad75afd9a4f08855a6975818a0440fd8854b0aa6c36b33e6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g937756680558fc5b9c8c2e8386c347417fb53351e731cc8bb27e630a5e96976f375ba7f2c6230c3ab83985b11b345c39_640.jpg"
       },
       {
-        "id": "pixabay-1594689",
+        "id": "pixabay-7014540",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/greece-parthenon-temple-ruins-1594689/",
-        "fotografo": "nonbirinonko",
-        "fotografo_url": "https://pixabay.com/users/nonbirinonko-3101900/",
-        "alt": "greece, parthenon, temple, ruins, building, architecture, pillars, columns, europe, ancient, history, greek, greek architecture, landmark, places of interest, tourist attraction, tourist destination, greece, greece, greece, greece, greece, parthenon, history, history, greek",
-        "src": "https://pixabay.com/get/g3e4b2a89c4f02693705f18f3408c34fb6d5caa6c0631cbdb684df9d8ba171bb4e8bc4ea9318deb1a5df148330aea742b583a218ebf04869d9fda6cf80b101897_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g3ac651d2788b84fa871aa67cec548a5c1412c994cbbfe82f81afe5247c5d3ce0088b4b0a4366a53a2e32008a8a1f1d6f159c81fd968056d95b3c6fb059f8095a_640.jpg"
+        "pagina": "https://pixabay.com/photos/wall-stones-old-architecture-7014540/",
+        "fotografo": "Stephanrehse",
+        "fotografo_url": "https://pixabay.com/users/Stephanrehse-19176687/",
+        "alt": "wall, stones, old, architecture, middle ages, historical, landscape",
+        "src": "https://pixabay.com/get/gae4a6056662f63d02094385c6fcc2b26354a0ac17de426aa200ebeddb96fbd31208d0a018123f3d323d81695a08eee844a83d58ed6f84543fac162cd8e32e89c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0d56428fcf079149ff28ab20cef864b41c1b67469b978787eb4de1ac8cb4cc21d38505d7bbcbf119e9a70b96f19856021f54aea5136758cc7c24cd72bfc42db6_640.jpg"
       },
       {
-        "id": "pixabay-2725918",
+        "id": "pixabay-5381443",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/acropolis-athens-greece-ancient-2725918/",
-        "fotografo": "Anestiev",
-        "fotografo_url": "https://pixabay.com/users/Anestiev-2736923/",
-        "alt": "acropolis, athens, greece, ancient, greek, architecture, monument, travel, tourism, temple, antique, old, parthenon, famous, landmark, history, building, classical, culture, marble, column, stone, archeology, ruin, sky, historic, civilization, hellenic, hill, heritage, touristic, city, tourist, athena, unesco, brown sky, brown city, brown travel, brown building, brown history, brown culture, brown old, nature, brown stone",
-        "src": "https://pixabay.com/get/g32a1a857ace207ce948684c24ac57409ea40fcbcbf853ffe204726f13497dd72a24b8ceec788f4198ec6e38d68a444cbb594a222cad748f78b86b4aca625cb9f_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g8763ee854876baaf048e5989148d196f240dac6c7d7a3c40406eb620a7e67f4d4546b3963f1a9f4cbee4e86eb550527b94a30654f151da5c0c44c88c3940b9ff_640.jpg"
+        "pagina": "https://pixabay.com/photos/house-old-building-historical-5381443/",
+        "fotografo": "Tama66",
+        "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+        "alt": "house, beautiful flowers, old, building, historical, facade, rural, nostalgia, nature, flower, farm yard, flower background, at that time, formerly, architecture, flower wallpaper, summer, estate, court",
+        "src": "https://pixabay.com/get/g5bfb6101d7664f671d4dc0618d9d7aab2aface739788ac355d60b9d2fee866b1f4fce8d788b66c74a51e3a6f6ddbf404cdff805ec5cf515c2ef3c8a4964cd248_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gaf0ab4e1fa9789fe4a5076e5d618e680872bb263aa64d0fe07532b54bd4cbc64374a149e6abfa391ec3ff13ecfcb4cb153bcc523f3cf59a0ef4c6f82d06aa0e8_640.jpg"
       },
       {
-        "id": "pixabay-5641534",
+        "id": "pixabay-3259463",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/buddha-statue-thailand-buddhism-5641534/",
-        "fotografo": "qimono",
-        "fotografo_url": "https://pixabay.com/users/qimono-1962238/",
-        "alt": "buddha, statue, thailand, buddhism, meditation, ruins, landmark, old, ancient, history, buddha purnima, travel, sukhothai, tourism, historical",
-        "src": "https://pixabay.com/get/g18f963d8b4b4f2fe8b2c9c70856809902583ecbe91d32594dfe41c1dc8ea2aead8b569b2c3c5abf88a54f9e503a695a93b7135c77e082d416f15d7ebf9a92ab4_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g422db148ea56fc790cc93f907c9e2e41e53d941f2d400460ec19263cfa549f4b1826c279b91bf2497f026e6e51b1e111522711d04d856145b3448cf13a8b2cb2_640.jpg"
+        "pagina": "https://pixabay.com/photos/nature-wood-tree-landscape-leaf-3259463/",
+        "fotografo": "2780243",
+        "fotografo_url": "https://pixabay.com/users/2780243-2780243/",
+        "alt": "nature, wallpaper 4k, wood, tree, landscape, windows wallpaper, leaf, 4k wallpaper, travel, path, 4k wallpaper 1920x1080, idyllic, laptop wallpaper, desktop backgrounds, screen background, cool backgrounds, sunny, beautiful wallpaper, overgrown, background, background image, full hd wallpaper, plants, hd wallpaper, wall, wallpaper hd, mac wallpaper, free background, old, free wallpaper, green",
+        "src": "https://pixabay.com/get/g608567fd1ce49e5ea63c285b561ce477112defe7031d3c4459058f4af13c1f056bf12dad80b185f3099d0b286d223ac04601bc03efb93cdc75a91fa19056e5e2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g699883143f32defc32984bc29deeefaa12000f5f99716b1803625cdd0dd12b08cd8a0b2439b6444e41fa59aa5ff56fcee58d4664bf795ee99f0235d35b7214bd_640.jpg"
       }
     ]
   },
