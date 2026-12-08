@@ -1,0 +1,1352 @@
+{
+  "1.1": {
+    "busca": "hands reaching sunrise",
+    "escolhida": {
+      "id": "pixabay-1689658",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sun-five-dawn-sunset-girl-hand-1689658/",
+      "fotografo": "whitedaemon",
+      "fotografo_url": "https://pixabay.com/users/whitedaemon-1982503/",
+      "alt": "sun, five, dawn, sunset, girl, hand, hat, blonde, morning, nature, five, five, five, five, five",
+      "src": "https://pixabay.com/get/gc1bccbe3ea69cabe85cdba95f5fb3c1cd65779d1f780191a497c04ad400e47eba48c847398b5b2e2864459203d0860e0685b6db02cb7752d1bc785d399beeaa4_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g16fcbc428f4782f325d17f310a28a7f5442ca59e97e9f0e00e4ef88ab05cac9d52b6818dbd64a339b9fff1b2ae641c69b3aa138fbd915d1300483c2f31923b87_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1689658",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sun-five-dawn-sunset-girl-hand-1689658/",
+        "fotografo": "whitedaemon",
+        "fotografo_url": "https://pixabay.com/users/whitedaemon-1982503/",
+        "alt": "sun, five, dawn, sunset, girl, hand, hat, blonde, morning, nature, five, five, five, five, five",
+        "src": "https://pixabay.com/get/gc1bccbe3ea69cabe85cdba95f5fb3c1cd65779d1f780191a497c04ad400e47eba48c847398b5b2e2864459203d0860e0685b6db02cb7752d1bc785d399beeaa4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g16fcbc428f4782f325d17f310a28a7f5442ca59e97e9f0e00e4ef88ab05cac9d52b6818dbd64a339b9fff1b2ae641c69b3aa138fbd915d1300483c2f31923b87_640.jpg"
+      },
+      {
+        "id": "pixabay-2570586",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/nature-water-sea-horizon-sunlight-2570586/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "nature, water, sea, horizon, sunlight, sun, people, hand, blue water, blue sun, blue sea, sea, sunlight, sunlight, people, people, people, hand, hand, hand, hand, hand",
+        "src": "https://pixabay.com/get/g2736550f6d1c78be35eb4df1a237cd8ad8c2d65513475c8b90a13fbe7905462625d33f6049196978b30c5b980341fbcffa9ccb71546ef671a7ae75967f2aebfb_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge6ad2323033abd0bd5595587d64f5a010236d9bcc98feb64ec2d0e4ef80b23ad8cb5d9dfd09dbc62bc906d06f9588a6a7c9df44d6b5c965573efd302a8972a49_640.jpg"
+      },
+      {
+        "id": "pixabay-6882242",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/woman-alien-sci-fi-science-fiction-6882242/",
+        "fotografo": "NickiAnimations",
+        "fotografo_url": "https://pixabay.com/users/NickiAnimations-11010213/",
+        "alt": "woman, alien, sci-fi, science fiction, universe, cyborg, cartoon",
+        "src": "https://pixabay.com/get/g482cafd73dcd86d8c8e9a46e74825bb10018d63f534a4ac51ea3134563645ba32a968cbe1b4cba8237d7d39ff9d68c2e3261f9c1cdc34808e2a0b5b394a5b008_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g53151cf23f302c4a7b7c7d44bde64823858afc515255e9f142e1cce3ef90ca82729c17d5a0f7e87c90396b100688763efc43b4f66e2e8d3eb7d1bdcfb77faf11_640.jpg"
+      },
+      {
+        "id": "pixabay-8270609",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-watch-person-nature-wallpaper-8270609/",
+        "fotografo": "u_wngy41x8wu",
+        "fotografo_url": "https://pixabay.com/users/u_wngy41x8wu-39610059/",
+        "alt": "hand, watch, free wallpaper, nature wallpaper, nature background, person, nature, wallpaper 4k, windows wallpaper, cool backgrounds, desktop backgrounds, laptop wallpaper, beautiful nature, mac wallpaper, wallpaper hd, free background, beautiful wallpaper, 4k wallpaper 1920x1080, hd wallpaper, full hd wallpaper, 4k wallpaper, wallpaper",
+        "src": "https://pixabay.com/get/gf407643274194d9204c56b7989ee856bcc6230e26d44b44ad83137763b26a82d9d12cea42fcb503da7460c4aca1a2343a72390b6fbdff73c239955305b6f7ad0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gb94930e5435bbf756ed44424302eb8aa704de85782a51bc8556b8dbbabe7c908e8357207b9bc7c0e01d8f8967caeee87d90a01fa8db618b8c95b9ccf33891d3f_640.jpg"
+      },
+      {
+        "id": "pixabay-5236331",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-concept-sunset-nature-5236331/",
+        "fotografo": "lucasgeorgewendt",
+        "fotografo_url": "https://pixabay.com/users/lucasgeorgewendt-15638399/",
+        "alt": "hand, concept, sunset, nature, landscape, summer, sunrise, silhouette, sun, evening, travel, dream",
+        "src": "https://pixabay.com/get/g42e27ce63e8f08b93d849e101e5a7550be484c2d882744bb6693f9795401555e43a68b432cce19aa336303f84e1c91b9dab4020642386a757779a66aa11f7ae6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/geef6f116074365646592ab2f40d96adbd7347b67ee0972af3ee62c7990376738a6b638dc7f0505bbfebc7c1530edddfec8fd83bf5bcb03d784ea73286ae8e7a4_640.jpg"
+      },
+      {
+        "id": "pixabay-2571995",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/people-man-hand-clock-time-watch-2571995/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "people, man, hand, clock, time, watch, accessories, water, ocean, sea, clouds, sky, urban, city, nature, gray time, gray clock, gray watch",
+        "src": "https://pixabay.com/get/gd3df38a23af07bcb86a2d5ed0a1c771df11c9f7eb8aa8c0454b25501bc9cf42a925833aee370cb330c4240787164fcb7e94d902a9b2a4b19f137782b21b35542_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gdbbd359eb3af9814b051f66a459bba858d54c1762eced0c6752d771f1d26fe71638166963e83b8806b61ff20104cbe9ec709267c52d4a8d8fe40526cb001b444_640.jpg"
+      }
+    ]
+  },
+  "1.2": {
+    "busca": "broken chain light",
+    "escolhida": {
+      "id": "pixabay-1609572",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/lamp-table-broken-lost-places-1609572/",
+      "fotografo": "Tama66",
+      "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+      "alt": "lamp, table, broken, lost places, pforphoto, mood, the atmosphere, dilapidated, shabby, passed, hotel, neglected, disintegration, old building, old, defect",
+      "src": "https://pixabay.com/get/ge0bf156066ada07428f851ed961b7594989c4a71812a021927a7dd33525e1e91a57fd9e3de9ff5ee754e3fc79e39a4ac00abb4c7a8e58947537e41d2e75c50ec_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g8b88298368daef6a0f4dc80fef510385c56c1ea060923ae1b66bf2f667c93c1752665274518039298588eef1eedc29d7bd85977b3445b58eee2cfe4b1db8e4a2_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1609572",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lamp-table-broken-lost-places-1609572/",
+        "fotografo": "Tama66",
+        "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+        "alt": "lamp, table, broken, lost places, pforphoto, mood, the atmosphere, dilapidated, shabby, passed, hotel, neglected, disintegration, old building, old, defect",
+        "src": "https://pixabay.com/get/ge0bf156066ada07428f851ed961b7594989c4a71812a021927a7dd33525e1e91a57fd9e3de9ff5ee754e3fc79e39a4ac00abb4c7a8e58947537e41d2e75c50ec_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8b88298368daef6a0f4dc80fef510385c56c1ea060923ae1b66bf2f667c93c1752665274518039298588eef1eedc29d7bd85977b3445b58eee2cfe4b1db8e4a2_640.jpg"
+      },
+      {
+        "id": "pixabay-111326",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bridge-river-city-urban-night-111326/",
+        "fotografo": "Bergadder",
+        "fotografo_url": "https://pixabay.com/users/Bergadder-20679/",
+        "alt": "bridge, river, city, urban, night, evening, illuminated, city lights, chain bridge, tourist attraction, adam clark square, széchenyi chain bridge, danube, budapest, hungary, bridge, budapest, budapest, budapest, budapest, budapest, hungary",
+        "src": "https://pixabay.com/get/gf4cf0d4d4fe4fbd761e18b13d31f74fdfae53863dda0892e194d97613fdc1a5f6f82c5b1594fae7d301663e11207a3f00f65a31b8d852a7276bf1542d0560839_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g303fe94ba18316472fc953f8e4e1a81f9ae672a6bfd4accd8ce7706ba2bda833547f4f780793ee8dec9d88c6670ca5cf_640.jpg"
+      },
+      {
+        "id": "pixabay-749676",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-fist-fight-back-victory-749676/",
+        "fotografo": "51581",
+        "fotografo_url": "https://pixabay.com/users/51581-51581/",
+        "alt": "hand, fist, fight back, 8k wallpaper, victory, chains, freedom, breaking out, self-determination, looking the wide, jail, strong, 8k, uhd",
+        "src": "https://pixabay.com/get/g17151a300810263114f7ec3072c8f92eb0caec3e6a1ce217cfd9fbef2157265fe84297c294dffa8865d0a71f7ab62c0cfd7221e6c4fff5b787c6d1b78101d747_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6bc7421bb4ce079c0c14958a606b08d8daeb49db92e548ccb6eaa04b6ab7c97ae6075f5cf757ee036be07d20a03d2289_640.jpg"
+      },
+      {
+        "id": "pixabay-5467836",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/shackles-broken-shackles-chain-5467836/",
+        "fotografo": "Simple-aign",
+        "fotografo_url": "https://pixabay.com/users/Simple-aign-17792454/",
+        "alt": "shackles, broken shackles, chain, freedom, shackles, shackles, shackles, shackles, shackles, broken shackles",
+        "src": "https://pixabay.com/get/gf3f93ce62d8d4535f1a73c713e3b3717f99f7d5f9a586490500bf9e331653dc5a5f50340ff950546ccffd5faae59102dbf5a1ae526bbcb3454b5aba48bad6d90_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ged6d4d1273e7bfc86564034c3eef352648d1e1223a18c89f146287952257ac7d17296050b9e25ff18c1c74a8784a5e86bc8cca2de774fe5e3e24308a059f436e_640.jpg"
+      },
+      {
+        "id": "pixabay-3535435",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/light-bulb-light-idea-bokeh-energy-3535435/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "light bulb, light, idea, bokeh, energy, glass, power, light bulb, light bulb, light bulb, light, light, light, idea, idea, idea, energy, energy, energy, energy, energy, power, power",
+        "src": "https://pixabay.com/get/gd21a33f93121a508798071ad582b929aa5cc024caf4839a9745eb43a7f84217917a05a72cc20b6ffc035fb9bba2a3043357ecaddb5c663bafd2a3dfb5a9231c2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g26c96899903f55d0f2cbcc5978331d429f1c9f09e7e28ab813f9eff0b78e3cedb54fccedd37144dfb119404c24b9ad91fa33316f1d83498443902d87e400f22e_640.jpg"
+      },
+      {
+        "id": "pixabay-1869401",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fence-chain-link-bokeh-lights-1869401/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "fence, chain link, bokeh lights, traffic, chain link fence, wires, demarcation, blurred, bokeh, lights, wire mesh, fence, fence, fence, fence, fence, traffic, bokeh, bokeh, bokeh, bokeh",
+        "src": "https://pixabay.com/get/g7e842e6517e107ea3dd91c9ae8451bcee7ff81a7f19cdb622216b986e3b88038980999f981f2855ceb2f3bceb8f0d0c35041851adc03e214f16bc30d96f329e0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5412935046e77893dcccdfaaa8652440ba9f77f95d436090eb3bd8ee3133b61417550b4c4572393ef5cebc65fedfedfcbddb362aa17a4679e25772afa6c5f28a_640.jpg"
+      }
+    ]
+  },
+  "2.1": {
+    "busca": "sunrise over water",
+    "escolhida": {
+      "id": "pixabay-5303700",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sunset-sea-sky-beach-sun-ocean-5303700/",
+      "fotografo": "AJS1",
+      "fotografo_url": "https://pixabay.com/users/AJS1-13124781/",
+      "alt": "sunset, sea, sky, beach, sun, ocean, landscape, the water, lighthouse, nature, evening, ship, red, abendstimmung, romantic, mood, clouds, boat, atmospheric",
+      "src": "https://pixabay.com/get/ge66fce69a368382ca9912e7c545d97aac738a1933d7947084e1b6c3a91493488cc8081fd6acda0444f2021d06b0812ecb4ae94c9efeec4a60cf99fd26c226911_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g1ea8210ec93ba0cfca21bb38fea870c814e62de0b75a7732a46f9d1e54b65140655b2a46a0de5ed22f369bc3e92f944392b997e3d26d4e11eaeb048b25c65ad9_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-5303700",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-sea-sky-beach-sun-ocean-5303700/",
+        "fotografo": "AJS1",
+        "fotografo_url": "https://pixabay.com/users/AJS1-13124781/",
+        "alt": "sunset, sea, sky, beach, sun, ocean, landscape, the water, lighthouse, nature, evening, ship, red, abendstimmung, romantic, mood, clouds, boat, atmospheric",
+        "src": "https://pixabay.com/get/ge66fce69a368382ca9912e7c545d97aac738a1933d7947084e1b6c3a91493488cc8081fd6acda0444f2021d06b0812ecb4ae94c9efeec4a60cf99fd26c226911_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1ea8210ec93ba0cfca21bb38fea870c814e62de0b75a7732a46f9d1e54b65140655b2a46a0de5ed22f369bc3e92f944392b997e3d26d4e11eaeb048b25c65ad9_640.jpg"
+      },
+      {
+        "id": "pixabay-5626590",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/model-plus-sized-black-woman-female-5626590/",
+        "fotografo": "jump1987",
+        "fotografo_url": "https://pixabay.com/users/jump1987-17366959/",
+        "alt": "model, plus-sized, black woman, female, black, african american, swimsuit, bathing suit, nature, swimsuit model, black model, plus sized model, portrait, proud, body positivity, girl, beach, sand, seashore, modeling, pose, posing",
+        "src": "https://pixabay.com/get/gac5c6dcc6e023f3f94a0ad50f74d9f3f3a21af508fda922d3d6cae7dd1311b3bd0e2889548e2c23be9c36007bcde611bf2beeb6e314ddfb874e9ee1c3a800a4e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf5341ead33fe2b6faba43b97da6797d1d62b45035d8e2007ffc6a846e3c21c968b9dd21485690002c844d8afbd7608c6fc1b4a8a840ec102a6df41d0bb95558a_640.jpg"
+      },
+      {
+        "id": "pixabay-1867285",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/ocean-sea-waves-dawn-dusk-1867285/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "ocean, sea, waves, dawn, dusk, seascape, sun, sunrise, nature, sunset, water",
+        "src": "https://pixabay.com/get/gac12922b00384e9c7d226acc7e3aa7d0b5b1b77a2cf347493aaffe8169826b932afdfc73926464d8b4df0a9af6c2357cb05940a032f08a83bf4d7d5d448e74e9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g886f6cea9df340e13f21b270dc9950cf288bed128e28b043fbd8fda1d57019e828ee5d00ec59e0881a283f553ee668ebf3c59765846072ba75da2dda8c1642e6_640.jpg"
+      },
+      {
+        "id": "pixabay-1751455",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/beach-sea-sunset-sun-sunlight-1751455/",
+        "fotografo": "12019",
+        "fotografo_url": "https://pixabay.com/users/12019-12019/",
+        "alt": "beach, sea, hd wallpaper, sunset, laptop wallpaper, sun, sunlight, sand, free wallpaper, windows wallpaper, coast, coastline, seashore, wallpaper hd, ocean, wave, horizon, 4k wallpaper 1920x1080, 4k wallpaper, seascape, nature, free background, beautiful wallpaper, sea foam, ocean foam, beach foam, spume, dusk, cool backgrounds, desktop backgrounds, scenery, wallpaper 4k, scenic, mac wallpaper, clouds, full hd wallpaper, beautiful, california, hdr, background",
+        "src": "https://pixabay.com/get/g3b2cad5aedd2d15087324181fcd79d260cf120ff767316189fd3386a4dcd4fc9698139f2c49b7f7f9205e19b31314a6b08e63e673343a52d9135e069c495fc35_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga75e0151ef9906361f658648152b1d4fdc3d1ba2340966db4744110efdc74fca23c407813c41cb387a71c254e4ee98edff95df13c04e47a7748984849b731627_640.jpg"
+      },
+      {
+        "id": "pixabay-3156440",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-tree-dawn-sun-nature-dusk-3156440/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "sunset, tree, dawn, sun, nature, dusk, eve, heaven, bright, silhouette, idyllic, waters, idyll, lake, water, mood, atmospheric, yellow, mystical, the atmosphere, evening sky, evening atmosphere, magic, sunset, sunset, sunset, sunset, sunset, tree, tree, tree, sun, sun, sun, nature, heaven, heaven, heaven, heaven, lake, water, yellow, yellow, magic",
+        "src": "https://pixabay.com/get/ga36588480342e3d115339910e92e3d63dc2cf716e02f2693568e64bc4268939ac8a01a95b456693146a0d23da20aa641ff06a507e913e498429b24dd187208fe_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge7c7a7575d6f90205a728ca2278fef63c6e90ac0c12dc804740331bf36f816ca6f2dd4cb0e3021250bf47a9edf21acd31aedad365e32f88b15d36974118caeab_640.jpg"
+      },
+      {
+        "id": "pixabay-2608425",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-sunset-reflection-2608425/",
+        "fotografo": "12019",
+        "fotografo_url": "https://pixabay.com/users/12019-12019/",
+        "alt": "lake, sunset, reflection, water reflection, mirroring, mirror image, mountains, forests, woods, dusk, twilight, afterglow, calm waters, dawn, bled, slovenia, island, sunrise, morning, fog, haze, mist, water, landscape, nature, outdoors, nature wallpaper, lake, sunset, sunset, sunset, mountains, sunrise, morning, water, landscape, landscape, landscape, landscape, landscape, nature",
+        "src": "https://pixabay.com/get/gf8745634e3215c31cc9116db85008b6aac8d4b7f943b529ae8c1968df02385c0a805be3b21616d7366d84f13e463a164ee1db1a4162c4cde8f576aba3189fc2a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9d23351133e73474b82fbaa1c774e346cb83cddd98f63a49095ba30b5c2900ce521bb667a7057e7688ede2b6d122496b00e2657f444db499dd56ac61e1f8d948_640.jpg"
+      }
+    ]
+  },
+  "2.2": {
+    "busca": "open hands light",
+    "escolhida": {
+      "id": "pixabay-4661763",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/hand-freedom-worship-man-4661763/",
+      "fotografo": "1857643",
+      "fotografo_url": "https://pixabay.com/users/1857643-1857643/",
+      "alt": "hand, freedom, worship, man, handwriting, person, touch, give, writing, church, joy, gift, people, communication, pray, praise, hand, hand, hand, hand, hand, worship, church, gift, people, pray, pray",
+      "src": "https://pixabay.com/get/g786bf29a5eac7f43b7eb75d203a516eb9a4d522198197f168a6178dd1c742f02775d553d90dbaf5c6ad820a7021636b348076715500db8df011c91183109c2f4_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g82abb3ad92492165dd067a644432c9601dc16f3e2b578d4e79f60829d4090cefd66a96d812978a329c007d13f79551e78082ffda8200dfd7a0eda7b61ffd669a_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-4661763",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-freedom-worship-man-4661763/",
+        "fotografo": "1857643",
+        "fotografo_url": "https://pixabay.com/users/1857643-1857643/",
+        "alt": "hand, freedom, worship, man, handwriting, person, touch, give, writing, church, joy, gift, people, communication, pray, praise, hand, hand, hand, hand, hand, worship, church, gift, people, pray, pray",
+        "src": "https://pixabay.com/get/g786bf29a5eac7f43b7eb75d203a516eb9a4d522198197f168a6178dd1c742f02775d553d90dbaf5c6ad820a7021636b348076715500db8df011c91183109c2f4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g82abb3ad92492165dd067a644432c9601dc16f3e2b578d4e79f60829d4090cefd66a96d812978a329c007d13f79551e78082ffda8200dfd7a0eda7b61ffd669a_640.jpg"
+      },
+      {
+        "id": "pixabay-3452571",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hands-light-sky-heaven-religion-3452571/",
+        "fotografo": "geralt",
+        "fotografo_url": "https://pixabay.com/users/geralt-9301/",
+        "alt": "hands, light, sky, heaven, nature, religion, faith, trust, pray, prayer, peace, soul, freedom, spirituality, sunset",
+        "src": "https://pixabay.com/get/gd9006c12555b25554b3e5dc74b1517246d6da21c7c8751819709c4468f9ac56a6cf83d96043d10c8b283792dee1fc07d69eb996ea5d392b954fadc1d3e453429_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g13b326f881dd5514d47fb2c432aff9629b87936c11bbb158a776d2b7108ff26d4c51533037e0913577804ef2d907d7c0b58aed9feafe8b28b06e60a2a8259e02_640.jpg"
+      },
+      {
+        "id": "pixabay-1044882",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hands-two-palms-light-hand-in-hand-1044882/",
+        "fotografo": "milivigerova",
+        "fotografo_url": "https://pixabay.com/users/milivigerova-742747/",
+        "alt": "hands, two, 4k wallpaper, palms, windows wallpaper, light, laptop wallpaper, beautiful wallpaper, hand in hand, hand holding, human, desktop backgrounds, hd wallpaper, 4k wallpaper 1920x1080, together, young, free wallpaper, tattoo, woman, full hd wallpaper, wallpaper 4k, free background, mac wallpaper, female, girl, open, cool backgrounds, wallpaper hd, dark, background",
+        "src": "https://pixabay.com/get/g55413db85ee17a846d19618d9695a029fc7a99b40443f2567017b6ba9f84ca1a72c31d9f508191bfb0056c9772c6e3d4ff8283cd03c579db4e96a3b1ece0eb53_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g45ee18c43d92d4a7783c57fd481c085b13c760dff454fc72e8815c6c0f76b3ff984a88b7862010483daa78d5064e322d1ad1c404ee268320af7c484997aaa6d8_640.jpg"
+      },
+      {
+        "id": "pixabay-3889288",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-bokeh-give-gift-offer-open-3889288/",
+        "fotografo": "geralt",
+        "fotografo_url": "https://pixabay.com/users/geralt-9301/",
+        "alt": "hand, bokeh, give, gift, offer, open, light, game, light effect, offer, offer, offer, offer, offer",
+        "src": "https://pixabay.com/get/ga2e23c150753fdfa12e228206a654882763316913b2f3a7dcfd893590e2677ca12c5844c130d816c6b0a2dd3de0aec46b602fe0a7f135c7f9ce64cf2d5c6d2e0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9e121911f68bb48d1e7c73fe8a11af2c94e35685e106b3214e53db12a4121a3107842d1cbc84eada329e6b797635fca30ceb93c38c863f9f863aebd9210cab5f_640.jpg"
+      },
+      {
+        "id": "pixabay-5978545",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-yoga-healing-mind-meditation-5978545/",
+        "fotografo": "1857643",
+        "fotografo_url": "https://pixabay.com/users/1857643-1857643/",
+        "alt": "hand, yoga, healing, mind, meditation, peace, hope, god, joy, praise, spiritual, christianity, praying, forgiveness, holy, worship, religion, pray, faith, enjoying, gratitude, healing, healing, praise, praise, forgiveness, forgiveness, forgiveness, forgiveness, forgiveness",
+        "src": "https://pixabay.com/get/gf2391e5aac659335ab34ed4f82a5ccfe8d416e5b031589bcdad4c9fce4d977a28de573e116be8859a4a7b824c54902ab87942f06ed24daf99482fff1c92a3341_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf22c38f88e7dc95dfd30e173502ca8491d9016d2eb88eafd73b8121c25a77f10cf5ec76629de0566d574cc0eeb33b7c040c3379bcc0216c861917de73f524170_640.jpg"
+      },
+      {
+        "id": "pixabay-2596127",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-ring-arm-nature-blur-2596127/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "hand, ring, arm, nature, blur, arm, arm, arm, arm, arm",
+        "src": "https://pixabay.com/get/gcaa5e626b1b8237e5b4e1a8d22cd6aced2e8ba428863e488495745314c0c31a2d83a1540d0ef1e874e5c58d3845631100f4b0b14c677cd17bfec60291c8b6b19_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g30ea034165094494326c640994d71b4735396dd541145c97f641fb7ba1ac3415480cce5024a6bc726236667e55f41724949823fd9837a82be40a294aa4c1f0f8_640.jpg"
+      }
+    ]
+  },
+  "3.1": {
+    "busca": "praying hands window",
+    "escolhida": {
+      "id": "pixabay-1308663",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/prayer-bible-christian-folded-hands-1308663/",
+      "fotografo": "reenablack",
+      "fotografo_url": "https://pixabay.com/users/reenablack-2245311/",
+      "alt": "prayer, bible, christian, folded hands, religion, god, book, faith, christianity, religious, holy, praying, spiritual, reading, person, believe, hope, hand, prayer, prayer, prayer, prayer, prayer, bible, bible, bible, christian, god, faith",
+      "src": "https://pixabay.com/get/g6c79bcb660c50c525fbe5eb6e29c3af577e9f4289df56535ee03e4a017b81b1bd4f6e7e131e720a5322d62d93d4a3043f1c27d39df96630eb193de457e79a1d7_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g25e9672cc457c64f31f1d3aee2c2f5d964bad08562f057472057b0150b16ac636fb4a0d5a93cdd0aebbdf9469225a62878c361fcdbb33178c146806f45af6e9f_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1308663",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/prayer-bible-christian-folded-hands-1308663/",
+        "fotografo": "reenablack",
+        "fotografo_url": "https://pixabay.com/users/reenablack-2245311/",
+        "alt": "prayer, bible, christian, folded hands, religion, god, book, faith, christianity, religious, holy, praying, spiritual, reading, person, believe, hope, hand, prayer, prayer, prayer, prayer, prayer, bible, bible, bible, christian, god, faith",
+        "src": "https://pixabay.com/get/g6c79bcb660c50c525fbe5eb6e29c3af577e9f4289df56535ee03e4a017b81b1bd4f6e7e131e720a5322d62d93d4a3043f1c27d39df96630eb193de457e79a1d7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g25e9672cc457c64f31f1d3aee2c2f5d964bad08562f057472057b0150b16ac636fb4a0d5a93cdd0aebbdf9469225a62878c361fcdbb33178c146806f45af6e9f_640.jpg"
+      },
+      {
+        "id": "pixabay-1412569",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/silhouette-girl-light-human-shadow-1412569/",
+        "fotografo": "dajaconley",
+        "fotografo_url": "https://pixabay.com/users/dajaconley-2628192/",
+        "alt": "silhouette, girl, light, human, shadow, pray, hands, against the light, black light, black pray, black human, black lights, pray, pray, pray, pray, pray",
+        "src": "https://pixabay.com/get/gf8c484c1917ce8fedb6aa8753648d4ff785c5efb253cf8f60cd5978a259779e54e68de811e164df6357e50fb60deb3a3dc6cc36313eada7f80059aae4d471d35_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf83295350be92f184d59ac3feedc392e700026dc334b81102d8f1fa7d60462a93a03b3223e5099f905136717b83b7e618fb26c746e39c57537004f1f1f054886_640.jpg"
+      },
+      {
+        "id": "pixabay-1867402",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/blur-close-up-girl-woman-hands-1867402/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "blur, close-up, girl, woman, hands, model, praying, waiting, patient, hope, hoping, girl, praying, praying, praying, praying, praying, waiting, waiting, patient, hope, hope, hope, hope",
+        "src": "https://pixabay.com/get/ge4063ef5284b2ead708ad17a963377e628582dc24de2d8c69b6eddecea91e09a2d8a89ac4d392e3c11ab396a2dd259215dd0374d77b17fd322bb370f46a60e3d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gab5c97d8ccf36735f4cb50a9c20f24af9d96f1139ebfa202f203b8b4ea62ab5eb4a3ef17ce90bb366a2b17171c5591f282f7a6059aba250639420eef2032dbc1_640.jpg"
+      },
+      {
+        "id": "pixabay-6764197",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/prayer-faith-religion-hope-6764197/",
+        "fotografo": "Ri_Ya",
+        "fotografo_url": "https://pixabay.com/users/Ri_Ya-12911237/",
+        "alt": "prayer, faith, religion, hope, blessing, candle flame, flickering candles, black prayer, hands, light, silent, man, praying, calming, belief, light in the dark, person, palms, praying person, peace, holy, positive thoughts, life continues, all the saints, emotional, prayer, prayer, prayer, prayer, prayer, faith, hope, hope, blessing, praying, praying, peace",
+        "src": "https://pixabay.com/get/g816863c03fe6b4a20753507c6ff45761b08edcf1b6cfd4c69c0c83f58a9590e48dba15772a4b23b01317352a72f2d9ab1945cf9763323b0e361cf6fa8b7b1363_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6dced6d9d2922bb7f3b5ccd9f605c43c1406f6996d9fdc61069896f50e62dbbce55e5614b198aff5fb5c54a7323b6a7112bb30f21d7c27c84031132e131f0ea0_640.jpg"
+      },
+      {
+        "id": "pixabay-3611519",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sculpture-prayer-hands-religion-3611519/",
+        "fotografo": "Couleur",
+        "fotografo_url": "https://pixabay.com/users/Couleur-1195798/",
+        "alt": "sculpture, prayer, hands, religion, faith, hope, christianity, prayer, prayer, prayer, prayer, prayer, religion, faith, faith, hope, hope, hope, hope",
+        "src": "https://pixabay.com/get/ga38af1ae1462ff0e57269b04e15ab9bc3d4ee983544e69c4a7af0a861e049ad483f911325841e66b54b6bf58df340b9d4f583c3ecee2e0971001ee510f21b1e0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge017b87acd886585f21b1185dd3081d332f0eb8300814a35446997d956fae31eb89630d942490c60bc8aac090aed25958d1f71da60e4d49260a8161f31ddb0b1_640.jpg"
+      },
+      {
+        "id": "pixabay-2544994",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/prayer-hands-church-light-religion-2544994/",
+        "fotografo": "Himsan",
+        "fotografo_url": "https://pixabay.com/users/Himsan-6011594/",
+        "alt": "prayer, hands, church, light, religion, faith, belief, prayer, prayer, prayer, prayer, prayer, church, church, faith",
+        "src": "https://pixabay.com/get/gf08c8b64ddd465755ea7d27c2497db67fd88516d65589e5f6f84c86f2cd97251481e762b08d2acd750d6fb16c7e15ec3e6d9025ab80c8a515b229ea5cbfa0451_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g22219c90c981c349ef93bdebd8e4607b7a461af5eaff77716de9a7c521f58f3fb3717f1afcf88fb5d680dc3a1e99b6cce2605fa4657a0c4a62cf61b9d8bc5b7e_640.jpg"
+      }
+    ]
+  },
+  "3.2": {
+    "busca": "old coins table",
+    "escolhida": {
+      "id": "pixabay-3721111",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/discovery-background-map-sword-3721111/",
+      "fotografo": "MasterTux",
+      "fotografo_url": "https://pixabay.com/users/MasterTux-470906/",
+      "alt": "discovery, hd wallpaper, background, map, 4k wallpaper 1920x1080, laptop wallpaper, windows wallpaper, wallpaper hd, 3d wallpapers, wallpaper 4k, sword, free background, beautiful wallpaper, free wallpaper, sabre, pirate, cool backgrounds, full hd wallpaper, mac wallpaper, coins, desktop backgrounds, 3d, 4k wallpaper, blender",
+      "src": "https://pixabay.com/get/gec0b5b8c01bfd38dad6f1c358b99712cde4220701fce74b72a74e3869faaa28735d036f661babaad1207432361c0fe4e539d8506265900c237b80321cc109349_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g20a6225c9404974b62d138aa39b5a90b0abb7b91e135e5f86bafca85b3ac556fc57cb1feba764f47063dd0491769b5ce583a5ea599f92f69c45a923006a585a5_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-3721111",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/discovery-background-map-sword-3721111/",
+        "fotografo": "MasterTux",
+        "fotografo_url": "https://pixabay.com/users/MasterTux-470906/",
+        "alt": "discovery, hd wallpaper, background, map, 4k wallpaper 1920x1080, laptop wallpaper, windows wallpaper, wallpaper hd, 3d wallpapers, wallpaper 4k, sword, free background, beautiful wallpaper, free wallpaper, sabre, pirate, cool backgrounds, full hd wallpaper, mac wallpaper, coins, desktop backgrounds, 3d, 4k wallpaper, blender",
+        "src": "https://pixabay.com/get/gec0b5b8c01bfd38dad6f1c358b99712cde4220701fce74b72a74e3869faaa28735d036f661babaad1207432361c0fe4e539d8506265900c237b80321cc109349_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g20a6225c9404974b62d138aa39b5a90b0abb7b91e135e5f86bafca85b3ac556fc57cb1feba764f47063dd0491769b5ce583a5ea599f92f69c45a923006a585a5_640.jpg"
+      },
+      {
+        "id": "pixabay-1214945",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/money-metal-wood-table-old-indian-1214945/",
+        "fotografo": "ha11ok",
+        "fotografo_url": "https://pixabay.com/users/ha11ok-1785462/",
+        "alt": "money, metal, wood, table, old, indian, asia, rupee, bank, cash, finance, depository, coin, price, antique, currency, east, brown money, brown finance, brown table, brown bank, brown metal, rupee, rupee, rupee, rupee, rupee, coin, coin, coin, coin, price, price",
+        "src": "https://pixabay.com/get/gd4cb04590c988aeea6477f7e513347326a66856ce715faf73f4ef8a224a9f4da29105544c721ab53861d5f0b76af319913fc1e6bb0b58acf9a2b7ee9a005ffa0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g61cf95cf6fea4572cf02a2e72522f01f2a9bc1fd06164fb28d4fb34a4cb2b1180c74bbb7bd51346de8b00cf86c1261aea3348394437231005612d2da78608551_640.jpg"
+      },
+      {
+        "id": "pixabay-4896141",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/vintage-map-compass-atlas-coins-4896141/",
+        "fotografo": "Ghinzo",
+        "fotografo_url": "https://pixabay.com/users/Ghinzo-10938903/",
+        "alt": "vintage, map, compass, atlas, coins, key, book, retro, vintage, map, map, map, map, coins, coins, key, key, key, key, key",
+        "src": "https://pixabay.com/get/g8bedb3416a56a3c8070c0090280453d593a2f45911fb28e7ac999b5820cd4c91879cc7b9fdbe1eab33629e9a8a77e5d5c287a33e626ab6ebd0c5bac17906ad44_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g385966f00420583dbb01c9fdebbd156a496fffc416f4e4f4864fb917738ca03c8e3b7eab9223b728110743ace10cc59ade31cfc45aaf70bbea4d6a2c9c5a882d_640.jpg"
+      },
+      {
+        "id": "pixabay-7431063",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/book-coin-money-antic-old-paper-7431063/",
+        "fotografo": "Black_Sea",
+        "fotografo_url": "https://pixabay.com/users/Black_Sea-11794104/",
+        "alt": "book, coin, money, antic, old, paper, feather, money, money, money, money, money",
+        "src": "https://pixabay.com/get/ga726bdd2a40e16c115b1a64f6b526623a0f33b53a7084bc8a5dcaa925b34924bbeee0f94fc73f35858e809b377f6443183e46fe31241b8a36cbe7e22d58f35b6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6dc6a60b1c0dabd1d5a80aefdf338aac91f3e5de8f052b6c0865c34232000df33dec40ee9e394cb281a00c0a54804cec00cfbe64e82703ccf0fbf22f05647c8e_640.jpg"
+      },
+      {
+        "id": "pixabay-2528477",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/adventure-treasure-map-old-world-map-2528477/",
+        "fotografo": "MasterTux",
+        "fotografo_url": "https://pixabay.com/users/MasterTux-470906/",
+        "alt": "adventure, treasure map, old world map, pirates, pirate treasure, map, compass, navigation, navigate, treasure hunt, treasure hunting, pirate map, adventure, adventure, adventure, treasure map, pirates, pirates, map, map, map, map, map, treasure hunt",
+        "src": "https://pixabay.com/get/gcb339dfef7b32d8de1800a3320b375ae5eb4c1c4cffa4899215518bd6671acaf4bd5b2ee15829e8aea05a41fbee3dc7899e768e6bd410d74f325944cc7f6d3d4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1e71e4eb29a6691dc5cf5565d80f235befc72fcab2c4f79b1c48529a0879fbc4acd817ca8d998e6e4874782ee40cb1333f4997b9e6b5968b47852f33558ff7ab_640.jpg"
+      },
+      {
+        "id": "pixabay-1193784",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/skull-dark-pirate-books-gun-dead-1193784/",
+        "fotografo": "volfdrag",
+        "fotografo_url": "https://pixabay.com/users/volfdrag-1905053/",
+        "alt": "skull, dark, pirate, books, gun, dead, stacked",
+        "src": "https://pixabay.com/get/g152bb42ae7ee7f05eb00d987eae9f704c74ab18cdfd499b8091b5fd3f29b7b6c63a7d7b55a3d5b7cf83c3ffa34d48f79b90f300a42153ca28f9601c902c16283_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3daef29d6063161ef666c8f3995c28a8c4a6897672434f15d797e9ed969eb108e924fe1fb372cfb77417a6a09861ae79450f1bee53bc3b37c29e04b3e8037f5a_640.jpg"
+      }
+    ]
+  },
+  "3.3": {
+    "busca": "hill sunset dramatic sky",
+    "escolhida": {
+      "id": "pixabay-736885",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/new-year-background-tree-sunset-736885/",
+      "fotografo": "Bessi",
+      "fotografo_url": "https://pixabay.com/users/Bessi-909086/",
+      "alt": "new year background, tree, sunset, clouds, sky, silhouette, hill, sea, ocean, tree silhouette, sun, dusk, twilight, afterglow, seascape, nature, landscape, island, sundown, zoom background",
+      "src": "https://pixabay.com/get/g144da19c24009fe9c87dd20db7d550e72dffb6044379e6891f7ecfc7481b0b4ffc49593f3bbea802b615fb580bc4c9da7d925609ee3c0075f44e4ef343d5c54b_1280.jpg",
+      "miniatura": "https://pixabay.com/get/ge5ce375f9407b90455e121168de11dceffb80c0f58a864cf48ba8bcb314efd4f045d93e9cc306999c09f94326d1359ef_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-736885",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/new-year-background-tree-sunset-736885/",
+        "fotografo": "Bessi",
+        "fotografo_url": "https://pixabay.com/users/Bessi-909086/",
+        "alt": "new year background, tree, sunset, clouds, sky, silhouette, hill, sea, ocean, tree silhouette, sun, dusk, twilight, afterglow, seascape, nature, landscape, island, sundown, zoom background",
+        "src": "https://pixabay.com/get/g144da19c24009fe9c87dd20db7d550e72dffb6044379e6891f7ecfc7481b0b4ffc49593f3bbea802b615fb580bc4c9da7d925609ee3c0075f44e4ef343d5c54b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge5ce375f9407b90455e121168de11dceffb80c0f58a864cf48ba8bcb314efd4f045d93e9cc306999c09f94326d1359ef_640.jpg"
+      },
+      {
+        "id": "pixabay-7345777",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-sunset-nature-landscape-7345777/",
+        "fotografo": "nicocavallini72",
+        "fotografo_url": "https://pixabay.com/users/nicocavallini72-28601276/",
+        "alt": "mountains, nature wallpaper, 4k wallpaper 1920x1080, full hd wallpaper, cool backgrounds, wallpaper 4k, sunset, nature, nature background, landscape, sky background, laptop wallpaper, mac wallpaper, sunlight, sky, desktop backgrounds, beautiful nature, 4k wallpaper, clouds, wallpaper, windows wallpaper, free wallpaper, wallpaper hd, panorama, hd wallpaper, free background, beautiful wallpaper, apennine mountains",
+        "src": "https://pixabay.com/get/gb4e0765c2768d7580e74bb37495564142682b508f5790c6c78a7e9d1a5ccade59c25fd10c606f1b3527f70bffe9d0d77ef517d970a45c1f467b5ecd09ce35589_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2671f9882c1fe1ebb139968f359a746b26c310bc5eee78cf3810f23dfc3fa2bd5856d54f5c8cada69336c72df80aab32cb8b57b10420f2cd46d38392e10a4792_640.jpg"
+      },
+      {
+        "id": "pixabay-5082316",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lighthouse-sunrise-sky-landscape-5082316/",
+        "fotografo": "ddzphoto",
+        "fotografo_url": "https://pixabay.com/users/ddzphoto-5605533/",
+        "alt": "lighthouse, sunrise, sky, landscape, nature, clouds, light, dusk, mood, photoshop, composition, blending, lighthouse, lighthouse, photoshop, photoshop, photoshop, photoshop, photoshop, composition",
+        "src": "https://pixabay.com/get/g61f754b428daf596126675bc20a0252a6172f4e09c38a5371827e07d62d66ecd67f11b3c7a3a7a9f9b674e74ace7736d3592b47fe9e40d77544d710213d8a949_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g15b6ed0f149a13018b2630e685263f22b7a5551c1f2132aaf5c6b27d22bc700eeeccf2f1d197e4c0c6ce14846af1f3a807e3fa64b0ef1e503a334b903581f875_640.jpg"
+      },
+      {
+        "id": "pixabay-7760143",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-sky-clouds-nature-landscape-7760143/",
+        "fotografo": "photoeightyeight",
+        "fotografo_url": "https://pixabay.com/users/photoeightyeight-5790668/",
+        "alt": "sunset, sky, clouds, nature, landscape, nature, nature, nature, nature, nature",
+        "src": "https://pixabay.com/get/gbd717cb985aeca90cb8716481fba88c456ec74117aa6ca1233055104a55a9902dfd902b7e6c6688d32f0439c8f1f3a9bd64c0219f79fd3f52a37533fc9f8d629_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g37caa9ad934b9ff52329ab5cc0ec7113e74a3f5581b886d8e52e22e8cd60b76779d0dc526ee5a8e76975e7339a2bcb2a3f9a652a192e1d7176a1fbb7416c4a6b_640.jpg"
+      },
+      {
+        "id": "pixabay-10445204",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/vietnam-tea-plantations-nature-10445204/",
+        "fotografo": "MrBinZ",
+        "fotografo_url": "https://pixabay.com/users/MrBinZ-45765645/",
+        "alt": "vietnam, tea plantations, nature, sunset, countryside, mountains, travel, hiking, farming, panorama, photo travel, rural landscape, green field, clouds, peaceful, ecotourism, lens flare, wide angle, east asia, calm evening",
+        "src": "https://pixabay.com/get/ge376a44f5488e924cfd8a37ad0e10128fc446588c390672d78ecd730c6e10195888769088c5c2c3f03f3951ab9b481ab200e7a4b7bcf4c4ae2d8ad39221f86d9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4f6c3eb19241bb3e112ae1ed22aed1243a2aa262fc36beef0a0d275128369e1de9390836636bfb7e7d8dbcdd870d09326d0f8650c89d9c777feffea82f6fc788_640.jpg"
+      },
+      {
+        "id": "pixabay-5393685",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hill-wooden-fence-sunset-sunrise-5393685/",
+        "fotografo": "TimHill",
+        "fotografo_url": "https://pixabay.com/users/TimHill-5727184/",
+        "alt": "hill, wooden fence, sunset, sunrise, fence, ridge, peak, stone path, golden hour, landscape, countryside, nature, clouds, famous gate, mood, mam tor, peak district, derbyshire, england, hill, sunset, sunrise, fence, fence, fence, fence, fence, golden hour, peak district, peak district, derbyshire, england, england, england",
+        "src": "https://pixabay.com/get/g2f468d8d318e00ac94f42778051b83e42e0431e564817d1a64ab1cba69bb753024039fcf9abfada0c1f71db47d716ad31436851049b6ecb85c5d9e86a48b0003_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge6e2412a4008f1139e0df0f5526c4f5341a1a5c3cce4b3a36b4d4585f1608d80661685cad73f2ab830954039cb0e5a0bf6eb3aae8bca7b6fa5a54c92f85ac496_640.jpg"
+      }
+    ]
+  },
+  "4.1": {
+    "busca": "stormy sky light breaking",
+    "escolhida": {
+      "id": "pixabay-5096280",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/thunderstorm-rails-clouds-5096280/",
+      "fotografo": "fietzfotos",
+      "fotografo_url": "https://pixabay.com/users/fietzfotos-6795508/",
+      "alt": "thunderstorm, rails, clouds, cloud hole, heaven, nature, the atmosphere, sunset, mood, sunlight, landscape, horizon, sunbeams, light, shine, dusk, hope, breakthrough, eve, thunderclouds, mystical, storm, field, tree, harvest, breakthrough, breakthrough, breakthrough, breakthrough, breakthrough, storm",
+      "src": "https://pixabay.com/get/g2fdf0ab529682d795d7e9bc4fd8bbc2f7caa0648436490fcfd328cb6eca6622e9b52d991362190d090e03583240e0fd0440a26d3acd559af67847fad220bb1c4_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g0b4ae1058a8d6f17089ef4ba591195ace07151273203822ede327bfc3922a507467d01fef89b948c0f48560f680d54914b1275f8523e55b34c21152e23180524_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-5096280",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/thunderstorm-rails-clouds-5096280/",
+        "fotografo": "fietzfotos",
+        "fotografo_url": "https://pixabay.com/users/fietzfotos-6795508/",
+        "alt": "thunderstorm, rails, clouds, cloud hole, heaven, nature, the atmosphere, sunset, mood, sunlight, landscape, horizon, sunbeams, light, shine, dusk, hope, breakthrough, eve, thunderclouds, mystical, storm, field, tree, harvest, breakthrough, breakthrough, breakthrough, breakthrough, breakthrough, storm",
+        "src": "https://pixabay.com/get/g2fdf0ab529682d795d7e9bc4fd8bbc2f7caa0648436490fcfd328cb6eca6622e9b52d991362190d090e03583240e0fd0440a26d3acd559af67847fad220bb1c4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0b4ae1058a8d6f17089ef4ba591195ace07151273203822ede327bfc3922a507467d01fef89b948c0f48560f680d54914b1275f8523e55b34c21152e23180524_640.jpg"
+      },
+      {
+        "id": "pixabay-832079",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/tree-clouds-fields-grass-832079/",
+        "fotografo": "Bessi",
+        "fotografo_url": "https://pixabay.com/users/Bessi-909086/",
+        "alt": "tree, clouds, fields, grass, grasslands, meadow, hill, cloudy sky, gloomy, weather, rural, countryside, landscape, nature, park, green, horizon, outdoors, tree, tree, landscape, nature, nature, nature, nature, nature",
+        "src": "https://pixabay.com/get/g91a87cda6f353c6de569a0fcf020f5ad7980796293cb86418c1ae815846ff83d4d779e4a365744bd437832424d2500d710d533cb391b0647603afe3e0c5079c4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8ca56bba93d9eee3058aa56d664278f8a231b5a3d929eab6ffd4b43734785c9d77639cce3dec93a1f75d040c6b252e8a_640.jpg"
+      },
+      {
+        "id": "pixabay-4858574",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/grain-cereals-field-trees-harvest-4858574/",
+        "fotografo": "fietzfotos",
+        "fotografo_url": "https://pixabay.com/users/fietzfotos-6795508/",
+        "alt": "grain, cereals, field, trees, harvest, summer, wheat field, landscape, plant, clouds, forward, wind, wind swath, nature, green, environment, wind, wind, wind, wind, wind, environment",
+        "src": "https://pixabay.com/get/gd7dab46b7bc767303450574102be1f3bc6fa3ca506a02e1e30e0572b175f0a52bbd7d48a178f346bd60038eb4bead535086e765503094c9a868fdbc35ffa5076_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2ec5f3d0ff8cc6ddd46cb80dc120fe2f205520e9426ae64c80e908f27419fcb8f10f4608bc6ed2ce3fb26be89a48318034f106aab5d57bb7ed4d4ceee8939864_640.jpg"
+      },
+      {
+        "id": "pixabay-5694354",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cloud-sky-atmosphere-gray-sky-5694354/",
+        "fotografo": "dimitrisvetsikas1969",
+        "fotografo_url": "https://pixabay.com/users/dimitrisvetsikas1969-1857980/",
+        "alt": "cloud, sky, nature, atmosphere, gray sky, cumulus, cloudscape, meteorology",
+        "src": "https://pixabay.com/get/g23c114cdc82a471e00faadfe35cfc52e9568bbd182c8ce4e825613b33a9e3cbf4919cb1fdf97f071cacb7fea2ce996fe85193bdc8ad1a52bc03f9a56a2e8ef0f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbb51dd37f46a5758958aed212a5636bb40965dcfea85f38b5d5d71fdceb1eb2e0ba6bc6760733f882f853edd31e580bfbf5e3944a470f8071eb3c593b868083b_640.jpg"
+      },
+      {
+        "id": "pixabay-736888",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/tree-meadow-clouds-sunlight-736888/",
+        "fotografo": "Bessi",
+        "fotografo_url": "https://pixabay.com/users/Bessi-909086/",
+        "alt": "tree, meadow, clouds, sunlight, sunbeam, single tree, grass, field, grasslands, grassy, nature, landscape, outdoors, scenery, green landscape, green grass, rural, countryside, tree, tree, tree, tree, tree, field, field, nature, landscape, scenery",
+        "src": "https://pixabay.com/get/g24938bc32930a577d091c8df5786bae6c88cc1b49878d53248904ec9a6fc36a3f309eb29c88e43da20a9d5dd19c7a1c29794f078c7d946a06c3432d58278addf_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf72359fc66ac8a5243f20e8e12d20db03232c3a672feb39c699c477cec416aa9df9c55361e6d92fd66003dacb1318ab8_640.jpg"
+      },
+      {
+        "id": "pixabay-1455285",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/flash-thunderstorm-ore-mountains-1455285/",
+        "fotografo": "Oimheidi",
+        "fotografo_url": "https://pixabay.com/users/Oimheidi-1660138/",
+        "alt": "flash, thunderstorm, ore mountains, nature, lightning, storm, stormy weather, weather, night sky, sky, night, flash of lightning, dark, summer thunderstorm, electricity, thunder, clouds, rain",
+        "src": "https://pixabay.com/get/g98f06c72176f9b1dbd212ec001497b3d08918d5a90db11255bd0bf7f6f31533c6a9c55baa4f1341a6db6772ce1e4d37a9611bae523fb11044310b221e65c2ac2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0f649f7118535451e1132e5697d73a9d16229dd5c3f39cb8bc2558daadc2d8e2d79b2f29ce2e1846925b57fdcd5040209a271a59a7aabefb5f3073a358408c85_640.jpg"
+      }
+    ]
+  },
+  "5.1": {
+    "busca": "phone table soft light",
+    "escolhida": {
+      "id": "pixabay-791450",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/",
+      "fotografo": "kaboompics",
+      "fotografo_url": "https://pixabay.com/users/kaboompics-1013994/",
+      "alt": "iphone, flower wallpaper, iphone 6, iphone 6 plus, apple, white desk, desk, flowers, yellow flowers, spring, work, workspace, office, flower background, officespace, interior, home, home office, beautiful flowers, technology, mobile, nature, phone",
+      "src": "https://pixabay.com/get/g244f295e9049ec44e65668f658819f5a484a4dd44cde12a18139f25256736367e815b5a338a8e0cee02926dfd5e7476210bef5c7f233e9cdf6c72659e1477a2c_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g6c70a16669f93f1fb8adbe285c6caa1b8a6eb342e08f299c96621a1f67d11b6552fce53dc4a422a4d2ad3d676305f29e_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-791450",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/",
+        "fotografo": "kaboompics",
+        "fotografo_url": "https://pixabay.com/users/kaboompics-1013994/",
+        "alt": "iphone, flower wallpaper, iphone 6, iphone 6 plus, apple, white desk, desk, flowers, yellow flowers, spring, work, workspace, office, flower background, officespace, interior, home, home office, beautiful flowers, technology, mobile, nature, phone",
+        "src": "https://pixabay.com/get/g244f295e9049ec44e65668f658819f5a484a4dd44cde12a18139f25256736367e815b5a338a8e0cee02926dfd5e7476210bef5c7f233e9cdf6c72659e1477a2c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6c70a16669f93f1fb8adbe285c6caa1b8a6eb342e08f299c96621a1f67d11b6552fce53dc4a422a4d2ad3d676305f29e_640.jpg"
+      },
+      {
+        "id": "pixabay-1869430",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/camera-phone-girl-hands-1869430/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "camera, phone, girl, hands, taking photos, taking pictures, phone photography, iphone, screen, camera phone, focus, portrait, restaurant, sit, smartphone, woman, picture, photographer, photography, photograph, photo, camera, camera, phone, iphone, iphone, restaurant, restaurant, restaurant, restaurant, restaurant, smartphone, photographer, photo",
+        "src": "https://pixabay.com/get/g3414778c2dd0cc0b44c57893e14b6df1659158154d6c528c5c89599ef7aaa0b3eefe03bcbd033df4de501398949d92db2e5a892f866a61ceab0037b89a1524ba_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5723b7db087c6dfdf333168b4aa5024b4370005640781240198823f4da68eabc9307cc6261dc43cebf2af08ec1cad8ecfe2b18875646ebfc6bc57502137287ca_640.jpg"
+      },
+      {
+        "id": "pixabay-2132264",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/alarm-clock-coffee-pot-time-wake-up-2132264/",
+        "fotografo": "pixel2013",
+        "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+        "alt": "alarm clock, coffee pot, time, wake up, time display, ring the bell, have breakfast, good morning, alarm clock time, stand up, tomorrow, clock, memory, moment, punctuality, in time, coffee break, light effects, sparkle, tender, romantic, wake up, good morning, good morning, good morning, good morning, good morning, clock",
+        "src": "https://pixabay.com/get/ge4cc92d4cc20f70cef7736768240edc7fd76a39c695e180c79acd9df0f4341eaae282ee509ca66390ecc3a17bcb8605c5ff86d1b4fcf3039b574debf5b3b18c1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g321dc879654d75f418ca10e335beba1c673d3c5a856dd8889612578b1506776741feec7e9fa87334c03e05268325e304091123922cb47e7d37bf5e943e81b32f_640.jpg"
+      },
+      {
+        "id": "pixabay-2138132",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/candles-candlelight-mood-lights-2138132/",
+        "fotografo": "2780243",
+        "fotografo_url": "https://pixabay.com/users/2780243-2780243/",
+        "alt": "candles, candlelight, mood, lights, atmospheric, wick, flame, candles, candles, candles, candles, candles",
+        "src": "https://pixabay.com/get/ge4c3bd59dc9ca22ed86335df055245b537a25ddbe9d379b3d3704790f16059d48ee7da0ca357a838ac5f2650e0b3dda748fa24de162e9d3d292b2d3ac9ced6f4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g57981d9d0d1ca1752ec12156aa56fa9cb64bbf0056802190b67ededf18b4c954bf9af92a06a9d8ee0029394c6a39372bb73ff8d2ed4506ecb5e901084c1bbdee_640.jpg"
+      },
+      {
+        "id": "pixabay-5717067",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/girl-smartphone-social-media-5717067/",
+        "fotografo": "MarieXMartin",
+        "fotografo_url": "https://pixabay.com/users/MarieXMartin-18627114/",
+        "alt": "girl, smartphone, social media, communication, cellphone, coffee, coffee cup, mobile phone, internet, digital, online, technology, social media, social media, social media, social media, social media, online",
+        "src": "https://pixabay.com/get/g81e6067ce014bc8ec19e47f50e30d3a19fee1bfeaf9bc0c2a5f0d72ca8dd8219cbb1d3e8cb934fb414d8f9facece1f6bcd5310222f395e2ee1f95e03b04e7f37_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g122db325e7cd129ea5495d230767b02e32045051c6e070684013af66668b5380ab05e6ae9034e2ea228a1ea1dd4b64e4c29dad636ebff5efabe6d5c76c082c0d_640.jpg"
+      },
+      {
+        "id": "pixabay-1853302",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hands-holding-smartphone-chatting-1853302/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "hands, holding, smartphone, chatting, cellphone, close up, girl, mobile phone, nail polish, nails, woman, communication, technology, smartphone, smartphone, smartphone, smartphone, smartphone, chatting, cellphone, cellphone, cellphone, mobile phone, mobile phone, mobile phone, mobile phone, nails",
+        "src": "https://pixabay.com/get/g39f65cf08b18038c7d44ec15c1ac931e56ee95c62e0124eb02ac45d1a717f631a26d86ff4928e8a6b4cd2de286c89f3d60c5700a38a1b8ea6d542a74803afbb1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8c75cbe013d9c3261e3dd59ca125ddd214066dc77b00b445e4301715a79174453a65ada1eb0bf8dcbd6d482996fa2af3c96f507e2a32030d5cae597e522b0b40_640.jpg"
+      }
+    ]
+  },
+  "6.1": {
+    "busca": "footpath stepping stones",
+    "escolhida": {
+      "id": "pixabay-1979619",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/garden-path-steps-garden-path-1979619/",
+      "fotografo": "terimakasih0",
+      "fotografo_url": "https://pixabay.com/users/terimakasih0-624267/",
+      "alt": "garden path, steps, garden, path, nature, green, pathway, walkway, park, way, gardening, natural, outdoor, walk, summer, landscape, grass, design, footpath, yard, lawn, backyard, route, tranquil, peaceful, turf, arrangement, green landscape, green grass, green summer, green garden, green walking, green peace, green design, green park, green gardening, green natural, green path, garden path, steps, steps, pathway, pathway, pathway, pathway, backyard, backyard, backyard, backyard, backyard",
+      "src": "https://pixabay.com/get/g2902c4e34c13075cab2611f29f6424ee4b42c7937d9302f33b7d7075e5d438092c0dd2f4dca6eaecc6630b8d2175ccdf1c54b09504f24aed37f5d586f0ddbedd_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g873fec9666daee1284c6ae8d31aeb87dc933886ad3120f0f1cd0b985687e4ae26bd76f6955590b12cfa9d5baad231bb4b5642500a08d5758e4855066f266aa3b_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1979619",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/garden-path-steps-garden-path-1979619/",
+        "fotografo": "terimakasih0",
+        "fotografo_url": "https://pixabay.com/users/terimakasih0-624267/",
+        "alt": "garden path, steps, garden, path, nature, green, pathway, walkway, park, way, gardening, natural, outdoor, walk, summer, landscape, grass, design, footpath, yard, lawn, backyard, route, tranquil, peaceful, turf, arrangement, green landscape, green grass, green summer, green garden, green walking, green peace, green design, green park, green gardening, green natural, green path, garden path, steps, steps, pathway, pathway, pathway, pathway, backyard, backyard, backyard, backyard, backyard",
+        "src": "https://pixabay.com/get/g2902c4e34c13075cab2611f29f6424ee4b42c7937d9302f33b7d7075e5d438092c0dd2f4dca6eaecc6630b8d2175ccdf1c54b09504f24aed37f5d586f0ddbedd_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g873fec9666daee1284c6ae8d31aeb87dc933886ad3120f0f1cd0b985687e4ae26bd76f6955590b12cfa9d5baad231bb4b5642500a08d5758e4855066f266aa3b_640.jpg"
+      },
+      {
+        "id": "pixabay-5150605",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/forest-trail-stream-crossing-5150605/",
+        "fotografo": "16081684",
+        "fotografo_url": "https://pixabay.com/users/16081684-16081684/",
+        "alt": "forest trail, stream crossing, rock path, rock bridge, bridge, path, rock, nature, landscape, forest, water, tree, green, rocks, river, hike, hiking trail, durant preserve, city park, creek, north carolina, conservation area, environmental protection, green river, green park, green bridge, green rock, green path, north carolina, north carolina, north carolina, north carolina, north carolina",
+        "src": "https://pixabay.com/get/g69747c568dccbd0bcc73fb85bbece8516b737dd1dce8ce0f067e1120808262c47129a4aed333362564ee463c8b0f13ecaabdc36cc9414b51ed8b6a4d3c02fe1f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g106dce3475cc39bcf02cbc3e1f615e9751bf6d6849dbf486d8299428381b0db18010d5f93d19f0aabcb3cbbf71e200756370ef726027fcfaee3d756d0c05d815_640.jpg"
+      },
+      {
+        "id": "pixabay-8158826",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/composition-parade-girl-dress-red-8158826/",
+        "fotografo": "Surprising_Media",
+        "fotografo_url": "https://pixabay.com/users/Surprising_Media-11873433/",
+        "alt": "composition, desktop backgrounds, nature background, cool backgrounds, parade, girl, dress, red, trees, walking, alley, full hd wallpaper, the gardenia complex, 4k wallpaper, cobbled, wallpaper hd, laptop wallpaper, free wallpaper, tulips, hd wallpaper, mac wallpaper, wallpaper 4k, beautiful wallpaper, free background, windows wallpaper, spring, nature, 4k wallpaper 1920x1080, fantasy, wallpaper, beautiful nature, magic, fantastic, nature wallpaper, dream",
+        "src": "https://pixabay.com/get/gdb4d3d14cc5a4b40cd40954fe1ea168047993edb0aa9a083061af40c1fb2845869cc45aaf77fd10d5e3b5129bd44bf9733a577b44e128c8cd0f737bc89a92dbd_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gb3e484f45257ab7669e4ae48a3213e39b02cb3adcad967686f272aa1e6799e408157a2eaf7a80bc55abf7d82db541291891b00802e9b4cca1c672c1f6f0af24e_640.jpg"
+      },
+      {
+        "id": "pixabay-140293",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/flow-water-over-there-web-140293/",
+        "fotografo": "muenstermann",
+        "fotografo_url": "https://pixabay.com/users/muenstermann-40350/",
+        "alt": "flow, water, over there, nature, web",
+        "src": "https://pixabay.com/get/g8b9cedc4723f0c93a50d21b832e9df86dc22467728a7c06045bffd73ab0b41f08fa2023d721c1eb1968da66e15403698d7153585c1b3e3fc259f55a26b2421cc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g355f0cf8510847d4057a7bb2f7f55c8cc3eb4eda8fa7c74912ba680417699f9965720fedc5f85397ef80bd53c8bf1b27_640.jpg"
+      },
+      {
+        "id": "pixabay-2661149",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/stairs-nature-stages-landscape-2661149/",
+        "fotografo": "2857440",
+        "fotografo_url": "https://pixabay.com/users/2857440-2857440/",
+        "alt": "stairs, nature, stages, landscape, forest path, rise, stone stairway, park, path, staircase, rural, forest nature",
+        "src": "https://pixabay.com/get/g717b8d5a7dd5f87c5d25e7bbc0600c0fcac488fb5bece517a1a96505a94b2f88b60c12dbf032b5e86b23dc77725f43b8db0d887441b4addedddd542e9e6a5c6b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8c474b593a5a4c613887dd931f1f3befa1d47954ccfc4dd7fd910081fd4e609e52e5381128cc2b4bcac1b0205eca8f712e829b05a31b971c67005108b73c37f5_640.jpg"
+      },
+      {
+        "id": "pixabay-4944415",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/path-cobblestone-cobbled-path-stone-4944415/",
+        "fotografo": "dimitrisvetsikas1969",
+        "fotografo_url": "https://pixabay.com/users/dimitrisvetsikas1969-1857980/",
+        "alt": "path, cobblestone, cobbled path, stone, pathway, footpath, architecture, traditional, village, arsos, troodos, cyprus, brown village, brown path",
+        "src": "https://pixabay.com/get/g6430ab56c770db579bdc4d7e9150afe39d4c2dca158f4f114ebd7a4048a4354af8b38eccc8ef38c9da70ff2e2d6446633bd93a512514043d041ba992bcbbd6d0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gac520c2662ef640b46c53556b4bd7100d9e3922a36e137639ff45caa42478ea7c9d006de089b5ff40b84ce8ebeeff02f48552073063590fee5d0fd67bddeaf44_640.jpg"
+      }
+    ]
+  },
+  "6.2": {
+    "busca": "morning road horizon",
+    "escolhida": {
+      "id": "pixabay-3208158",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/dawn-road-fog-landscape-trees-3208158/",
+      "fotografo": "jplenio",
+      "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+      "alt": "dawn, road, fog, landscape, trees, nature, field, meadow, fields, in the morning, foggy, haze, sunrise, mood, backlighting, morning mood, morning sky, atmospheric, road, road, road, road, road, sunrise",
+      "src": "https://pixabay.com/get/gfd8c3d5f513bd2ff03a543f369b13429d88426d025c047e46f8cdbce09d9f6054ea11a473ee7abfe6dd1f04ffb247012c404bb07f0218a2a20cc8ba07f7ed7d0_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g3303dcbb32e98e4f505b0516860b631c9cfd5c2eaf0c17e8553b7748913dbfd570696b4e5a508e415f4653312e49372d266d02926ea171724c6dc9d42e5267bc_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-3208158",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/dawn-road-fog-landscape-trees-3208158/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "dawn, road, fog, landscape, trees, nature, field, meadow, fields, in the morning, foggy, haze, sunrise, mood, backlighting, morning mood, morning sky, atmospheric, road, road, road, road, road, sunrise",
+        "src": "https://pixabay.com/get/gfd8c3d5f513bd2ff03a543f369b13429d88426d025c047e46f8cdbce09d9f6054ea11a473ee7abfe6dd1f04ffb247012c404bb07f0218a2a20cc8ba07f7ed7d0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3303dcbb32e98e4f505b0516860b631c9cfd5c2eaf0c17e8553b7748913dbfd570696b4e5a508e415f4653312e49372d266d02926ea171724c6dc9d42e5267bc_640.jpg"
+      },
+      {
+        "id": "pixabay-6963584",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/road-path-tree-fog-sunrise-snow-6963584/",
+        "fotografo": "fietzfotos",
+        "fotografo_url": "https://pixabay.com/users/fietzfotos-6795508/",
+        "alt": "road, path, tree, fog, sunrise, snow, winter, nature, landscape, light, road, road, tree, tree, tree, tree, tree, nature",
+        "src": "https://pixabay.com/get/g96ac0e81ad373e1fe77c1a8f7495ccfbe7669dd6e2d5536c72bf9a5eabd394489ab68fb8cd6c33f266f35bcf72199f0b959ffb13d2a50ec6a63750784e6630b1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g239a3aacebac0abd51c57b0bd424c2191eda0c2b69e2a495def91538df1fad0b4bd7c28cdc90f0efbfa3c1e1a475eecb476d02903bbdf7d48d293cb510525049_640.jpg"
+      },
+      {
+        "id": "pixabay-5784006",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/road-pathway-trees-forest-sunset-5784006/",
+        "fotografo": "Franz26",
+        "fotografo_url": "https://pixabay.com/users/Franz26-1553839/",
+        "alt": "road, pathway, trees, forest, sunset, fields, meadow, nature, sky, cirrus, path, woods, dusk, landscape, road, road, road, road, road, pathway, forest, path, path",
+        "src": "https://pixabay.com/get/gcd31548b89faa9559dcd8946fce7767ff9d6335b203f6e0ac32e7979df4e30350e10e53a31234424216ec1b3706a38ecdbd316531f28348b3b0572189f9dca97_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4dfd783ad1eaabe7e15009a868a6ab94bac81e8d492eee6b9f475859de2f87e8865a3c52bde3e9df3e4b133d52a00730d29492e592bb2dc482f86ff574d81eba_640.jpg"
+      },
+      {
+        "id": "pixabay-2817102",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/trees-landscape-sunset-dusk-2817102/",
+        "fotografo": "Lockenkopf",
+        "fotografo_url": "https://pixabay.com/users/Lockenkopf-4101190/",
+        "alt": "trees, landscape, sunset, dusk, outdoors, nature, path, road",
+        "src": "https://pixabay.com/get/g7a945af79deec9a749ed7cb7dbd3708ea316e465dd90062314a70bb1135ea8f7a3da8f3bd427ffa8dafe39b334e9a3e440da7a896705a10179729d8695aae46b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga5ae2f242f4952d3fa500d543c778cc41964b300c471c9917832f051489753a1bdd8dc0d64ecdb3d86c4689590353f6039ec6f27cd01e79e0e5079eb9e333900_640.jpg"
+      },
+      {
+        "id": "pixabay-5699973",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/road-fog-countryside-foggy-roadway-5699973/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "road, fog, countryside, foggy, roadway, trees, landscape, nature, dawn, sunrise, sunlight, morning, road, roadway, roadway, roadway, roadway, roadway, sunlight",
+        "src": "https://pixabay.com/get/gcd3899acb7e353d9d121696b55087f015a7642174d311c35b82de5fac0bd73dd84a269cb7b44afa428591721f36d7c3dacbadb7c47fcefecaf1426fa84ff776c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gcbfa96a9fab7452b827160ef4a72fd5de28272c4fd758fdd6ce62b47d5ae3170ebdf0ad32d7e30c43189d3d2af7c0baeafa8728dd49013696786a47dc0dbdc83_640.jpg"
+      },
+      {
+        "id": "pixabay-8838111",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/nature-landscape-clouds-view-8838111/",
+        "fotografo": "ignartonosbg",
+        "fotografo_url": "https://pixabay.com/users/ignartonosbg-21428489/",
+        "alt": "nature, landscape, clouds, view, sunrise, early morning view, morning, mountains, fog",
+        "src": "https://pixabay.com/get/g17767396d75efd41cc5434e2d46f60ffa878df9170f0937790c4d628e89c470269f52849aa50bb2a7f91806b78c3c74f4a1685673d906e601cab47b0b388badf_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g57e27ad99e26fbb815e60b251faf4a319343ac5285a76af71a178248c76c477a43afb47c6b4deca88709635521e0db1b6e7caa504616db13fb6b429b3d0fd0c3_640.jpg"
+      }
+    ]
+  },
+  "7.1": {
+    "busca": "beach sunrise waves",
+    "escolhida": {
+      "id": "pixabay-1852945",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/beach-birds-sea-ocean-flying-birds-1852945/",
+      "fotografo": "Pexels",
+      "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+      "alt": "beach, birds, sea, ocean, flying birds, seabirds, shore, seashore, waves, ocean waves, sunset, sunrise, dusk, dawn, nature, outdoors, sand, seascape, sky, water, beach, beach, sea, ocean, sunrise, nature, sky, sky, sky, sky, sky",
+      "src": "https://pixabay.com/get/ga1f233fd2c9073a66ee757b207b45e0090d965676c90d60926cd016793a835ad08621c9eed0578393b56efcb27ff22ae936108431e6bb268e0ab5fbde0efcfc6_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g6c85b66803d367c9af0f97c9e2d7e28f77db278dfc7d8e9e184b19cae4eccd6e3c6dd5545818d1307a435ae002c1d6280483d1e498539f1c53916beb1b317d6c_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1852945",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/beach-birds-sea-ocean-flying-birds-1852945/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "beach, birds, sea, ocean, flying birds, seabirds, shore, seashore, waves, ocean waves, sunset, sunrise, dusk, dawn, nature, outdoors, sand, seascape, sky, water, beach, beach, sea, ocean, sunrise, nature, sky, sky, sky, sky, sky",
+        "src": "https://pixabay.com/get/ga1f233fd2c9073a66ee757b207b45e0090d965676c90d60926cd016793a835ad08621c9eed0578393b56efcb27ff22ae936108431e6bb268e0ab5fbde0efcfc6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6c85b66803d367c9af0f97c9e2d7e28f77db278dfc7d8e9e184b19cae4eccd6e3c6dd5545818d1307a435ae002c1d6280483d1e498539f1c53916beb1b317d6c_640.jpg"
+      },
+      {
+        "id": "pixabay-1751455",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/beach-sea-sunset-sun-sunlight-1751455/",
+        "fotografo": "12019",
+        "fotografo_url": "https://pixabay.com/users/12019-12019/",
+        "alt": "beach, sea, hd wallpaper, sunset, laptop wallpaper, sun, sunlight, sand, free wallpaper, windows wallpaper, coast, coastline, seashore, wallpaper hd, ocean, wave, horizon, 4k wallpaper 1920x1080, 4k wallpaper, seascape, nature, free background, beautiful wallpaper, sea foam, ocean foam, beach foam, spume, dusk, cool backgrounds, desktop backgrounds, scenery, wallpaper 4k, scenic, mac wallpaper, clouds, full hd wallpaper, beautiful, california, hdr, background",
+        "src": "https://pixabay.com/get/g620c4b24c2af06b67b2aea6afdda4fc2f978dbc6db966d4826a512c1f295933ade0e7551a0b35004ef9da0b5cbfc0288a692ee7d1e7e657507c8f7ac0e2afef6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g30a651d94bccce713c467fdca0884b5efd7fc72eeb3a430c3a943b3ec16db33ec87022d21e3b6add23e2b7fa630c34106f6af448afe3bce73207d073fd763836_640.jpg"
+      },
+      {
+        "id": "pixabay-1236581",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/beach-sea-ocean-tropical-1236581/",
+        "fotografo": "MustangJoe",
+        "fotografo_url": "https://pixabay.com/users/MustangJoe-2162920/",
+        "alt": "beach, nature, sea, ocean, tropical, tropical island, sky, clouds, horizon, seascape, dominican republic, caribbean, summer, water, palm trees, sand, vacation, travel, coast, tourism, sunrise",
+        "src": "https://pixabay.com/get/g775aedf37f72754f958c7bd075514dfd348c08659a54bbfe89083e981fc58fa3a8a3c99c47568081bb9d98a52f6fe6292647207c13bd748a979947664e414140_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gb8a50d7aca1cdfbd3a3948088789a8d76a12fff152358a74f1bf2a1463c48d8530c3d319e83bee0c88ae23104fcdb186fc5e037d599b7389d364eaab283d6ed7_640.jpg"
+      },
+      {
+        "id": "pixabay-8563083",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/beach-waves-coast-horizon-sea-8563083/",
+        "fotografo": "Sergio-sq",
+        "fotografo_url": "https://pixabay.com/users/Sergio-sq-7012526/",
+        "alt": "beach, waves, coast, horizon, sea, spume, landscape, nature, nature, nature, nature, nature, nature",
+        "src": "https://pixabay.com/get/g6f9c7f547b1131dc751aec3e0ba2fa4f1a340a2074607be278082a3a9b13ffe3783ecc9f1d81c896e2937f7d43a00512a17b69defb4e73b850053ff3929cd9f6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g82a98e694e967b18ef0dd34e0956e3dbb59d80aff37469de2ebf88b55bc3f0d411fbee2e875db138d79577d41712db22fe758d7a186fcb18c7101a4b10e7aa15_640.jpg"
+      },
+      {
+        "id": "pixabay-6100209",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/beach-coast-sea-sunrise-seascape-6100209/",
+        "fotografo": "Illuvis",
+        "fotografo_url": "https://pixabay.com/users/Illuvis-3450147/",
+        "alt": "beach, coast, sea, sunrise, seascape, horizon, sky, nature, clouds, ocean, waves, seashore, sand, scenic, minimalist",
+        "src": "https://pixabay.com/get/g02edb2def7045c9859ed5eea61b08a72127b74cc06e71ef9edd2582e8c9d9ace39850dc560db5872499ec29ac5839817a77fa86cbdcdfffaeee4b1eaee20f555_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g876862b728ad7824b27d7acf35473f241c51d02fefeb7710c82d1ccd0135ccf46a1ebb871bf28f53b92f9c54cb7934efd06fddc53c84c18c97875bacfbc77450_640.jpg"
+      },
+      {
+        "id": "pixabay-10521445",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/dawn-men-beach-sea-sun-morning-10521445/",
+        "fotografo": "datn",
+        "fotografo_url": "https://pixabay.com/users/datn-35056524/",
+        "alt": "dawn, men, beach, sea, sun, morning, wave, working, fishing, beautiful, landscape, silhouette, yellow, sand, splendor, peace, nature, reflection, sunrise, beautiful view",
+        "src": "https://pixabay.com/get/g21e052dda90d44e6843ec7c97cd38a2582316b0e4dc65ce782edd24e79feab40d1e7826b231c93109e48c3bfde089df0fc15e4c6381724ca50af808d54b69af7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga2198c18cf8aa187d38fa4c7878e14f1a858010f5983127e7a790da1264b4b947082da39b5dc9d73e4902ca9d39ee79425def6db3fd9c3631ed1123aa514ef71_640.jpg"
+      }
+    ]
+  },
+  "7.2": {
+    "busca": "footprints sand morning",
+    "escolhida": {
+      "id": "pixabay-8093493",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sunrise-pacific-ocean-beach-ocean-8093493/",
+      "fotografo": "Pathawi6",
+      "fotografo_url": "https://pixabay.com/users/Pathawi6-37948504/",
+      "alt": "sunrise, pacific ocean, beach, ocean, dawn, nature, morning, landscape",
+      "src": "https://pixabay.com/get/g7b5485b5fc7bb67d21d541d1a298af2ca3f857edf162cac2f1f0509f4d212688af9634052ab62a0a7c4f7976bf6b3385a6171ba046b1db2122048459e7200e24_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g2f9bb6d2d844817f60e3329eded941072372f1c001b9e21c8756a3e92cc5a85d76bcc4e22b213393c9730bd227d89facc8eddc06dbfae7cc14feec0b57860013_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-8093493",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunrise-pacific-ocean-beach-ocean-8093493/",
+        "fotografo": "Pathawi6",
+        "fotografo_url": "https://pixabay.com/users/Pathawi6-37948504/",
+        "alt": "sunrise, pacific ocean, beach, ocean, dawn, nature, morning, landscape",
+        "src": "https://pixabay.com/get/g7b5485b5fc7bb67d21d541d1a298af2ca3f857edf162cac2f1f0509f4d212688af9634052ab62a0a7c4f7976bf6b3385a6171ba046b1db2122048459e7200e24_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2f9bb6d2d844817f60e3329eded941072372f1c001b9e21c8756a3e92cc5a85d76bcc4e22b213393c9730bd227d89facc8eddc06dbfae7cc14feec0b57860013_640.jpg"
+      },
+      {
+        "id": "pixabay-4025901",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sea-beach-ocean-water-sky-nature-4025901/",
+        "fotografo": "lauvens",
+        "fotografo_url": "https://pixabay.com/users/lauvens-4603809/",
+        "alt": "sea, beach, ocean, water, sky, nature, landscape, morning, beach, ocean, ocean, nature, morning, morning, morning, morning, morning",
+        "src": "https://pixabay.com/get/g4fd7dcdce18ecf0bfdfbb2d9ea54e1aa04725e9919001b59ea3b709219c68ba74ea29e1e111344be44c61b24d7919b9a52823fc4be2d90dd7e8c23d4090ae4e9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g16422db1750b9a2bd283634be65b3385cfab9effc57a2d82ed01266e2d41d2351ba813e75f82884a7f6b90508da1f224e1acc037e73fc6313f2183f60d5a490b_640.jpg"
+      },
+      {
+        "id": "pixabay-2543424",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sand-beach-foot-footprint-sea-2543424/",
+        "fotografo": "Dimhou",
+        "fotografo_url": "https://pixabay.com/users/Dimhou-5987327/",
+        "alt": "sand, beach, foot, footprint, sea, nature, feet, print, footsteps, footstep, grain of sand, romantic, love, loneliness, luck, walk, steps, footsteps, footsteps, footsteps, footsteps, footsteps, footstep, footstep, footstep, steps, steps, steps",
+        "src": "https://pixabay.com/get/gfe50095d029db1081639fc7901580585ec2312c9107cf6d60d4a837b6093df7b3a1bf6a575a6aa6d52d13d9563fbf541b10775d5d8c64cfc8c06ba42bfff4d41_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g017477237feeb92c947dbacfd7fd18346bb6ef2bf1c849e346907df405426ac95dbeab986e1d821edb37cf8ccff20707c43a9595f2e1ac3f90c9ee868268f055_640.jpg"
+      },
+      {
+        "id": "pixabay-3047119",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/beach-dawn-sand-sunrise-panorama-3047119/",
+        "fotografo": "MillerGruppe",
+        "fotografo_url": "https://pixabay.com/users/MillerGruppe-4964427/",
+        "alt": "beach, dawn, sand, sunrise, panorama, mood, the shade, sense, light, nature, golden light, morning mood, dune, sun, morning sky, sunlight, sunbeams, tomorrow, golden",
+        "src": "https://pixabay.com/get/gbf479fb8073644777a68ece1bf0126626cac64f81d0fea487fec7c889b995aea2ef6bd3759e30ed95f3689e741cd6824053ca1895c9b4aabb8c3dbca043b24b4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf750ad2a26dd2920309d5b8e17e180b73c58c598dc6189492d0f324be186656a4680e6ed80907c2f5270b46b13e5c0036dcc7507c39100a51f01fcd6633a0536_640.jpg"
+      },
+      {
+        "id": "pixabay-3527465",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/riverbank-sea-beach-water-coast-3527465/",
+        "fotografo": "McArt",
+        "fotografo_url": "https://pixabay.com/users/McArt-6843587/",
+        "alt": "riverbank, sea, beach, water, coast, summer, heaven, sense, north sea, tomorrow, nature, landscape, blue, quiet, mood, the atmosphere",
+        "src": "https://pixabay.com/get/g5b709b0c9419083460845d6fe704bf4d646b4d8f20acb3567be5b6a046c7e36fdf05b29f6da5623e22b6ad958ad84498a628a64ac631586756aea6cd3fbd4243_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0cf517e4ce867166c5fb10176d02f4e0a18454f9d527f9b5ccf6dc01a3a69b931238303ff4f6027755ea123125eab23ab32c21f02dfec2666153f8273cdd1fd5_640.jpg"
+      },
+      {
+        "id": "pixabay-5329428",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunrise-desert-morocco-sand-5329428/",
+        "fotografo": "eye-ad",
+        "fotografo_url": "https://pixabay.com/users/eye-ad-1591127/",
+        "alt": "sunrise, desert, nature, morocco, sand, landscape",
+        "src": "https://pixabay.com/get/g089a1efeae0951ee67afaa8b2d3354942c197a1e308c0238c369ec6e8f74b252081f5adb6c0681590ce2e90b9b6e63c5d9f12fc88df5de343669789d9f141bd3_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0d9ca2ac17dfa1d2dda486e1669be4536f8da1850fbb63d6d453c02e2633e2b34738c28a781694b29d1f4591d394686c45f6c3e1a97510041f1279eb5dc6b098_640.jpg"
+      }
+    ]
+  },
+  "8.1": {
+    "busca": "candle dark warm",
+    "escolhida": {
+      "id": "pixabay-3612508",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/christmas-wallpaper-candlelight-3612508/",
+      "fotografo": "pixel2013",
+      "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+      "alt": "christmas wallpaper, candlelight, faith, candles, tea lights, religion, christianity, meditation, prayer, church, lights",
+      "src": "https://pixabay.com/get/g0307fcada389159f9d4f9d1a22bd16c2d857c15a0d7b746ab8f463405a1507b2eecfba9e61d81e8b6f180f413ab6837b48109266f69307acce67fcc064012b15_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g28e80b9a6d63f0d2c348a6812af18b6ad0596902d32a33675b0a64d3710ca361411c2734d9a87ab247dfcb479db19349b95a5bba89022499758fcd3534e8e82b_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-3612508",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/christmas-wallpaper-candlelight-3612508/",
+        "fotografo": "pixel2013",
+        "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+        "alt": "christmas wallpaper, candlelight, faith, candles, tea lights, religion, christianity, meditation, prayer, church, lights",
+        "src": "https://pixabay.com/get/g0307fcada389159f9d4f9d1a22bd16c2d857c15a0d7b746ab8f463405a1507b2eecfba9e61d81e8b6f180f413ab6837b48109266f69307acce67fcc064012b15_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g28e80b9a6d63f0d2c348a6812af18b6ad0596902d32a33675b0a64d3710ca361411c2734d9a87ab247dfcb479db19349b95a5bba89022499758fcd3534e8e82b_640.jpg"
+      },
+      {
+        "id": "pixabay-2223898",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/christmas-background-tea-lights-2223898/",
+        "fotografo": "pixel2013",
+        "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+        "alt": "christmas background, tea lights, candles, light, tea candles, candlelights, burn, burning candles, incandescent, prayer, faith, religion, flames, memorial candles, church candles, lights, memorial lights, sacrificial candle, heat, mourning",
+        "src": "https://pixabay.com/get/g3af244e24bc484e9bcde3e915dddc1128d79b4b390f51446ebb3710cdfe08eaf9ca16be9bc4fa99045b37e575b78c6dd6107037fca45efdbbc2e4bd3b1c85c5d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g19b9564279f67f3030de415bd5863b16aa11f95d7ceb1390a7d58f9708549d678d5c4acd345c63ed4581c2c9193cf5fc4415554ffb99387a0669f8c71b280387_640.jpg"
+      },
+      {
+        "id": "pixabay-1645551",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/candles-heart-candlelight-1645551/",
+        "fotografo": "klimkin",
+        "fotografo_url": "https://pixabay.com/users/klimkin-1298145/",
+        "alt": "candles, heart, candlelight, tea candles, incandescent, burning candles, flame, love, valentine, romance, fire, symbol, candles, heart, heart, love, love, love, love, love, fire, fire",
+        "src": "https://pixabay.com/get/gd9955363ee62f8889c4c2b55fa42153f4ff6f08401313e537bc17ec8570adba7c95a4159c1823418b27f80289f0876653e83dcd39b92ad040d79659466133c82_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc0839b0ae62de7ac87e5f81ae769f29cb845aef9304941404237791d90373f12c5168a4ce46947386adf59b33c68fed45e6c6a83ee01b226f6ea97f607f9da05_640.jpg"
+      },
+      {
+        "id": "pixabay-1088141",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lights-lamps-lanterns-incandescent-1088141/",
+        "fotografo": "JillWellington",
+        "fotografo_url": "https://pixabay.com/users/JillWellington-334088/",
+        "alt": "lights, lamps, lanterns, incandescent, glow, glowing, light, lighting, illuminated, candlelight, night, dark, decoration, lights, light, light, light, light, light, night, night",
+        "src": "https://pixabay.com/get/g7337e766cf73fe3f4625f5578be717110ba36027f554c035d33a08673496c5dcd937cebde364588671f4a54da317effea37141bba79456b511bdfc351657a094_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2fd6be0b023915c447c750a22d1a462737eccfd6cc49aabd12f82d511365e1520a2f70efc86854f570a15bbea0ab74a50342a45b9669d4aa92bf0beec2aa6739_640.jpg"
+      },
+      {
+        "id": "pixabay-335965",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/candle-hand-candlelight-flame-335965/",
+        "fotografo": "kundennote_com",
+        "fotografo_url": "https://pixabay.com/users/kundennote_com-242049/",
+        "alt": "candle, hand, candlelight, flame, shadow, silhouette, burning candle, incandescent, meditation, heat, meditate, spa, wellness, candle, candle, candle, candle, candle, shadow, meditation, meditation, meditation, meditation",
+        "src": "https://pixabay.com/get/g529e1c91a588318521e61f3f581dd3ae0a500492fa8b2736fc5a5e3a575d976b0b1b70cbb1f693e0483807e3688a8f4a4e8cfb56a9a5b600d798b403383c39f7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0de0e24922a8a0a7644558435d80a693972cce2932c341600e198f8d1fe4c8a0d963233f75e9c08747b0c4e56d2ba1b5_640.jpg"
+      },
+      {
+        "id": "pixabay-9595813",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lights-candles-tea-lights-church-9595813/",
+        "fotografo": "Ralf1403",
+        "fotografo_url": "https://pixabay.com/users/Ralf1403-21380246/",
+        "alt": "lights, candles, tea lights, church, prayer, flame, hope, pray, faith",
+        "src": "https://pixabay.com/get/gb6e396f3d6f740e269b1a290ecaa4d908c5cf19590d33be267c726799b33cf2fb9ffb590614182ddabee9d784490358630d46f2b3478331ff93b6c9e0d4188b8_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8970c939760463ff1b1509f4be8c17bafdee2e6eca5a5f413f5dbbdb2a215821ac022257e2750e41bcd45a70c482ba7717a4114cd4ab485c50eaa5221eddf3b0_640.jpg"
+      }
+    ]
+  },
+  "8.2": {
+    "busca": "sunrise hands light",
+    "escolhida": {
+      "id": "pixabay-1845065",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/new-years-eve-dark-fireworks-hands-1845065/",
+      "fotografo": "Pexels",
+      "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+      "alt": "new year's eve, dark, fireworks, hands, lights, macro, sparklers, sparks, sparkling, celebrate, celebration",
+      "src": "https://pixabay.com/get/gca5c1943e2ee301768402b6548b5a69d3741243d1e06f258cda79920037171ab22a1583f23942ef0dd70ae232ca471f7176e3d51f38d511cc10b01eef4efb1cc_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g5780853217548d5e1c8956667347eb4bf9089c131b25ef113aca742f1d5f8501afdebfca612a3576495330221d33d2a85c217f7d75d6d92914af9c5e23cab8af_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1845065",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/new-years-eve-dark-fireworks-hands-1845065/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "new year's eve, dark, fireworks, hands, lights, macro, sparklers, sparks, sparkling, celebrate, celebration",
+        "src": "https://pixabay.com/get/gca5c1943e2ee301768402b6548b5a69d3741243d1e06f258cda79920037171ab22a1583f23942ef0dd70ae232ca471f7176e3d51f38d511cc10b01eef4efb1cc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5780853217548d5e1c8956667347eb4bf9089c131b25ef113aca742f1d5f8501afdebfca612a3576495330221d33d2a85c217f7d75d6d92914af9c5e23cab8af_640.jpg"
+      },
+      {
+        "id": "pixabay-3452571",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hands-light-sky-heaven-religion-3452571/",
+        "fotografo": "geralt",
+        "fotografo_url": "https://pixabay.com/users/geralt-9301/",
+        "alt": "hands, light, sky, heaven, nature, religion, faith, trust, pray, prayer, peace, soul, freedom, spirituality, sunset",
+        "src": "https://pixabay.com/get/ga04972c0d3beb52b58cff499544926262de01e89c78dc7b4c1b04e0a87cabd141478454899b081409f9bb31701d12377167ef7c46753e1aa13962b1f5c80363e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3ccfe2080fd13fe9345ed402882efde765a89e87fb708812c57dc7f7f17a35ed4c78ed422350f2feef13ddb59fda0acb90e432d28bffa948bdea27c3424c6d4c_640.jpg"
+      },
+      {
+        "id": "pixabay-7862272",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/seedling-seed-fields-sowing-plant-7862272/",
+        "fotografo": "LukasJohnns",
+        "fotografo_url": "https://pixabay.com/users/LukasJohnns-34545592/",
+        "alt": "seedling, seed, fields, sowing, plant, nature, agriculture, arable land, earth, growth, sprout, spring, drove, seedling, seedling, seedling, seedling, seedling, sprout",
+        "src": "https://pixabay.com/get/ge612301ee48a42cc3f5409bbac2c2668352f54f4c9ba2bacdc0fda92be405398ef470ed29b231e5dd50350a4aa4f3f4b7b08433113d9bddcc7bb3f4b9aa70e64_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6338405bd93d9782233146049bb4cd1909fe0ab90e511d31c7cea873eb1fd473f9d73c266bb22040f6eb26f8caaeed0fbef68520445cdaf4f4a7857a6e1f6ea2_640.jpg"
+      },
+      {
+        "id": "pixabay-2563512",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/dark-cloud-sky-reflection-people-2563512/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "dark, cloud, nature, sky, reflection, people, woman, hand, palm, string",
+        "src": "https://pixabay.com/get/g462ed417dff0c8b2627a6a78c0d2eb5cb3f878878c758c0976f20bbebfa5210ceb384769b4a88b99a986f292ed1dbbef24a205437cf62bc2a50afb031d0ccc27_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfd1b83e8962a74a1e6e00bc0adc5809dbbf4a17e919bd7eca763591414bc69b56f63054e966fdbc279e13fc831085e6abde9117a4402b9baf6ddd68fc5af8787_640.jpg"
+      },
+      {
+        "id": "pixabay-2586638",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-light-compass-dark-nature-2586638/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "hand, light, compass, dark, nature, trees, sky, clouds, reflection, water, compass, compass, compass, compass, compass",
+        "src": "https://pixabay.com/get/gfe9caee4159ad54dfb4457021cae3e704a36369487fcb3af49adad333f8db67f783b8aba03d48405e0017add1cddedf5624bedc4e33053b3c0baee0a2db126d6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbdc8be1bbfa9bf9a51c01ac4426ee24f2cdf622349d65690d0364faf8f510ec1b931761b7fb8321601034edfb5ccf75b25c3079a3e57e85d6535aa7633a6f230_640.jpg"
+      },
+      {
+        "id": "pixabay-3727463",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/religion-faith-cross-light-hand-3727463/",
+        "fotografo": "geralt",
+        "fotografo_url": "https://pixabay.com/users/geralt-9301/",
+        "alt": "religion, faith, cross, light, hand, nature, trust, god, pray, prayer, peace, soul, freedom, spirituality, spiritual, sunset, heavenly, christian, message",
+        "src": "https://pixabay.com/get/g023ff819bce6841629bcc92ab928b26715516da7a43f91c227a56bfdcee63f28b99da3b47ca6de49d0d7661bd25905d67f4ae3c0965499e59a752eb036e54527_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd6324cba3df039d1d8a642976755a4cbb14ea70d707114882ee9139e6b2d64cbcd2c2532d7e2db54479c913f425f3908bb1760df73abefac183534855b22cadb_640.jpg"
+      }
+    ]
+  },
+  "9.1": {
+    "busca": "calm lake morning",
+    "escolhida": {
+      "id": "pixabay-2702172",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/blue-lake-lake-constance-nature-2702172/",
+      "fotografo": "Nordseher",
+      "fotografo_url": "https://pixabay.com/users/Nordseher-6327161/",
+      "alt": "blue, lake, lake constance, nature, water, landscape, atmospheric, clouds, calm waters, reflection, water reflection, mirroring, boats, lake, lake, lake, lake, lake",
+      "src": "https://pixabay.com/get/g5053bba52a7800678279471ff689bf234184905f32ed5b29dbff68eb3f611c86e7847325ff769e9ce1c20bb9ce3bd55a254a6a4cc05714f9dc86cd4fdb8747d6_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g7a7835e6e208e1c079100b2a1e91cfba3349e72bd162f45b58db185a29a9828a94f69e0a482509a3d167cc1d2b4f06317e0052372f47448c637baa5f4d96dce9_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-2702172",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/blue-lake-lake-constance-nature-2702172/",
+        "fotografo": "Nordseher",
+        "fotografo_url": "https://pixabay.com/users/Nordseher-6327161/",
+        "alt": "blue, lake, lake constance, nature, water, landscape, atmospheric, clouds, calm waters, reflection, water reflection, mirroring, boats, lake, lake, lake, lake, lake",
+        "src": "https://pixabay.com/get/g5053bba52a7800678279471ff689bf234184905f32ed5b29dbff68eb3f611c86e7847325ff769e9ce1c20bb9ce3bd55a254a6a4cc05714f9dc86cd4fdb8747d6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g7a7835e6e208e1c079100b2a1e91cfba3349e72bd162f45b58db185a29a9828a94f69e0a482509a3d167cc1d2b4f06317e0052372f47448c637baa5f4d96dce9_640.jpg"
+      },
+      {
+        "id": "pixabay-1192669",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/landscape-summer-sunrise-1192669/",
+        "fotografo": "biancamentil",
+        "fotografo_url": "https://pixabay.com/users/biancamentil-2023852/",
+        "alt": "landscape, summer, sunrise, lighting mood, sun, nature, lake, scenic, landscapes, carinthia, tree, riverbank, water, summer, summer, summer, sunrise, sunrise, sunrise, sunrise, sun, sun, lake, lake, tree, tree, tree, tree, tree",
+        "src": "https://pixabay.com/get/gc51b383be8db68292c2787fd3766fdfb18a75107e32f8488439dd1379d516748093449b714576698debae91a8fa56a657a15f8a403df6234fd93c937248e31d8_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf6c3b71a194121181cc77cc6425f11a7a175c1e1482747b41a05871c837d652223db016fb1064967cd500ef2c2934d35cd952a38d5ac70e7199dda1e8b335cb7_640.jpg"
+      },
+      {
+        "id": "pixabay-8686902",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/trees-lake-sunrise-mist-reflection-8686902/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "trees, nature background, nature wallpaper, lake, sunrise, mist, reflection, serenity, golden, mountains, calm, woodland, beautiful nature, hd wallpaper, ethereal, morning, 4k, nature, desktop wallpaper, landscape",
+        "src": "https://pixabay.com/get/g9c8b897b763db441a50fd86c2dcd075a32070fa41c34c21298be97a0c63802ebfa9321b8908ff8627b4eded31afecda213e78f8ae15699b8c013a259eb416d4f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbbc36394da783de8aa9eb0300869cac1e850ea3eabd97b95992ad9168886fbc42ae211371967ca64452c611ff3d8828a906c320644090d7bc843b3a7c28d2e70_640.jpg"
+      },
+      {
+        "id": "pixabay-3091991",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/nature-tree-fog-waters-snow-lake-3091991/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "nature, tree, fog, waters, snow, lake, water, reflection, panorama, haze, cold, frosty, landscape, winter, wintry, snow, winter, winter, winter, winter, winter",
+        "src": "https://pixabay.com/get/gf10df8ae58c520e8ff628e52edbc0f7009fdfd778f5e208bb9a0986935ddc7887a9efdc3887cfb8407bc200f78740e474b54708691e1e16a20a80f9c4486aa4c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbd0cbb9e0fdf15c5483f3fc2febdcd1cd10b71f299005de63c61f9102134c9b175e50fc7b717396df4b894507b4739be7abc34498ce8b3541d38e4dbccac4024_640.jpg"
+      },
+      {
+        "id": "pixabay-10338948",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunrise-quebec-lake-water-outdoors-10338948/",
+        "fotografo": "NUNZG",
+        "fotografo_url": "https://pixabay.com/users/NUNZG-38523823/",
+        "alt": "sunrise, quebec, lake, water, outdoors, boat, calm, morning, nature, reflection, sky, scenic, morning calm, silence, lonely, canoe, pond, light reflection, calm water, beautiful landscape, geographic location",
+        "src": "https://pixabay.com/get/gb2810a9aec1c9ce7b07dbb68326c69df912e919940f8d50c1eaa5e5f6d5c7f7a7dd2c3224b5394c739fd07ff8f72607c6d49df90e6dd7d0dfadee7296d18b699_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g33e1f955a953dae3ce7546d1f065e4420cbc7ffddfcbe3aa2979fb36ebaa20da9985df22b528a7d6f13a6b405eba6d25253c5b07af662eef4d8e63b5f37b65e8_640.jpg"
+      },
+      {
+        "id": "pixabay-4386497",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sea-lake-constance-port-pier-boats-4386497/",
+        "fotografo": "Nordseher",
+        "fotografo_url": "https://pixabay.com/users/Nordseher-6327161/",
+        "alt": "sea, lake constance, port, pier, boats, switzerland, water, gloomy, sky, nature, landscape, clouds, water surface, sea, lake constance, lake constance, port, port, port, pier, boats, boats, switzerland, switzerland, switzerland, switzerland, switzerland, Eschenz, Thurgau, Switzerland",
+        "src": "https://pixabay.com/get/g82c7a52ee2461dd514c7cfdace48c553689a8cbdec00dc59527fe7cc8cfc2c9e74f8af49df78b1c22766e18015e53705f92d8ace3830d13759fee5c07d603b10_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6e1307f10d194f384f9b097a8198e9c2851855f2c67b91befa72cfd71612ffda9a7631e80fcd5ae7de72fe1d4c8a3854c29205231e1ee3a99777a24e0997e7f5_640.jpg"
+      }
+    ]
+  },
+  "9.2": {
+    "busca": "bible notebook coffee",
+    "escolhida": {
+      "id": "pixabay-2617987",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/book-bible-religion-reading-study-2617987/",
+      "fotografo": "StockSnap",
+      "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+      "alt": "book, bible, religion, reading, study, learning, education, pen, coffee, coffee cup, cup",
+      "src": "https://pixabay.com/get/gbdb55f536edfb8c305526a6a6a8a9bbb9c682b91ce57698f9eae09968f6628136cb86f269df1eed2f60ebaa1507bedb31297ba471a095ef9765735b90062f1f0_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g79d351bf8cb249ba4c67858f52e17f19d4bbca9c7335274393c3e200a2ced56d862f09edff695bf1fe201f1ca4632fbda3786d47fb9767b85d766e0bcf649475_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-2617987",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/book-bible-religion-reading-study-2617987/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "book, bible, religion, reading, study, learning, education, pen, coffee, coffee cup, cup",
+        "src": "https://pixabay.com/get/gbdb55f536edfb8c305526a6a6a8a9bbb9c682b91ce57698f9eae09968f6628136cb86f269df1eed2f60ebaa1507bedb31297ba471a095ef9765735b90062f1f0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g79d351bf8cb249ba4c67858f52e17f19d4bbca9c7335274393c3e200a2ced56d862f09edff695bf1fe201f1ca4632fbda3786d47fb9767b85d766e0bcf649475_640.jpg"
+      },
+      {
+        "id": "pixabay-1280538",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/",
+        "fotografo": "freephotocc",
+        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
+        "alt": "workspace, coffee, laptop, macbook, eyeglasses, coffee cup, flat lay, cup, gadgets, technology, wireless, internet, wooden table, computer, work place, mockup, coffee, laptop, laptop, laptop, technology, technology, computer, computer, computer, computer, computer",
+        "src": "https://pixabay.com/get/g0775e7e6723bb8f5b802c4caaf0f993411ae00f55cfbbd5722be7688de1ca9b4c956b3aae74acfeb9e5938c42c6b8dde278a48026e0becc77c769389fbc66581_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9e8233e22bdd51452ab35d63b8090d7b2f9bfbce7c019ae1abe7fb7990fa02e0fef003dd7db8b3bdb151274504f7969eeff45cbd8134b455e40cdd6a2c34a0a3_640.jpg"
+      },
+      {
+        "id": "pixabay-849825",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
+        "fotografo": "StartupStockPhotos",
+        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
+        "alt": "student, typing, keyboard, text, startup, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, screen, digital, electronic, pc, modern, student, office, work, work, work, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop",
+        "src": "https://pixabay.com/get/ge3441bdab6c02060a9c11e761c595fc1c8e4267b5b97a9b388b5447c85d7c92d07c1b6c87651f6d18273313321045c762cf9217ff0fcf288108c0c055ab0e18c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g48f1ad7e75afac1a36907a550e6434585fa88928522f901c080a92994e035e9380e486040b20842d17b4f6be2a73b3f9_640.jpg"
+      },
+      {
+        "id": "pixabay-593341",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/startup-start-up-people-593341/",
+        "fotografo": "StartupStockPhotos",
+        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
+        "alt": "startup, start-up, people, silicon valley, teamwork, business, team, office, group, meeting, corporate, conference, company, men, partnership, table, technology, casual, successful, seminar, colleagues, working, planning, network, strategy, cooperation, professional, notes, notepad, writing, laptop, computer, drinks, business, business, business, business, business, team, team, office, office, meeting, meeting, meeting, company, technology, writing, writing, computer",
+        "src": "https://pixabay.com/get/gb6840975bd3cf43864ccd9780b3f85278f9745d596b4b140c084802ac08047bc838596518bc602d4d54ad4c18aba7e3ff62235bbec5fb1cee1607411bdcd85da_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3f270a681abf747535b35828f1f4fed07ce28c548ac77a994278ced690e12276a6ac6bcfeba56f35d9a93104af154d0a_640.jpg"
+      },
+      {
+        "id": "pixabay-2306471",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-pen-notebook-open-notebook-2306471/",
+        "fotografo": "Engin_Akyurt",
+        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "alt": "coffee, pen, notebook, open notebook, empty notebook, caffeine, cup, cafe, coffee cup, latte, latte art, cappuccino, morning coffee, coffee break, beverage, coffee, coffee, coffee, coffee, coffee",
+        "src": "https://pixabay.com/get/g98943f344486111b7c98cb939a57d057fdca8726cacee14f6f2d22449912795d16069c3fd04038cdef2f051d012a266851e55fb6cebc6565cc7c653d718cc64f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf20f3ec412990fd99c1eddc60ec8c1352796b2a713a19a8ef8bd85076f60864bf67593b7b4df7bf9584f599b4ea2f82129abcd50c7531334c620f0b328bd4906_640.jpg"
+      },
+      {
+        "id": "pixabay-594090",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/startup-meeting-brainstorming-594090/",
+        "fotografo": "StartupStockPhotos",
+        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
+        "alt": "startup, meeting, brainstorming, business, teamwork, team, people, office, group, corporate, conference, colleagues, company, partnership, seminar, project, table, professionals, casual, partners, plan, sketch, notepad, coworkers, writing, coffee, laptop, computer, notes, working, meeting, meeting, meeting, business, business, business, business, business, teamwork, team, team, team, people, office, office, office, writing, computer, working",
+        "src": "https://pixabay.com/get/ga571117b36219e02999e8f88fca493da6495cc66364c6eb1a3482d47b213d9a6f0423a92acb574cc52e684074c09ebcc619e30695217b452a5d927fcc3eb39a0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g28e7d02397f68d30beeceb4d8b4dd55105033b2a1f6a32eafeec3710b208337f6259e329888f2093917fdb35ff2962ca_640.jpg"
+      }
+    ]
+  },
+  "9.3": {
+    "busca": "calm sunset field",
+    "escolhida": {
+      "id": "pixabay-10573999",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sunset-orange-sky-grass-silhouette-10573999/",
+      "fotografo": "Wolfgang_Hasselmann",
+      "fotografo_url": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
+      "alt": "sunset, orange sky, grass silhouette, landscape, meadow, evening, summer evening, twilight, horizon, sun, calm, serenity, relaxation, romantic, nature, sunset colors",
+      "src": "https://pixabay.com/get/gd8806accf38fa9cd00b06e15e5336ce70b803156482824f81953ad248b24ebdbc82d55dab4c7b4098645a1e57e44528e332369d9156b3155d13c179389a4d094_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g77b92cb820c686cc78f49e78a21934be81528f7a4dcb6907b901042ca740132a868fa86609cd30d06c5696cd8094a789f8a0de12795493ba1f42dfad16950d53_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-10573999",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-orange-sky-grass-silhouette-10573999/",
+        "fotografo": "Wolfgang_Hasselmann",
+        "fotografo_url": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
+        "alt": "sunset, orange sky, grass silhouette, landscape, meadow, evening, summer evening, twilight, horizon, sun, calm, serenity, relaxation, romantic, nature, sunset colors",
+        "src": "https://pixabay.com/get/gd8806accf38fa9cd00b06e15e5336ce70b803156482824f81953ad248b24ebdbc82d55dab4c7b4098645a1e57e44528e332369d9156b3155d13c179389a4d094_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g77b92cb820c686cc78f49e78a21934be81528f7a4dcb6907b901042ca740132a868fa86609cd30d06c5696cd8094a789f8a0de12795493ba1f42dfad16950d53_640.jpg"
+      },
+      {
+        "id": "pixabay-4315445",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/evening-atmosphere-grass-sunset-4315445/",
+        "fotografo": "klickblick",
+        "fotografo_url": "https://pixabay.com/users/klickblick-8872450/",
+        "alt": "evening atmosphere, grass, sunset, nature, meadow, dusk, landscape, twilight, sunset, sunset, sunset, sunset, sunset, nature, meadow, landscape",
+        "src": "https://pixabay.com/get/g05d6106b44e25f19071631ef67c0e4e3bda4dc8715468a808c8e72ef9b851f4922eabfdd77b57b435e527e54aeb4055904a551809dc51898ad20b4b5f10e2cde_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g191a6c958749fe93b912db8fe4c0df8f7eab4d42719b48455f5134505e2fa08689287f0a4f81f313f11410532472e46cf53ac316d3f6fc1bfd2c33c317a46b98_640.jpg"
+      },
+      {
+        "id": "pixabay-7347044",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/shilouette-trees-sky-nature-7347044/",
+        "fotografo": "Michael_Pointner",
+        "fotografo_url": "https://pixabay.com/users/Michael_Pointner-28601164/",
+        "alt": "shilouette, trees, sky, nature, landscape, morning, evening, sunset, sundawn, sun, orange, black, field, park, calm, sky, sky, nature, nature, nature, evening, evening, evening, sunset, sun, black, black, black, black, black, park, calm, calm",
+        "src": "https://pixabay.com/get/ge6713177753f90829d7ab37cebcd422bbefcc535d0fadad0c53d0b28bd23515ed10000881ad6f5c7522f89461ae6fcc3b1b2d5f4098909b4bd37b9b3d08ec754_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g69b4c17bf9df6641490d31e73c04b28cadac53de07ea7e51f56845f604fdbc246e520f4011cbf84896f37ab8d54ca11bffe22a4e05571d1e1d83d356b1ef881b_640.jpg"
+      },
+      {
+        "id": "pixabay-10401662",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fog-solitude-sunset-trees-rural-10401662/",
+        "fotografo": "wvrede",
+        "fotografo_url": "https://pixabay.com/users/wvrede-17806843/",
+        "alt": "fog, solitude, sunset, trees, rural, peace, farmhouse, autumn, mystical, twilight, cottage, house, winter, field, horizon, morning, house in fog, peaceful, meadow, nature, countryside, mysterious",
+        "src": "https://pixabay.com/get/g1fbf6fd46765148d58b15ee8de5d952a642f383be76ee59996ec322822de433264489af795dbf230f88364dcef9a83064714bb553fd57934cc711deaa8a9929c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6a20c9b6c3c47a73946ef21f2b06c7ed21619c59c036ba15a632f31f4d04abd63822b8d5e3386706ddcb0354edec7a3467040efb9a8e13c66e4ec8cfa337111c_640.jpg"
+      },
+      {
+        "id": "pixabay-3548765",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/poppies-red-plain-flower-nature-3548765/",
+        "fotografo": "AdinaVoicu",
+        "fotografo_url": "https://pixabay.com/users/AdinaVoicu-485024/",
+        "alt": "poppies, flower background, flower wallpaper, red, plain, flower, beautiful flowers, nature, sunset",
+        "src": "https://pixabay.com/get/g1f89bed9b0da5882b200fa1df5695e93e708d996a172cb8cd859d745a0bc362e7ce92c34ba678dad275c6a208758721ba41259975019251d58100cb98d883543_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g80793da826a0c34548733803fd0aeb0584021c592e7d9c9835b2a592e7894c57cc2d645f9df1cb9dd67ffdfb143d3c3855fa64aceafce76ffb5e3008701466a3_640.jpg"
+      },
+      {
+        "id": "pixabay-1992141",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/tree-landscape-silence-sunset-1992141/",
+        "fotografo": "earthroom",
+        "fotografo_url": "https://pixabay.com/users/earthroom-3765404/",
+        "alt": "tree, landscape, silence, sunset, afterglow, multicoloured, nature, eve, heaven, dirt road, tree, landscape, silence, silence, silence, silence, silence, sunset, nature, dirt road, dirt road, dirt road",
+        "src": "https://pixabay.com/get/g6e1dd2b80ec0a15c62a05383ba1e644dd71ad0e87080ba0687b38360068a792952d1d9dd5adadd100a14ea85dcfcaed2023e7db9b6bd7ac8c1a9739dac9a1cfc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3d64c050bb8755fc8c9529ceab36ca0a26fc3091ff010197e5da139c111a45522455696839f4491810fd477b0c60ca462406d8ff95c0a9ddc8ab6c97d9cda2a5_640.jpg"
+      }
+    ]
+  }
+}
