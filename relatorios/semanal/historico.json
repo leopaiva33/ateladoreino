@@ -134,5 +134,98 @@
         "viewsReelsSemana": 3
       }
     }
+  },
+  {
+    "data": "2026-12-07",
+    "dados": {
+      "site": {
+        "dias": 7,
+        "usuarios": 3,
+        "novos": 1,
+        "sessoes": 6,
+        "visualizacoes": 15,
+        "origem": {
+          "google": 1,
+          "instagram": 0,
+          "youtube": 0,
+          "facebook": 0,
+          "newsletter": 1,
+          "pinterest": 0,
+          "whatsapp": 0,
+          "threads": 0,
+          "direto": 4
+        },
+        "paginaTopo": {
+          "pagina": "/estudos/vayeshev/",
+          "visualizacoes": 7
+        },
+        "adsense": null,
+        "inscricoes": {
+          "total": 0,
+          "porIsca": {}
+        }
+      },
+      "google": {
+        "dias": 28,
+        "cliques": 16,
+        "impressoes": 1172,
+        "ctr": 0.013651877133105802,
+        "posicao": 21.639078498293514,
+        "buscaTopo": {
+          "busca": "advento em familia 2026",
+          "cliques": 1,
+          "impressoes": 1
+        }
+      },
+      "leads": {
+        "dias": 7,
+        "inscritos": 2,
+        "novos": 0,
+        "descadastrados": 0,
+        "edicao": {
+          "data": "2026-12-07",
+          "assunto": "Cronologia da vida de Jesus: do nascimento à ascensão (e mais 7 reflexões)",
+          "entregues": 2,
+          "aberturas": 0,
+          "cliques": 0,
+          "descadastros": 0,
+          "taxaAbertura": 0,
+          "taxaCliques": 0,
+          "taxaCliquesPct": 0
+        }
+      },
+      "youtube": {
+        "inscritos": 22,
+        "visualizacoes": 3822,
+        "videos": 42,
+        "publicadosSemana": 15,
+        "melhorRecente": {
+          "titulo": "Advento: como se preparar para o Natal em 4 semanas",
+          "views": 251
+        }
+      },
+      "instagram": {
+        "seguidores": 359,
+        "seguindo": 1723,
+        "alcance28": 150,
+        "toquesLink28": 0,
+        "postsSemana": 8,
+        "alcanceSemana": 30,
+        "salvamentosSemana": 0,
+        "compartilhamentosSemana": 0,
+        "melhorPost": {
+          "legenda": "José, Judá e Hanucá: 5 detalhes da leitura da semana.",
+          "tipo": "Reel",
+          "alcance": 6,
+          "link": "https://www.instagram.com/reel/Dgg0CYbIA01/"
+        }
+      },
+      "facebook": {
+        "seguidores": 5,
+        "curtidas": 5,
+        "reelsSemana": 3,
+        "viewsReelsSemana": 2
+      }
+    }
   }
 ]

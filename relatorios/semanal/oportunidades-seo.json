@@ -1,0 +1,130 @@
+{
+  "geradoEm": "2026-12-07T22:53:09.331Z",
+  "periodo": {
+    "inicio": "2026-11-08",
+    "fim": "2026-12-05"
+  },
+  "site": "https://ateladoreino.com/",
+  "oportunidades": [
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "avivamento espiritual",
+      "cliques": 0,
+      "impressoes": 27,
+      "ctr": 0,
+      "posicao": 25.5,
+      "tipo": "lacuna",
+      "ganho": 0.8
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "aviva nos senhor versículo",
+      "cliques": 0,
+      "impressoes": 23,
+      "ctr": 0,
+      "posicao": 64.3,
+      "tipo": "lacuna",
+      "ganho": 0.7
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "avivamento",
+      "cliques": 0,
+      "impressoes": 23,
+      "ctr": 0,
+      "posicao": 60.9,
+      "tipo": "lacuna",
+      "ganho": 0.7
+    },
+    {
+      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
+      "busca": "salmos para ler antes de dormir",
+      "cliques": 0,
+      "impressoes": 19,
+      "ctr": 0,
+      "posicao": 13.2,
+      "tipo": "quase",
+      "ganho": 0.6
+    },
+    {
+      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
+      "busca": "qual salmo ler antes de dormir",
+      "cliques": 0,
+      "impressoes": 18,
+      "ctr": 0,
+      "posicao": 11.8,
+      "tipo": "quase",
+      "ganho": 0.5
+    },
+    {
+      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
+      "busca": "melhor salmo para ler antes de dormir",
+      "cliques": 0,
+      "impressoes": 16,
+      "ctr": 0,
+      "posicao": 7.5,
+      "tipo": "ctr",
+      "ganho": 0.5
+    },
+    {
+      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
+      "busca": "qual o melhor salmo para ler antes de dormir",
+      "cliques": 0,
+      "impressoes": 11,
+      "ctr": 0,
+      "posicao": 9,
+      "tipo": "ctr",
+      "ganho": 0.3
+    },
+    {
+      "pagina": "/blog/advento-como-se-preparar-para-o-natal/",
+      "busca": "semanas do advento 2026",
+      "cliques": 0,
+      "impressoes": 9,
+      "ctr": 0,
+      "posicao": 7,
+      "tipo": "ctr",
+      "ganho": 0.3
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "o que é avivamento espiritual",
+      "cliques": 0,
+      "impressoes": 9,
+      "ctr": 0,
+      "posicao": 7.3,
+      "tipo": "ctr",
+      "ganho": 0.3
+    },
+    {
+      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
+      "busca": "qual melhor salmo para ler antes de dormir",
+      "cliques": 0,
+      "impressoes": 8,
+      "ctr": 0,
+      "posicao": 9.4,
+      "tipo": "ctr",
+      "ganho": 0.2
+    },
+    {
+      "pagina": "/blog/confiar-em-deus-nos-tempos-dificeis/",
+      "busca": "como ter fé em deus",
+      "cliques": 0,
+      "impressoes": 7,
+      "ctr": 0,
+      "posicao": 32.9,
+      "tipo": "lacuna",
+      "ganho": 0.2
+    },
+    {
+      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
+      "busca": "salmo da bíblia para ler antes de dormir",
+      "cliques": 0,
+      "impressoes": 5,
+      "ctr": 0,
+      "posicao": 8.2,
+      "tipo": "ctr",
+      "ganho": 0.1
+    }
+  ]
+}
