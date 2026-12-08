@@ -18,14 +18,14 @@ Duração prevista: cerca de 6 minutos e 35 segundos (narração de 822 palavras
 ### 1. Abertura (0:00 a 0:35)
 
 **Narração:**
-Você provavelmente sabe o Pai Nosso de cor. Mas já parou para pensar no que cada frase quer dizer? O Pai Nosso é a oração que Jesus ensinou aos discípulos. Ela pode ser rezada com as palavras tradicionais ou usada como um roteiro para orar com as suas próprias palavras. Neste vídeo, vamos ver o significado de cada pedido e um jeito prático de orar. Eu sou Leonardo Paiva, do canal A Tela do Reino.
+Você sabe o Pai Nosso de cor, mas já parou para pensar no que cada frase quer dizer? Neste vídeo, você vai ver o significado de cada pedido e um jeito prático de usar o Pai Nosso como roteiro para orar com as suas palavras. Eu sou Leonardo Paiva, da A Tela do Reino.
 
 **Na tela:** ilustração do artigo (casinha com a janela acesa no alto de uma colina, ao entardecer). Texto grande: "PAI NOSSO". Legenda: "linha por linha". Logo "A Tela do Reino" no canto.
 
 ### 2. Por que Jesus ensinou essa oração (0:35 a 1:30)
 
 **Narração:**
-No Sermão do Monte, em Mateus 6, Jesus ensina a não orar para ser visto e a não usar "vãs repetições", como se Deus precisasse ser convencido por muitas palavras. Ele diz que o Pai sabe do que precisamos antes de pedirmos. Só então apresenta a oração. Em Lucas 11, ela aparece quando um discípulo pede: "Senhor, ensina-nos a orar". Isso mostra que o Pai Nosso é, antes de tudo, um modelo, uma escola de oração. Uma observação: as frases que vamos usar seguem a forma tradicional, rezada nas igrejas. Na tradução Almeida Revista e Corrigida, algumas palavras mudam um pouco: por exemplo, onde rezamos "assim na terra como no céu", a ARC diz "tanto na terra como no céu".
+No Sermão do Monte, em Mateus 6, Jesus ensina a não orar para ser visto e a não usar "vãs repetições", como se Deus precisasse ser convencido por muitas palavras. Ele diz que o Pai sabe do que precisamos antes de pedirmos. Só então apresenta a oração. Em Lucas 11, ela aparece quando um discípulo pede: "Senhor, ensina-nos a orar". Isso mostra que o Pai Nosso é, antes de tudo, um modelo, uma escola de oração. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia. Uma observação: as frases que vamos usar seguem a forma tradicional, rezada nas igrejas. Na tradução Almeida Revista e Corrigida, algumas palavras mudam um pouco: por exemplo, onde rezamos "assim na terra como no céu", a ARC diz "tanto na terra como no céu".
 
 **Na tela:** referências "Mateus 6:5-8" e "Lucas 11:1". Citação "Senhor, ensina-nos a orar" em destaque. Nota pequena: "Frases na forma tradicional; texto bíblico: ARC, Mateus 6:9-13".
 
@@ -88,9 +88,9 @@ Vamos orar juntos, inspirados no Pai Nosso. Pai, obrigado por me chamares de fil
 ### 11. Encerramento (6:10 a 6:35)
 
 **Narração:**
-Leia o texto completo em ateladoreino.com, com outras dúvidas comuns, como se é preciso rezar exatamente como está na Bíblia. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e compartilhe com alguém que está aprendendo a orar. Um abraço, Leonardo Paiva, A Tela do Reino.
+Comece hoje: ore o Pai Nosso devagar, parando um pouco em cada pedido. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e compartilhe com alguém que está aprendendo a orar. No próximo vídeo, veja como orar em cinco passos simples. Um abraço, Leonardo Paiva, A Tela do Reino.
 
-**Na tela:** endereço "ateladoreino.com" e botão de inscrição.
+**Na tela:** cartão "Plano de leitura da Bíblia 2027 grátis: link na descrição". Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
 ## Descrição do vídeo
 
@@ -116,6 +116,14 @@ Citações bíblicas: Almeida Revista e Corrigida (ARC). As frases do Pai Nosso 
 Inscreva-se no canal A Tela do Reino. Instagram: A Tela do Reino.
 
 Leonardo Paiva, A Tela do Reino.
+
+## Playlist
+
+Oração: como orar e orações para o dia a dia (em `youtube-canal.json`; acrescentar o id depois do envio).
+
+## Comentário fixado
+
+O Pai Nosso pode ser um roteiro: louvar, entregar, pedir, perdoar e pedir proteção, com as suas palavras. Plano de leitura da Bíblia 2027 grátis: https://ateladoreino.com/guias/plano-2027/?utm_source=youtube&utm_medium=social&utm_campaign=comentario
 
 ## Ideia de miniatura
 

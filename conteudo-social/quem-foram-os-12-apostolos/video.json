@@ -1,0 +1,183 @@
+{
+  "slug": "quem-foram-os-12-apostolos",
+  "arte": "public/images/posts/quem-foram-os-12-apostolos.png",
+  "miniatura": {
+    "titulo": "OS 12 APÓSTOLOS",
+    "subtitulo": "nomes e histórias"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Os 12 apóstolos",
+          "busca": "dirt road dawn lake",
+          "subtitulo": "nomes e histórias",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Pessoas comuns, com falhas reais.",
+          "busca": "fishing boat lake morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Discípulo e apóstolo",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Duas palavras",
+          "itens": [
+            "Discípulo: quem segue e aprende",
+            "Apóstolo: enviado"
+          ],
+          "busca": "path hills sunrise",
+          "numerar": false
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "E nomeou doze para que estivessem com ele e os mandasse a pregar",
+          "ref": "Marcos 3:14",
+          "busca": "group walking path"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Mateus 10:2-4 · Marcos 3:16-19 · Lucas 6:14-16",
+          "busca": "old bible pages"
+        }
+      ]
+    },
+    {
+      "titulo": "Pedro, André, Tiago e João",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Os pescadores",
+          "itens": [
+            "Pedro: negou e foi restaurado (João 21:15-17)",
+            "André: levou pessoas a Jesus (João 1:40-42)",
+            "Tiago: Filhos do trovão (Marcos 3:17)",
+            "João: próximo de Jesus"
+          ],
+          "busca": "fishing nets boat lake",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Filipe, Bartolomeu, Tomé e Mateus",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Disse-lhe Filipe: Vem e vê.",
+          "ref": "João 1:46",
+          "busca": "olive trees path"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Senhor meu, e Deus meu!",
+          "ref": "João 20:28",
+          "busca": "sunrise rays clouds",
+          "comentario": "Tomé, depois da dúvida."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Bartolomeu: talvez Natanael (hipótese). Mateus: deixou tudo (Lucas 5:28).",
+          "busca": "old coins table"
+        }
+      ]
+    },
+    {
+      "titulo": "Tiago, Tadeu, Simão e Judas",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Os outros quatro",
+          "itens": [
+            "Tiago, filho de Alfeu: pouco se sabe",
+            "Tadeu: Lebeu / Judas, filho de Tiago",
+            "Simão, o Zelote",
+            "Judas Iscariotes: traiu Jesus (Mateus 26:14-16)"
+          ],
+          "busca": "stone path old village",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Matias e Paulo",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Matias substitui Judas (Atos 1:21-26).",
+          "busca": "stones ancient ruins"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Paulo: chamado pelo Cristo ressurreto (1 Coríntios 15:8-9).",
+          "busca": "road journey dusk"
+        },
+        {
+          "tipo": "texto",
+          "texto": "12 apóstolos · 12 tribos (Mateus 19:28; Lucas 22:30)",
+          "busca": "starry night sky"
+        }
+      ]
+    },
+    {
+      "titulo": "O que aprender com os apóstolos",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Cinco lições",
+          "itens": [
+            "Pessoas comuns",
+            "Fé com falhas",
+            "Primeiro, estar com Jesus",
+            "Comunidade",
+            "Serviço discreto"
+          ],
+          "busca": "friends walking sunset"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Lucas 6:12-16: um apóstolo por dia, em doze dias.",
+          "busca": "bible notebook table"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor Jesus, obrigado por chamares pessoas comuns, como eu.",
+          "busca": "dirt road dawn"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Faz de mim alguém que te segue com fidelidade. Amém.",
+          "busca": "lake sunrise calm"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calm lake morning",
+          "peso": 3
+        },
+        {
+          "tipo": "arte",
+          "busca": "lake hills sunset",
+          "peso": 6
+        }
+      ]
+    }
+  ]
+}
