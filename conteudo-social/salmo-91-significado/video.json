@@ -3,7 +3,7 @@
   "arte": "public/images/posts/salmo-91-significado.png",
   "miniatura": {
     "titulo": "SALMO 91",
-    "subtitulo": "o que ele realmente diz"
+    "subtitulo": "não é amuleto"
   },
   "secoes": [
     {
@@ -93,7 +93,7 @@
           "tipo": "versiculo",
           "citacao": "Não tentarás o Senhor, teu Deus.",
           "ref": "Mateus 4:7",
-          "busca": "desert mountain jerusalem",
+          "busca": "desert mountain rocks",
           "comentario": "Não é licença para testar a Deus."
         }
       ]
@@ -170,20 +170,14 @@
       "cenas": [
         {
           "tipo": "texto",
-          "texto": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188",
-          "busca": "calm lake morning"
-        },
-        {
-          "tipo": "texto",
-          "texto": "Plano de leitura da Bíblia 2027 grátis: primeiro link da descrição.",
-          "busca": "notebook bible coffee"
+          "texto": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188. Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calm lake morning",
+          "peso": 3
         },
         {
           "tipo": "arte",
-          "titulo": "Até o próximo vídeo",
           "busca": "calm sunset field",
-          "subtitulo": "Leonardo Paiva · A Tela do Reino",
-          "peso": 2
+          "peso": 4
         }
       ]
     }

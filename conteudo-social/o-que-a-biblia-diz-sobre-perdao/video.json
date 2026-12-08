@@ -2,7 +2,7 @@
   "slug": "o-que-a-biblia-diz-sobre-perdao",
   "arte": "public/images/posts/o-que-a-biblia-diz-sobre-perdao.png",
   "miniatura": {
-    "titulo": "PERDÃO",
+    "titulo": "PERDOAR É ESQUECER?",
     "subtitulo": "o que a Bíblia diz"
   },
   "secoes": [
@@ -29,13 +29,14 @@
       "cenas": [
         {
           "tipo": "versiculo",
-          "citacao": "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar",
+          "citacao": "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar…",
           "ref": "1 João 1:9",
           "busca": "sunrise over water"
         },
         {
-          "tipo": "texto",
-          "texto": "O perdão que oferecemos nasce do perdão que recebemos (Efésios 4:32).",
+          "tipo": "versiculo",
+          "citacao": "…perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo.",
+          "ref": "Efésios 4:32",
           "busca": "open hands light"
         }
       ]
@@ -153,20 +154,14 @@
       "cenas": [
         {
           "tipo": "texto",
-          "texto": "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral. 180 · 190 · 188",
-          "busca": "calm lake morning"
-        },
-        {
-          "tipo": "texto",
-          "texto": "Plano de leitura da Bíblia 2027 grátis: primeiro link da descrição.",
-          "busca": "bible notebook coffee"
+          "texto": "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral. Ligue 180 (mulheres) · Polícia 190 · CVV 188. Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calm lake morning",
+          "peso": 3
         },
         {
           "tipo": "arte",
-          "titulo": "Até o próximo vídeo",
           "busca": "calm sunset field",
-          "subtitulo": "Leonardo Paiva · A Tela do Reino",
-          "peso": 2
+          "peso": 5
         }
       ]
     }

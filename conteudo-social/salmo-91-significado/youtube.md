@@ -2,7 +2,7 @@
 
 Artigo de origem: `src/content/blog/salmo-91-significado.md`
 Link: https://ateladoreino.com/blog/salmo-91-significado
-Duração prevista: cerca de 6 minutos e 30 segundos (narração de 821 palavras, a ~140 palavras por minuto, mais pausas para as imagens).
+Duração prevista: cerca de 6 minutos e 20 segundos (narração de cerca de 870 palavras, a ~140 palavras por minuto, mais pausas e 20 segundos finais para a tela final).
 
 ## Título
 
@@ -18,14 +18,14 @@ Duração prevista: cerca de 6 minutos e 30 segundos (narração de 821 palavras
 ### 1. Abertura (0:00 a 0:35)
 
 **Narração:**
-Você já leu o Salmo 91 pedindo proteção e ficou com a dúvida: ele promete que nada de ruim vai acontecer? Neste vídeo, você vai entender o salmo parte por parte, o que Jesus ensinou quando ele foi citado e como orar com ele hoje. Eu sou Leonardo Paiva, da A Tela do Reino. O Salmo 91 é um dos textos mais lidos em tempos de medo, mas precisa ser lido com cuidado: não é um amuleto.
+Você já leu o Salmo 91 pedindo proteção e ficou com a dúvida: ele promete que nada de ruim vai acontecer? Neste vídeo, você vai entender o salmo parte por parte, o que Jesus ensinou quando ele foi citado e como orar com ele hoje. Eu sou Leonardo Paiva, da A Tela do Reino.
 
 **Na tela:** ilustração do artigo (grandes asas abertas protegendo uma luz dourada no céu noturno). Texto grande: "SALMO 91". Legenda: "o que ele realmente diz". Logo no canto. Rodapé: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral."
 
 ### 2. O contexto do Salmo 91 (0:35 a 1:05)
 
 **Narração:**
-O Salmo 91 não traz, no título, o nome de um autor. Há tradições que o atribuem a Moisés ou a Davi, mas isso é discutido. É um poema de confiança em Deus, com imagens de refúgio, fortaleza, asas e escudo. E ele alterna duas vozes. No começo, alguém fala sobre Deus e sobre quem confia nele. Nos últimos versículos, quem fala é o próprio Deus.
+O Salmo 91 é um dos textos mais lidos em tempos de medo, mas precisa ser lido com cuidado: não é um amuleto. Ele não traz, no título, o nome de um autor. Há tradições que o atribuem a Moisés ou a Davi, mas isso é discutido. É um poema de confiança em Deus, com imagens de refúgio, fortaleza, asas e escudo. E ele alterna duas vozes. No começo, alguém fala sobre Deus e sobre quem confia nele. Nos últimos versículos, quem fala é o próprio Deus.
 
 **Na tela:** texto "Autor: não indicado no título". Esquema em dois blocos: "Versículos 1 a 13: alguém fala de Deus" e "Versículos 14 a 16: Deus fala".
 
@@ -50,7 +50,7 @@ Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem
 **Narração:**
 Nos versículos 9 a 12, o salmo fala do cuidado dos anjos com quem faz do Senhor o seu abrigo. E aqui é preciso atenção. Foi exatamente esse texto que o diabo citou para tentar Jesus no deserto, sugerindo que ele se jogasse do alto do templo. Jesus respondeu citando Deuteronômio: "Não tentarás o Senhor, teu Deus." Está em Mateus 4, versículos 5 a 7. A lição é clara: o Salmo 91 não autoriza correr riscos desnecessários nem testar a Deus.
 
-**Na tela:** referência "Salmos 91:9-12". Imagem do alto do templo, estilizada. Deuteronômio 6:16 e Mateus 4:7 em letras grandes: "Não tentarás o Senhor, teu Deus." Texto final: "Não é licença para testar a Deus".
+**Na tela:** referência "Salmos 91:9-12". Imagem do alto do templo, estilizada. Mateus 4:7 em letras grandes: "Não tentarás o Senhor, teu Deus." Texto final: "Não é licença para testar a Deus".
 
 ### 6. Versículos 14 a 16: a voz de Deus (2:55 a 3:25)
 
@@ -83,7 +83,7 @@ Vamos orar juntos. Senhor, tu és o meu refúgio e a minha fortaleza. Escolho co
 ### 10. Encerramento (6:00 a 6:30)
 
 **Narração:**
-Um lembrete: este vídeo é devocional e não substitui acompanhamento profissional. Se o medo ou a ansiedade atrapalham a sua rotina, procure um médico ou um psicólogo. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no primeiro link da descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja o Salmo 23, versículo por versículo. Um abraço, Leonardo Paiva, A Tela do Reino.
+Um lembrete: este vídeo é devocional e não substitui acompanhamento profissional. Se o medo ou a ansiedade atrapalham a sua rotina, procure um médico ou um psicólogo. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja os salmos para ler antes de dormir. Um abraço, Leonardo Paiva, A Tela do Reino.
 
 **Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188". Endereço "ateladoreino.com" e botão de inscrição. Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
@@ -112,6 +112,14 @@ Citações bíblicas: Almeida Revista e Corrigida (ARC).
 Inscreva-se no canal A Tela do Reino. Instagram: A Tela do Reino.
 
 Leonardo Paiva, A Tela do Reino.
+
+## Playlist
+
+Oração: como orar e orações para o dia a dia (em `youtube-canal.json`; acrescentar o id depois do envio).
+
+## Comentário fixado
+
+O Salmo 91 promete a presença de Deus na angústia (Salmos 91:15), não uma vida sem problemas. Plano de leitura da Bíblia 2027 grátis: https://ateladoreino.com/guias/plano-2027/?utm_source=youtube&utm_medium=social&utm_campaign=comentario
 
 ## Ideia de miniatura
 

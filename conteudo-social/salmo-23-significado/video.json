@@ -3,7 +3,7 @@
   "arte": "public/images/posts/salmo-23-significado.png",
   "miniatura": {
     "titulo": "SALMO 23",
-    "subtitulo": "versículo por versículo"
+    "subtitulo": "o que significa"
   },
   "secoes": [
     {
@@ -117,9 +117,11 @@
           "busca": "table bread rustic"
         },
         {
-          "tipo": "texto",
-          "texto": "A bondade de Deus vai atrás de você (Salmos 23:6).",
-          "busca": "sunlight through trees path"
+          "tipo": "versiculo",
+          "citacao": "Certamente que a bondade e a misericórdia me seguirão todos os dias da minha vida",
+          "ref": "Salmos 23:6",
+          "busca": "sunlight through trees path",
+          "comentario": "A bondade de Deus vai atrás de você."
         }
       ]
     },
@@ -139,7 +141,7 @@
         },
         {
           "tipo": "versiculo",
-          "citacao": "Eu sou o bom pastor; o bom pastor dá a sua vida pelas ovelhas.",
+          "citacao": "Eu sou o bom Pastor; o bom Pastor dá a sua vida pelas ovelhas.",
           "ref": "João 10:11",
           "busca": "sheep sunset hill"
         }
@@ -183,20 +185,14 @@
       "cenas": [
         {
           "tipo": "texto",
-          "texto": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188",
-          "busca": "calm lake morning"
-        },
-        {
-          "tipo": "texto",
-          "texto": "Plano de leitura da Bíblia 2027 grátis: primeiro link da descrição.",
-          "busca": "bible notebook table"
+          "texto": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188. Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calm lake morning",
+          "peso": 4
         },
         {
           "tipo": "arte",
-          "titulo": "Até o próximo vídeo",
           "busca": "sheep hills sunset",
-          "subtitulo": "Leonardo Paiva · A Tela do Reino",
-          "peso": 2
+          "peso": 5
         }
       ]
     }
