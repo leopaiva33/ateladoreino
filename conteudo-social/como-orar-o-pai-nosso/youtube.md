@@ -25,14 +25,14 @@ Você sabe o Pai Nosso de cor, mas já parou para pensar no que cada frase quer 
 ### 2. Por que Jesus ensinou essa oração (0:35 a 1:30)
 
 **Narração:**
-No Sermão do Monte, em Mateus 6, Jesus ensina a não orar para ser visto e a não usar "vãs repetições", como se Deus precisasse ser convencido por muitas palavras. Ele diz que o Pai sabe do que precisamos antes de pedirmos. Só então apresenta a oração. Em Lucas 11, ela aparece quando um discípulo pede: "Senhor, ensina-nos a orar". Isso mostra que o Pai Nosso é, antes de tudo, um modelo, uma escola de oração. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia. Uma observação: as frases que vamos usar seguem a forma tradicional, rezada nas igrejas. Na tradução Almeida Revista e Corrigida, algumas palavras mudam um pouco: por exemplo, onde rezamos "assim na terra como no céu", a ARC diz "tanto na terra como no céu".
+No Sermão do Monte, em Mateus 6, Jesus ensina a não orar para ser visto e a não usar "vãs repetições", como se Deus precisasse ser convencido por muitas palavras. Ele diz que o Pai sabe do que precisamos antes de pedirmos. Só então apresenta a oração. Em Lucas 11, ela aparece quando um discípulo pede: "Senhor, ensina-nos a orar". Isso mostra que o Pai Nosso é, antes de tudo, um modelo, uma escola de oração. Uma observação: as frases que vamos usar seguem a forma tradicional, rezada nas igrejas. Na tradução Almeida Revista e Corrigida, algumas palavras mudam um pouco: por exemplo, onde rezamos "assim na terra como no céu", a ARC diz "tanto na terra como no céu".
 
 **Na tela:** referências "Mateus 6:5-8" e "Lucas 11:1". Citação "Senhor, ensina-nos a orar" em destaque. Nota pequena: "Frases na forma tradicional; texto bíblico: ARC, Mateus 6:9-13".
 
 ### 3. Pai nosso, que estás nos céus (1:30 a 2:05)
 
 **Narração:**
-"Pai nosso, que estás nos céus." Jesus convida a chamar Deus de Pai, com proximidade e confiança. O "nosso" lembra que a oração também é comunitária: mesmo quando oramos a sós, oramos como parte de uma família, junto de outros filhos. E "nos céus" lembra a grandeza e a autoridade de Deus. Para praticar: comece lembrando quem é Deus e quem você é para ele.
+"Pai nosso, que estás nos céus." Jesus convida a chamar Deus de Pai, com proximidade e confiança. O "nosso" lembra que a oração também é comunitária: mesmo quando oramos a sós, oramos como parte de uma família, junto de outros filhos. E "nos céus" lembra a grandeza e a autoridade de Deus. Para praticar: comece lembrando quem é Deus e quem você é para ele. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia.
 
 **Na tela:** a frase em letras grandes com "Mateus 6:9". Destaques em dourado nas palavras "Pai" e "nosso".
 
@@ -60,7 +60,7 @@ No Sermão do Monte, em Mateus 6, Jesus ensina a não orar para ser visto e a n�
 ### 7. Perdoa-nos as nossas dívidas (3:20 a 3:50)
 
 **Narração:**
-"Perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores." Pedimos perdão e, ao mesmo tempo, nos comprometemos a perdoar. Logo depois da oração, Jesus reforça esse ponto: se perdoarmos aos outros, o Pai também nos perdoará. Está em Mateus 6:14 e 15. Para praticar: reconheça as suas falhas e pense em alguém a quem você precisa perdoar.
+"Perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores." Pedimos perdão e, ao mesmo tempo, nos comprometemos a perdoar. Logo depois da oração, Jesus reforça esse ponto: se perdoarmos aos outros, o Pai também nos perdoará. Está em Mateus 6, versículos 14 e 15. Para praticar: reconheça as suas falhas e pense em alguém a quem você precisa perdoar.
 
 **Na tela:** a frase com "Mateus 6:12". Depois, a referência "Mateus 6:14-15".
 
@@ -111,7 +111,7 @@ Capítulos:
 5:40 Oração final
 6:10 Encerramento
 
-Citações bíblicas: Almeida Revista e Corrigida (ARC). As frases do Pai Nosso na narração e na tela seguem a forma tradicional rezada nas igrejas.
+Citações bíblicas: Almeida Revista e Corrigida (ARC). Na narração, as frases do Pai Nosso seguem a forma tradicional; na tela, o texto é o da ARC (Mateus 6:9-13).
 
 Inscreva-se no canal A Tela do Reino. Instagram: A Tela do Reino.
 

@@ -56,9 +56,9 @@
           "tipo": "lista",
           "titulo": "Os pescadores",
           "itens": [
-            "Pedro: negou e foi restaurado (João 21:15-17)",
-            "André: levou pessoas a Jesus (João 1:40-42)",
-            "Tiago: Filhos do trovão (Marcos 3:17)",
+            "Pedro: negou e foi restaurado",
+            "André: levou pessoas a Jesus",
+            "Tiago: Filhos do trovão",
             "João: próximo de Jesus"
           ],
           "busca": "fishing nets boat lake",
@@ -99,7 +99,7 @@
             "Tiago, filho de Alfeu: pouco se sabe",
             "Tadeu: Lebeu / Judas, filho de Tiago",
             "Simão, o Zelote",
-            "Judas Iscariotes: traiu Jesus (Mateus 26:14-16)"
+            "Judas Iscariotes: traiu Jesus"
           ],
           "busca": "stone path old village",
           "numerar": false
@@ -112,7 +112,7 @@
         {
           "tipo": "texto",
           "texto": "Matias substitui Judas (Atos 1:21-26).",
-          "busca": "stones ancient ruins"
+          "busca": "old stone wall path"
         },
         {
           "tipo": "texto",

@@ -25,14 +25,14 @@ Você sabe dizer o nome dos doze apóstolos e quem era cada um? Neste vídeo, vo
 ### 2. Discípulo e apóstolo (0:35 a 1:20)
 
 **Narração:**
-Primeiro, uma diferença. Discípulo é quem segue e aprende com um mestre, e Jesus teve muitos discípulos. Apóstolo quer dizer "enviado". Entre os discípulos, Jesus escolheu doze e deu a eles esse nome, em Lucas 6. Marcos 3:14 diz que ele os escolheu "para que estivessem com ele e os mandasse a pregar". Repare na ordem: primeiro estar com Jesus, depois ser enviado. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia. Os nomes aparecem em listas parecidas em Mateus 10, Marcos 3 e Lucas 6, com pequenas variações; alguns apóstolos são conhecidos por mais de um nome.
+Primeiro, uma diferença. Discípulo é quem segue e aprende com um mestre, e Jesus teve muitos discípulos. Apóstolo quer dizer "enviado". Entre os discípulos, Jesus escolheu doze e deu a eles esse nome, em Lucas 6. Marcos 3:14 diz que ele os escolheu "para que estivessem com ele e os mandasse a pregar". Repare na ordem: primeiro estar com Jesus, depois ser enviado. Os nomes aparecem em listas parecidas em Mateus 10, Marcos 3 e Lucas 6, com pequenas variações; alguns apóstolos são conhecidos por mais de um nome.
 
 **Na tela:** dois cartões: "Discípulo: quem segue e aprende" e "Apóstolo: enviado". Marcos 3:14 com a referência. Depois, "Mateus 10:2-4 · Marcos 3:16-19 · Lucas 6:14-16".
 
 ### 3. Pedro, André, Tiago e João (1:20 a 2:20)
 
 **Narração:**
-Vamos aos nomes. Simão Pedro: pescador de Betsaida, que depois morou em Cafarnaum, irmão de André. Jesus deu a ele o nome Pedro. É o apóstolo mais citado nos evangelhos. Negou Jesus três vezes na noite da prisão e foi restaurado depois da ressurreição, em João 21. André: irmão de Pedro, também pescador. Foi quem apresentou Pedro a Jesus, e aparece levando pessoas a Jesus, como o menino com os pães e os peixes. Tiago, filho de Zebedeu: pescador, irmão de João. Jesus deu aos dois o nome Boanerges, que significa "Filhos do trovão". Tiago foi morto à espada por ordem de Herodes, em Atos 12:2. E João: os evangelhos o descrevem como alguém muito próximo de Jesus. A tradição o relaciona ao quarto evangelho, às cartas de João e ao Apocalipse, embora estudiosos debatam esse ponto.
+Vamos aos nomes. Simão Pedro: pescador de Betsaida, que depois morou em Cafarnaum, irmão de André. Jesus deu a ele o nome Pedro. É o apóstolo mais citado nos evangelhos. Negou Jesus três vezes na noite da prisão e foi restaurado depois da ressurreição, em João 21. André: irmão de Pedro, também pescador. Foi quem apresentou Pedro a Jesus, e aparece levando pessoas a Jesus, como o menino com os pães e os peixes. Tiago, filho de Zebedeu: pescador, irmão de João. Jesus deu aos dois o nome Boanerges, que significa "Filhos do trovão". Tiago foi morto à espada por ordem de Herodes, em Atos 12:2. E João: os evangelhos o descrevem como alguém muito próximo de Jesus. A tradição o relaciona ao quarto evangelho, às cartas de João e ao Apocalipse, embora estudiosos debatam esse ponto. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia.
 
 **Na tela:** quatro nomes com uma frase cada: "Pedro: negou e foi restaurado (João 21:15-17)", "André: levou pessoas a Jesus (João 1:40-42)", "Tiago: Filhos do trovão (Marcos 3:17)", "João: próximo de Jesus".
 
@@ -112,6 +112,6 @@ Leia Lucas 6:12-16 e estude um apóstolo por dia: em doze dias você percorre o 
 ## Ideia de miniatura
 
 - **Imagem:** a ilustração do artigo (doze silhuetas em fila num caminho de terra ao amanhecer, lago ao fundo), recortada para 16:9.
-- **Texto curto:** "OS 12 APÓSTOLOS" em letras grandes.
+- **Texto curto:** "OS 12 APÓSTOLOS" em letras grandes e, embaixo, menor, "nomes e histórias".
 - **Cores:** texto creme (`#fff7e8`) com contorno vinho (`#7a1f2b`).
 - **Sem rostos**; só silhuetas.

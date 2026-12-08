@@ -162,9 +162,10 @@
       "cenas": [
         {
           "tipo": "texto",
-          "texto": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188. Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
           "busca": "calm lake morning",
-          "peso": 3
+          "peso": 3,
+          "aviso": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188."
         },
         {
           "tipo": "arte",

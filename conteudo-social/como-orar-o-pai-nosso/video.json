@@ -39,7 +39,7 @@
         },
         {
           "tipo": "texto",
-          "texto": "Frases na forma tradicional. Texto bíblico na tela: ARC, Mateus 6:9-13.",
+          "texto": "Narração: forma tradicional. Na tela: ARC (Mateus 6:9-13).",
           "busca": "old bible pages"
         }
       ]
@@ -129,8 +129,8 @@
         },
         {
           "tipo": "texto",
-          "texto": "Doxologia: “porque teu é o Reino, e o poder, e a glória, para sempre”. Não está nos manuscritos mais antigos de Mateus.",
-          "busca": "ancient manuscript parchment"
+          "texto": "Doxologia: não está nos manuscritos mais antigos de Mateus.",
+          "busca": "old paper texture warm light"
         }
       ]
     },
@@ -168,7 +168,7 @@
         {
           "tipo": "texto",
           "texto": "Perdoa as minhas falhas e ajuda-me a perdoar. Livra-me do mal. Amém.",
-          "busca": "candle warm light"
+          "busca": "warm lamp window evening"
         }
       ]
     },
