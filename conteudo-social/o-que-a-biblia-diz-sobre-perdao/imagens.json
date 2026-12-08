@@ -1200,77 +1200,77 @@
     ]
   },
   "9.2": {
-    "busca": "bible notebook coffee",
+    "busca": "calm sunset field",
     "escolhida": {
-      "id": "pixabay-2617987",
+      "id": "pixabay-4315445",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/book-bible-religion-reading-study-2617987/",
-      "fotografo": "StockSnap",
-      "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-      "alt": "book, bible, religion, reading, study, learning, education, pen, coffee, coffee cup, cup",
-      "src": "https://pixabay.com/get/gbdb55f536edfb8c305526a6a6a8a9bbb9c682b91ce57698f9eae09968f6628136cb86f269df1eed2f60ebaa1507bedb31297ba471a095ef9765735b90062f1f0_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g79d351bf8cb249ba4c67858f52e17f19d4bbca9c7335274393c3e200a2ced56d862f09edff695bf1fe201f1ca4632fbda3786d47fb9767b85d766e0bcf649475_640.jpg"
+      "pagina": "https://pixabay.com/photos/evening-atmosphere-grass-sunset-4315445/",
+      "fotografo": "klickblick",
+      "fotografo_url": "https://pixabay.com/users/klickblick-8872450/",
+      "alt": "evening atmosphere, grass, sunset, nature, meadow, dusk, landscape, twilight, sunset, sunset, sunset, sunset, sunset, nature, meadow, landscape",
+      "src": "https://pixabay.com/get/g04e182c144761540cb7517bc109dc7a0f16f62cddb78373d977abc756f2cf9659f08af39d18b1d49a47e04e627ebf31828f7334184e4bde9a44abc2a3150de83_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gefbe5638f3a68bad7c9a2122b538c6e5eba6a1da0b5711988e652c95c78188cb30e8ba0122d70f69128f435eff34952c322d202e7fcf983ad56432a1c72e1a3b_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-2617987",
+        "id": "pixabay-10573999",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/book-bible-religion-reading-study-2617987/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "book, bible, religion, reading, study, learning, education, pen, coffee, coffee cup, cup",
-        "src": "https://pixabay.com/get/gbdb55f536edfb8c305526a6a6a8a9bbb9c682b91ce57698f9eae09968f6628136cb86f269df1eed2f60ebaa1507bedb31297ba471a095ef9765735b90062f1f0_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g79d351bf8cb249ba4c67858f52e17f19d4bbca9c7335274393c3e200a2ced56d862f09edff695bf1fe201f1ca4632fbda3786d47fb9767b85d766e0bcf649475_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-orange-sky-grass-silhouette-10573999/",
+        "fotografo": "Wolfgang_Hasselmann",
+        "fotografo_url": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
+        "alt": "sunset, orange sky, grass silhouette, landscape, meadow, evening, summer evening, twilight, horizon, sun, calm, serenity, relaxation, romantic, nature, sunset colors",
+        "src": "https://pixabay.com/get/gbf6a759e62014e6e04f23a124fc4343613d161f42c46c88d13e0e96eff2d14291d2c26ed1712be64c3b23967c1a36f57d61d5245dc26e3462edc741fb42435d6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gcc9693749c69a839488aa7af88b59b3342afc199f79fb5b899bf6210e2e2c62735bc1c53f852ba407dfdcdbb8a18baff4a7a3349c9390b4cb5ae4e5c781db5e0_640.jpg"
       },
       {
-        "id": "pixabay-1280538",
+        "id": "pixabay-4315445",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/",
-        "fotografo": "freephotocc",
-        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
-        "alt": "workspace, coffee, laptop, macbook, eyeglasses, coffee cup, flat lay, cup, gadgets, technology, wireless, internet, wooden table, computer, work place, mockup, coffee, laptop, laptop, laptop, technology, technology, computer, computer, computer, computer, computer",
-        "src": "https://pixabay.com/get/g0775e7e6723bb8f5b802c4caaf0f993411ae00f55cfbbd5722be7688de1ca9b4c956b3aae74acfeb9e5938c42c6b8dde278a48026e0becc77c769389fbc66581_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g9e8233e22bdd51452ab35d63b8090d7b2f9bfbce7c019ae1abe7fb7990fa02e0fef003dd7db8b3bdb151274504f7969eeff45cbd8134b455e40cdd6a2c34a0a3_640.jpg"
+        "pagina": "https://pixabay.com/photos/evening-atmosphere-grass-sunset-4315445/",
+        "fotografo": "klickblick",
+        "fotografo_url": "https://pixabay.com/users/klickblick-8872450/",
+        "alt": "evening atmosphere, grass, sunset, nature, meadow, dusk, landscape, twilight, sunset, sunset, sunset, sunset, sunset, nature, meadow, landscape",
+        "src": "https://pixabay.com/get/g04e182c144761540cb7517bc109dc7a0f16f62cddb78373d977abc756f2cf9659f08af39d18b1d49a47e04e627ebf31828f7334184e4bde9a44abc2a3150de83_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gefbe5638f3a68bad7c9a2122b538c6e5eba6a1da0b5711988e652c95c78188cb30e8ba0122d70f69128f435eff34952c322d202e7fcf983ad56432a1c72e1a3b_640.jpg"
       },
       {
-        "id": "pixabay-849825",
+        "id": "pixabay-7347044",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
-        "fotografo": "StartupStockPhotos",
-        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
-        "alt": "student, typing, keyboard, text, startup, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, screen, digital, electronic, pc, modern, student, office, work, work, work, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop",
-        "src": "https://pixabay.com/get/ge3441bdab6c02060a9c11e761c595fc1c8e4267b5b97a9b388b5447c85d7c92d07c1b6c87651f6d18273313321045c762cf9217ff0fcf288108c0c055ab0e18c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g48f1ad7e75afac1a36907a550e6434585fa88928522f901c080a92994e035e9380e486040b20842d17b4f6be2a73b3f9_640.jpg"
+        "pagina": "https://pixabay.com/photos/shilouette-trees-sky-nature-7347044/",
+        "fotografo": "Michael_Pointner",
+        "fotografo_url": "https://pixabay.com/users/Michael_Pointner-28601164/",
+        "alt": "shilouette, trees, sky, nature, landscape, morning, evening, sunset, sundawn, sun, orange, black, field, park, calm, sky, sky, nature, nature, nature, evening, evening, evening, sunset, sun, black, black, black, black, black, park, calm, calm",
+        "src": "https://pixabay.com/get/gc360e4091a37d54f656163a80ff2bf41e85f81bc91a2cabca924d142d31e2a91835c993599468b27499b4e0b46e7f0ef17875e4cfe66f7742eea4e1f205525fa_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc0f5c4ad0c6bd67748f1024904789f2e4be7f41b354e366998a0389294de860e448b9441d717f52629581d77ca13b206f5e0d0a33de6c5dfb51d820a3e419149_640.jpg"
       },
       {
-        "id": "pixabay-593341",
+        "id": "pixabay-10401662",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/startup-start-up-people-593341/",
-        "fotografo": "StartupStockPhotos",
-        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
-        "alt": "startup, start-up, people, silicon valley, teamwork, business, team, office, group, meeting, corporate, conference, company, men, partnership, table, technology, casual, successful, seminar, colleagues, working, planning, network, strategy, cooperation, professional, notes, notepad, writing, laptop, computer, drinks, business, business, business, business, business, team, team, office, office, meeting, meeting, meeting, company, technology, writing, writing, computer",
-        "src": "https://pixabay.com/get/gb6840975bd3cf43864ccd9780b3f85278f9745d596b4b140c084802ac08047bc838596518bc602d4d54ad4c18aba7e3ff62235bbec5fb1cee1607411bdcd85da_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g3f270a681abf747535b35828f1f4fed07ce28c548ac77a994278ced690e12276a6ac6bcfeba56f35d9a93104af154d0a_640.jpg"
+        "pagina": "https://pixabay.com/photos/fog-solitude-sunset-trees-rural-10401662/",
+        "fotografo": "wvrede",
+        "fotografo_url": "https://pixabay.com/users/wvrede-17806843/",
+        "alt": "fog, solitude, sunset, trees, rural, peace, farmhouse, autumn, mystical, twilight, cottage, house, winter, field, horizon, morning, house in fog, peaceful, meadow, nature, countryside, mysterious",
+        "src": "https://pixabay.com/get/g3b61ec8bd7f30aabf35552c665fb8065a95ad6928e617269ee82d97b5b46aab156bbdfe2efee19a776bdc6b7bb6c7a8c5d953c8b79b6883c4cbdd13fe599e711_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9cd19b04be46abc169a4b6d5a259a621eb777d6ea8e7787f29e141d908d96f56a4444bf107897de8f08e604e101cd0b4c1aafc1995c213d0e3455d026001e212_640.jpg"
       },
       {
-        "id": "pixabay-2306471",
+        "id": "pixabay-3548765",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/coffee-pen-notebook-open-notebook-2306471/",
-        "fotografo": "Engin_Akyurt",
-        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
-        "alt": "coffee, pen, notebook, open notebook, empty notebook, caffeine, cup, cafe, coffee cup, latte, latte art, cappuccino, morning coffee, coffee break, beverage, coffee, coffee, coffee, coffee, coffee",
-        "src": "https://pixabay.com/get/g98943f344486111b7c98cb939a57d057fdca8726cacee14f6f2d22449912795d16069c3fd04038cdef2f051d012a266851e55fb6cebc6565cc7c653d718cc64f_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gf20f3ec412990fd99c1eddc60ec8c1352796b2a713a19a8ef8bd85076f60864bf67593b7b4df7bf9584f599b4ea2f82129abcd50c7531334c620f0b328bd4906_640.jpg"
+        "pagina": "https://pixabay.com/photos/poppies-red-plain-flower-nature-3548765/",
+        "fotografo": "AdinaVoicu",
+        "fotografo_url": "https://pixabay.com/users/AdinaVoicu-485024/",
+        "alt": "poppies, flower background, flower wallpaper, red, plain, flower, beautiful flowers, nature, sunset",
+        "src": "https://pixabay.com/get/g9d6476142205a4b4a810ad1f9bb43dbed306df871c817a8441bf3bd3fd61655b3ecdeef43716477ee1030e368edd9f1b147bc63e64669d420db5f349f3322a25_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbc13bede91dcded8d34fe4e7c5d5526c98f17e9f12c161d4b54f334f079b96c082d541734fd16fa8fb64c85eca0e98a781450d7cf8addefbe73f6652c242d9ce_640.jpg"
       },
       {
-        "id": "pixabay-594090",
+        "id": "pixabay-1992141",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/startup-meeting-brainstorming-594090/",
-        "fotografo": "StartupStockPhotos",
-        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
-        "alt": "startup, meeting, brainstorming, business, teamwork, team, people, office, group, corporate, conference, colleagues, company, partnership, seminar, project, table, professionals, casual, partners, plan, sketch, notepad, coworkers, writing, coffee, laptop, computer, notes, working, meeting, meeting, meeting, business, business, business, business, business, teamwork, team, team, team, people, office, office, office, writing, computer, working",
-        "src": "https://pixabay.com/get/ga571117b36219e02999e8f88fca493da6495cc66364c6eb1a3482d47b213d9a6f0423a92acb574cc52e684074c09ebcc619e30695217b452a5d927fcc3eb39a0_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g28e7d02397f68d30beeceb4d8b4dd55105033b2a1f6a32eafeec3710b208337f6259e329888f2093917fdb35ff2962ca_640.jpg"
+        "pagina": "https://pixabay.com/photos/tree-landscape-silence-sunset-1992141/",
+        "fotografo": "earthroom",
+        "fotografo_url": "https://pixabay.com/users/earthroom-3765404/",
+        "alt": "tree, landscape, silence, sunset, afterglow, multicoloured, nature, eve, heaven, dirt road, tree, landscape, silence, silence, silence, silence, silence, sunset, nature, dirt road, dirt road, dirt road",
+        "src": "https://pixabay.com/get/gd2f95a028e12cf57873c2000c58612f6fddadba224265b7531638ee3d0f310defd8d02bb89692a18a82f04bfc369dca8f9cf5728463a3e471a309878f9fce96a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g974e3851f4712e5e80bcbc5db1ddc07a2dbab90a6d4e996eeceaf46b06154433400fecd10e0e13dc75573ff8c52a5411d25d3cbe37a6d9e5cd6d781e0a58e6a6_640.jpg"
       }
     ]
   },

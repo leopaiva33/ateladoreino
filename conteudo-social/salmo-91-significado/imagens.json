@@ -675,47 +675,37 @@
     ]
   },
   "5.2": {
-    "busca": "desert mountain jerusalem",
+    "busca": "desert mountain rocks",
     "escolhida": {
-      "id": "pixabay-1981854",
+      "id": "pixabay-4940300",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/israel-jerusalem-holyland-1981854/",
-      "fotografo": "deopark",
-      "fotografo_url": "https://pixabay.com/users/deopark-2048151/",
-      "alt": "israel, jerusalem, holyland, israel, jerusalem, jerusalem, jerusalem, jerusalem, jerusalem",
-      "src": "https://pixabay.com/get/g280b00b901c376004488ec8e0ab34e7c3870e26e9e23bacaf2ebee68954628d8c0e28c352f0f3488b47add60ec51b3a2b4dca50908ef4081464d7a86635c8306_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g2b99eb3618f0e0b1f4d1a0620f52499dfb35dcf6a5261a0e88ee6ca0820efac6a498aa83dbb8926a83ee25ce983edf8e644aa08dc08a3c6a504caffb8e707948_640.jpg"
+      "pagina": "https://pixabay.com/photos/desert-wadi-rum-jordan-sand-stone-4940300/",
+      "fotografo": "ChiemSeherin",
+      "fotografo_url": "https://pixabay.com/users/ChiemSeherin-1425977/",
+      "alt": "desert, wadi rum, jordan, sand stone, landscape, nature, middle east, sand, dry, world heritage site, badlands, arid, barren, barren landscape, rocky, rock formations, desert, desert, desert, desert, desert",
+      "src": "https://pixabay.com/get/ga18c1aa3cb0fea10d907fc75a87321692be25f4d3794235b90ea115ecfc79446f33129ae90da1ba15c4f0dbaf465971ab33a4718a1254b03ddc9251d6152e79e_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g98fb08e5133dca8502c09668e01b45585ce2cfdae0b8956d0814118e53eca377eae1b349cb8eeff813c1b650d38aaf27899a38e6f4c58a21b87baae3662f52cf_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-1981854",
+        "id": "pixabay-4940300",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/israel-jerusalem-holyland-1981854/",
-        "fotografo": "deopark",
-        "fotografo_url": "https://pixabay.com/users/deopark-2048151/",
-        "alt": "israel, jerusalem, holyland, israel, jerusalem, jerusalem, jerusalem, jerusalem, jerusalem",
-        "src": "https://pixabay.com/get/g280b00b901c376004488ec8e0ab34e7c3870e26e9e23bacaf2ebee68954628d8c0e28c352f0f3488b47add60ec51b3a2b4dca50908ef4081464d7a86635c8306_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g2b99eb3618f0e0b1f4d1a0620f52499dfb35dcf6a5261a0e88ee6ca0820efac6a498aa83dbb8926a83ee25ce983edf8e644aa08dc08a3c6a504caffb8e707948_640.jpg"
+        "pagina": "https://pixabay.com/photos/desert-wadi-rum-jordan-sand-stone-4940300/",
+        "fotografo": "ChiemSeherin",
+        "fotografo_url": "https://pixabay.com/users/ChiemSeherin-1425977/",
+        "alt": "desert, wadi rum, jordan, sand stone, landscape, nature, middle east, sand, dry, world heritage site, badlands, arid, barren, barren landscape, rocky, rock formations, desert, desert, desert, desert, desert",
+        "src": "https://pixabay.com/get/ga18c1aa3cb0fea10d907fc75a87321692be25f4d3794235b90ea115ecfc79446f33129ae90da1ba15c4f0dbaf465971ab33a4718a1254b03ddc9251d6152e79e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g98fb08e5133dca8502c09668e01b45585ce2cfdae0b8956d0814118e53eca377eae1b349cb8eeff813c1b650d38aaf27899a38e6f4c58a21b87baae3662f52cf_640.jpg"
       },
       {
-        "id": "pixabay-10389998",
+        "id": "pixabay-9429492",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/pakistan-mountains-sand-desert-10389998/",
-        "fotografo": "Makalu",
-        "fotografo_url": "https://pixabay.com/users/Makalu-680451/",
-        "alt": "pakistan, mountains, sand, desert, snow, nature, sky, breathtaking, landscape, karakoram, dunes, stunning, green, panorama, tranquility, ancient, peaceful, peaks, shigar, sarfaranga",
-        "src": "https://pixabay.com/get/gcdcb0246d7a4a662fb4a42327d2897ad45e5b2b458530404cb9be5bda92e1e3a2e50cfc3515c043b491e60c0616c0e649d9a65a43f52c997b9db50bc936a5d39_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g754d251da31ed68700dc65bdefca95a29c89cec996d9cc20649cfc495ca82ca9b9cc8d71273d161ac1e951b673320b30f67944294b3926a864b41910838b3442_640.jpg"
-      },
-      {
-        "id": "pixabay-4416038",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/peru-mountain-andes-south-america-4416038/",
-        "fotografo": "jmarti20",
-        "fotografo_url": "https://pixabay.com/users/jmarti20-10564666/",
-        "alt": "peru, mountain, andes, south america, nature, landscape, desert, haze",
-        "src": "https://pixabay.com/get/g2a8d0904f53ca771aff4c393f5c7acdab932545e7cdee8c00097ca926ca1059c3f263851e0c4639db31dc2e4764af6dc0a92462eb3577c428349819468640b3d_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gee79aee139972b6103023b2285f1cb614f4545fe0377564292de08e23a97c93bf04749d033704e66cb40d0786c4bb782bea2ffd58b4fe9c5598f3774848b22e4_640.jpg"
+        "pagina": "https://pixabay.com/photos/desert-mojave-rock-formations-cliff-9429492/",
+        "fotografo": "jdblack",
+        "fotografo_url": "https://pixabay.com/users/jdblack-7956575/",
+        "alt": "desert, mojave, rock formations, cliff, landscape, nature, travel, california",
+        "src": "https://pixabay.com/get/g7a6e8b30b6c3287fa6dd18a339e85a75006236cfbedcd1474dcb8d3ec5afafcd08fc8b667581a9a73cea3a00c33aa3c5ebb068c7a885b51b0bb97fa170516cb2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g71a902d505b2f4bf3fe663d548559777b6f5eb3c7cc720956c5c15e27e91b3db17ed8cc301755760befbc408da05bd7ff3b061958cc024bbc444e24ffc59ed10_640.jpg"
       },
       {
         "id": "pixabay-9788010",
@@ -724,28 +714,38 @@
         "fotografo": "guojinliang4104",
         "fotografo_url": "https://pixabay.com/users/guojinliang4104-5117888/",
         "alt": "zhangye, danxia landform, natural, colorful danxia, mountain, nature, landscape, landform",
-        "src": "https://pixabay.com/get/g24322a9b81792ac8faea82f4cd5d6ba1f88bf0c91f73a8f63856eeb7d758b22407dd5dfa36b0600e5414834aba2e43f8a042bd60a102f84d06cba845f63906d8_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g8ec66de0b4a3f13b5caaed90f2cf41cd6d37f16f9fc3b26bc2f1be6536f3ba1ff2d1390e5321ffb8bbd79b02569ec35e247a5d27ec901a2c6679df2c94746e9e_640.jpg"
+        "src": "https://pixabay.com/get/g4899ec36a74ba6ae713838553bc35061b5ae60c0f053b0c82f1a8a6ee6bed0fd8ea33bb780221601333df8da3cec6d697c1de3cc872762f45db36a0c05b4deae_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga6bc495929aa416d881f1b6b241b5c62746a4155dd35fe6d3bcd54620ae865536fc4e0135cbfb2d39278dfe8f481f9a0501aa4b1f0845c39f8e4750708519487_640.jpg"
       },
       {
-        "id": "pixabay-8344601",
+        "id": "pixabay-1866832",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/mountains-sunset-evening-silhouette-8344601/",
-        "fotografo": "Sunriseforever",
-        "fotografo_url": "https://pixabay.com/users/Sunriseforever-6314823/",
-        "alt": "mountains, wallpaper 4k, sunset, 4k wallpaper 1920x1080, wallpaper hd, cool backgrounds, free wallpaper, evening, mac wallpaper, silhouette, beautiful wallpaper, hd wallpaper, nature wallpaper, wallpaper, full hd wallpaper, background, beautiful nature, laptop wallpaper, windows wallpaper, free background, 4k wallpaper, skyline, horizon, desktop backgrounds, nature background, mountain range, nature",
-        "src": "https://pixabay.com/get/g34444a7ee92e3537f6e725d3d3bff4e9bbf0c37746d35f99c92ef62c854e3aaffff904fc91ce150fe3161fd55a2c82cc2a4082d937a2f7869ad6fc0e5750588f_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gf20ebfc28f8d26283cf1ab58e438d34af38984eb368d1bc09a29437d9f7d563e43242243d08bd8cf74423a865c2c3ee69452c7e89256efb4717d5a90bd6a97b7_640.jpg"
+        "pagina": "https://pixabay.com/photos/cliffs-canyon-gorge-landscape-1866832/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "cliffs, canyon, gorge, landscape, mountains, nature, outdoors, rocky mountain, sandstone, scenic, trees, nature wallpaper, canyon, canyon, canyon, canyon, canyon",
+        "src": "https://pixabay.com/get/gb09aa24e97d50f855f902fb2f222021daea25a4a1702bbe00042e4b71b00573ba375f8ead5005e410123d48938cb10bea2adcc44fe06e4aea72fa06a68bb66f1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd4ed4bf3c5777ed763e32299f8cae16900abde05e135a4b3ba4716a2f6b464525a42376a8000e358acb3ab41b0c031c6016752854b92e269ff764fc303321c10_640.jpg"
       },
       {
-        "id": "pixabay-4928039",
+        "id": "pixabay-2143877",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/ancient-jerusalem-model-israel-4928039/",
-        "fotografo": "svetlanabar",
-        "fotografo_url": "https://pixabay.com/users/svetlanabar-8558152/",
-        "alt": "ancient, jerusalem, model, israel, architecture, old, history, landmark, religion, holy, judaism, city, historic, culture, sacred, religious, historical, east, museum, brown history, brown culture, jerusalem, jerusalem, jerusalem, jerusalem, jerusalem, israel",
-        "src": "https://pixabay.com/get/ge5f6a1affa32dc47cc9731871b06694ecff7bd670532ec710e301c4b262c8642eb462fc50a34d5b4dcd2c6233cc2de0e2a023db0c5db282066d2bfc9f638b235_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g1db9d17ad4f20c4accc619771cd6e5d73833c4ba7fa0f9a7d8e47688df446aa6b9489df8ff737b9d8c0557b0c7dda04150841de837006caadf77d40142cabfe5_640.jpg"
+        "pagina": "https://pixabay.com/photos/mountain-desert-landscape-nature-2143877/",
+        "fotografo": "TheDigitalArtist",
+        "fotografo_url": "https://pixabay.com/users/TheDigitalArtist-202249/",
+        "alt": "mountain, desert, landscape, nature, arizona, steep, cliff, arid, badlands, rock formations, barren, barren landscape, mountain, mountain, mountain, mountain, mountain, desert, desert",
+        "src": "https://pixabay.com/get/g2f636cb67f23d215fd0b0ecfee794325dc3c7fc837c5acbac8a93ca1f39e6d59ff5e65cdb6086d5a37814574b359de89744a731ffe761f04427223da711dec41_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g997437905377c89395e1ddeeb367993f3e80032ad877fc13a9420a2655537fd4cf68ff9bfc2a846e5cce7c1575766be0c75a67a215c02362399c42aef992a1f4_640.jpg"
+      },
+      {
+        "id": "pixabay-1303620",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-red-rocks-canyon-cliffs-1303620/",
+        "fotografo": "elizabethannphotolv",
+        "fotografo_url": "https://pixabay.com/users/elizabethannphotolv-627167/",
+        "alt": "mountains, red rocks, canyon, cliffs, rock formations, rocky cliffs, erosion, badlands, steep, las vegas, desert, rocks, nevada, nature, landscape, sandstone, scenic, geology, outdoors, arid, canyon, las vegas, las vegas, las vegas, las vegas, las vegas, desert, desert, nevada, geology",
+        "src": "https://pixabay.com/get/ga7ed99851a8ceaaf21374ed5db5acb0a6a07511c3b0e815cda0e82d0d58eed92869bee3037278c2b4b3639d24c4156d162b9a83cf658d52e464581b5ee1309a4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3f7c9c82a90d059697fb7abb4ef3ba7621399196e8fb955386538d481340640553479a3cba7d81b276917440c8ae1cb7e4db41aae0b58b5f4135bfbb7cd20b15_640.jpg"
       }
     ]
   },
@@ -1350,77 +1350,77 @@
     ]
   },
   "10.2": {
-    "busca": "notebook bible coffee",
+    "busca": "calm sunset field",
     "escolhida": {
-      "id": "pixabay-2617987",
+      "id": "pixabay-4315445",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/book-bible-religion-reading-study-2617987/",
-      "fotografo": "StockSnap",
-      "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-      "alt": "book, bible, religion, reading, study, learning, education, pen, coffee, coffee cup, cup",
-      "src": "https://pixabay.com/get/gfe693a826c5627a37a551dbec30c21a534e70d2a09ea8d77fe372d6ded0504492446c3a756f871661b994495b8fc1b865825ba7124520bb651691110280de80c_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g42ac8cbf8b221e15cfedc07011655aad4dd026e9d4221a58d93ef529d9457e4b7d5ac4822900218fb328eb060c2aa03f36d0f5c2babc925c1dafddef780028cb_640.jpg"
+      "pagina": "https://pixabay.com/photos/evening-atmosphere-grass-sunset-4315445/",
+      "fotografo": "klickblick",
+      "fotografo_url": "https://pixabay.com/users/klickblick-8872450/",
+      "alt": "evening atmosphere, grass, sunset, nature, meadow, dusk, landscape, twilight, sunset, sunset, sunset, sunset, sunset, nature, meadow, landscape",
+      "src": "https://pixabay.com/get/g04e182c144761540cb7517bc109dc7a0f16f62cddb78373d977abc756f2cf9659f08af39d18b1d49a47e04e627ebf31828f7334184e4bde9a44abc2a3150de83_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gefbe5638f3a68bad7c9a2122b538c6e5eba6a1da0b5711988e652c95c78188cb30e8ba0122d70f69128f435eff34952c322d202e7fcf983ad56432a1c72e1a3b_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-2617987",
+        "id": "pixabay-10573999",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/book-bible-religion-reading-study-2617987/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "book, bible, religion, reading, study, learning, education, pen, coffee, coffee cup, cup",
-        "src": "https://pixabay.com/get/gfe693a826c5627a37a551dbec30c21a534e70d2a09ea8d77fe372d6ded0504492446c3a756f871661b994495b8fc1b865825ba7124520bb651691110280de80c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g42ac8cbf8b221e15cfedc07011655aad4dd026e9d4221a58d93ef529d9457e4b7d5ac4822900218fb328eb060c2aa03f36d0f5c2babc925c1dafddef780028cb_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-orange-sky-grass-silhouette-10573999/",
+        "fotografo": "Wolfgang_Hasselmann",
+        "fotografo_url": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
+        "alt": "sunset, orange sky, grass silhouette, landscape, meadow, evening, summer evening, twilight, horizon, sun, calm, serenity, relaxation, romantic, nature, sunset colors",
+        "src": "https://pixabay.com/get/gbf6a759e62014e6e04f23a124fc4343613d161f42c46c88d13e0e96eff2d14291d2c26ed1712be64c3b23967c1a36f57d61d5245dc26e3462edc741fb42435d6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gcc9693749c69a839488aa7af88b59b3342afc199f79fb5b899bf6210e2e2c62735bc1c53f852ba407dfdcdbb8a18baff4a7a3349c9390b4cb5ae4e5c781db5e0_640.jpg"
       },
       {
-        "id": "pixabay-1280538",
+        "id": "pixabay-4315445",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/",
-        "fotografo": "freephotocc",
-        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
-        "alt": "workspace, coffee, laptop, macbook, eyeglasses, coffee cup, flat lay, cup, gadgets, technology, wireless, internet, wooden table, computer, work place, mockup, coffee, laptop, laptop, laptop, technology, technology, computer, computer, computer, computer, computer",
-        "src": "https://pixabay.com/get/g683695c979cd4db1dbf38915e6879ba6b79538bb9beca3a197238f2c12d8dea4773a52df70c840436725974e92e829d8f46d2f6d1967e43c823038aa8ffbc5f7_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gf30fba467f5e7cc622911410f86b1dff4cd18843fc19e66ee6a9d6e5b46911d76ba0f74bd67224d1c6d9a0f1f36263cbd7477fddec4df781626618adc66009d8_640.jpg"
+        "pagina": "https://pixabay.com/photos/evening-atmosphere-grass-sunset-4315445/",
+        "fotografo": "klickblick",
+        "fotografo_url": "https://pixabay.com/users/klickblick-8872450/",
+        "alt": "evening atmosphere, grass, sunset, nature, meadow, dusk, landscape, twilight, sunset, sunset, sunset, sunset, sunset, nature, meadow, landscape",
+        "src": "https://pixabay.com/get/g04e182c144761540cb7517bc109dc7a0f16f62cddb78373d977abc756f2cf9659f08af39d18b1d49a47e04e627ebf31828f7334184e4bde9a44abc2a3150de83_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gefbe5638f3a68bad7c9a2122b538c6e5eba6a1da0b5711988e652c95c78188cb30e8ba0122d70f69128f435eff34952c322d202e7fcf983ad56432a1c72e1a3b_640.jpg"
       },
       {
-        "id": "pixabay-849825",
+        "id": "pixabay-7347044",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
-        "fotografo": "StartupStockPhotos",
-        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
-        "alt": "student, typing, keyboard, text, startup, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, screen, digital, electronic, pc, modern, student, office, work, work, work, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop",
-        "src": "https://pixabay.com/get/g2d6aae9d16ae44e00f2abca97f2aab16ce0d6c81170f552fcf8ada0d00653d629cc80cc15b64d7b99a96bd7625bf68c636426a98c3ff74655fd3dfa628148920_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g4ba9cd7793984ebb90bf680256e9361f9805ba3c20745bfc0b1af825aceeaa65d5e1964573506f571ac9a63b42c14ea6_640.jpg"
+        "pagina": "https://pixabay.com/photos/shilouette-trees-sky-nature-7347044/",
+        "fotografo": "Michael_Pointner",
+        "fotografo_url": "https://pixabay.com/users/Michael_Pointner-28601164/",
+        "alt": "shilouette, trees, sky, nature, landscape, morning, evening, sunset, sundawn, sun, orange, black, field, park, calm, sky, sky, nature, nature, nature, evening, evening, evening, sunset, sun, black, black, black, black, black, park, calm, calm",
+        "src": "https://pixabay.com/get/gc360e4091a37d54f656163a80ff2bf41e85f81bc91a2cabca924d142d31e2a91835c993599468b27499b4e0b46e7f0ef17875e4cfe66f7742eea4e1f205525fa_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc0f5c4ad0c6bd67748f1024904789f2e4be7f41b354e366998a0389294de860e448b9441d717f52629581d77ca13b206f5e0d0a33de6c5dfb51d820a3e419149_640.jpg"
       },
       {
-        "id": "pixabay-2306471",
+        "id": "pixabay-10401662",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/coffee-pen-notebook-open-notebook-2306471/",
-        "fotografo": "Engin_Akyurt",
-        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
-        "alt": "coffee, pen, notebook, open notebook, empty notebook, caffeine, cup, cafe, coffee cup, latte, latte art, cappuccino, morning coffee, coffee break, beverage, coffee, coffee, coffee, coffee, coffee",
-        "src": "https://pixabay.com/get/g2281d86ef8135760bd02275e192d46895d48f1942fda8efefe2a03049ef7e7b52ac3012693cbaa5c09f0960b4018cdb9dff1738f45cc8421ec01dc39ba3fef48_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g638ab72e839dc828ae3f640bd4a0877520903fda6fe2c7e610f14bae66c5781a93dc3a12d8f76b84cc4b9420d63638c579de4ca501c3eadf2bf714740e2ec8db_640.jpg"
+        "pagina": "https://pixabay.com/photos/fog-solitude-sunset-trees-rural-10401662/",
+        "fotografo": "wvrede",
+        "fotografo_url": "https://pixabay.com/users/wvrede-17806843/",
+        "alt": "fog, solitude, sunset, trees, rural, peace, farmhouse, autumn, mystical, twilight, cottage, house, winter, field, horizon, morning, house in fog, peaceful, meadow, nature, countryside, mysterious",
+        "src": "https://pixabay.com/get/g3b61ec8bd7f30aabf35552c665fb8065a95ad6928e617269ee82d97b5b46aab156bbdfe2efee19a776bdc6b7bb6c7a8c5d953c8b79b6883c4cbdd13fe599e711_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9cd19b04be46abc169a4b6d5a259a621eb777d6ea8e7787f29e141d908d96f56a4444bf107897de8f08e604e101cd0b4c1aafc1995c213d0e3455d026001e212_640.jpg"
       },
       {
-        "id": "pixabay-593341",
+        "id": "pixabay-3548765",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/startup-start-up-people-593341/",
-        "fotografo": "StartupStockPhotos",
-        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
-        "alt": "startup, start-up, people, silicon valley, teamwork, business, team, office, group, meeting, corporate, conference, company, men, partnership, table, technology, casual, successful, seminar, colleagues, working, planning, network, strategy, cooperation, professional, notes, notepad, writing, laptop, computer, drinks, business, business, business, business, business, team, team, office, office, meeting, meeting, meeting, company, technology, writing, writing, computer",
-        "src": "https://pixabay.com/get/gb7a87547460e4e07b181943c7c08923ef27e287f8f4aef1d549fe8810190ba08abc2c484b91a535a0f2f4d741eb51e606345501f17189f07f24a7d46ee56826c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gece7b9fa3bbb8ccb1e86e0cb7096555c6f3be1c1906ac6cbe5a653da567763028146e97b58c257448fe956128f92344c_640.jpg"
+        "pagina": "https://pixabay.com/photos/poppies-red-plain-flower-nature-3548765/",
+        "fotografo": "AdinaVoicu",
+        "fotografo_url": "https://pixabay.com/users/AdinaVoicu-485024/",
+        "alt": "poppies, flower background, flower wallpaper, red, plain, flower, beautiful flowers, nature, sunset",
+        "src": "https://pixabay.com/get/g9d6476142205a4b4a810ad1f9bb43dbed306df871c817a8441bf3bd3fd61655b3ecdeef43716477ee1030e368edd9f1b147bc63e64669d420db5f349f3322a25_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbc13bede91dcded8d34fe4e7c5d5526c98f17e9f12c161d4b54f334f079b96c082d541734fd16fa8fb64c85eca0e98a781450d7cf8addefbe73f6652c242d9ce_640.jpg"
       },
       {
-        "id": "pixabay-594090",
+        "id": "pixabay-1992141",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/startup-meeting-brainstorming-594090/",
-        "fotografo": "StartupStockPhotos",
-        "fotografo_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
-        "alt": "startup, meeting, brainstorming, business, teamwork, team, people, office, group, corporate, conference, colleagues, company, partnership, seminar, project, table, professionals, casual, partners, plan, sketch, notepad, coworkers, writing, coffee, laptop, computer, notes, working, meeting, meeting, meeting, business, business, business, business, business, teamwork, team, team, team, people, office, office, office, writing, computer, working",
-        "src": "https://pixabay.com/get/g4bef244ddf30ac6cb69487efc59abac56ff9045b666a59768d9a6dd3a006e9c93bdb6405bdc1473a7d1a71c2752e57b9ebaf708c33683d0f511b0fcb40763411_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g1e8c1c47cb0b4e8ab45893a020b4490d34d13b94f93a472bbfb329c5d15161662000dbb4d603881789878d3e1a4c4b50_640.jpg"
+        "pagina": "https://pixabay.com/photos/tree-landscape-silence-sunset-1992141/",
+        "fotografo": "earthroom",
+        "fotografo_url": "https://pixabay.com/users/earthroom-3765404/",
+        "alt": "tree, landscape, silence, sunset, afterglow, multicoloured, nature, eve, heaven, dirt road, tree, landscape, silence, silence, silence, silence, silence, sunset, nature, dirt road, dirt road, dirt road",
+        "src": "https://pixabay.com/get/gd2f95a028e12cf57873c2000c58612f6fddadba224265b7531638ee3d0f310defd8d02bb89692a18a82f04bfc369dca8f9cf5728463a3e471a309878f9fce96a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g974e3851f4712e5e80bcbc5db1ddc07a2dbab90a6d4e996eeceaf46b06154433400fecd10e0e13dc75573ff8c52a5411d25d3cbe37a6d9e5cd6d781e0a58e6a6_640.jpg"
       }
     ]
   },
