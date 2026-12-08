@@ -18,7 +18,7 @@ Duração prevista: cerca de 6 minutos e 30 segundos (narração de 821 palavras
 ### 1. Abertura (0:00 a 0:35)
 
 **Narração:**
-O Salmo 91 é um dos textos mais lidos em tempos de medo. Mas ele precisa ser lido com cuidado: não é um amuleto, nem uma garantia de que nada de ruim vai acontecer. Neste vídeo, você vai ver a estrutura do salmo, o significado de cada parte, o que Jesus ensinou quando esse texto foi citado e uma oração baseada nele. Eu sou Leonardo Paiva, do canal A Tela do Reino.
+Você já leu o Salmo 91 pedindo proteção e ficou com a dúvida: ele promete que nada de ruim vai acontecer? Neste vídeo, você vai entender o salmo parte por parte, o que Jesus ensinou quando ele foi citado e como orar com ele hoje. Eu sou Leonardo Paiva, da A Tela do Reino. O Salmo 91 é um dos textos mais lidos em tempos de medo, mas precisa ser lido com cuidado: não é um amuleto.
 
 **Na tela:** ilustração do artigo (grandes asas abertas protegendo uma luz dourada no céu noturno). Texto grande: "SALMO 91". Legenda: "o que ele realmente diz". Logo no canto. Rodapé: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral."
 
@@ -40,6 +40,8 @@ O salmo começa assim: "Aquele que habita no esconderijo do Altíssimo, à sombr
 
 **Narração:**
 Nos versículos 3 a 8, o salmo usa imagens fortes: armadilha, peste, terror noturno, flecha que voa de dia. E, no meio delas, aparece a imagem das asas: "debaixo das suas asas estarás seguro", no versículo 4. É a imagem de uma ave que protege os filhotes. O ponto central é este: Deus é presença protetora em meio ao perigo. O salmo não diz que o perigo não existe.
+
+Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia.
 
 **Na tela:** ícones simples aparecendo em sequência: armadilha, noite, flecha. Depois, as asas cobrindo a luz, com Salmos 91:4 e a referência.
 
@@ -81,9 +83,9 @@ Vamos orar juntos. Senhor, tu és o meu refúgio e a minha fortaleza. Escolho co
 ### 10. Encerramento (6:00 a 6:30)
 
 **Narração:**
-Um lembrete: este vídeo é devocional e não substitui acompanhamento profissional. Se o medo ou a ansiedade atrapalham a sua rotina, procure um médico ou um psicólogo. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. Leia o texto completo em ateladoreino.com. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. Um abraço, Leonardo Paiva, A Tela do Reino.
+Um lembrete: este vídeo é devocional e não substitui acompanhamento profissional. Se o medo ou a ansiedade atrapalham a sua rotina, procure um médico ou um psicólogo. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no primeiro link da descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja o Salmo 23, versículo por versículo. Um abraço, Leonardo Paiva, A Tela do Reino.
 
-**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188". Endereço "ateladoreino.com" e botão de inscrição.
+**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188". Endereço "ateladoreino.com" e botão de inscrição. Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
 ## Descrição do vídeo
 

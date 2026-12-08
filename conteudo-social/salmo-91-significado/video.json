@@ -1,0 +1,191 @@
+{
+  "slug": "salmo-91-significado",
+  "arte": "public/images/posts/salmo-91-significado.png",
+  "miniatura": {
+    "titulo": "SALMO 91",
+    "subtitulo": "o que ele realmente diz"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Salmo 91",
+          "busca": "eagle wings sky golden light",
+          "subtitulo": "o que ele realmente diz",
+          "peso": 2,
+          "aviso": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Não é amuleto. É um convite a confiar.",
+          "busca": "shelter rock storm light"
+        }
+      ]
+    },
+    {
+      "titulo": "O contexto",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Autor: não indicado no título.",
+          "busca": "old scroll parchment"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Duas vozes",
+          "itens": [
+            "Versículos 1 a 13: alguém fala de Deus",
+            "Versículos 14 a 16: Deus fala"
+          ],
+          "busca": "two paths mountain"
+        }
+      ]
+    },
+    {
+      "titulo": "Versículos 1 e 2",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Aquele que habita no esconderijo do Altíssimo, à sombra do Onipotente descansará.",
+          "ref": "Salmos 91:1",
+          "busca": "shade tree resting"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Habitar é morar, e não só visitar Deus no aperto.",
+          "busca": "home window warm light"
+        }
+      ]
+    },
+    {
+      "titulo": "Versículos 3 a 8",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Imagens de perigo",
+          "itens": [
+            "Armadilha",
+            "Peste",
+            "Terror noturno",
+            "Flecha que voa de dia"
+          ],
+          "busca": "dark forest night",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "“debaixo das suas asas estarás seguro” (Salmos 91:4)",
+          "busca": "bird wings nest"
+        }
+      ]
+    },
+    {
+      "titulo": "O texto que o diabo citou",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Salmos 91:9-12: o cuidado dos anjos.",
+          "busca": "desert rocks sunlight"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Não tentarás o Senhor, teu Deus.",
+          "ref": "Mateus 4:7",
+          "busca": "desert mountain jerusalem",
+          "comentario": "Não é licença para testar a Deus."
+        }
+      ]
+    },
+    {
+      "titulo": "A voz de Deus",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "“estarei com ele na angústia” (Salmos 91:15)",
+          "busca": "lighthouse storm sea"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A promessa maior é a presença de Deus no meio dos problemas.",
+          "busca": "candle light darkness"
+        }
+      ]
+    },
+    {
+      "titulo": "Não é amuleto",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Nada pode nos separar do amor de Deus em Cristo (Romanos 8:35-39).",
+          "busca": "sunrise clouds rays"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Três cuidados",
+          "itens": [
+            "Não substitui cuidado médico",
+            "Sofrer não é falta de fé",
+            "Não é fórmula mágica"
+          ],
+          "busca": "stethoscope desk light"
+        }
+      ]
+    },
+    {
+      "titulo": "Como orar o Salmo 91",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Cinco passos",
+          "itens": [
+            "Leia devagar",
+            "Responda: tu és o meu refúgio",
+            "Nomeie o seu medo",
+            "Lembre dos versículos 14 a 16",
+            "Agradeça"
+          ],
+          "busca": "open bible morning light"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, tu és o meu refúgio e a minha fortaleza. Escolho confiar em ti hoje.",
+          "busca": "golden light clouds sky"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Lembra-me de que estás comigo na angústia. Amém.",
+          "busca": "sunrise hills calm"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188",
+          "busca": "calm lake morning"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: primeiro link da descrição.",
+          "busca": "notebook bible coffee"
+        },
+        {
+          "tipo": "arte",
+          "titulo": "Até o próximo vídeo",
+          "busca": "calm sunset field",
+          "subtitulo": "Leonardo Paiva · A Tela do Reino",
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

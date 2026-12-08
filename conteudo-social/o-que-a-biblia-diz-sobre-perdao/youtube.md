@@ -18,14 +18,14 @@ Duração prevista: cerca de 6 minutos e 20 segundos (narração de 808 palavras
 ### 1. Abertura (0:00 a 0:35)
 
 **Narração:**
-Perdoar é um dos ensinos mais difíceis de Jesus. Quando a ofensa foi grande, ou veio de alguém próximo, a ideia de perdoar pode soar como injustiça. Por isso vale entender bem o que a Bíblia diz, e também o que ela não diz. Neste vídeo: o perdão de Deus, o que Jesus ensinou, o que o perdão não é e passos práticos para perdoar. Eu sou Leonardo Paiva, do canal A Tela do Reino.
+Alguém machucou você e perdoar parece injusto? Neste vídeo, você vai ver o que a Bíblia diz sobre o perdão, o que ele não é e passos práticos para começar a perdoar. Eu sou Leonardo Paiva, da A Tela do Reino. Perdoar é um dos ensinos mais difíceis de Jesus, principalmente quando a ofensa foi grande ou veio de alguém próximo.
 
 **Na tela:** ilustração do artigo (duas mãos se aproximando sob um céu de amanhecer, corrente quebrada no chão). Texto grande: "PERDÃO". Legenda: "o que a Bíblia diz". Logo no canto. Rodapé: "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral."
 
 ### 2. O perdão de Deus vem primeiro (0:35 a 1:30)
 
 **Narração:**
-Segundo a Bíblia, perdoar é soltar a dívida que alguém tem com você, assim como Deus perdoou a nossa. E o ensino bíblico começa pelo que Deus fez, e não pelo que nós devemos fazer. A Primeira Carta de João, no capítulo 1, versículo 9, diz: "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar". E Paulo escreve, em Efésios 4:32, que devemos perdoar uns aos outros "como também Deus vos perdoou em Cristo". Isso muda a perspectiva. Perdoar não é um favor que fazemos ao outro por sermos bons. É responder a uma graça que já recebemos. O perdão que oferecemos nasce do perdão que recebemos.
+Segundo a Bíblia, perdoar é soltar a dívida que alguém tem com você, assim como Deus perdoou a nossa. E o ensino bíblico começa pelo que Deus fez, e não pelo que nós devemos fazer. A Primeira Carta de João, no capítulo 1, versículo 9, diz: "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar". E Paulo escreve, em Efésios 4:32, que devemos perdoar uns aos outros "como também Deus vos perdoou em Cristo". Isso muda a perspectiva. Perdoar não é um favor que fazemos ao outro por sermos bons. É responder a uma graça que já recebemos. O perdão que oferecemos nasce do perdão que recebemos. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia.
 
 **Na tela:** 1 João 1:9 e Efésios 4:32 em sequência, com as referências. Frase final em destaque: "O perdão que oferecemos nasce do perdão que recebemos."
 
@@ -74,9 +74,9 @@ Vamos orar. Senhor, tu me perdoaste muito, e eu tenho dificuldade de perdoar. Mo
 ### 9. Encerramento (5:55 a 6:20)
 
 **Narração:**
-Você não precisa ter tudo resolvido hoje. Comece nomeando a dor, levando-a a Deus e decidindo dar o próximo passo. Este vídeo é devocional e não substitui ajuda profissional, jurídica ou pastoral. Leia o texto completo em ateladoreino.com. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. Um abraço, Leonardo Paiva, A Tela do Reino.
+Você não precisa ter tudo resolvido hoje. Comece nomeando a dor, levando-a a Deus e decidindo dar o próximo passo. Este vídeo é devocional e não substitui ajuda profissional, jurídica ou pastoral. O plano de leitura da Bíblia 2027, grátis em PDF, está no primeiro link da descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja como orar em cinco passos simples. Um abraço, Leonardo Paiva, A Tela do Reino.
 
-**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral. 180 / 190 / 188". Endereço "ateladoreino.com" e botão de inscrição.
+**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral. 180 / 190 / 188". Endereço "ateladoreino.com" e botão de inscrição. Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
 ## Descrição do vídeo
 

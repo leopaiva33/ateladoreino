@@ -25,7 +25,7 @@ Quando o medo chega, o que você diz para o seu coração? O Salmo 23 tem só se
 ### 2. Quem escreveu e o contexto (0:35 a 1:35)
 
 **Narração:**
-O título do salmo o atribui a Davi: "Salmo de Davi". Antes de ser rei, Davi cuidou das ovelhas da família. A Bíblia conta que ele era o filho mais novo e apascentava o rebanho (1 Samuel 16:11), e que defendeu as ovelhas de um leão e de um urso (1 Samuel 17:34-35). Ou seja, ele sabia o que um pastor faz: procura pasto e água, defende o rebanho e não abandona uma ovelha em perigo. Por isso a imagem do pastor não é um enfeite. Davi está dizendo que Deus cuida dele como ele cuidava das ovelhas, e com ainda mais zelo. O salmo tem duas cenas: nos versículos 1 a 4, Deus é o pastor; nos versículos 5 e 6, ele é o anfitrião que recebe e acolhe com honra.
+O título do salmo o atribui a Davi: "Salmo de Davi". Antes de ser rei, Davi cuidou das ovelhas da família. A Bíblia conta que ele era o filho mais novo e apascentava o rebanho (1 Samuel 16:11), e que defendeu as ovelhas de um leão e de um urso (1 Samuel 17:34-35). Ou seja, ele sabia o que um pastor faz: procura pasto e água, defende o rebanho e não abandona uma ovelha em perigo. Por isso a imagem do pastor não é um enfeite. Davi está dizendo que Deus cuida dele como ele cuidava das ovelhas, e com ainda mais zelo. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia. O salmo tem duas cenas: nos versículos 1 a 4, Deus é o pastor; nos versículos 5 e 6, ele é o anfitrião que recebe e acolhe com honra.
 
 **Na tela:** texto "Salmo de Davi". Referências "1 Samuel 16:11" e "1 Samuel 17:34-35" aparecendo à medida que são citadas. Esquema simples em dois blocos: "Versículos 1 a 4: o pastor" e "Versículos 5 e 6: o anfitrião".
 
@@ -81,9 +81,9 @@ Vamos orar juntos. Senhor, tu és o meu pastor. Hoje eu escolho confiar em ti. L
 ### 10. Encerramento (7:00 a 7:35)
 
 **Narração:**
-Um lembrete: este vídeo é devocional e não substitui ajuda profissional, médica ou pastoral. Se o peso estiver grande demais, converse com um médico, um psicólogo ou um líder de confiança. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. Leia o texto completo em ateladoreino.com, onde também está um plano de seis dias para meditar no salmo. E se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. Um abraço, Leonardo Paiva, A Tela do Reino.
+Um lembrete: este vídeo é devocional e não substitui ajuda profissional, médica ou pastoral. Se o peso estiver grande demais, converse com um médico, um psicólogo ou um líder de confiança. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no primeiro link da descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja o que o Salmo 91 promete e o que ele não promete. Um abraço, Leonardo Paiva, A Tela do Reino.
 
-**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188". Depois o endereço "ateladoreino.com" e o botão de inscrição do canal.
+**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188". Depois o endereço "ateladoreino.com" e o botão de inscrição do canal. Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
 ## Descrição do vídeo
 

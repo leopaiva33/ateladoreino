@@ -1,0 +1,204 @@
+{
+  "slug": "salmo-23-significado",
+  "arte": "public/images/posts/salmo-23-significado.png",
+  "miniatura": {
+    "titulo": "SALMO 23",
+    "subtitulo": "versículo por versículo"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Salmo 23",
+          "busca": "sheep hills sunrise",
+          "subtitulo": "versículo por versículo",
+          "peso": 2,
+          "aviso": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Seis versículos. Uma imagem em cada frase.",
+          "busca": "shepherd staff field"
+        }
+      ]
+    },
+    {
+      "titulo": "Quem escreveu e o contexto",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Davi cuidou das ovelhas da família (1 Samuel 16:11; 17:34-35).",
+          "busca": "sheep flock meadow"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Duas cenas",
+          "itens": [
+            "Versículos 1 a 4: o pastor",
+            "Versículos 5 e 6: o anfitrião"
+          ],
+          "busca": "rolling hills path"
+        }
+      ]
+    },
+    {
+      "titulo": "Versículo 1",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "O Senhor é o meu pastor; nada me faltará.",
+          "ref": "Salmos 23:1",
+          "busca": "sheep grazing green field"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Nada me faltará",
+          "itens": [
+            "Cuidado",
+            "Direção",
+            "Presença"
+          ],
+          "busca": "lamb grass sunlight",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Versículos 2 e 3",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas.",
+          "ref": "Salmos 23:2",
+          "busca": "calm stream meadow"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Refrigera = renova as forças. Veredas = caminhos.",
+          "busca": "path through green hills"
+        }
+      ]
+    },
+    {
+      "titulo": "Versículo 4",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.",
+          "ref": "Salmos 23:4",
+          "busca": "valley shadow mountains light"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O vale é passagem, não moradia. De “ele” para “tu”.",
+          "busca": "mountain valley mist"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Vara e cajado",
+          "itens": [
+            "Vara: defende",
+            "Cajado: guia"
+          ],
+          "busca": "wooden staff shepherd",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Versículos 5 e 6",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Preparas uma mesa perante mim na presença dos meus inimigos, unges a minha cabeça com óleo, o meu cálice transborda.",
+          "ref": "Salmos 23:5",
+          "busca": "table bread rustic"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A bondade de Deus vai atrás de você (Salmos 23:6).",
+          "busca": "sunlight through trees path"
+        }
+      ]
+    },
+    {
+      "titulo": "O que ele não promete",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "O Salmo 23 não",
+          "itens": [
+            "Promete vida sem dor",
+            "Promete prosperidade",
+            "É fórmula"
+          ],
+          "busca": "cloudy sky light",
+          "numerar": false
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Eu sou o bom pastor; o bom pastor dá a sua vida pelas ovelhas.",
+          "ref": "João 10:11",
+          "busca": "sheep sunset hill"
+        }
+      ]
+    },
+    {
+      "titulo": "Como orar com o Salmo 23",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Seis passos",
+          "itens": [
+            "Leia devagar",
+            "Pare em um versículo",
+            "Troque “ele” por “tu”",
+            "Dê nome ao seu vale",
+            "Dois minutos de silêncio",
+            "Uma atitude para hoje"
+          ],
+          "busca": "quiet morning window"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, tu és o meu pastor. Hoje eu escolho confiar em ti.",
+          "busca": "sunrise meadow calm"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Segura a minha mão no vale que estou atravessando. Amém.",
+          "busca": "path light forest"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188",
+          "busca": "calm lake morning"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: primeiro link da descrição.",
+          "busca": "bible notebook table"
+        },
+        {
+          "tipo": "arte",
+          "titulo": "Até o próximo vídeo",
+          "busca": "sheep hills sunset",
+          "subtitulo": "Leonardo Paiva · A Tela do Reino",
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}
