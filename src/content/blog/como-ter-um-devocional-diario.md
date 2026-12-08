@@ -1,15 +1,15 @@
 ---
-title: "Como ter um devocional diário que realmente funciona"
-description: "Como fazer um devocional diário em 10 minutos: método LEO, horário fixo, um exemplo completo, o que fazer quando falhar e uma oração para começar."
+title: "Como fazer um devocional diário: passo a passo em 10 minutos"
+description: "Como fazer um devocional diário em 10 minutos: o que ler, como orar, o método LEO em 3 passos, um exemplo completo e um plano para as primeiras semanas."
 pubDate: 2026-10-29
-updatedDate: 2026-11-05
+updatedDate: 2026-12-07T15:00:00-03:00
 image: "/images/posts/como-ter-um-devocional-diario.png"
 imageAlt: "Ilustração de uma Bíblia aberta sobre uma mesa, ao lado de uma xícara de café e de uma planta, com a luz da manhã entrando pela janela"
 category: "Vida cristã"
 tags: ["devocional", "oração", "bíblia", "disciplina espiritual"]
 ---
 
-**Um devocional diário é um tempo curto, todos os dias, para ler a Bíblia, pensar no que ela diz e orar. Ele funciona quando é simples, possível e repetível.** Dez minutos bem vividos valem mais do que uma hora que você nunca consegue repetir.
+**Para fazer um devocional diário, separe 10 minutos no mesmo horário, leia um trecho curto da Bíblia, pense no que ele diz para a sua vida e termine em oração. Ele funciona quando é simples, possível e repetível.** Dez minutos bem vividos valem mais do que uma hora que você nunca consegue repetir.
 
 Muitos cristãos já começaram um plano de leitura bíblica cheio de entusiasmo e abandonaram duas semanas depois. Não é falta de fé. Muitas vezes é falta de método: metas grandes demais, horário indefinido e nenhum plano para os dias em que tudo dá errado.
 
@@ -81,6 +81,8 @@ Para quem está começando, uma sequência simples ajuda a não se perder:
 
 Depois, volte aos evangelhos ou escolha outro livro curto. Se preferir um plano mais completo, veja o de 4 semanas em [Como ler a Bíblia todos os dias](/blog/como-ler-a-biblia-todos-os-dias/).
 
+Quando o hábito estiver firme e você quiser ler a Bíblia toda em 2027, receba grátis no seu e-mail o [plano de leitura da Bíblia 2027](/guias/plano-2027/), em PDF: a Bíblia toda em 365 dias, cerca de três capítulos por dia.
+
 ## Registre o que aprendeu
 
 Anote em um caderno ou no próprio celular três linhas por dia: o versículo, o que você aprendeu e uma atitude para o dia. Com o tempo, esse registro mostra como Deus foi falando com você em diferentes fases da vida, e ajuda a retomar o hábito depois de uma pausa. Ele também é uma boa lembrança para reler em dias de dúvida.
@@ -110,6 +112,9 @@ Dez minutos são suficientes para começar. Com o tempo você pode aumentar, mas
 
 **Qual a diferença entre devocional e estudo bíblico?**
 O devocional é um tempo pessoal de leitura, reflexão e oração, voltado a viver o texto no dia a dia. O estudo bíblico costuma ser mais detalhado, com atenção ao contexto, às palavras e ao significado original.
+
+**O que ler no devocional?**
+Para começar, escolha trechos curtos e completos: um capítulo de um evangelho, um salmo ou um capítulo de Provérbios. O importante é ler com calma e se perguntar o que o texto diz e o que ele muda no seu dia.
 
 **Posso fazer o devocional à noite?**
 Sim. O melhor horário é aquele que você consegue manter. Fazer à noite ajuda a encerrar o dia com gratidão, e fazer de manhã ajuda a começá-lo com foco.

@@ -61,7 +61,7 @@ João não diz como Nicodemos reagiu naquela noite. Mas ele volta à história d
 
 **Diante do conselho (João 7:45-52).** Os guardas voltam sem prender Jesus, e os chefes zombam de quem acredita nele. Nicodemos pergunta se a lei permite condenar alguém sem antes ouvi-lo e saber o que ele faz (João 7:50-51). É uma defesa cuidadosa, baseada na própria lei, mas custa caro: os colegas respondem com desprezo.
 
-**No sepultamento (João 19:38-42).** Depois da crucificação, José de Arimateia pede o corpo de Jesus a Pilatos, e Nicodemos vai junto, levando quase cem arráteis (cerca de 30 kg) de mirra e aloés, uma quantidade enorme, que lembra as honras dadas aos reis (2 Crônicas 16:14). Os dois envolvem o corpo em lençóis com as especiarias, segundo o costume judaico de sepultar (João 19:40).
+**No sepultamento (João 19:38-42).** Depois da crucificação, José de Arimateia pede o corpo de Jesus a Pilatos, e Nicodemos vai junto, levando quase cem libras (cerca de 30 kg) de mirra e aloés, uma quantidade enorme, que lembra as honras dadas aos reis (2 Crônicas 16:14). Os dois envolvem o corpo em lençóis com as especiarias, segundo o costume judaico de sepultar (João 19:40).
 
 Quem foi à noite agora aparece em público, ao lado de José de Arimateia, que até então seguia Jesus em segredo, por medo (João 19:38).
 
