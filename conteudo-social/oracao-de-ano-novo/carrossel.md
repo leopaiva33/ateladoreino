@@ -58,6 +58,4 @@ Qual vai ser a primeira pedra do seu “Ebenézer” deste ano? Conte nos coment
 
 O plano de leitura da Bíblia 2027 está grátis, em PDF, no link da bio.
 
-Leia o texto completo, com orações para a noite da virada, para a manhã de 1º de janeiro e para a família, em ateladoreino.com (link na bio).
-
 #AnoNovo #Oração #Gratidão #Fé #Bíblia #ATelaDoReino
