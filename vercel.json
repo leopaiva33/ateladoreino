@@ -72,6 +72,16 @@
       "permanent": true
     },
     {
+      "source": "/as-parabolas-de-jesus",
+      "destination": "/blog/parabolas-de-jesus-explicadas/",
+      "permanent": true
+    },
+    {
+      "source": "/as-parabolas-de-jesus/",
+      "destination": "/blog/parabolas-de-jesus-explicadas/",
+      "permanent": true
+    },
+    {
       "source": "/o-que-e-avivamento-espiritual",
       "destination": "/blog/o-que-e-avivamento-espiritual/",
       "permanent": true
