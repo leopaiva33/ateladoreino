@@ -160,9 +160,23 @@ if (reel) {
   process.exit(0);
 }
 
+// Texto alternativo de cada slide (acessibilidade): o texto que aparece no slide, sem a marcação.
+// Se a API recusar o campo alt_text, o slide é enviado sem ele.
+function textoAlternativo(s, i) {
+  const limpo = (x) => String(x || '').replace(/\*/g, '').trim();
+  const partes = [s.chapeu, s.titulo, s.citacao && `“${limpo(s.citacao)}”`, s.ref, s.destaque, s.texto, s.apoio, ...(s.itens || []), s.rodape].map(limpo).filter(Boolean);
+  return `Slide ${i + 1} de ${total}. ${partes.join('. ').replace(/([.!?:;”])\./g, '$1')}`.slice(0, 1000);
+}
 const filhos = [];
 for (let i = 0; i < urls.length; i++) {
-  const { id } = await api(`${IG_USER_ID}/media`, { image_url: urls[i], is_carousel_item: 'true' });
+  const base = { image_url: urls[i], is_carousel_item: 'true' };
+  let id;
+  try {
+    ({ id } = await api(`${IG_USER_ID}/media`, { ...base, alt_text: textoAlternativo(spec.slides[i], i) }));
+  } catch (e) {
+    console.log(`Slide ${i + 1}: texto alternativo recusado pela API (${e.message}); enviando sem ele.`);
+    ({ id } = await api(`${IG_USER_ID}/media`, base));
+  }
   await esperar(id, `Slide ${i + 1}`);
   filhos.push(id);
   console.log(`Slide ${i + 1}/${total} enviado`);

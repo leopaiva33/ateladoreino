@@ -18,7 +18,7 @@ Duração prevista: cerca de 6 minutos e 25 segundos (narração de 816 palavras
 ### 1. Abertura (0:00 a 0:35)
 
 **Narração:**
-Pescadores, um cobrador de impostos e um homem chamado "o Zelote". Esse foi o grupo que Jesus escolheu. Os doze apóstolos eram pessoas comuns, e os evangelhos não escondem as falhas deles. Justamente por isso, as histórias deles falam a quem vive a fé no dia a dia. Neste vídeo: quem foram os doze, o que os evangelhos contam sobre cada um e o que aprender com eles. Eu sou Leonardo Paiva, do canal A Tela do Reino.
+Você sabe dizer o nome dos doze apóstolos e quem era cada um? Neste vídeo, você vai ver quem foram os doze, o que os evangelhos contam sobre cada um e o que aprender com eles. Eu sou Leonardo Paiva, da A Tela do Reino. Pescadores, um cobrador de impostos e um homem chamado "o Zelote": esse foi o grupo que Jesus escolheu, e os evangelhos não escondem as falhas deles.
 
 **Na tela:** ilustração do artigo (doze silhuetas caminhando em fila por um caminho de terra ao amanhecer, lago ao fundo). Texto grande: "OS 12 APÓSTOLOS". Legenda: "nomes e histórias". Logo no canto.
 
@@ -32,7 +32,7 @@ Primeiro, uma diferença. Discípulo é quem segue e aprende com um mestre, e Je
 ### 3. Pedro, André, Tiago e João (1:20 a 2:20)
 
 **Narração:**
-Vamos aos nomes. Simão Pedro: pescador de Betsaida, que depois morou em Cafarnaum, irmão de André. Jesus deu a ele o nome Pedro. É o apóstolo mais citado nos evangelhos. Negou Jesus três vezes na noite da prisão e foi restaurado depois da ressurreição, em João 21. André: irmão de Pedro, também pescador. Foi quem apresentou Pedro a Jesus, e aparece levando pessoas a Jesus, como o menino com os pães e os peixes. Tiago, filho de Zebedeu: pescador, irmão de João. Jesus deu aos dois o nome Boanerges, que significa "Filhos do trovão". Tiago foi morto à espada por ordem de Herodes, em Atos 12:2. E João: os evangelhos o descrevem como alguém muito próximo de Jesus. A tradição o relaciona ao quarto evangelho, às cartas de João e ao Apocalipse, embora estudiosos debatam esse ponto.
+Vamos aos nomes. Simão Pedro: pescador de Betsaida, que depois morou em Cafarnaum, irmão de André. Jesus deu a ele o nome Pedro. É o apóstolo mais citado nos evangelhos. Negou Jesus três vezes na noite da prisão e foi restaurado depois da ressurreição, em João 21. André: irmão de Pedro, também pescador. Foi quem apresentou Pedro a Jesus, e aparece levando pessoas a Jesus, como o menino com os pães e os peixes. Tiago, filho de Zebedeu: pescador, irmão de João. Jesus deu aos dois o nome Boanerges, que significa "Filhos do trovão". Tiago foi morto à espada por ordem de Herodes, em Atos 12:2. E João: os evangelhos o descrevem como alguém muito próximo de Jesus. A tradição o relaciona ao quarto evangelho, às cartas de João e ao Apocalipse, embora estudiosos debatam esse ponto. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia.
 
 **Na tela:** quatro nomes com uma frase cada: "Pedro: negou e foi restaurado (João 21:15-17)", "André: levou pessoas a Jesus (João 1:40-42)", "Tiago: Filhos do trovão (Marcos 3:17)", "João: próximo de Jesus".
 
@@ -74,9 +74,9 @@ Vamos orar. Senhor Jesus, obrigado por chamares pessoas comuns, como eu. Ensina-
 ### 9. Encerramento (5:55 a 6:25)
 
 **Narração:**
-Deus não escolhe quem parece pronto, e sim quem está disposto a seguir. Leia o texto completo em ateladoreino.com, com todas as passagens sobre cada apóstolo. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e conte nos comentários com qual apóstolo você mais se identifica. Um abraço, Leonardo Paiva, A Tela do Reino.
+Deus não escolhe quem parece pronto, e sim quem está disposto a seguir. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e conte nos comentários com qual apóstolo você mais se identifica. No próximo vídeo, veja como começar um estudo bíblico. Um abraço, Leonardo Paiva, A Tela do Reino.
 
-**Na tela:** endereço "ateladoreino.com" e botão de inscrição.
+**Na tela:** cartão "Plano de leitura da Bíblia 2027 grátis: link na descrição". Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
 ## Descrição do vídeo
 
@@ -101,9 +101,17 @@ Inscreva-se no canal A Tela do Reino. Instagram: A Tela do Reino.
 
 Leonardo Paiva, A Tela do Reino.
 
+## Playlist
+
+Bíblia: estudo e leitura para iniciantes (em `youtube-canal.json`; acrescentar o id depois do envio).
+
+## Comentário fixado
+
+Leia Lucas 6:12-16 e estude um apóstolo por dia: em doze dias você percorre o grupo inteiro. Plano de leitura da Bíblia 2027 grátis: https://ateladoreino.com/guias/plano-2027/?utm_source=youtube&utm_medium=social&utm_campaign=comentario
+
 ## Ideia de miniatura
 
 - **Imagem:** a ilustração do artigo (doze silhuetas em fila num caminho de terra ao amanhecer, lago ao fundo), recortada para 16:9.
-- **Texto curto:** "OS 12 APÓSTOLOS" em letras grandes.
+- **Texto curto:** "OS 12 APÓSTOLOS" em letras grandes e, embaixo, menor, "nomes e histórias".
 - **Cores:** texto creme (`#fff7e8`) com contorno vinho (`#7a1f2b`).
 - **Sem rostos**; só silhuetas.

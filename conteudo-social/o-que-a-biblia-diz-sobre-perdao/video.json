@@ -1,0 +1,169 @@
+{
+  "slug": "o-que-a-biblia-diz-sobre-perdao",
+  "arte": "public/images/posts/o-que-a-biblia-diz-sobre-perdao.png",
+  "miniatura": {
+    "titulo": "PERDOAR É ESQUECER?",
+    "subtitulo": "o que a Bíblia diz"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "O que a Bíblia diz sobre perdão",
+          "busca": "hands reaching sunrise",
+          "subtitulo": "e o que ele não é",
+          "peso": 2,
+          "aviso": "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Perdoar parece injusto? Vamos entender.",
+          "busca": "broken chain light"
+        }
+      ]
+    },
+    {
+      "titulo": "O perdão de Deus vem primeiro",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar…",
+          "ref": "1 João 1:9",
+          "busca": "sunrise over water"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo.",
+          "ref": "Efésios 4:32",
+          "busca": "open hands light"
+        }
+      ]
+    },
+    {
+      "titulo": "O que Jesus ensinou",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "“perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores” (Mateus 6:12)",
+          "busca": "praying hands window"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Até setenta vezes sete (Mateus 18:22). A parábola do servo: Mateus 18:23-35.",
+          "busca": "old coins table"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Pai, perdoa-lhes, porque não sabem o que fazem.",
+          "ref": "Lucas 23:34",
+          "busca": "hill sunset dramatic sky"
+        }
+      ]
+    },
+    {
+      "titulo": "O que o perdão não é",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Perdoar não é",
+          "itens": [
+            "Dizer que não doeu",
+            "Esquecer",
+            "Eliminar consequências",
+            "Reconciliar na hora",
+            "Permanecer em perigo"
+          ],
+          "busca": "stormy sky light breaking",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Quando há violência ou abuso",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Primeiro, a sua segurança",
+          "itens": [
+            "180: mulheres em situação de violência",
+            "190: emergência",
+            "188: CVV, 24 horas"
+          ],
+          "busca": "phone table soft light",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Passos em direção ao perdão",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Seis passos",
+          "itens": [
+            "Reconheça a dor",
+            "Leve a Deus",
+            "Decida perdoar",
+            "Entregue a justiça",
+            "Defina limites",
+            "Peça ajuda"
+          ],
+          "busca": "footpath stepping stones"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Voltar à mágoa não anula o perdão. Renove a decisão.",
+          "busca": "morning road horizon"
+        }
+      ]
+    },
+    {
+      "titulo": "Perdoar a si mesmo",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Pedro foi restaurado (João 21:15-17).",
+          "busca": "beach sunrise waves"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Reconhecer, reparar, seguir adiante.",
+          "busca": "footprints sand morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, tu me perdoaste muito, e eu tenho dificuldade de perdoar.",
+          "busca": "candle dark warm"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Cura o que ainda dói e conduz-me à paz. Amém.",
+          "busca": "sunrise hands light"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral. Ligue 180 (mulheres) · Polícia 190 · CVV 188. Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calm lake morning",
+          "peso": 3
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm sunset field",
+          "peso": 5
+        }
+      ]
+    }
+  ]
+}

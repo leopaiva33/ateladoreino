@@ -1,0 +1,192 @@
+{
+  "slug": "como-orar-o-pai-nosso",
+  "arte": "public/images/posts/como-orar-o-pai-nosso.png",
+  "miniatura": {
+    "titulo": "PAI NOSSO",
+    "subtitulo": "o que cada frase quer dizer"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Pai Nosso",
+          "busca": "house window light hill dusk",
+          "subtitulo": "o que cada frase quer dizer",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Uma oração para decorar e um roteiro para orar.",
+          "busca": "open bible morning light"
+        }
+      ]
+    },
+    {
+      "titulo": "Por que Jesus ensinou essa oração",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Mateus 6:5-8: não orar para ser visto, sem vãs repetições.",
+          "busca": "quiet room window light"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Senhor, ensina-nos a orar",
+          "ref": "Lucas 11:1",
+          "busca": "hills path sunrise"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Narração: forma tradicional. Na tela: ARC (Mateus 6:9-13).",
+          "busca": "old bible pages"
+        }
+      ]
+    },
+    {
+      "titulo": "Pai nosso, que estás nos céus",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Pai nosso, que estás nos céus",
+          "ref": "Mateus 6:9",
+          "busca": "starry sky hills",
+          "comentario": "Proximidade e confiança."
+        }
+      ]
+    },
+    {
+      "titulo": "Santificado seja o teu nome",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "santificado seja o teu nome",
+          "ref": "Mateus 6:9",
+          "busca": "sunrise mountains light"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Louve com simplicidade",
+          "itens": [
+            "Tu és bom",
+            "Tu és fiel",
+            "Tu cuidas de mim"
+          ],
+          "busca": "golden field morning",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Venha o teu Reino",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Venha o teu Reino. Seja feita a tua vontade, tanto na terra como no céu.",
+          "ref": "Mateus 6:10",
+          "busca": "compass map journey",
+          "comentario": "Entregue planos e decisões."
+        }
+      ]
+    },
+    {
+      "titulo": "O pão nosso de cada dia",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "O pão nosso de cada dia dá-nos hoje.",
+          "ref": "Mateus 6:11",
+          "busca": "bread loaf table rustic",
+          "comentario": "Um dia de cada vez."
+        }
+      ]
+    },
+    {
+      "titulo": "Perdoa-nos as nossas dívidas",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores.",
+          "ref": "Mateus 6:12",
+          "busca": "open hands light"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Se perdoarmos aos outros, o Pai também nos perdoará (Mateus 6:14-15).",
+          "busca": "sunrise over water"
+        }
+      ]
+    },
+    {
+      "titulo": "Livra-nos do mal",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "E não nos induzas à tentação, mas livra-nos do mal",
+          "ref": "Mateus 6:13",
+          "busca": "lighthouse dusk sea"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Doxologia: não está nos manuscritos mais antigos de Mateus.",
+          "busca": "old paper texture warm light"
+        }
+      ]
+    },
+    {
+      "titulo": "O Pai Nosso como roteiro",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Seis movimentos",
+          "itens": [
+            "Pai: aproxime-se",
+            "Santificado: louve",
+            "Reino: entregue",
+            "Pão: peça",
+            "Perdoa-nos: confesse e perdoe",
+            "Livra-nos: peça proteção"
+          ],
+          "busca": "journal pen window light"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Lucas 11:2-4 traz uma versão mais curta, com os mesmos pontos.",
+          "busca": "bible open table coffee"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Pai, obrigado por estares perto. Santo é o teu nome.",
+          "busca": "house window light evening"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Perdoa as minhas falhas e ajuda-me a perdoar. Livra-me do mal. Amém.",
+          "busca": "warm lamp window evening"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calm lake morning",
+          "peso": 3
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm sunset field",
+          "peso": 6
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Artigo de origem: `src/content/blog/o-que-a-biblia-diz-sobre-perdao.md`
 Link: https://ateladoreino.com/blog/o-que-a-biblia-diz-sobre-perdao
-Duração prevista: cerca de 6 minutos e 20 segundos (narração de 808 palavras, a ~140 palavras por minuto, mais pausas para as imagens).
+Duração prevista: cerca de 6 minutos e 5 segundos (narração de cerca de 840 palavras, a ~140 palavras por minuto, mais pausas e 20 segundos finais para a tela final).
 
 ## Título
 
@@ -18,7 +18,7 @@ Duração prevista: cerca de 6 minutos e 20 segundos (narração de 808 palavras
 ### 1. Abertura (0:00 a 0:35)
 
 **Narração:**
-Perdoar é um dos ensinos mais difíceis de Jesus. Quando a ofensa foi grande, ou veio de alguém próximo, a ideia de perdoar pode soar como injustiça. Por isso vale entender bem o que a Bíblia diz, e também o que ela não diz. Neste vídeo: o perdão de Deus, o que Jesus ensinou, o que o perdão não é e passos práticos para perdoar. Eu sou Leonardo Paiva, do canal A Tela do Reino.
+Alguém machucou você e perdoar parece injusto? Neste vídeo, você vai ver o que a Bíblia diz sobre o perdão, o que ele não é e passos práticos para começar a perdoar. Eu sou Leonardo Paiva, da A Tela do Reino. Perdoar é um dos ensinos mais difíceis de Jesus, principalmente quando a ofensa foi grande ou veio de alguém próximo.
 
 **Na tela:** ilustração do artigo (duas mãos se aproximando sob um céu de amanhecer, corrente quebrada no chão). Texto grande: "PERDÃO". Legenda: "o que a Bíblia diz". Logo no canto. Rodapé: "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral."
 
@@ -32,7 +32,7 @@ Segundo a Bíblia, perdoar é soltar a dívida que alguém tem com você, assim 
 ### 3. O que Jesus ensinou (1:30 a 2:35)
 
 **Narração:**
-No Pai Nosso, Jesus ensina a pedir: "perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores", em Mateus 6:12. O perdão pedido a Deus e o perdão dado ao próximo aparecem lado a lado. Pedro perguntou a Jesus se deveria perdoar até sete vezes. Jesus respondeu: "até setenta vezes sete", em Mateus 18:22. Era uma forma de dizer que o perdão não é uma conta com limite. Logo depois, Jesus contou a parábola de um servo que recebeu o perdão de uma dívida enorme, mas se recusou a perdoar uma dívida pequena de um conservo, um companheiro de serviço. A lição é clara: quem foi muito perdoado é chamado a perdoar. E, na cruz, Jesus orou: "Pai, perdoa-lhes, porque não sabem o que fazem", em Lucas 23:34. O perdão foi oferecido no momento da dor, e não depois de a dor passar.
+No Pai Nosso, Jesus ensina a pedir: "perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores", em Mateus 6:12. O perdão pedido a Deus e o perdão dado ao próximo aparecem lado a lado. Pedro perguntou a Jesus se deveria perdoar até sete vezes. Jesus respondeu: "até setenta vezes sete", em Mateus 18:22. Era uma forma de dizer que o perdão não é uma conta com limite. Logo depois, Jesus contou a parábola de um servo que recebeu o perdão de uma dívida enorme, mas se recusou a perdoar uma dívida pequena de um conservo, um companheiro de serviço. A lição é clara: quem foi muito perdoado é chamado a perdoar. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia. E, na cruz, Jesus orou: "Pai, perdoa-lhes, porque não sabem o que fazem", em Lucas 23:34. O perdão foi oferecido no momento da dor, e não depois de a dor passar.
 
 **Na tela:** Mateus 6:12, Mateus 18:21-22 e Lucas 23:34 em sequência, com as referências. Referência da parábola: "Mateus 18:23-35".
 
@@ -74,9 +74,9 @@ Vamos orar. Senhor, tu me perdoaste muito, e eu tenho dificuldade de perdoar. Mo
 ### 9. Encerramento (5:55 a 6:20)
 
 **Narração:**
-Você não precisa ter tudo resolvido hoje. Comece nomeando a dor, levando-a a Deus e decidindo dar o próximo passo. Este vídeo é devocional e não substitui ajuda profissional, jurídica ou pastoral. Leia o texto completo em ateladoreino.com. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. Um abraço, Leonardo Paiva, A Tela do Reino.
+Você não precisa ter tudo resolvido hoje. Comece nomeando a dor, levando-a a Deus e decidindo dar o próximo passo. Este vídeo é devocional e não substitui ajuda profissional, jurídica ou pastoral. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja como orar em cinco passos simples. Um abraço, Leonardo Paiva, A Tela do Reino.
 
-**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral. 180 / 190 / 188". Endereço "ateladoreino.com" e botão de inscrição.
+**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, jurídica ou pastoral. Ligue 180 (mulheres) · Polícia 190 · CVV 188". Endereço "ateladoreino.com" e botão de inscrição. Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
 ## Descrição do vídeo
 
@@ -102,6 +102,14 @@ Citações bíblicas: Almeida Revista e Corrigida (ARC).
 Inscreva-se no canal A Tela do Reino. Instagram: A Tela do Reino.
 
 Leonardo Paiva, A Tela do Reino.
+
+## Playlist
+
+Fé e confiança em Deus (em `youtube-canal.json`; acrescentar o id depois do envio).
+
+## Comentário fixado
+
+Perdoar não é esquecer nem voltar a conviver com quem machuca: é soltar a dívida, como Deus fez conosco (Efésios 4:32). Plano de leitura da Bíblia 2027 grátis: https://ateladoreino.com/guias/plano-2027/?utm_source=youtube&utm_medium=social&utm_campaign=comentario
 
 ## Ideia de miniatura
 

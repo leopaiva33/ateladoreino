@@ -1,0 +1,178 @@
+{
+  "slug": "encontrar-paz-em-meio-a-ansiedade",
+  "arte": "public/images/posts/encontrar-paz-em-meio-a-ansiedade.png",
+  "miniatura": {
+    "titulo": "ANSIEDADE?",
+    "subtitulo": "o que a Bíblia diz"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Paz em meio à ansiedade",
+          "busca": "sunrise calm sea sailboat",
+          "subtitulo": "o que a Bíblia diz",
+          "peso": 2,
+          "aviso": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Levar cada preocupação a Deus, em oração e com gratidão.",
+          "busca": "calm water morning"
+        }
+      ]
+    },
+    {
+      "titulo": "O conselho de Paulo",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Não estejais inquietos por coisa alguma; antes, as vossas petições sejam em tudo conhecidas diante de Deus, pela oração e súplicas, com ação de graças.",
+          "ref": "Filipenses 4:6",
+          "busca": "morning light window desk"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Paulo escreve isso da prisão.",
+          "busca": "old letter quill candle"
+        }
+      ]
+    },
+    {
+      "titulo": "A paz que guarda",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Cristo Jesus.",
+          "ref": "Filipenses 4:7",
+          "busca": "stone wall watchtower sunrise"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Deixo-vos a paz, a minha paz vos dou",
+          "ref": "João 14:27",
+          "busca": "calm lake reflection"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Tu conservarás em paz aquele cuja mente está firme em ti",
+          "ref": "Isaías 26:3",
+          "busca": "rock sea calm"
+        }
+      ]
+    },
+    {
+      "titulo": "O que Jesus ensinou sobre a preocupação",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "E qual de vós poderá, com todos os seus cuidados, acrescentar um côvado à sua estatura?",
+          "ref": "Mateus 6:27",
+          "busca": "birds flying sky"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Não vos inquieteis, pois, pelo dia de amanhã",
+          "ref": "Mateus 6:34",
+          "busca": "lilies field flowers"
+        }
+      ]
+    },
+    {
+      "titulo": "Práticas que ajudam",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Práticas simples",
+          "itens": [
+            "Respire antes de orar",
+            "Um horário para as preocupações",
+            "Escreva o que pesa",
+            "Cuide do corpo",
+            "Limite notícias e redes",
+            "Busque comunidade"
+          ],
+          "busca": "notebook tea calm"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.",
+          "ref": "1 Pedro 5:7",
+          "busca": "open hands sky"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração de cinco minutos",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Cinco minutos",
+          "itens": [
+            "Respire",
+            "Nomeie",
+            "Entregue",
+            "Agradeça",
+            "Escolha um passo"
+          ],
+          "busca": "sunrise path calm"
+        }
+      ]
+    },
+    {
+      "titulo": "Quando procurar ajuda profissional",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Sinais para buscar ajuda",
+          "itens": [
+            "Preocupação por semanas",
+            "Mudanças no sono, no apetite ou na concentração",
+            "Crises de pânico ou palpitações",
+            "Prejuízo no trabalho ou nas relações"
+          ],
+          "busca": "cloudy sky light breaking"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Procurar ajuda não é falta de fé. CVV: 188.",
+          "busca": "window light room calm"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, eu te entrego o que eu não consigo controlar.",
+          "busca": "calm sea sunrise"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Dá-me a tua paz e guarda os meus pensamentos em ti. Amém.",
+          "busca": "sailboat calm water"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calm lake morning",
+          "peso": 3,
+          "aviso": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188."
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm sunset field",
+          "peso": 6
+        }
+      ]
+    }
+  ]
+}

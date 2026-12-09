@@ -2,7 +2,7 @@
 
 Artigo de origem: `src/content/blog/salmo-23-significado.md`
 Link: https://ateladoreino.com/blog/salmo-23-significado
-Duração prevista: cerca de 7 minutos e 35 segundos (narração de 965 palavras, a ~140 palavras por minuto, mais pausas para as imagens).
+Duração prevista: cerca de 7 minutos e 15 segundos (narração de cerca de 1.000 palavras, a ~140 palavras por minuto, mais pausas e 20 segundos finais para a tela final).
 
 ## Título
 
@@ -18,7 +18,7 @@ Duração prevista: cerca de 7 minutos e 35 segundos (narração de 965 palavras
 ### 1. Abertura (0:00 a 0:35)
 
 **Narração:**
-Quando o medo chega, o que você diz para o seu coração? O Salmo 23 tem só seis versículos, mas cada frase carrega uma imagem que vale a pena entender. Neste vídeo eu vou mostrar, versículo por versículo, o que ele quer dizer, o que ele não promete e como você pode orar com ele hoje, em poucos minutos. Fique até o final, porque vamos terminar com uma oração. Eu sou Leonardo Paiva, do canal A Tela do Reino.
+Quando o medo chega, o que você diz para o seu coração? Neste vídeo, eu vou mostrar, versículo por versículo, o que o Salmo 23 quer dizer, o que ele não promete e como você pode orar com ele hoje. Eu sou Leonardo Paiva, da A Tela do Reino. O Salmo 23 tem só seis versículos, mas cada frase carrega uma imagem que vale a pena entender. E vamos terminar com uma oração.
 
 **Na tela:** abertura com a ilustração do artigo (colinas ao amanhecer, ovelhas e cajado). Texto grande: "SALMO 23". Legenda curta: "versículo por versículo". Nome e logo "A Tela do Reino" no canto. Aviso pequeno no rodapé: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral."
 
@@ -32,14 +32,14 @@ O título do salmo o atribui a Davi: "Salmo de Davi". Antes de ser rei, Davi cui
 ### 3. Versículo 1 (1:35 a 2:05)
 
 **Narração:**
-Versículo 1: "O Senhor é o meu pastor; nada me faltará." Repare na palavra "meu". Davi não fala de um Deus distante, e sim de alguém que conhece e cuida. E "nada me faltará" não promete uma vida sem perdas, nem abundância de bens. Quer dizer que, com o pastor por perto, você não fica sem o essencial: cuidado, direção e presença.
+Versículo 1: "O Senhor é o meu pastor; nada me faltará." Repare na palavra "meu". Davi não fala de um Deus distante, e sim de alguém que conhece e cuida. E "nada me faltará" não promete uma vida sem perdas, nem abundância de bens. Quer dizer que, com o pastor por perto, você não fica sem o essencial: cuidado, direção e presença. Se este trecho já ajudou, inscreva-se no canal A Tela do Reino: toda semana tem um vídeo novo sobre oração e Bíblia.
 
 **Na tela:** versículo em letras grandes com a referência "Salmos 23:1". A palavra "meu" destacada em dourado. Depois, três palavras surgindo: "cuidado", "direção", "presença".
 
 ### 4. Versículos 2 e 3 (2:05 a 2:50)
 
 **Narração:**
-Versículos 2 e 3: "Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas. Refrigera a minha alma; guia-me pelas veredas da justiça, por amor do seu nome." A imagem é de descanso: a ovelha que se deita no pasto é a que foi alimentada e levada a um lugar seguro. "Refrigera" é uma palavra antiga e quer dizer dar alívio e renovar as forças. As "veredas da justiça" são os caminhos certos. E "por amor do seu nome" mostra que Deus guia porque é fiel ao que ele é, e não porque a pessoa mereceu.
+Versículos 2 e 3: "Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas. Refrigera a minha alma; guia-me pelas veredas da justiça por amor do seu nome." A imagem é de descanso: a ovelha que se deita no pasto é a que foi alimentada e levada a um lugar seguro. "Refrigera" é uma palavra antiga e quer dizer dar alívio e renovar as forças. As "veredas da justiça" são os caminhos certos. E "por amor do seu nome" mostra que Deus guia porque é fiel ao que ele é, e não porque a pessoa mereceu.
 
 **Na tela:** versículos com a referência "Salmos 23:2-3". Imagem do riacho e do pasto. Pequenos textos explicativos: "refrigera = renova as forças" e "veredas = caminhos".
 
@@ -53,14 +53,14 @@ Agora o versículo 4, o mais conhecido: "Ainda que eu andasse pelo vale da sombr
 ### 6. Versículos 5 e 6 (4:00 a 4:55)
 
 **Narração:**
-Versículos 5 e 6. A cena muda: Deus agora é o anfitrião. "Preparas uma mesa perante mim na presença dos meus inimigos, unges a minha cabeça com óleo, o meu cálice transborda." Oferecer mesa e óleo costuma ser entendido como um gesto de hospitalidade que honrava e protegia quem chegava. Mesmo com ameaças ao redor, a pessoa é recebida com honra. E o salmo termina assim: "Certamente que a bondade e a misericórdia me seguirão todos os dias da minha vida; e habitarei na casa do Senhor por longos dias." A palavra hebraica traduzida por "seguirão" pode ser entendida como "perseguirão": é a bondade de Deus que vai atrás de você.
+Versículos 5 e 6. A cena muda: Deus agora é o anfitrião. "Preparas uma mesa perante mim na presença dos meus inimigos, unges a minha cabeça com óleo, o meu cálice transborda." Oferecer mesa e óleo costuma ser entendido como um gesto de hospitalidade que honrava e protegia quem chegava. Mesmo com ameaças ao redor, a pessoa é recebida com honra. E o salmo termina assim: "Certamente que a bondade e a misericórdia me seguirão todos os dias da minha vida; e habitarei na Casa do Senhor por longos dias." A palavra hebraica traduzida por "seguirão" pode ser entendida como "perseguirão": é a bondade de Deus que vai atrás de você.
 
 **Na tela:** versículos com as referências "Salmos 23:5" e "Salmos 23:6". Imagem de uma mesa posta. Na última frase, texto: "a bondade de Deus vai atrás de você".
 
 ### 7. O que o Salmo 23 não promete (4:55 a 5:40)
 
 **Narração:**
-Agora, um cuidado importante: o que o Salmo 23 não promete. Ele não promete uma vida sem dor: o vale existe e é atravessado. Ele não promete prosperidade: "nada me faltará" fala do essencial. E ele não é uma fórmula: o salmo convida a confiar em Deus, e não a repetir palavras como se elas garantissem algo por si só. Muitos cristãos veem em Jesus o pastor desse salmo, porque ele disse de si mesmo: "Eu sou o bom pastor; o bom pastor dá a sua vida pelas ovelhas." Está em João 10:11.
+Agora, um cuidado importante: o que o Salmo 23 não promete. Ele não promete uma vida sem dor: o vale existe e é atravessado. Ele não promete prosperidade: "nada me faltará" fala do essencial. E ele não é uma fórmula: o salmo convida a confiar em Deus, e não a repetir palavras como se elas garantissem algo por si só. Muitos cristãos veem em Jesus o pastor desse salmo, porque ele disse de si mesmo: "Eu sou o bom Pastor; o bom Pastor dá a sua vida pelas ovelhas." Está em João 10:11.
 
 **Na tela:** lista com três itens: "Não promete vida sem dor", "Não promete prosperidade", "Não é fórmula". Depois, o versículo de João 10:11 com a referência.
 
@@ -81,9 +81,9 @@ Vamos orar juntos. Senhor, tu és o meu pastor. Hoje eu escolho confiar em ti. L
 ### 10. Encerramento (7:00 a 7:35)
 
 **Narração:**
-Um lembrete: este vídeo é devocional e não substitui ajuda profissional, médica ou pastoral. Se o peso estiver grande demais, converse com um médico, um psicólogo ou um líder de confiança. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. Leia o texto completo em ateladoreino.com, onde também está um plano de seis dias para meditar no salmo. E se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. Um abraço, Leonardo Paiva, A Tela do Reino.
+Um lembrete: este vídeo é devocional e não substitui ajuda profissional, médica ou pastoral. Se o peso estiver grande demais, converse com um médico, um psicólogo ou um líder de confiança. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja os salmos para ler antes de dormir. Um abraço, Leonardo Paiva, A Tela do Reino.
 
-**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188". Depois o endereço "ateladoreino.com" e o botão de inscrição do canal.
+**Na tela:** aviso escrito: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral. CVV: 188". Depois o endereço "ateladoreino.com" e o botão de inscrição do canal. Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
 ## Descrição do vídeo
 
@@ -110,6 +110,14 @@ Citações bíblicas: Almeida Revista e Corrigida (ARC).
 Inscreva-se no canal A Tela do Reino. Instagram: A Tela do Reino.
 
 Leonardo Paiva, A Tela do Reino.
+
+## Playlist
+
+Oração: como orar e orações para o dia a dia (em `youtube-canal.json`; acrescentar o id depois do envio).
+
+## Comentário fixado
+
+No Salmo 23:4, Davi deixa de falar sobre Deus e passa a falar com ele: "tu estás comigo". Plano de leitura da Bíblia 2027 grátis: https://ateladoreino.com/guias/plano-2027/?utm_source=youtube&utm_medium=social&utm_campaign=comentario
 
 ## Ideia de miniatura
 
