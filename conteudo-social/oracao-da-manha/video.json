@@ -28,7 +28,7 @@
       "cenas": [
         {
           "tipo": "versiculo",
-          "citacao": "Pela manhã, ouvirás a minha voz, ó Senhor",
+          "citacao": "Pela manhã, ouvirás a minha voz, ó Senhor…",
           "ref": "Salmos 5:3",
           "busca": "sunrise hills mist"
         },
@@ -84,7 +84,7 @@
         },
         {
           "tipo": "versiculo",
-          "citacao": "Faze-me ouvir a tua benignidade pela manhã, pois em ti confio",
+          "citacao": "Faze-me ouvir a tua benignidade pela manhã, pois em ti confio…",
           "ref": "Salmos 143:8",
           "busca": "sunrise meadow dew"
         }
@@ -189,12 +189,12 @@
           "tipo": "texto",
           "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
           "busca": "open notebook morning table",
-          "peso": 3
+          "peso": 4
         },
         {
           "tipo": "arte",
           "busca": "calm morning lake",
-          "peso": 8
+          "peso": 10
         }
       ]
     }

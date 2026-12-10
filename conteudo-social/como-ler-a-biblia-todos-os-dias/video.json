@@ -34,7 +34,7 @@
         },
         {
           "tipo": "versiculo",
-          "citacao": "Toda Escritura divinamente inspirada é proveitosa para ensinar",
+          "citacao": "Toda Escritura divinamente inspirada é proveitosa para ensinar…",
           "ref": "2 Timóteo 3:16",
           "busca": "window light curtain morning"
         },
@@ -181,12 +181,12 @@
           "tipo": "texto",
           "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
           "busca": "open notebook morning table",
-          "peso": 3
+          "peso": 4
         },
         {
           "tipo": "arte",
           "busca": "calm hills sunrise",
-          "peso": 8
+          "peso": 10
         }
       ]
     }

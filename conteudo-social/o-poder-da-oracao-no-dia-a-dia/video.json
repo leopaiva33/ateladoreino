@@ -28,7 +28,7 @@
       "cenas": [
         {
           "tipo": "versiculo",
-          "citacao": "Senhor, ensina-nos a orar",
+          "citacao": "…Senhor, ensina-nos a orar…",
           "ref": "Lucas 11:1",
           "busca": "hills path sunrise"
         },
@@ -173,12 +173,12 @@
           "tipo": "texto",
           "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
           "busca": "open notebook morning table",
-          "peso": 3
+          "peso": 4
         },
         {
           "tipo": "arte",
           "busca": "calm field sunset",
-          "peso": 8
+          "peso": 10
         }
       ]
     }
