@@ -1124,6 +1124,231 @@
       }
     ]
   },
+  "5.2": {
+    "busca": "quiet bedroom morning light",
+    "escolhida": {
+      "id": "pixabay-5484463",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/room-bedroom-sandals-quiet-calm-5484463/",
+      "fotografo": "harrypham2000",
+      "fotografo_url": "https://pixabay.com/users/harrypham2000-13351572/",
+      "alt": "room, bedroom, sandals, quiet, calm, serene, peaceful, meditation, zen",
+      "src": "https://pixabay.com/get/g239babffc967982c3053f81d80ff0193df5ecedbcb2d7c4ce4a8c1a50770a367fdcf8ef32fd80881a0cf3cc43e3514e6c73219e0af915b6177467d3ffc844bd5_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gfc93433f39e124e17321e943ea382cb912feccf1396919719ca2d4761b9d3e05de72f03bd497feb49798a76d3c3153958d10700806347618bc557c4c936077b7_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-5484463",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/room-bedroom-sandals-quiet-calm-5484463/",
+        "fotografo": "harrypham2000",
+        "fotografo_url": "https://pixabay.com/users/harrypham2000-13351572/",
+        "alt": "room, bedroom, sandals, quiet, calm, serene, peaceful, meditation, zen",
+        "src": "https://pixabay.com/get/g239babffc967982c3053f81d80ff0193df5ecedbcb2d7c4ce4a8c1a50770a367fdcf8ef32fd80881a0cf3cc43e3514e6c73219e0af915b6177467d3ffc844bd5_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfc93433f39e124e17321e943ea382cb912feccf1396919719ca2d4761b9d3e05de72f03bd497feb49798a76d3c3153958d10700806347618bc557c4c936077b7_640.jpg"
+      },
+      {
+        "id": "pixabay-6687144",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/girl-woman-model-style-fashion-6687144/",
+        "fotografo": "nguyenhonstudio",
+        "fotografo_url": "https://pixabay.com/users/nguyenhonstudio-23737724/",
+        "alt": "girl, woman, model, style, fashion, female, portrait, girl, girl, girl, girl, woman, woman, model, model, model, model, model",
+        "src": "https://pixabay.com/get/g7c55d40dc7ded821ee30ddee0e25d61555e0b46702e7587807aab1bfa099161299edd112acad593c1a3cc7acd2dabee7b7031911e0a8b6ec16b96950100d1885_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2b88a1bcada4d53555a6ae572099a49c411f9f5e97ac2ea74abc5493f1abf5affa488ba3b886f7ca4a5e3abbeddff63dd704fac04a7eabfe0661515dc9d8d6c0_640.jpg"
+      },
+      {
+        "id": "pixabay-2197947",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/woman-asleep-girl-sleep-bed-cozy-2197947/",
+        "fotografo": "Claudio_Scott",
+        "fotografo_url": "https://pixabay.com/users/Claudio_Scott-4913238/",
+        "alt": "woman, asleep, girl, sleep, bed, cozy, tired, rest, resting, sleeping, sleeping woman, dreams, young woman, pillow, blanket, bedroom, sleeping beauty, morning, relax, sleep, sleep, sleep, sleep, sleep, sleeping, sleeping",
+        "src": "https://pixabay.com/get/g5994a04b7a2eeeb70cb8187debdda27f82986a8e7cfbcd9306edc3cbd9cc76fbe6ec2aa6284a173f20b7d32a5510a796f3585d191299ef44469436b96f674e04_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1c66133c585eadef1425d3b9f9ba87c3dfdb38712c58fd5c89557fb37cdbb7b89b13579c1e53244456341cd82495c2f9478d49407ddf786750ca94a069f5c02b_640.jpg"
+      },
+      {
+        "id": "pixabay-1284041",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-macbook-laptop-working-1284041/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "coffee, cup, macbook, laptop, working, breakfast, bed, bedroom, morning, computer, break, white, home, clean, lifestyle, coffee cup, minimal",
+        "src": "https://pixabay.com/get/gc25dc31300a073ecea5ce60d354458a3dae988fca863b1e06c3c223eb5bab38cf84c68c1e62dc5b7c5b96d1923765a445e4d7531212b0aa30e853f8b8635367b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9063e52bb5d5a1798c69aeaa770edea8e4eeb01312171f9cfda00e45a3ec270549aecba71133af6a9a81c01fd44f2ea56786d979d3d74bb988da82b51c061962_640.jpg"
+      },
+      {
+        "id": "pixabay-2980690",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/time-alarm-clock-clock-watch-hours-2980690/",
+        "fotografo": "JESHOOTS-com",
+        "fotografo_url": "https://pixabay.com/users/JESHOOTS-com-264599/",
+        "alt": "time, alarm clock, clock, watch, hours, minutes, old, seconds, alarm, deadline, midnight, analog clock, retro, vintage, timepiece, time, time, time, time, time, clock, clock, clock, watch, watch",
+        "src": "https://pixabay.com/get/g44dff544a9b854e1f73e5b7894bc727177bbc6a40e76c8bcbcae727e749af6e1daafe5807ab797f725e747c5cda1144a044f189df49f49259e162cac88ca98a7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3bc1fa81062a3ea6b7dca272ce16be608fa1209e4d563763ff674933ad3a5c5136107c5e2bf453ad0c765b3ea4fac1c2e682296c17b6898106a05a8f58cda6e0_640.jpg"
+      },
+      {
+        "id": "pixabay-1822497",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/happy-valentines-day-couple-lying-1822497/",
+        "fotografo": "sasint",
+        "fotografo_url": "https://pixabay.com/users/sasint-3639875/",
+        "alt": "happy valentines day, couple, lying, bed, sleeping, honeymoon, rest, relaxation, happiness, wife, husband, woman, man, relationship, together, love, romance, asian, lifestyle, home, comfortable, bedroom, morning, portrait",
+        "src": "https://pixabay.com/get/g6ef823ff2ddf46e0ee702d555521c804bd471c0e7fd45aeaf8e5be30481a84b203ad6fd3789edc3f8cceb121226fce6a06382c04777e05ba013f23fa4f42adbd_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf94a87efa38cfd0b615b00e01b759ae4efaacf6d66d083fc3e9cd6336689ec6ff08cb1289a3240ab2154357e696a10a3632b4304fd24032f40db747dfcc135b5_640.jpg"
+      }
+    ]
+  },
+  "5.3": {
+    "busca": "still lake mountains",
+    "escolhida": {
+      "id": "pixabay-7110299",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/wooden-bench-seat-sea-ocean-water-7110299/",
+      "fotografo": "HeckiMG",
+      "fotografo_url": "https://pixabay.com/users/HeckiMG-24974271/",
+      "alt": "wooden bench, seat, sea, ocean, water, delay, calm, landscape, outdoors, nature, relaxation, deceleration, hd background, sea, delay, calm, calm, calm, calm, calm",
+      "src": "https://pixabay.com/get/ga6230434f3a9e0d4ecf697e963ccad9fe96154233605a82a9ab16c336ae7fc346a612f9341e10799526662da1e228f3a81ef45734c5ced0ea3ebc975e16da0b5_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g4545318e94bfa4a6bb8168758a91277675f61a303ad8a7968f3c528c97f9d98857223ca41538f09400e269b267757a91090fc9b701c9473e3bbd328278882cd8_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-10338948",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunrise-quebec-lake-water-outdoors-10338948/",
+        "fotografo": "NUNZG",
+        "fotografo_url": "https://pixabay.com/users/NUNZG-38523823/",
+        "alt": "sunrise, quebec, lake, water, outdoors, boat, calm, morning, nature, reflection, sky, scenic, morning calm, silence, lonely, canoe, pond, light reflection, calm water, beautiful landscape, geographic location",
+        "src": "https://pixabay.com/get/g84ddb3eb0d67469fc4245152f30b7b1257e6aba4b6f685cf51fdc56a0b8c0ba85cec2b8b13bf9cb9ad97e27f781c0cb01c09e490e79e8291c026c26c8469951d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g57efb914928d5e82494a71cf1f932a142f9ed35b1a16874496571b5b19d9631bd45d63605b3ff763d04c7a5f694db0a08a2d585e4ab35c62adea21190f6ecda7_640.jpg"
+      },
+      {
+        "id": "pixabay-7110299",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/wooden-bench-seat-sea-ocean-water-7110299/",
+        "fotografo": "HeckiMG",
+        "fotografo_url": "https://pixabay.com/users/HeckiMG-24974271/",
+        "alt": "wooden bench, seat, sea, ocean, water, delay, calm, landscape, outdoors, nature, relaxation, deceleration, hd background, sea, delay, calm, calm, calm, calm, calm",
+        "src": "https://pixabay.com/get/ga6230434f3a9e0d4ecf697e963ccad9fe96154233605a82a9ab16c336ae7fc346a612f9341e10799526662da1e228f3a81ef45734c5ced0ea3ebc975e16da0b5_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4545318e94bfa4a6bb8168758a91277675f61a303ad8a7968f3c528c97f9d98857223ca41538f09400e269b267757a91090fc9b701c9473e3bbd328278882cd8_640.jpg"
+      },
+      {
+        "id": "pixabay-4296587",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mist-lake-cottage-mountains-4296587/",
+        "fotografo": "wolkee",
+        "fotografo_url": "https://pixabay.com/users/wolkee-12851246/",
+        "alt": "mist, lake, cottage, mountains, salzkammergut, austria, nature, landscape",
+        "src": "https://pixabay.com/get/g7360c438a329ff5633891cb8f409c52290194c79bb5c239867fea8b068173b716e615d67a9d97e44ac4eb17b4f5af4fe433a5176d4327c9934fdffb15f2fe6f3_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfeb3741c2be8c28ac09efcdb87b57f98957ac25d9107515e3af5253498ceba83125bcd01d3655f68d459884c22715dbe670eea70d204724d9d314329a4021377_640.jpg"
+      },
+      {
+        "id": "pixabay-375609",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-branches-silhouettes-mountains-375609/",
+        "fotografo": "ludi",
+        "fotografo_url": "https://pixabay.com/users/ludi-300249/",
+        "alt": "lake, branches, silhouettes, mountains, fog, haze, mist, reflection, water reflection, mirroring, nature reserve, africa, water, landscape, south africa, nature, reflection, africa, africa, africa, africa, africa, south africa, south africa, south africa",
+        "src": "https://pixabay.com/get/ga2196c6a0442a451c0763f4892c547019ebecf79cb7e1bad2eb1eb1d985bf7aaa5ee1647321e34680ac8f3e165d2bf1ee8ad996164aed77663ccb6dd954c466b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge58430c6010480edad28a5939f9ee23d955af5533ec1922d8625464405bc3d3943cc32fd4e07b0f60bab81464c251b03_640.jpg"
+      },
+      {
+        "id": "pixabay-7553642",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-fog-nature-water-tree-7553642/",
+        "fotografo": "강춘성",
+        "fotografo_url": "https://pixabay.com/users/강춘성-15738132/",
+        "alt": "lake, fog, nature, water, tree, reflection, mountain, forest, landscape, fog, fog, nature, nature, nature, nature, nature, landscape",
+        "src": "https://pixabay.com/get/g1a24ce25a8e3b3feb9fda48de29e5c5104753b56c2c406b6e0b713ef35280d2c484750f8f82039d4515994674dd547d5e4bb7244dcc0fd8f3d7587f05ac0ac1d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g43e6ee3aa31cecb6de8b9428795f84a660c613f8a5c978ced7261e5d3ad1ff3162dba6209ac77a7d626b90de86a88195d1f6c2e5eca70fd3ccdefe5ef5e1f998_640.jpg"
+      },
+      {
+        "id": "pixabay-9597902",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-nature-mountains-landscape-9597902/",
+        "fotografo": "Arturo_Anez",
+        "fotografo_url": "https://pixabay.com/users/Arturo_Anez-20351946/",
+        "alt": "lake, nature, mountains, landscape, mountain lake, water, lake district, forest, switzerland, england",
+        "src": "https://pixabay.com/get/gee31dedc1ec0f2a19faa20bf6cba9aac90a90b4d40ce910d684a5b51b2e2fc484df93e1aaf5f06f877abb339f175b31d30c44fd87d99cdac1601465474b57875_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g608dae0cf804ecd782cc2abfd75609d02540d4cb501b739b360eddf63739abea464c11734e3189f7f104802f434e5625e33f6988d8c51a9b9784117e3b9839c2_640.jpg"
+      }
+    ]
+  },
+  "5.4": {
+    "busca": "small plant sunlight",
+    "escolhida": {
+      "id": "pixabay-9119968",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/country-riding-grass-sandgras-9119968/",
+      "fotografo": "Nennieinszweidrei",
+      "fotografo_url": "https://pixabay.com/users/Nennieinszweidrei-10084616/",
+      "alt": "country riding grass, sandgras, land reed, grass, forest reed, reeds, calamagrostis, nature, grasses, grass flower",
+      "src": "https://pixabay.com/get/g763994ef3d30826a4cabf7deff65ead7a0d1716452c7928b0d49bc507884dbfe03eb9e6ea053ab68163a9c336147938898603d777ff62813ffbd8c2dffcfe474_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gfe49b5810ae5eb3cc2d5d81566244017a9b031c8e0257ac3667c750203247d1c90c88c61d33b99d1e3e7a5a2779f5a0b158149d02a6ba6cd480f60918fc32677_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-10567380",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/dragonfly-insect-wings-macro-10567380/",
+        "fotografo": "Andhoj",
+        "fotografo_url": "https://pixabay.com/users/Andhoj-7200068/",
+        "alt": "dragonfly, insect, wings, macro, wildlife, nature, close-up, bokeh, dark background, perched, summer, flower bud, odonata, transparent wings, entomology",
+        "src": "https://pixabay.com/get/g587984fb7a1d76b7adf1997dd3329f44d6c263dd0e45e0eab854fdff63595be6c89c488e5b39717618ef2b27555f85c0abe9bb773477fd68a0032fffacb53521_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gee195d962a9b7b1c769bf4b49df3fae0eca50d13f7ac479c11f3fe5ee908277b9f00e99f05cc96cd3c51ce1afd2d7d075f3ca701ea10621ad33592926d660741_640.jpg"
+      },
+      {
+        "id": "pixabay-9119968",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/country-riding-grass-sandgras-9119968/",
+        "fotografo": "Nennieinszweidrei",
+        "fotografo_url": "https://pixabay.com/users/Nennieinszweidrei-10084616/",
+        "alt": "country riding grass, sandgras, land reed, grass, forest reed, reeds, calamagrostis, nature, grasses, grass flower",
+        "src": "https://pixabay.com/get/g763994ef3d30826a4cabf7deff65ead7a0d1716452c7928b0d49bc507884dbfe03eb9e6ea053ab68163a9c336147938898603d777ff62813ffbd8c2dffcfe474_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfe49b5810ae5eb3cc2d5d81566244017a9b031c8e0257ac3667c750203247d1c90c88c61d33b99d1e3e7a5a2779f5a0b158149d02a6ba6cd480f60918fc32677_640.jpg"
+      },
+      {
+        "id": "pixabay-10509866",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/leaf-green-snail-nature-macro-10509866/",
+        "fotografo": "Romain_P19",
+        "fotografo_url": "https://pixabay.com/users/Romain_P19-33038087/",
+        "alt": "leaf, green, snail, nature, macro, close-up, animal, plant, forest, organism, mollusk, shadow, surface, sunlight, texture, environment, small, preserve, beauty, environmental conservation",
+        "src": "https://pixabay.com/get/gb09f953bf435e7b7559674c4fc7c8097a21d882edfb8b58b572d47160e4543f0bdf776254c14d34061021562cb094e73ab5e948c4ae393851af7a9b8c14681e4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g57af1aabdde0f987812320b8048fdbee037671ad1e137dcda844e9a0a6748a854c96ff4827a2fc3c26208095bdbf9d4fbfa7f9cd38f8f626cc963867e4bbdbea_640.jpg"
+      },
+      {
+        "id": "pixabay-4117097",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fall-macro-meadow-mushrooms-4117097/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "fall, macro, meadow, mushrooms, close up, season, floor, light, sun, green, colour, nature, garden, flora",
+        "src": "https://pixabay.com/get/gf8736e99b3bfa71d70fe864319b9c77d4118f90ebb3afa9f29d66d35c8d16c2b59f39170e500c1d09998f5a6264c09a44521514b729f641ff2e81e71aeebdfdb_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5464ce2e59cc4a3b6650f26443ad0caa8f8c5bfcccbe7c2b92479624a98586bcec08b2625ab110690f64cb5fa3fe4807e8afd067eb8fd69477abb40dc966534c_640.jpg"
+      },
+      {
+        "id": "pixabay-179493",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/ladybug-beetle-plant-179493/",
+        "fotografo": "ADD",
+        "fotografo_url": "https://pixabay.com/users/ADD-44917/",
+        "alt": "ladybug, beetle, plant, ornamental plant, south park, dusseldorf, light, nature, the shade, photomontage, germany",
+        "src": "https://pixabay.com/get/g9aafe0496c51a7f7c74823cf76bcc5b3982143dade7bbb08bb381cac9ea99a07b41c4842389308e0f228f5e470a08a9cc87b41e6da0ac49e5b51cdceb5d29be1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9a9476c97115a0383fb59dbf0a8faab697b2705d40ac45ab3116b822e727a44fa8327cd70b9ae1f4cec8e6fba0e010c5_640.jpg"
+      },
+      {
+        "id": "pixabay-8676664",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fly-insect-brachycera-two-winged-8676664/",
+        "fotografo": "Nennieinszweidrei",
+        "fotografo_url": "https://pixabay.com/users/Nennieinszweidrei-10084616/",
+        "alt": "fly, insect, brachycera, two-winged, bluebottle, animal, nature, close up",
+        "src": "https://pixabay.com/get/gc1c46393cc12919ed5f14d74599cedf6c60c0d19581686af0180c9faf983d9366ed903212dac0abec64c5d8246a3aa8620d1c12a247a8e99b47ec6f456b3a05b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/geb94a44767685a0a7768f68745c0f2785592ea311d9b617436934bf4acebcec85acf98067135b7fced308e2e98d04c2218461a9ad214ac44604aa717899fb98c_640.jpg"
+      }
+    ]
+  },
   "6.1": {
     "busca": "sunrise reeds water",
     "escolhida": {
@@ -1421,156 +1646,6 @@
         "alt": "sunset, nature, dusk, water, sun, horizon, clouds, reflection, landscape",
         "src": "https://pixabay.com/get/g94f33db2ca94bb89171bc5ec79077cc4df079eb6ec0e40a1738fb696fc20d8bad28e7ddf9627989823d6dbf321eb5292b916f0694c77da41b3567595590536ed_1280.jpg",
         "miniatura": "https://pixabay.com/get/ged1d9e8e142f5fad25fcc1ec73ce9338088dd1ef20e883086ac73c43b3559f714aa946ea45f27315775fb7bdbc7f2714e9b977fc37c2c99c3dfbd8630e3d1259_640.jpg"
-      }
-    ]
-  },
-  "5.4": {
-    "busca": "small plant sunlight",
-    "escolhida": {
-      "id": "pixabay-9119968",
-      "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/country-riding-grass-sandgras-9119968/",
-      "fotografo": "Nennieinszweidrei",
-      "fotografo_url": "https://pixabay.com/users/Nennieinszweidrei-10084616/",
-      "alt": "country riding grass, sandgras, land reed, grass, forest reed, reeds, calamagrostis, nature, grasses, grass flower",
-      "src": "https://pixabay.com/get/g763994ef3d30826a4cabf7deff65ead7a0d1716452c7928b0d49bc507884dbfe03eb9e6ea053ab68163a9c336147938898603d777ff62813ffbd8c2dffcfe474_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gfe49b5810ae5eb3cc2d5d81566244017a9b031c8e0257ac3667c750203247d1c90c88c61d33b99d1e3e7a5a2779f5a0b158149d02a6ba6cd480f60918fc32677_640.jpg"
-    },
-    "candidatas": [
-      {
-        "id": "pixabay-10567380",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/dragonfly-insect-wings-macro-10567380/",
-        "fotografo": "Andhoj",
-        "fotografo_url": "https://pixabay.com/users/Andhoj-7200068/",
-        "alt": "dragonfly, insect, wings, macro, wildlife, nature, close-up, bokeh, dark background, perched, summer, flower bud, odonata, transparent wings, entomology",
-        "src": "https://pixabay.com/get/g587984fb7a1d76b7adf1997dd3329f44d6c263dd0e45e0eab854fdff63595be6c89c488e5b39717618ef2b27555f85c0abe9bb773477fd68a0032fffacb53521_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gee195d962a9b7b1c769bf4b49df3fae0eca50d13f7ac479c11f3fe5ee908277b9f00e99f05cc96cd3c51ce1afd2d7d075f3ca701ea10621ad33592926d660741_640.jpg"
-      },
-      {
-        "id": "pixabay-9119968",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/country-riding-grass-sandgras-9119968/",
-        "fotografo": "Nennieinszweidrei",
-        "fotografo_url": "https://pixabay.com/users/Nennieinszweidrei-10084616/",
-        "alt": "country riding grass, sandgras, land reed, grass, forest reed, reeds, calamagrostis, nature, grasses, grass flower",
-        "src": "https://pixabay.com/get/g763994ef3d30826a4cabf7deff65ead7a0d1716452c7928b0d49bc507884dbfe03eb9e6ea053ab68163a9c336147938898603d777ff62813ffbd8c2dffcfe474_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gfe49b5810ae5eb3cc2d5d81566244017a9b031c8e0257ac3667c750203247d1c90c88c61d33b99d1e3e7a5a2779f5a0b158149d02a6ba6cd480f60918fc32677_640.jpg"
-      },
-      {
-        "id": "pixabay-10509866",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/leaf-green-snail-nature-macro-10509866/",
-        "fotografo": "Romain_P19",
-        "fotografo_url": "https://pixabay.com/users/Romain_P19-33038087/",
-        "alt": "leaf, green, snail, nature, macro, close-up, animal, plant, forest, organism, mollusk, shadow, surface, sunlight, texture, environment, small, preserve, beauty, environmental conservation",
-        "src": "https://pixabay.com/get/gb09f953bf435e7b7559674c4fc7c8097a21d882edfb8b58b572d47160e4543f0bdf776254c14d34061021562cb094e73ab5e948c4ae393851af7a9b8c14681e4_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g57af1aabdde0f987812320b8048fdbee037671ad1e137dcda844e9a0a6748a854c96ff4827a2fc3c26208095bdbf9d4fbfa7f9cd38f8f626cc963867e4bbdbea_640.jpg"
-      },
-      {
-        "id": "pixabay-4117097",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fall-macro-meadow-mushrooms-4117097/",
-        "fotografo": "jplenio",
-        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
-        "alt": "fall, macro, meadow, mushrooms, close up, season, floor, light, sun, green, colour, nature, garden, flora",
-        "src": "https://pixabay.com/get/gf8736e99b3bfa71d70fe864319b9c77d4118f90ebb3afa9f29d66d35c8d16c2b59f39170e500c1d09998f5a6264c09a44521514b729f641ff2e81e71aeebdfdb_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g5464ce2e59cc4a3b6650f26443ad0caa8f8c5bfcccbe7c2b92479624a98586bcec08b2625ab110690f64cb5fa3fe4807e8afd067eb8fd69477abb40dc966534c_640.jpg"
-      },
-      {
-        "id": "pixabay-179493",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/ladybug-beetle-plant-179493/",
-        "fotografo": "ADD",
-        "fotografo_url": "https://pixabay.com/users/ADD-44917/",
-        "alt": "ladybug, beetle, plant, ornamental plant, south park, dusseldorf, light, nature, the shade, photomontage, germany",
-        "src": "https://pixabay.com/get/g9aafe0496c51a7f7c74823cf76bcc5b3982143dade7bbb08bb381cac9ea99a07b41c4842389308e0f228f5e470a08a9cc87b41e6da0ac49e5b51cdceb5d29be1_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g9a9476c97115a0383fb59dbf0a8faab697b2705d40ac45ab3116b822e727a44fa8327cd70b9ae1f4cec8e6fba0e010c5_640.jpg"
-      },
-      {
-        "id": "pixabay-8676664",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fly-insect-brachycera-two-winged-8676664/",
-        "fotografo": "Nennieinszweidrei",
-        "fotografo_url": "https://pixabay.com/users/Nennieinszweidrei-10084616/",
-        "alt": "fly, insect, brachycera, two-winged, bluebottle, animal, nature, close up",
-        "src": "https://pixabay.com/get/gc1c46393cc12919ed5f14d74599cedf6c60c0d19581686af0180c9faf983d9366ed903212dac0abec64c5d8246a3aa8620d1c12a247a8e99b47ec6f456b3a05b_1280.jpg",
-        "miniatura": "https://pixabay.com/get/geb94a44767685a0a7768f68745c0f2785592ea311d9b617436934bf4acebcec85acf98067135b7fced308e2e98d04c2218461a9ad214ac44604aa717899fb98c_640.jpg"
-      }
-    ]
-  },
-  "5.3": {
-    "busca": "still lake mountains",
-    "escolhida": {
-      "id": "pixabay-7110299",
-      "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/wooden-bench-seat-sea-ocean-water-7110299/",
-      "fotografo": "HeckiMG",
-      "fotografo_url": "https://pixabay.com/users/HeckiMG-24974271/",
-      "alt": "wooden bench, seat, sea, ocean, water, delay, calm, landscape, outdoors, nature, relaxation, deceleration, hd background, sea, delay, calm, calm, calm, calm, calm",
-      "src": "https://pixabay.com/get/ga6230434f3a9e0d4ecf697e963ccad9fe96154233605a82a9ab16c336ae7fc346a612f9341e10799526662da1e228f3a81ef45734c5ced0ea3ebc975e16da0b5_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g4545318e94bfa4a6bb8168758a91277675f61a303ad8a7968f3c528c97f9d98857223ca41538f09400e269b267757a91090fc9b701c9473e3bbd328278882cd8_640.jpg"
-    },
-    "candidatas": [
-      {
-        "id": "pixabay-10338948",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/sunrise-quebec-lake-water-outdoors-10338948/",
-        "fotografo": "NUNZG",
-        "fotografo_url": "https://pixabay.com/users/NUNZG-38523823/",
-        "alt": "sunrise, quebec, lake, water, outdoors, boat, calm, morning, nature, reflection, sky, scenic, morning calm, silence, lonely, canoe, pond, light reflection, calm water, beautiful landscape, geographic location",
-        "src": "https://pixabay.com/get/g84ddb3eb0d67469fc4245152f30b7b1257e6aba4b6f685cf51fdc56a0b8c0ba85cec2b8b13bf9cb9ad97e27f781c0cb01c09e490e79e8291c026c26c8469951d_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g57efb914928d5e82494a71cf1f932a142f9ed35b1a16874496571b5b19d9631bd45d63605b3ff763d04c7a5f694db0a08a2d585e4ab35c62adea21190f6ecda7_640.jpg"
-      },
-      {
-        "id": "pixabay-7110299",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/wooden-bench-seat-sea-ocean-water-7110299/",
-        "fotografo": "HeckiMG",
-        "fotografo_url": "https://pixabay.com/users/HeckiMG-24974271/",
-        "alt": "wooden bench, seat, sea, ocean, water, delay, calm, landscape, outdoors, nature, relaxation, deceleration, hd background, sea, delay, calm, calm, calm, calm, calm",
-        "src": "https://pixabay.com/get/ga6230434f3a9e0d4ecf697e963ccad9fe96154233605a82a9ab16c336ae7fc346a612f9341e10799526662da1e228f3a81ef45734c5ced0ea3ebc975e16da0b5_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g4545318e94bfa4a6bb8168758a91277675f61a303ad8a7968f3c528c97f9d98857223ca41538f09400e269b267757a91090fc9b701c9473e3bbd328278882cd8_640.jpg"
-      },
-      {
-        "id": "pixabay-4296587",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/mist-lake-cottage-mountains-4296587/",
-        "fotografo": "wolkee",
-        "fotografo_url": "https://pixabay.com/users/wolkee-12851246/",
-        "alt": "mist, lake, cottage, mountains, salzkammergut, austria, nature, landscape",
-        "src": "https://pixabay.com/get/g7360c438a329ff5633891cb8f409c52290194c79bb5c239867fea8b068173b716e615d67a9d97e44ac4eb17b4f5af4fe433a5176d4327c9934fdffb15f2fe6f3_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gfeb3741c2be8c28ac09efcdb87b57f98957ac25d9107515e3af5253498ceba83125bcd01d3655f68d459884c22715dbe670eea70d204724d9d314329a4021377_640.jpg"
-      },
-      {
-        "id": "pixabay-375609",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/lake-branches-silhouettes-mountains-375609/",
-        "fotografo": "ludi",
-        "fotografo_url": "https://pixabay.com/users/ludi-300249/",
-        "alt": "lake, branches, silhouettes, mountains, fog, haze, mist, reflection, water reflection, mirroring, nature reserve, africa, water, landscape, south africa, nature, reflection, africa, africa, africa, africa, africa, south africa, south africa, south africa",
-        "src": "https://pixabay.com/get/ga2196c6a0442a451c0763f4892c547019ebecf79cb7e1bad2eb1eb1d985bf7aaa5ee1647321e34680ac8f3e165d2bf1ee8ad996164aed77663ccb6dd954c466b_1280.jpg",
-        "miniatura": "https://pixabay.com/get/ge58430c6010480edad28a5939f9ee23d955af5533ec1922d8625464405bc3d3943cc32fd4e07b0f60bab81464c251b03_640.jpg"
-      },
-      {
-        "id": "pixabay-7553642",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/lake-fog-nature-water-tree-7553642/",
-        "fotografo": "강춘성",
-        "fotografo_url": "https://pixabay.com/users/강춘성-15738132/",
-        "alt": "lake, fog, nature, water, tree, reflection, mountain, forest, landscape, fog, fog, nature, nature, nature, nature, nature, landscape",
-        "src": "https://pixabay.com/get/g1a24ce25a8e3b3feb9fda48de29e5c5104753b56c2c406b6e0b713ef35280d2c484750f8f82039d4515994674dd547d5e4bb7244dcc0fd8f3d7587f05ac0ac1d_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g43e6ee3aa31cecb6de8b9428795f84a660c613f8a5c978ced7261e5d3ad1ff3162dba6209ac77a7d626b90de86a88195d1f6c2e5eca70fd3ccdefe5ef5e1f998_640.jpg"
-      },
-      {
-        "id": "pixabay-9597902",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/lake-nature-mountains-landscape-9597902/",
-        "fotografo": "Arturo_Anez",
-        "fotografo_url": "https://pixabay.com/users/Arturo_Anez-20351946/",
-        "alt": "lake, nature, mountains, landscape, mountain lake, water, lake district, forest, switzerland, england",
-        "src": "https://pixabay.com/get/gee31dedc1ec0f2a19faa20bf6cba9aac90a90b4d40ce910d684a5b51b2e2fc484df93e1aaf5f06f877abb339f175b31d30c44fd87d99cdac1601465474b57875_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g608dae0cf804ecd782cc2abfd75609d02540d4cb501b739b360eddf63739abea464c11734e3189f7f104802f434e5625e33f6988d8c51a9b9784117e3b9839c2_640.jpg"
       }
     ]
   }
