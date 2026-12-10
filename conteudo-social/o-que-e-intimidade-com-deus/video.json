@@ -137,6 +137,12 @@
         },
         {
           "tipo": "versiculo",
+          "citacao": "…entra no teu aposento e, fechando a tua porta, ora a teu Pai…",
+          "ref": "Mateus 6:6",
+          "busca": "quiet bedroom morning light"
+        },
+        {
+          "tipo": "versiculo",
           "citacao": "Aquietai-vos e sabei que eu sou Deus…",
           "ref": "Salmos 46:10",
           "busca": "still lake mountains"

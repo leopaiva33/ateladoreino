@@ -1,8 +1,8 @@
 # Roteiro YouTube: Versículos de força para momentos difíceis
 
 Artigo de origem: `src/content/blog/versiculos-de-forca-para-momentos-dificeis.md`
-Link: https://ateladoreino.com/blog/versiculos-de-forca-para-momentos-dificeis
-Duração prevista: cerca de 7 minutos e 30 segundos (a ~140 palavras por minuto, com 20 segundos finais para a tela final).
+Link: https://ateladoreino.com/blog/versiculos-de-forca-para-momentos-dificeis/
+Duração prevista: cerca de 7 minutos (a ~140 palavras por minuto, com 20 segundos finais para a tela final).
 
 ## Título
 
@@ -22,7 +22,7 @@ Você já leu um versículo de força e sentiu que ele não alcançou a sua dor?
 
 **Na tela:** foto de abertura (árvore firme numa colina, céu de tempestade abrindo com luz dourada). Texto grande: "FORÇA PARA HOJE". Legenda: "6 versículos com contexto". Logo no canto. Faixa discreta no rodapé: "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral." Depois, o texto "Lidos com contexto, devagar e em oração."
 
-### 2. Salmos 46:1: socorro bem presente (0:42 a 1:24)
+### 2. Salmos 46:1: socorro bem-presente (0:42 a 1:24)
 
 **Narração:**
 Muitos versículos famosos foram escritos por pessoas que passavam por provações reais: prisão, perseguição, exílio, perdas. Começamos pelo Salmo 46, versículo 1: "Deus é o nosso refúgio e fortaleza, socorro bem-presente na angústia." Logo depois, o salmo diz: "ainda que a terra se mude", e fala de águas que rugem e de montes que se abalam. Ou seja, a confiança que ele descreve não nasce de um cenário calmo. Como aplicar: quando o problema parecer grande demais, leia o salmo inteiro, devagar. Perceba que o texto não nega o caos. Ele afirma que Deus está presente nele.
@@ -82,10 +82,10 @@ Vamos orar. Senhor, estou cansado e preciso da tua força. Ajuda-me a lembrar qu
 
 **Na tela:** o texto da oração em frases curtas, sobre uma foto calma de céu abrindo.
 
-### 10. Encerramento (6:22 a 7:06)
+### 10. Encerramento (6:22 a 7:11)
 
 **Narração:**
-Este vídeo é devocional e não substitui o cuidado de um médico, de um psicólogo ou de um líder de confiança. Se a tristeza ou o desânimo persistirem, procure ajuda. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e envie para alguém que está atravessando um momento difícil. No próximo vídeo, veja como encontrar paz em meio à ansiedade. Um abraço, Leonardo Paiva, A Tela do Reino.
+Este vídeo é devocional e não substitui o cuidado de um médico, de um psicólogo ou de um líder de confiança. Se a tristeza ou o desânimo persistirem, procure ajuda. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Escolha hoje o texto que mais responde ao que você está vivendo. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e envie para alguém que está atravessando um momento difícil. No próximo vídeo, veja como encontrar paz em meio à ansiedade. Um abraço, Leonardo Paiva, A Tela do Reino.
 
 **Na tela:** o texto "Precisa conversar? CVV: ligue 188 (grátis, 24 horas)." Cartão "Plano de leitura da Bíblia 2027 grátis: link na descrição". Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 
@@ -93,11 +93,11 @@ Este vídeo é devocional e não substitui o cuidado de um médico, de um psicó
 
 Seis versículos de força para momentos difíceis, com o contexto de cada um: Salmos 46:1, Isaías 41:10, Isaías 40:31, 2 Coríntios 12:9, Filipenses 4:13 e Salmos 27:1. Como lê-los sem tirá-los do lugar e um exercício de sete dias.
 
-Leia o texto completo em ateladoreino.com: https://ateladoreino.com/blog/versiculos-de-forca-para-momentos-dificeis
+Leia o texto completo em ateladoreino.com: https://ateladoreino.com/blog/versiculos-de-forca-para-momentos-dificeis/
 
 Capítulos:
 0:00 Abertura
-0:42 Salmos 46:1: socorro bem presente
+0:42 Salmos 46:1: socorro bem-presente
 1:24 Isaías 41:10: não temas
 2:09 Isaías 40:31: renovarão as suas forças
 2:46 2 Coríntios 12:9: a minha graça te basta

@@ -25,7 +25,7 @@
       ]
     },
     {
-      "titulo": "Salmos 46:1: socorro bem presente",
+      "titulo": "Salmos 46:1: socorro bem-presente",
       "cenas": [
         {
           "tipo": "versiculo",
@@ -83,7 +83,7 @@
       "cenas": [
         {
           "tipo": "versiculo",
-          "citacao": "…A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza.",
+          "citacao": "…A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza…",
           "ref": "2 Coríntios 12:9",
           "busca": "flower growing rocks"
         },
@@ -154,7 +154,7 @@
             "Anote uma frase e uma oração",
             "Dia 7: memorize um"
           ],
-          "busca": "notebook pen morning light",
+          "busca": "notebook pencil window light",
           "numerar": false
         }
       ]
@@ -181,18 +181,18 @@
           "tipo": "texto",
           "texto": "Precisa conversar? CVV: ligue 188 (grátis, 24 horas).",
           "busca": "calm sea dusk",
-          "peso": 9
+          "peso": 17.5
         },
         {
           "tipo": "texto",
           "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
-          "busca": "open notebook morning table",
-          "peso": 4
+          "busca": "soft light curtain plant",
+          "peso": 8.3
         },
         {
           "tipo": "arte",
           "busca": "calm hills sunset",
-          "peso": 13
+          "peso": 22.8
         }
       ]
     }
