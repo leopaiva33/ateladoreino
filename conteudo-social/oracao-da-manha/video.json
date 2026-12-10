@@ -1,0 +1,190 @@
+{
+  "slug": "oracao-da-manha",
+  "arte": "public/images/posts/oracao-da-manha.png",
+  "miniatura": {
+    "titulo": "ORAÇÃO DA MANHÃ",
+    "subtitulo": "5 minutos"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Oração da manhã",
+          "busca": "sunrise window coffee cup",
+          "subtitulo": "em 5 minutos",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Entregar o dia a Deus antes das notificações.",
+          "busca": "morning bedroom window light"
+        }
+      ]
+    },
+    {
+      "titulo": "Por que orar de manhã",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Pela manhã, ouvirás a minha voz, ó Senhor",
+          "ref": "Salmos 5:3",
+          "busca": "sunrise hills mist"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "E, levantando-se de manhã muito cedo, estando ainda escuro, saiu, e foi para um lugar deserto, e ali orava.",
+          "ref": "Marcos 1:35",
+          "busca": "dawn desert hills"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Começar o dia orando",
+          "itens": [
+            "Define o foco",
+            "Lembra quem cuida do dia",
+            "Cria um hábito"
+          ],
+          "busca": "morning light trees",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Um roteiro em quatro movimentos",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Quatro movimentos",
+          "itens": [
+            "Agradeça",
+            "Entregue o dia",
+            "Peça o essencial (Mateus 6:11)",
+            "Ouça"
+          ],
+          "busca": "coffee cup sunrise table"
+        }
+      ]
+    },
+    {
+      "titulo": "Um exemplo de cinco minutos",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "1. Agradecer · 2. Entregar · 3. Pedir · 4. Ouvir · 5. Encerrar",
+          "busca": "clock morning light"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Faze-me ouvir a tua benignidade pela manhã, pois em ti confio",
+          "ref": "Salmos 143:8",
+          "busca": "sunrise meadow dew"
+        }
+      ]
+    },
+    {
+      "titulo": "Três orações para usar ou adaptar",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "titulo": "Oração curta",
+          "texto": "Senhor, obrigado por este novo dia. Guia os meus passos.",
+          "busca": "morning sky clouds"
+        },
+        {
+          "tipo": "texto",
+          "titulo": "Oração de entrega",
+          "texto": "Pai, entrego a ti este dia. O que eu não controlo, deixo contigo.",
+          "busca": "open hands sunrise"
+        },
+        {
+          "tipo": "texto",
+          "titulo": "Para um dia difícil",
+          "texto": "Ajuda-me a dar o próximo passo, um de cada vez.",
+          "busca": "path fog morning"
+        }
+      ]
+    },
+    {
+      "titulo": "E nas manhãs corridas?",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Versão mínima",
+          "itens": [
+            "Uma frase ao abrir os olhos",
+            "Uma oração no trajeto",
+            "Um versículo anotado"
+          ],
+          "busca": "bus window morning city",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Um dia corrido não é um dia perdido.",
+          "busca": "sunrise road"
+        }
+      ]
+    },
+    {
+      "titulo": "Dicas para criar o hábito",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Para criar o hábito",
+          "itens": [
+            "Celular longe",
+            "Lugar fixo",
+            "Prepare na véspera",
+            "Comece pequeno",
+            "Ore em voz baixa"
+          ],
+          "busca": "chair window morning"
+        },
+        {
+          "tipo": "texto",
+          "texto": "“Senhor, hoje eu estou sem vontade, mas quero estar contigo.”",
+          "busca": "quiet morning room"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, obrigado por este novo dia. Entrego a ti tudo o que vem pela frente.",
+          "busca": "sunrise open window"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Guia os meus passos hoje. Em ti eu confio. Amém.",
+          "busca": "golden morning field"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Agradecer · entregar · pedir · ouvir",
+          "busca": "morning coffee window",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "open notebook morning table",
+          "peso": 3
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm morning lake",
+          "peso": 6
+        }
+      ]
+    }
+  ]
+}

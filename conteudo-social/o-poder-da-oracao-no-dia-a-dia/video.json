@@ -1,0 +1,176 @@
+{
+  "slug": "o-poder-da-oracao-no-dia-a-dia",
+  "arte": "public/images/posts/o-poder-da-oracao-no-dia-a-dia.png",
+  "miniatura": {
+    "titulo": "ORE NA ROTINA",
+    "subtitulo": "sem complicação"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "O poder da oração",
+          "busca": "window arch light",
+          "subtitulo": "no dia a dia",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Orar é conversar com Deus, com sinceridade e sem fórmulas.",
+          "busca": "morning window light"
+        }
+      ]
+    },
+    {
+      "titulo": "O que Jesus ensinou sobre orar",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Senhor, ensina-nos a orar",
+          "ref": "Lucas 11:1",
+          "busca": "hills path sunrise"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "vosso Pai sabe o que vos é necessário antes de vós lho pedirdes.",
+          "ref": "Mateus 6:8",
+          "busca": "sunlight clouds rays"
+        }
+      ]
+    },
+    {
+      "titulo": "Falar com Deus, não impressionar",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Deus ouve a sinceridade, não o vocabulário.",
+          "busca": "kitchen morning light"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ao volante, atenção na direção: pensamentos curtos e momentos seguros.",
+          "busca": "traffic light city evening"
+        }
+      ]
+    },
+    {
+      "titulo": "Orar ao longo do dia",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Orai sem cessar.",
+          "ref": "1 Tessalonicenses 5:17",
+          "busca": "clock wall light"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Ao longo do dia",
+          "itens": [
+            "Ao acordar (Marcos 1:35)",
+            "Pausas curtas",
+            "No trajeto",
+            "Gratidão à noite",
+            "Intercessão"
+          ],
+          "busca": "bus window city morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Orações curtas para usar hoje",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Orações curtas",
+          "itens": [
+            "Ao acordar: este dia é teu",
+            "Antes de decidir: dá-me sabedoria",
+            "Na tensão: acalma o meu coração",
+            "À noite: obrigado por este dia"
+          ],
+          "busca": "sunset window calm",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Quando a resposta demora",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Não estejais inquietos por coisa alguma; antes, as vossas petições sejam em tudo conhecidas diante de Deus, pela oração e súplicas, com ação de graças.",
+          "ref": "Filipenses 4:6",
+          "busca": "waiting bench sunrise"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…o dever de orar sempre e nunca desfalecer",
+          "ref": "Lucas 18:1",
+          "busca": "path long road"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…a oração feita por um justo pode muito em seus efeitos.",
+          "ref": "Tiago 5:16",
+          "busca": "rain clouds light",
+          "comentario": "Oração não é contrato. É confiança."
+        }
+      ]
+    },
+    {
+      "titulo": "Erros comuns e um desafio",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Erros comuns",
+          "itens": [
+            "Achar que precisa de palavras bonitas",
+            "Só pedir",
+            "Esperar sentir algo",
+            "Desistir depois de um dia ruim"
+          ],
+          "busca": "cloudy sky field",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Desafio de 7 dias: transforme um momento da rotina em pausa de oração.",
+          "busca": "calendar notebook morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Pai, obrigado por me ouvires sem que eu precise de palavras perfeitas.",
+          "busca": "window light quiet room"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ajuda-me a confiar quando a resposta demorar. Amém.",
+          "busca": "sunrise calm sky"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "open notebook morning table",
+          "peso": 3
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm field sunset",
+          "peso": 6
+        }
+      ]
+    }
+  ]
+}
