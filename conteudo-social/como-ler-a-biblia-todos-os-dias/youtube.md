@@ -20,7 +20,7 @@ Duração prevista: cerca de 7 minutos (a ~140 palavras por minuto, com 20 segun
 **Narração:**
 Você quer ler a Bíblia todos os dias, mas não sabe por onde começar? Neste vídeo, você vai ver um caminho simples para começar, um método em quatro passos, um plano pronto de quatro semanas e o que fazer quando perder um dia. Eu sou Leonardo Paiva, da A Tela do Reino. Ler a Bíblia todos os dias é um hábito que se constrói com três coisas: um horário fixo, um ponto de partida simples e um método para entender o que você lê.
 
-**Na tela:** ilustração do artigo, o caminho entre colinas com quatro marcos dourados. Texto grande: "COMO LER A BÍBLIA". Legenda: "todos os dias". Logo "A Tela do Reino" no canto.
+**Na tela:** foto de abertura, o caminho entre colinas com quatro marcos dourados. Texto grande: "COMO LER A BÍBLIA". Legenda: "todos os dias". Logo "A Tela do Reino" no canto. Depois, o texto "Horário fixo, ponto de partida simples e um método."
 
 ### 2. Por que ler todos os dias (0:36 a 1:20)
 
@@ -77,7 +77,7 @@ E quanto tempo leva para criar o hábito? Um estudo publicado no European Journa
 **Narração:**
 Vamos orar juntos. Deus, obrigado por falar comigo por meio da tua Palavra. Abre o meu entendimento, dá-me disciplina para voltar a ela amanhã e ajuda-me a viver o que eu ler. Amém.
 
-**Na tela:** texto da oração em frases curtas sobre a ilustração do caminho.
+**Na tela:** texto da oração em frases curtas sobre uma foto calma.
 
 ### 9. Encerramento (6:29 a 7:04)
 
@@ -121,7 +121,7 @@ Comece por Marcos, 10 a 15 minutos por dia, e se perder um dia, apenas volte no 
 
 ## Ideia de miniatura
 
-- **Imagem:** a ilustração do artigo (caminho entre colinas rumo ao nascer do sol, com quatro marcos dourados), recortada para 16:9, com o sol no terço direito.
+- **Imagem:** a foto de abertura (caminho entre colinas rumo ao nascer do sol, com quatro marcos dourados), recortada para 16:9, com o sol no terço direito.
 - **Texto curto:** "COMECE AQUI" em letras grandes e, embaixo, menor, "ler a Bíblia todo dia".
 - **Cores:** texto creme (`#fff7e8`) com contorno vinho (`#7a1f2b`).
 - **Sem rostos.**

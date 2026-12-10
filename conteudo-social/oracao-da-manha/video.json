@@ -183,18 +183,18 @@
           "tipo": "texto",
           "texto": "Agradecer · entregar · pedir · ouvir",
           "busca": "morning coffee window",
-          "peso": 2
+          "peso": 4
         },
         {
           "tipo": "texto",
           "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
           "busca": "open notebook morning table",
-          "peso": 4
+          "peso": 2
         },
         {
           "tipo": "arte",
           "busca": "still lake dawn reeds",
-          "peso": 10
+          "peso": 9
         }
       ]
     }

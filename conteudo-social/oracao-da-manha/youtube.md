@@ -20,12 +20,12 @@ Duração prevista: cerca de 7 minutos (a ~140 palavras por minuto, com 20 segun
 **Narração:**
 Qual é a primeira coisa que você faz ao acordar? Neste vídeo, você vai ver por que orar cedo, um roteiro de cinco minutos e três orações para usar ou adaptar. Eu sou Leonardo Paiva, da A Tela do Reino. Muita gente pega o celular e, em poucos minutos, a cabeça já está cheia de pendências. A oração da manhã é um momento curto para entregar o dia a Deus.
 
-**Na tela:** ilustração do artigo (nascer do sol sobre colinas, janela aberta e uma xícara fumegante). Texto grande: "ORAÇÃO DA MANHÃ". Legenda: "em 5 minutos". Logo no canto.
+**Na tela:** foto de abertura (nascer do sol sobre colinas, janela aberta e uma xícara fumegante). Texto grande: "ORAÇÃO DA MANHÃ". Legenda: "em 5 minutos". Logo no canto. Depois, o texto "Entregar o dia a Deus antes das notificações."
 
 ### 2. Por que orar de manhã (0:30 a 1:26)
 
 **Narração:**
-A Bíblia mostra vários exemplos de oração no início do dia. O salmista diz ao Senhor: "Pela manhã ouvirás a minha voz, ó Senhor", no Salmo 5, versículo 3. Jesus, em Marcos 1:35, levantou-se de manhã muito cedo e foi a um lugar deserto para orar. E o livro de Lamentações lembra que as misericórdias de Deus "novas são cada manhã", no capítulo 3, versículo 23. Isso não significa que só a oração da manhã vale. Deus ouve a qualquer hora. Mas começar o dia orando tem benefícios práticos. Define o foco antes de as demandas chegarem. Lembra que o dia está nas mãos de Deus, e não depende só do seu esforço. E cria um hábito ligado a algo que você já faz todos os dias: acordar.
+A Bíblia mostra vários exemplos de oração no início do dia. O salmista diz ao Senhor: "Pela manhã, ouvirás a minha voz, ó Senhor", no Salmo 5, versículo 3. Jesus, em Marcos 1:35, levantou-se de manhã muito cedo e foi a um lugar deserto para orar. E o livro de Lamentações lembra que as misericórdias de Deus "novas são cada manhã", no capítulo 3, versículo 23. Isso não significa que só a oração da manhã vale. Deus ouve a qualquer hora. Mas começar o dia orando tem benefícios práticos. Define o foco antes de as demandas chegarem. Lembra que o dia está nas mãos de Deus, e não depende só do seu esforço. E cria um hábito ligado a algo que você já faz todos os dias: acordar.
 
 **Na tela:** Salmos 5:3 e Marcos 1:35, cada um com a citação e a referência. Depois, lista: "Define o foco", "Lembra quem cuida do dia", "Cria um hábito".
 
@@ -50,14 +50,14 @@ Agora, três orações que você pode usar ou adaptar. Uma oração curta: "Senh
 
 **Na tela:** três cartões com títulos: "Oração curta", "Oração de entrega", "Para um dia difícil", cada um com o texto em frases curtas.
 
-### 6. E nas manhãs corridas? (4:01 a 4:42)
+### 6. E nas manhãs corridas? (4:01 a 4:43)
 
 **Narração:**
-Há manhãs em que não dá tempo de nada. Em vez de desistir, tenha uma versão mínima. Uma frase de oração ao abrir os olhos, como "Senhor, este dia é teu". Uma oração rápida no banho, no trajeto ou enquanto o café fica pronto. Um versículo anotado no celular ou num papel, para reler quando puder. Um dia corrido não é um dia perdido. O importante é voltar ao hábito no dia seguinte, sem culpa. Você não precisa mudar a rotina inteira: escolha um horário, separe cinco minutos e use o roteiro de quatro movimentos.
+Há manhãs em que não dá tempo de nada. Em vez de desistir, tenha uma versão mínima. Uma frase de oração ao abrir os olhos, como "Senhor, este dia é teu". Uma oração rápida no banho, no trajeto ou enquanto o café fica pronto. Um versículo anotado no celular ou num papel, para reler quando puder. Um dia corrido não é um dia perdido. O importante é voltar ao hábito no dia seguinte, sem culpa. Com o tempo, a oração da manhã se torna um ponto de apoio para o dia, mesmo nas semanas mais cheias.
 
 **Na tela:** lista "Versão mínima": "Uma frase ao abrir os olhos", "Uma oração no trajeto", "Um versículo anotado". Depois, a frase "Um dia corrido não é um dia perdido."
 
-### 7. Dicas para criar o hábito (4:42 a 6:05)
+### 7. Dicas para criar o hábito (4:43 a 6:05)
 
 **Narração:**
 Algumas dicas para tornar o hábito mais fácil. Deixe o celular longe da cama: se estiver ao alcance da mão, a atenção vai para ele primeiro. Escolha um lugar fixo: a beira da cama, uma cadeira, perto de uma janela. Prepare tudo na noite anterior, com a Bíblia ou o caderno à vista. Comece pequeno: dois ou três minutos por dia, de forma constante, valem mais do que meia hora uma vez por semana. E, se ajudar, ore em voz baixa: falar ajuda a manter o foco. E se você acordar sem vontade de orar? Isso acontece com todo mundo. Faça uma oração simples e sincera: "Senhor, hoje eu estou sem vontade, mas quero estar contigo." Orar nesses dias também é um ato de confiança.
@@ -66,14 +66,14 @@ E qual é o melhor horário? O melhor horário é o que você consegue manter. P
 
 **Na tela:** lista de dicas, uma por vez: "Celular longe", "Lugar fixo", "Prepare na véspera", "Comece pequeno", "Ore em voz baixa". Depois, a frase sugerida para os dias sem vontade. Por fim: "Melhor horário: o que você consegue manter."
 
-### 8. Oração final (6:05 a 6:25)
+### 8. Oração final (6:05 a 6:26)
 
 **Narração:**
 Vamos orar juntos. Senhor, obrigado por este novo dia. Entrego a ti tudo o que vem pela frente. Dá-me sabedoria nas escolhas, paciência nas conversas e paz no que eu não controlo. Cuida das pessoas que amo. Guia os meus passos hoje. Em ti eu confio. Amém.
 
 **Na tela:** fundo do nascer do sol e da janela aberta. O texto da oração em frases curtas.
 
-### 9. Encerramento (6:25 a 7:00)
+### 9. Encerramento (6:26 a 7:00)
 
 **Narração:**
 Para começar amanhã, escolha um horário, separe cinco minutos e use os quatro movimentos: agradecer, entregar, pedir e ouvir. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e compartilhe com alguém que quer começar o dia com Deus. No próximo vídeo, veja como orar em cinco passos simples. Um abraço, Leonardo Paiva, A Tela do Reino.
@@ -93,9 +93,9 @@ Capítulos:
 2:21 Um exemplo de cinco minutos
 3:16 Três orações para usar ou adaptar
 4:01 E nas manhãs corridas?
-4:42 Dicas para criar o hábito
+4:43 Dicas para criar o hábito
 6:05 Oração final
-6:25 Encerramento
+6:26 Encerramento
 
 Citações bíblicas: Almeida Revista e Corrigida (ARC).
 
@@ -113,7 +113,7 @@ Quatro movimentos para a oração da manhã: agradecer, entregar, pedir e ouvir.
 
 ## Ideia de miniatura
 
-- **Imagem:** a ilustração do artigo (nascer do sol dourado sobre colinas, janela aberta e xícara fumegante), recortada para 16:9, com a xícara no terço direito.
+- **Imagem:** a foto de abertura (nascer do sol dourado sobre colinas, janela aberta e xícara fumegante), recortada para 16:9, com a xícara no terço direito.
 - **Texto curto:** "ORAÇÃO DA MANHÃ" em letras grandes e, embaixo, menor, "5 minutos".
 - **Cores:** texto creme (`#fff7e8`) com contorno vinho (`#7a1f2b`).
 - **Sem rostos.**

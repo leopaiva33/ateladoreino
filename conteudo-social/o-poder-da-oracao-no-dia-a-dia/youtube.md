@@ -61,11 +61,11 @@ Orações simples também são orações. Algumas ideias. Ao acordar: Senhor, es
 **Narração:**
 E quando a resposta demora? Nem sempre recebemos o que esperamos, no tempo que gostaríamos. A Bíblia convida a apresentar os pedidos a Deus com gratidão e fala de uma paz que guarda o coração, em Filipenses 4, versículos 6 e 7. Mas ela não promete que a resposta virá exatamente como pedimos. A oração não é um contrato. Ela pode manter o coração perto de Deus enquanto esperamos.
 
-Jesus contou uma parábola, em Lucas 18:1, sobre "o dever de orar sempre e nunca desfalecer." Persistir na oração não é cansar Deus com repetição. É continuar confiando mesmo quando o cenário ainda não mudou.
+Jesus contou uma parábola, em Lucas 18:1, sobre "o dever de orar sempre e nunca desfalecer…" Persistir na oração não é cansar Deus com repetição. É continuar confiando mesmo quando o cenário ainda não mudou.
 
 E Tiago 5:16 diz que "a oração feita por um justo pode muito em seus efeitos." O texto fala da oração pelos enfermos e lembra o exemplo de Elias. Ser justo, aqui, não significa ser perfeito, e sim viver um relacionamento verdadeiro com Deus, reconhecendo a própria necessidade da graça. O texto encoraja a orar com confiança, mas também não garante que Deus responderá exatamente como pedimos.
 
-**Na tela:** Filipenses 4:6-7 com a referência. Depois, Lucas 18:1 e Tiago 5:16. Texto de apoio: "Oração não é contrato. É confiança."
+**Na tela:** Filipenses 4:6 (citação do versículo 6) com a referência. Depois, Lucas 18:1 e Tiago 5:16. Texto de apoio: "Oração não é contrato. É confiança."
 
 ### 7. Erros comuns e um desafio (5:04 a 6:14)
 
@@ -83,7 +83,7 @@ E quanto tempo orar por dia? Comece com poucos minutos e mantenha a regularidade
 **Narração:**
 A oração não é um privilégio de quem sabe falar bem. É um convite aberto a todos. Vamos orar juntos. Pai, obrigado por me ouvires sem que eu precise de palavras perfeitas. Ensina-me a orar com sinceridade e a lembrar de ti ao longo do dia. Ajuda-me a confiar quando a resposta demorar. Amém.
 
-**Na tela:** texto da oração em frases curtas sobre a ilustração do artigo.
+**Na tela:** texto da oração em frases curtas sobre a foto de abertura.
 
 ### 9. Encerramento (6:38 a 7:09)
 
@@ -125,7 +125,7 @@ Desafio de 7 dias: escolha um momento da rotina (o trajeto, a louça, a fila) e 
 
 ## Ideia de miniatura
 
-- **Imagem:** a ilustração do artigo (pessoa ajoelhada diante da janela em arco iluminada), recortada para 16:9, com a janela no terço direito.
+- **Imagem:** a foto de abertura (pessoa ajoelhada diante da janela em arco iluminada), recortada para 16:9, com a janela no terço direito.
 - **Texto curto:** "ORE NA ROTINA" em letras grandes e, embaixo, menor, "sem complicação".
 - **Cores:** texto creme (`#fff7e8`) com contorno vinho (`#7a1f2b`).
 - **Sem rostos.**
