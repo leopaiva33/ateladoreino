@@ -225,77 +225,77 @@
     ]
   },
   "2.2": {
-    "busca": "dawn desert hills",
+    "busca": "dawn empty hills",
     "escolhida": {
-      "id": "pixabay-629473",
+      "id": "pixabay-8002732",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/sunset-dusk-evening-atmosphere-629473/",
-      "fotografo": "jpeter2",
-      "fotografo_url": "https://pixabay.com/users/jpeter2-697843/",
-      "alt": "sunset, nature, dusk, evening atmosphere, landscapes, sun",
-      "src": "https://pixabay.com/get/g81dc9567b6a6a7be900d18928b52c7d5586b4e8aac29457605c94e76d5a26c413775ba0fe39426559dd58f684d9eaf7e70a8f18327767c89424e8910f5759510_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gc994c33c18a12639d16e132f806b1bd2c845e59200dd7e8bbb4d21c79865d979b5624224239f2ce708ede598c133b032_640.jpg"
+      "pagina": "https://pixabay.com/photos/bridge-road-path-8002732/",
+      "fotografo": "wal_172619",
+      "fotografo_url": "https://pixabay.com/users/wal_172619-12138562/",
+      "alt": "bridge, road, path, bridge, bridge, bridge, bridge, bridge",
+      "src": "https://pixabay.com/get/gfe3f1a58db5d8c468dfcbfaf201f931affc09f5e1a80e6a0e0b6473c068d94ce0872f807ca2c00c6e7c8594f6a9c5d4eeeecdaa7a9ae07f121b779eaafeba2d6_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gf414772b59fb5d87d55a2eda9ae32f60d68c66f1f0f01dd3ea4236f4e8045684521f60f162cb770b211d18c7d5ad8d1ea81c8ec9e253e1046433d0f72e055de9_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-629473",
+        "id": "pixabay-8002732",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/sunset-dusk-evening-atmosphere-629473/",
-        "fotografo": "jpeter2",
-        "fotografo_url": "https://pixabay.com/users/jpeter2-697843/",
-        "alt": "sunset, nature, dusk, evening atmosphere, landscapes, sun",
-        "src": "https://pixabay.com/get/g81dc9567b6a6a7be900d18928b52c7d5586b4e8aac29457605c94e76d5a26c413775ba0fe39426559dd58f684d9eaf7e70a8f18327767c89424e8910f5759510_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gc994c33c18a12639d16e132f806b1bd2c845e59200dd7e8bbb4d21c79865d979b5624224239f2ce708ede598c133b032_640.jpg"
+        "pagina": "https://pixabay.com/photos/bridge-road-path-8002732/",
+        "fotografo": "wal_172619",
+        "fotografo_url": "https://pixabay.com/users/wal_172619-12138562/",
+        "alt": "bridge, road, path, bridge, bridge, bridge, bridge, bridge",
+        "src": "https://pixabay.com/get/gfe3f1a58db5d8c468dfcbfaf201f931affc09f5e1a80e6a0e0b6473c068d94ce0872f807ca2c00c6e7c8594f6a9c5d4eeeecdaa7a9ae07f121b779eaafeba2d6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf414772b59fb5d87d55a2eda9ae32f60d68c66f1f0f01dd3ea4236f4e8045684521f60f162cb770b211d18c7d5ad8d1ea81c8ec9e253e1046433d0f72e055de9_640.jpg"
       },
       {
-        "id": "pixabay-2647463",
+        "id": "pixabay-7015289",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/mountains-landscape-outdoors-sky-2647463/",
-        "fotografo": "12019",
-        "fotografo_url": "https://pixabay.com/users/12019-12019/",
-        "alt": "mountains, landscape, nature, outdoors, sky, clouds, stars, night sky, sunset, sunrise, panorama",
-        "src": "https://pixabay.com/get/g02bc128ee07c61266fefb9fc709a73c385116dcfb94457670131702e0dbb31e9e11e882da6760234c89bcabab094c753e677a16a404f15daa302d168026875ea_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gff30967f9f926ef3383fc3317680ac78cd81942f3a150d5e2283e7900bc9aa554dd7433fb79e1968c74b481248741c184055536aa072047c16900f1f2d14f05e_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-road-desert-nature-7015289/",
+        "fotografo": "Olga_Fil",
+        "fotografo_url": "https://pixabay.com/users/Olga_Fil-24350767/",
+        "alt": "sunset, road, desert, nature, mountains, california, united states of america, asphalt, outdoors",
+        "src": "https://pixabay.com/get/g0ef76ac31cee461a1ac0dcba7137e199fedbd0cf7753eedd4eacf797c1b397e27f2c9bdaab848f21f92829d3c114f653006bd62b079d722e905d282eca1c4c94_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc51118b61078b889a3c3d2f4034b631da03d60f94b46a6d20712a814c253cfe9fd921bade7c11a0da9b179ae027c783a73573f0d8c0c054887d2ba93c71cde19_640.jpg"
       },
       {
-        "id": "pixabay-7259940",
+        "id": "pixabay-1846181",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/boats-flow-sunset-sun-sailboats-7259940/",
-        "fotografo": "Peggychoucair",
-        "fotografo_url": "https://pixabay.com/users/Peggychoucair-1130890/",
-        "alt": "boats, flow, sunset, sun, sailboats, feluks, nile, landscape, evening atmosphere, desert, dune, castle, egypt, bank of the nile, nature, river landscape, mood",
-        "src": "https://pixabay.com/get/ga36ffd2d19f103191ce70f3b7d4cf68bfe73c75894cb0a53e543e3b67baea652cc5e7fb4dbd98b14b9fa802ae24c63df2f28a3797eee2f7d5cffb7a1e9fab89b_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gedb29b44b6a4360f7ef5f550c49f629b60fb3219ce2e41ea3a4d7c60b3ec2f313c1bba02976f5887148be56934bfeb39b41153bd247a1c7a371c1f174548a6ce_640.jpg"
+        "pagina": "https://pixabay.com/photos/asphalt-grass-hills-road-sky-1846181/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "asphalt, grass, hills, nature, road, sky, sunset, travel",
+        "src": "https://pixabay.com/get/g6750fe0409a72492c3b4cfae3f9b24b1bc8feb3c3d1770f0a5459b4c0ffd9fb6aead3a3d64f230784315d04355bdc54e1f5ebab54f3e0fab5037406beaf0879f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g81f26e79a9c2d3370ae49f0e56093343ddcdb684a1ab1e342273b8514eb10034ed7d4213b1f0c4e1a2888387c04b21ec6b0fcfd67fa462fb6e222ccc5f72660b_640.jpg"
       },
       {
-        "id": "pixabay-231796",
+        "id": "pixabay-2309372",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/egypt-sand-sunrise-cairo-landscape-231796/",
-        "fotografo": "imordaf",
-        "fotografo_url": "https://pixabay.com/users/imordaf-117056/",
-        "alt": "egypt, sand, sunrise, cairo, landscape, wilderness, scenery, natural, wild, outdoor, environment, scenic, land, nature, egypt, egypt, egypt, egypt, egypt, cairo, cairo",
-        "src": "https://pixabay.com/get/g7439531f8e1e4a41178945d6bfecfaa9dd40df7847173062f770a9520484550f652942d371bc774b456b36fbc97a95b87589caf4ed5e2acfd84874148e3091dd_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g50ddacc482400e914a30051ed3ecbf600d641b7dbeeb6ca156ffac809ff75c146e8b2743592d701a99dd5e62742664b3_640.jpg"
+        "pagina": "https://pixabay.com/photos/easter-tomb-stone-sunday-sunburst-2309372/",
+        "fotografo": "jeremai",
+        "fotografo_url": "https://pixabay.com/users/jeremai-4387515/",
+        "alt": "easter, tomb, nature, stone, sunday, sunburst, sun, christian, christianity, jesus, christ, religion, holy, faith, celebration, crucifixion, spring, design, holiday, resurrection, yellow spring, yellow sun, yellow design, yellow tomb, yellow stone, yellow celebrate",
+        "src": "https://pixabay.com/get/g1716e0a2fbcc77bf6bb6ecd373c1e0f17ca382665b5eb1dda9a71aed205133c81bc503632bc696870d9c891707d90ff1b7b2f76d33de87a90f94e8ffe87534c2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6375efda135dfbaf7185a83b177857e7cfd18ea7d7e48bff23866c32d8065dbfed25574767e5819e4a358a47079c2d4533537bb98071e03fba9ac7ef59bf8a2e_640.jpg"
       },
       {
-        "id": "pixabay-4775576",
+        "id": "pixabay-4811954",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/desert-mounts-nature-landscape-4775576/",
-        "fotografo": "GidonPico",
-        "fotografo_url": "https://pixabay.com/users/GidonPico-850967/",
-        "alt": "desert, mounts, nature, landscape, rock, sky, travel, clouds, space, israel, sunset, sun, yellow, sunshine, sunrise, sunny, sunlight, summer, light",
-        "src": "https://pixabay.com/get/gb7e67f5f1dc34cd74ef2125d8a9b0e1be3c00b13bcf1cc716bc3290f5b4fc71c4a7ec4c6a7f4f24e872209bacc695f3a05ad40e49f0a575e6b7093b004272dac_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g64f639ff4047ecedbdc736e84ce39dd0c9c61b9c16c4bcc0ee50843861c13992c24df22a5b31518130f80356d23666bdd91d48509ef32fadd0bba8f1568baed1_640.jpg"
+        "pagina": "https://pixabay.com/photos/long-drive-sunset-highway-traffic-4811954/",
+        "fotografo": "Karuvadgraphy",
+        "fotografo_url": "https://pixabay.com/users/Karuvadgraphy-13124451/",
+        "alt": "long drive, sunset, highway, traffic, travel, nature, evening, street, transport, sky, red, long, fantasy, long way, mountains",
+        "src": "https://pixabay.com/get/ge57f6712b5a2f8c6622c3e0db21494d2ade4f3538dad743196b0939e8a8ad46fbb375a55521e4b823808d19d48c47c07a32e394b8463f4bab8f7e2b6d7a8694f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1109a72143316d62f2bada89812d103849eb73a88ee4228f0ad3a07a264cd88bb6cbed0015521aa97d920c932331e2ea8107f730744f074c36f80c760d78d567_640.jpg"
       },
       {
-        "id": "pixabay-7484836",
+        "id": "pixabay-2438807",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/military-watch-tower-military-7484836/",
-        "fotografo": "samirsmier",
-        "fotografo_url": "https://pixabay.com/users/samirsmier-17442339/",
-        "alt": "military watch tower, military, nature, firing zone, negev desert, israel, checkpoint, sunset, desert",
-        "src": "https://pixabay.com/get/gcd693dd0341f6aa0c76972f58356387432b07809f4fdbd0a909ad1d41b69220b395d9d63e86596b6203534e3b828aaac9b1e7cf35c4be39e1fc07958373802c5_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g3fcc71ca3809b2ff64ee3417f0a3fd2b91ca097258989f30a88a5550d92651c19467593f6dfe0d0b442eca6def13fd0810d342d5363dc546cd72ba559eecf6fb_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-bench-solitary-summer-2438807/",
+        "fotografo": "scottyuk30",
+        "fotografo_url": "https://pixabay.com/users/scottyuk30-4128407/",
+        "alt": "sunset, bench, solitary, summer, sitting, calm, nature, scenic",
+        "src": "https://pixabay.com/get/g911f803a81b8a202f3cd8659e10db8017d3930baceaca56c9a9735bb35cad1d87a9a8a8c86e3527c16fd4819903ea80aa6d854a5699deb3b6a642d7d066fa903_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4167415d0c42bab65f5f33e25e7f299597b6b46f1a2789dbfa2f9372e9833418762f1f0bd76745f5131fab982c751e8267714a2882ef0b2849f644bf75cdaa5e_640.jpg"
       }
     ]
   },
@@ -825,27 +825,27 @@
     ]
   },
   "6.1": {
-    "busca": "bus window morning city",
+    "busca": "bus window blur light",
     "escolhida": {
-      "id": "pixabay-8375125",
+      "id": "pixabay-5160909",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/weary-bus-city-tour-valencia-8375125/",
-      "fotografo": "Domihattenberger",
-      "fotografo_url": "https://pixabay.com/users/Domihattenberger-40104971/",
-      "alt": "weary, bus, city, tour, valencia, spain, window, sit, tired, man, transportation, black and white, bus, bus, bus, bus, bus, tired, tired, tired, black and white",
-      "src": "https://pixabay.com/get/g0060ab58147b4c169f6e0dc6c9d4d2611cc8c57271dd81027e97f3e1ed583cb75c374ef213651a11f4f01653a0a5d7ae89d94d75b7373c80b7fe3711561f032e_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g8debf2cb879959a46ed11cebc217bbbc0df6a001346203d9ce2112356c2756b657bc9df4c95aa7eb65b833843b18e95a67c3d4b5205050ca1c96fd9df21cdcc4_640.jpg"
+      "pagina": "https://pixabay.com/photos/bus-sad-car-door-chair-the-handle-5160909/",
+      "fotografo": "Hoangcan",
+      "fotografo_url": "https://pixabay.com/users/Hoangcan-16488555/",
+      "alt": "bus, sad, car door, chair, the handle",
+      "src": "https://pixabay.com/get/g5b9f828a6d8477e3a808eb9a926de7e7557400ccfe9a0896be83bd8e0cccd4841f87997bd5d93fca4bcaeb579fa1316a1f82e0d651807babf7a2c59a6f99533e_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g96caf2a887ae012bd4e4d8d55fc222bbf3b0ce6db11d693c3d00aad1cc3af5930117e004cf255c53610001a9358f2c380bf4cca1984e6266891855d3d9665d4a_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-8375125",
+        "id": "pixabay-5160909",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/weary-bus-city-tour-valencia-8375125/",
-        "fotografo": "Domihattenberger",
-        "fotografo_url": "https://pixabay.com/users/Domihattenberger-40104971/",
-        "alt": "weary, bus, city, tour, valencia, spain, window, sit, tired, man, transportation, black and white, bus, bus, bus, bus, bus, tired, tired, tired, black and white",
-        "src": "https://pixabay.com/get/g0060ab58147b4c169f6e0dc6c9d4d2611cc8c57271dd81027e97f3e1ed583cb75c374ef213651a11f4f01653a0a5d7ae89d94d75b7373c80b7fe3711561f032e_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g8debf2cb879959a46ed11cebc217bbbc0df6a001346203d9ce2112356c2756b657bc9df4c95aa7eb65b833843b18e95a67c3d4b5205050ca1c96fd9df21cdcc4_640.jpg"
+        "pagina": "https://pixabay.com/photos/bus-sad-car-door-chair-the-handle-5160909/",
+        "fotografo": "Hoangcan",
+        "fotografo_url": "https://pixabay.com/users/Hoangcan-16488555/",
+        "alt": "bus, sad, car door, chair, the handle",
+        "src": "https://pixabay.com/get/g5b9f828a6d8477e3a808eb9a926de7e7557400ccfe9a0896be83bd8e0cccd4841f87997bd5d93fca4bcaeb579fa1316a1f82e0d651807babf7a2c59a6f99533e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g96caf2a887ae012bd4e4d8d55fc222bbf3b0ce6db11d693c3d00aad1cc3af5930117e004cf255c53610001a9358f2c380bf4cca1984e6266891855d3d9665d4a_640.jpg"
       },
       {
         "id": "pixabay-1868507",
@@ -854,48 +854,48 @@
         "fotografo": "Pexels",
         "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
         "alt": "bus, passengers, people, seats, metro, commute, commuters, commuting, transportation, travel, vehicle, bus, bus, bus, bus, bus",
-        "src": "https://pixabay.com/get/g1e152548b708543b43b624a407a04e5dc4b43da9fd21b308c946e75da4a8de7a7009c0964c6a4ad07c94aa57856f206dfc767b653cd56f641e03eddacd93913c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g9ef2a69fe6ebd87f947cd12e268ccad7c81da6f9c0466c51e03948611c606acab6196ae3905fa15e4a09232e947183a6dc093fc77f7a260d1f715eb640ea3774_640.jpg"
+        "src": "https://pixabay.com/get/g7dd80c7c6bad8431921d130663d5e1808417974e56b00269d775c7dba3d36f923458414f4b39071a90eb2f390d8289e0e67365e8198613a5551879da895a9967_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0e692ddc9f7a61cff3f5eb9240724bfa9023e695da88ba10dfef5afde254d9f584d55ee37c14b3ba079e76c66fce328bc0281b2fdd5c64538aa8d1de6b2417b0_640.jpg"
       },
       {
-        "id": "pixabay-7710506",
+        "id": "pixabay-3127102",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/nyc-nyc-skyline-nyc-apartment-7710506/",
-        "fotografo": "jothamsutharson",
-        "fotografo_url": "https://pixabay.com/users/jothamsutharson-8715202/",
-        "alt": "nyc, nyc skyline, nyc apartment, new york city, city, city skyline, empire state, urban, apartment, studio apartment, city, apartment, apartment, apartment, apartment, apartment",
-        "src": "https://pixabay.com/get/ge6daefba40e886e4d4127c2d7c0248a6e90fb03521c3bac6dc9659aad562d8132cbe584efc1a97e40e0d3429187a406245454145e2e26b3a1b9ddcacf0eff2b2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/ge1f09fde31f1b90794f43a5dc6e9131009e4f8b78301e47784e80c7eea3e79582af3417bab1959038100d882a59594ea72156ed3517aef24c2220dec3afbccaf_640.jpg"
+        "pagina": "https://pixabay.com/photos/background-bokeh-rain-light-blur-3127102/",
+        "fotografo": "Gam-Ol",
+        "fotografo_url": "https://pixabay.com/users/Gam-Ol-2829280/",
+        "alt": "background, bokeh, rain, light, nature wallpaper, blur, drops, water, night lights, desktop backgrounds, drop, drops of water, free background, 4k wallpaper 1920x1080, laptop wallpaper, cool backgrounds, heat, macro, lights, texture, blurred background, wallpaper hd, beautiful nature, wallpaper, beautiful wallpaper, zoom background, mac wallpaper, full hd wallpaper, brown background, brown water, brown rain, nature, wallpaper 4k, 4k wallpaper, brown light, hd wallpaper, brown texture, free wallpaper, windows wallpaper, nature background, brown night, brown zoom, brown wallpaper, brown bokeh, brown lights",
+        "src": "https://pixabay.com/get/gde78af1705121f6d2ba0eb7ae132a0aa14eaae0d3d71d854d4d3e486380a58b3339c788c7fc47614913d8d1e4612adad5e294bb4fdd8193c61b7d2e95a47f1f0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge275ac04e3de99392c596e80a34a963818549b4683ed975fd2baea1760596c6a73ece9df6db060314caddccea941571c2bad269d36d8bebbda64a178becc88b9_640.jpg"
       },
       {
-        "id": "pixabay-8016675",
+        "id": "pixabay-4682289",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/bus-coach-bridge-tourists-tourism-8016675/",
-        "fotografo": "Surprising_Media",
-        "fotografo_url": "https://pixabay.com/users/Surprising_Media-11873433/",
-        "alt": "bus, coach, bridge, tourists, tourism, running, metallic, urban, river, city, visiting, blue sky, bicyclist, bus, bus, tourism, tourism, tourism, tourism, tourism",
-        "src": "https://pixabay.com/get/g0a278c08f7188e45a04f6c806b9c2b0c0b55c8b0782e80cc436f7ffbbf6a344d636b5a60123c2ce9161630e16cd18319a290e1c6349438364cfc34c40ae60ff2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g3fc35f3a76d2f600865aac5495fd26d51d3f21da70074ab434d7493b4808accc41d2d931a77838147368dbdd72fc580796f7b82d50b39a5d0d4896fbd8c24b24_640.jpg"
+        "pagina": "https://pixabay.com/photos/bokeh-raindrops-window-glass-wet-4682289/",
+        "fotografo": "analogicus",
+        "fotografo_url": "https://pixabay.com/users/analogicus-8164369/",
+        "alt": "bokeh, raindrops, window, glass, nature, beautiful wallpaper, wet, droplets, water, pattern, laptop wallpaper, 4k wallpaper, play of colors, colorful, light, points of light, free background, wallpaper hd, mac wallpaper, free wallpaper, desktop backgrounds, wallpaper 4k, glass window, 4k wallpaper 1920x1080, full hd wallpaper, hd wallpaper, windows wallpaper, abstract, cool backgrounds, closeup, background",
+        "src": "https://pixabay.com/get/g0b0be63c587c3c8688758e08b5dc526cd6d9b4eab6c9405067a1b5a70b6895604b4ac60be73792a5164fc05ed30a2ba2bfa7e4a58e8260d0a7be6679c4e68ac7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g94eea18e877e0ae11d09cc526f4613fc947abb79ee25d4b8376c90facdc0691aaf52c60c3e67fb0104695d0d7a18948e23adc00c271b2dffb2a1767e471e8af9_640.jpg"
       },
       {
-        "id": "pixabay-6257329",
+        "id": "pixabay-6803755",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/india-tamilnadu-tamil-green-forest-6257329/",
-        "fotografo": "Rajmohan09",
-        "fotografo_url": "https://pixabay.com/users/Rajmohan09-21638501/",
-        "alt": "india, tamilnadu, tamil, green, forest, farmer, cycle, portrait, travel, kodaikanal, formers, nature, village, street, workers, trees, farm, landscape, india, india, india, india, india, tamilnadu, tamil, farmer, village",
-        "src": "https://pixabay.com/get/g6b2c3f91752bf0512e74dacc1c250a0c0002749ac0a172bd3cff0e3b5994b3d984661c31c1d82de6dc60edc749234a374e010702582abe68547d69d9116500b2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gcbff9ce6a258c4e1bca5e95f4ecdbb0ab4a5be349cb671ae3d8f533011f9e59cad88246f830c7327cdd9865b61a11473c5cd01935c2129680133d150b5365490_640.jpg"
+        "pagina": "https://pixabay.com/photos/crosswalk-road-city-street-light-6803755/",
+        "fotografo": "Piozard",
+        "fotografo_url": "https://pixabay.com/users/Piozard-21496710/",
+        "alt": "crosswalk, road, city, street light, crosswalk, crosswalk, crosswalk, crosswalk, crosswalk, road, road, road, road, city, city, city, street light, street light",
+        "src": "https://pixabay.com/get/gaea2959d23848cb92259163d789252405d7defca1c6906eb36e8c9dcb4cb84131fca22426efe54149618edd6f20c5fcab39bd29a11d19c4b62de273d973300ff_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9a71329a3098e99c37eab4dc735716ac377975ac2266c87bb161abc5c7c365b1b54bfba3971d8f1da91d62f04913dc24304367a368513dc2c13d4572cb4b707d_640.jpg"
       },
       {
-        "id": "pixabay-431356",
+        "id": "pixabay-5366584",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/toy-car-souvenir-bus-vehicle-toy-431356/",
-        "fotografo": "Studio_Iris",
-        "fotografo_url": "https://pixabay.com/users/Studio_Iris-375969/",
-        "alt": "toy car, souvenir, bus, vehicle, toy, decoration, decor, decorative, close up, bus, bus, bus, bus, bus",
-        "src": "https://pixabay.com/get/g6c11e2f0de4c7ab04584763a5a6c41676402e01076eaf8497799d161717aeb5b5375b2c0518255510c0a3e3007878813d4e7b8ef4787c22e6727ecde863c8f65_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gd662f5d9e8b35e2a9d745717eb478d9edc70a6ffde5380edc6b65bd53dd4f7130b73aa12ed7fd45fe3909deb38a23f69_640.jpg"
+        "pagina": "https://pixabay.com/photos/windshield-rain-glass-surface-5366584/",
+        "fotografo": "AveCalvar",
+        "fotografo_url": "https://pixabay.com/users/AveCalvar-17265152/",
+        "alt": "windshield, rain, glass, surface, raindrops, raining, glass window, wet, moist, nature, splash, water, drops, liquid, window, droplets",
+        "src": "https://pixabay.com/get/gf2522ca4b2a19bd143238705400b28c368ffef9bccef0e41492b3079049a69ceb8de29ae5982b853413f64b18f385f41ac700cfa901bcb2fb7b02b77e07183f8_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6f3b0b4fb39465bde76efe19b8e094908f2de9fc9267f6301653422be60583d422cefb85b70d6bf073d847979981acb11c02363796a12ffcc50cbd3647d6709b_640.jpg"
       }
     ]
   },
@@ -1121,6 +1121,81 @@
         "alt": "chairs, table, contemporary, furniture, indoors, interior design, office, room, spacious, windows, interior decoration, office furniture, meeting room, boardroom, office, office, office, office, office",
         "src": "https://pixabay.com/get/g4fc234fd79069202f0efe52bf501a263a852176728766df9eed8ff0340979fa55babf7a33abc2ed943e65409b97da62275175eabf245a77c3e63ad03021358fc_1280.jpg",
         "miniatura": "https://pixabay.com/get/g2004ae230a5eee236828f5853075ae15775e6c2d428c1a3c4384da251e7b0e7f3909bea6b4ef8415104ddc7d7b157d7f1ad2f59be1fb68f3eaec0b8acb772fdf_640.jpg"
+      }
+    ]
+  },
+  "7.3": {
+    "busca": "sunrise kitchen window",
+    "escolhida": {
+      "id": "pixabay-3243264",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/bowl-tableware-food-container-3243264/",
+      "fotografo": "steve_a_johnson",
+      "fotografo_url": "https://pixabay.com/users/steve_a_johnson-8206634/",
+      "alt": "bowl, tableware, food, nature, container, still life, morning, dawn, breakfast, window, sunrise, nutrition, sunlight, cheerful, spoon, blue food, blue life, blue nutrition, blue breakfast",
+      "src": "https://pixabay.com/get/ga031d17a701640dd78b9269a24c7673696a5ecc7f1fe480bd5622b8c7aba8433f141a325a329946fe5b90e963860ce998dbe63bda266e7d0ebd06a7ec001ef54_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gf219a367228685cbecf0f7c1531e1d8d650048a3c333b2aa5ba5f6860fea66f88c5d7a2013a9ad6df5f66e7f2275ec41db8ce52eb021415d966a19eb76b83be3_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-3243264",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bowl-tableware-food-container-3243264/",
+        "fotografo": "steve_a_johnson",
+        "fotografo_url": "https://pixabay.com/users/steve_a_johnson-8206634/",
+        "alt": "bowl, tableware, food, nature, container, still life, morning, dawn, breakfast, window, sunrise, nutrition, sunlight, cheerful, spoon, blue food, blue life, blue nutrition, blue breakfast",
+        "src": "https://pixabay.com/get/ga031d17a701640dd78b9269a24c7673696a5ecc7f1fe480bd5622b8c7aba8433f141a325a329946fe5b90e963860ce998dbe63bda266e7d0ebd06a7ec001ef54_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf219a367228685cbecf0f7c1531e1d8d650048a3c333b2aa5ba5f6860fea66f88c5d7a2013a9ad6df5f66e7f2275ec41db8ce52eb021415d966a19eb76b83be3_640.jpg"
+      },
+      {
+        "id": "pixabay-2165756",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/kitchen-home-interior-modern-room-2165756/",
+        "fotografo": "ClickerHappy",
+        "fotografo_url": "https://pixabay.com/users/ClickerHappy-324082/",
+        "alt": "kitchen, home, interior, modern, room, floor, furniture, counter, wood, living, kitchen interior, residential, table, brown home, brown kitchen, brown wood, brown room, brown table, brown interior, kitchen, kitchen, kitchen, kitchen, kitchen, home",
+        "src": "https://pixabay.com/get/gc0bf5e50667bd61d8ea03c00d6982c4ab19b5748fcc0a8168a9ff0a735e0c2699b9d3189a3096a977510a3a4552c3ef052e4e400f495309935b169a3c1c4e479_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g556e0478331b59ce29435f6739a9cb78d69abe35f68995afb2db0bd8398dbd245bcb03da126c0899c1188a8c9b7c22d5aec16eebdfe099ba2d8cacb09039e1e7_640.jpg"
+      },
+      {
+        "id": "pixabay-791172",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/tap-black-faucet-kitchen-sink-791172/",
+        "fotografo": "kaboompics",
+        "fotografo_url": "https://pixabay.com/users/kaboompics-1013994/",
+        "alt": "tap, black, nature, faucet, kitchen, sink, interior, design, modern, water",
+        "src": "https://pixabay.com/get/g79a1b9113f8e0a3f8a1ef1b2173ed91ac03c6b47d1229ec8253299409a27ed3e07edf1f9c24fc680de3d4a16045fde2fc1d8b0fb9de16818e445b8dce52b705f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g70b3b12dfce9b72d587b4c19c289979d1efe1dce51f3d23be67cd15fcd33d7919c77f8792c6832384e134f357c75976b_640.jpg"
+      },
+      {
+        "id": "pixabay-1336160",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/kitchen-dining-room-dining-table-1336160/",
+        "fotografo": "midascode",
+        "fotografo_url": "https://pixabay.com/users/midascode-2412635/",
+        "alt": "kitchen, dining room, dining table, furniture, home furniture, interior design, interior decoration, home, luxury kitchen, luxury home interior, home interior, tiles, contemporary, kitchen, kitchen, kitchen, kitchen, kitchen, interior design, home, home",
+        "src": "https://pixabay.com/get/g58eaa8f4c2397fdafd1f485231a33b7998b11ecfd259a3ca901a5c585f4d3d09eed95dede0dab2dac098cb662985bbc6ee7c8d6879dab6ded4ddc6657ed7c490_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9332c5c6df9d1135af48654464c5f88f5c9b438779579fafd7f6adf90fc35df9cdc0e5424e426b6376ea1ce3c6d7e7c1ab7353714b7f9468279e0dd51a5c9572_640.jpg"
+      },
+      {
+        "id": "pixabay-2556000",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cactus-kitchen-design-interior-2556000/",
+        "fotografo": "TheVirtualDenise",
+        "fotografo_url": "https://pixabay.com/users/TheVirtualDenise-5804203/",
+        "alt": "cactus, kitchen, design, interior, table, modern, sink, window, outside, inside, ledge, home, style, house, apartment, wooden, wood, estate, faucet, clean, dining, counter, indoor, lifestyle, brown home, brown house, brown kitchen, brown wood, brown window, brown table, brown design, brown interior, brown clean, cactus, kitchen, kitchen, kitchen, kitchen, kitchen, window, house, apartment",
+        "src": "https://pixabay.com/get/g55aa0edbaca915f351b0a3dc4c7d50b33d5287d50c2758a636ae702bddfe8f7adf7c96d06c0792187afffe45ac0e0673c491e1fb11c04ab69336fa91b844aca4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd8ab53678ac7ea4e4db4f3736bf0ff6c08639ea021f1aca99a5d4e05b65ae98871a4bb7931222daf7621df78453f1d37aed2be5d0c5e759e96ea4c69ae44a251_640.jpg"
+      },
+      {
+        "id": "pixabay-2556022",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/garlic-cactus-window-green-house-2556022/",
+        "fotografo": "TheVirtualDenise",
+        "fotografo_url": "https://pixabay.com/users/TheVirtualDenise-5804203/",
+        "alt": "garlic, cactus, window, green, house, cooking, farm, farmhouse, country, lifestyle, table, nutrition, wooden, plant, design, happy, garden, dinner, agriculture, meal, kitchen, natural, vegetable, home, organic, fresh, healthy, vegetarian, diet, salad, cook, tomato, food, nature, window, window, house, kitchen, kitchen, kitchen, kitchen, kitchen, home",
+        "src": "https://pixabay.com/get/gfab9255c856cf0582ba1318cf453d852d5a9becb7922329e5ea40b5a83ed160d7a0530e8bdb3b060de07938189b554697159d300fe74d92ac3101240e797404f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2dd82a47295d6840ac518afc49108e6e3fd450f5e3779f59bcb4fe908f71bd525d67fe7f58a07aee2459ac6842b3da30c529abf5e8bf431d5dcfbd6ca9b8719b_640.jpg"
       }
     ]
   },
