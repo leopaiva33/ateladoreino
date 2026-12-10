@@ -36,7 +36,7 @@
           "tipo": "versiculo",
           "citacao": "E, levantando-se de manhã muito cedo, estando ainda escuro, saiu, e foi para um lugar deserto, e ali orava.",
           "ref": "Marcos 1:35",
-          "busca": "dawn desert hills"
+          "busca": "dawn empty hills"
         },
         {
           "tipo": "lista",
@@ -71,8 +71,15 @@
       "titulo": "Um exemplo de cinco minutos",
       "cenas": [
         {
-          "tipo": "texto",
-          "texto": "1. Agradecer · 2. Entregar · 3. Pedir · 4. Ouvir · 5. Encerrar",
+          "tipo": "lista",
+          "titulo": "Cinco minutos",
+          "itens": [
+            "Agradecer",
+            "Entregar",
+            "Pedir",
+            "Ouvir",
+            "Encerrar"
+          ],
           "busca": "clock morning light"
         },
         {
@@ -117,7 +124,7 @@
             "Uma oração no trajeto",
             "Um versículo anotado"
           ],
-          "busca": "bus window morning city",
+          "busca": "bus window blur light",
           "numerar": false
         },
         {
@@ -146,6 +153,11 @@
           "tipo": "texto",
           "texto": "“Senhor, hoje eu estou sem vontade, mas quero estar contigo.”",
           "busca": "quiet morning room"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Melhor horário: o que você consegue manter.",
+          "busca": "sunrise kitchen window"
         }
       ]
     },
@@ -182,7 +194,7 @@
         {
           "tipo": "arte",
           "busca": "calm morning lake",
-          "peso": 6
+          "peso": 8
         }
       ]
     }

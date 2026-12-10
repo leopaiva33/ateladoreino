@@ -19,7 +19,7 @@
         {
           "tipo": "texto",
           "texto": "Horário fixo, ponto de partida simples e um método.",
-          "busca": "open bible desk lamp"
+          "busca": "desk lamp warm light"
         }
       ]
     },
@@ -36,13 +36,13 @@
           "tipo": "versiculo",
           "citacao": "Toda Escritura divinamente inspirada é proveitosa para ensinar",
           "ref": "2 Timóteo 3:16",
-          "busca": "reading book window"
+          "busca": "window light curtain morning"
         },
         {
           "tipo": "versiculo",
           "citacao": "…examinando cada dia nas Escrituras se estas coisas eram assim.",
           "ref": "Atos 17:11",
-          "busca": "old books shelf"
+          "busca": "warm lamp desk"
         }
       ]
     },
@@ -57,12 +57,12 @@
             "Horário e lugar fixos",
             "10 a 15 minutos por dia"
           ],
-          "busca": "coffee bible morning table"
+          "busca": "coffee cup window morning"
         },
         {
           "tipo": "texto",
           "texto": "NTLH · NVI · NAA · ARC · ARA: escolha uma que você consiga ler com atenção.",
-          "busca": "books stack light"
+          "busca": "warm lamp table evening"
         }
       ]
     },
@@ -79,7 +79,7 @@
             "Provérbios (31)",
             "Atos, João, Romanos"
           ],
-          "busca": "trail hills signpost"
+          "busca": "trail hills sunrise"
         }
       ]
     },
@@ -95,12 +95,12 @@
             "Pergunte ao texto",
             "Responda com uma ação"
           ],
-          "busca": "notebook pen reading"
+          "busca": "notebook pen coffee"
         },
         {
           "tipo": "texto",
           "texto": "Leia sempre os versículos de antes e de depois.",
-          "busca": "magnifying glass old book"
+          "busca": "notebook pen table"
         }
       ]
     },
@@ -116,12 +116,13 @@
             "Semana 3: Marcos 15 e 16 e Salmos",
             "Semana 4: Filipenses e Salmos"
           ],
-          "busca": "calendar desk morning"
+          "busca": "notebook pen table morning",
+          "numerar": false
         },
         {
           "tipo": "texto",
           "texto": "A Bíblia toda: 1.189 capítulos, de três a quatro por dia em um ano.",
-          "busca": "library warm light"
+          "busca": "window light curtain"
         }
       ]
     },
@@ -158,7 +159,7 @@
         {
           "tipo": "texto",
           "texto": "Deus, obrigado por falar comigo por meio da tua Palavra.",
-          "busca": "open bible window light"
+          "busca": "sunlight window room"
         },
         {
           "tipo": "texto",
@@ -173,7 +174,7 @@
         {
           "tipo": "texto",
           "texto": "Comece hoje: Marcos 1.",
-          "busca": "bible coffee morning",
+          "busca": "coffee cup morning table",
           "peso": 2
         },
         {
@@ -185,7 +186,7 @@
         {
           "tipo": "arte",
           "busca": "calm hills sunrise",
-          "peso": 6
+          "peso": 8
         }
       ]
     }

@@ -12,7 +12,7 @@
         {
           "tipo": "arte",
           "titulo": "O poder da oração",
-          "busca": "window arch light",
+          "busca": "bright window soft light",
           "subtitulo": "no dia a dia",
           "peso": 2
         },
@@ -34,7 +34,7 @@
         },
         {
           "tipo": "versiculo",
-          "citacao": "vosso Pai sabe o que vos é necessário antes de vós lho pedirdes.",
+          "citacao": "…vosso Pai sabe o que vos é necessário antes de vós lho pedirdes.",
           "ref": "Mateus 6:8",
           "busca": "sunlight clouds rays"
         }
@@ -51,7 +51,12 @@
         {
           "tipo": "texto",
           "texto": "Ao volante, atenção na direção: pensamentos curtos e momentos seguros.",
-          "busca": "traffic light city evening"
+          "busca": "car dashboard rain window"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Esqueceu de orar? Volte assim que lembrar, sem culpa.",
+          "busca": "evening window lamp"
         }
       ]
     },
@@ -74,7 +79,7 @@
             "Gratidão à noite",
             "Intercessão"
           ],
-          "busca": "bus window city morning"
+          "busca": "bus window blur"
         }
       ]
     },
@@ -137,7 +142,12 @@
         {
           "tipo": "texto",
           "texto": "Desafio de 7 dias: transforme um momento da rotina em pausa de oração.",
-          "busca": "calendar notebook morning"
+          "busca": "notebook pen table morning"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Poucos minutos, com regularidade.",
+          "busca": "morning field light"
         }
       ]
     },
@@ -168,7 +178,7 @@
         {
           "tipo": "arte",
           "busca": "calm field sunset",
-          "peso": 6
+          "peso": 8
         }
       ]
     }
