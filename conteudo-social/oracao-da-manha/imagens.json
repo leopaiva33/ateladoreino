@@ -1500,77 +1500,77 @@
     ]
   },
   "9.3": {
-    "busca": "calm morning lake",
+    "busca": "still lake dawn reeds",
     "escolhida": {
-      "id": "pixabay-2702172",
+      "id": "pixabay-9456867",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/blue-lake-lake-constance-nature-2702172/",
-      "fotografo": "Nordseher",
-      "fotografo_url": "https://pixabay.com/users/Nordseher-6327161/",
-      "alt": "blue, lake, lake constance, nature, water, landscape, atmospheric, clouds, calm waters, reflection, water reflection, mirroring, boats, lake, lake, lake, lake, lake",
-      "src": "https://pixabay.com/get/gacc98785adc3c00dbdfeb52091b6a6a9c33457732d9a8504cd9b76bbc0d303a9526c62aa53624c6744ee60349d6b6ff452d54430d1fe7b57daf68cce82f8f6a5_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g268310e322b2ae3837c698aaa3614d4775355ff2e7e91e4578c29f3c352beb31fa9d830f9053db502cfc647f33057c49e765a8fad1401152a5da5cd40cc75ff8_640.jpg"
+      "pagina": "https://pixabay.com/photos/sunrise-morning-mood-dawn-mood-9456867/",
+      "fotografo": "ChiemSeherin",
+      "fotografo_url": "https://pixabay.com/users/ChiemSeherin-1425977/",
+      "alt": "sunrise, morning mood, dawn, mood, the atmosphere, morning sky, in the morning, morning light, lake, light, reed, lake landscape, nature, upper bavaria",
+      "src": "https://pixabay.com/get/ge31359464b12e422c11644f4f39866aa3c27e6f236aae16c284a59dea177bba6cb4f2e4a86fd660c91f4f7a3dae00eb138ba3783d35a729065236d0e76491ad9_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gd6e2be33ff22f48f2c817c67ee8cc9419f473acc7e5c364591dec20f1ad4afc10c5be67749ba8262e748d5ab839fd2f742315f1507a5dab546b24e06982266f0_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-2702172",
+        "id": "pixabay-9456867",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/blue-lake-lake-constance-nature-2702172/",
-        "fotografo": "Nordseher",
-        "fotografo_url": "https://pixabay.com/users/Nordseher-6327161/",
-        "alt": "blue, lake, lake constance, nature, water, landscape, atmospheric, clouds, calm waters, reflection, water reflection, mirroring, boats, lake, lake, lake, lake, lake",
-        "src": "https://pixabay.com/get/gacc98785adc3c00dbdfeb52091b6a6a9c33457732d9a8504cd9b76bbc0d303a9526c62aa53624c6744ee60349d6b6ff452d54430d1fe7b57daf68cce82f8f6a5_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g268310e322b2ae3837c698aaa3614d4775355ff2e7e91e4578c29f3c352beb31fa9d830f9053db502cfc647f33057c49e765a8fad1401152a5da5cd40cc75ff8_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunrise-morning-mood-dawn-mood-9456867/",
+        "fotografo": "ChiemSeherin",
+        "fotografo_url": "https://pixabay.com/users/ChiemSeherin-1425977/",
+        "alt": "sunrise, morning mood, dawn, mood, the atmosphere, morning sky, in the morning, morning light, lake, light, reed, lake landscape, nature, upper bavaria",
+        "src": "https://pixabay.com/get/ge31359464b12e422c11644f4f39866aa3c27e6f236aae16c284a59dea177bba6cb4f2e4a86fd660c91f4f7a3dae00eb138ba3783d35a729065236d0e76491ad9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd6e2be33ff22f48f2c817c67ee8cc9419f473acc7e5c364591dec20f1ad4afc10c5be67749ba8262e748d5ab839fd2f742315f1507a5dab546b24e06982266f0_640.jpg"
       },
       {
-        "id": "pixabay-1192669",
+        "id": "pixabay-7595738",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/landscape-summer-sunrise-1192669/",
-        "fotografo": "biancamentil",
-        "fotografo_url": "https://pixabay.com/users/biancamentil-2023852/",
-        "alt": "landscape, summer, sunrise, lighting mood, sun, nature, lake, scenic, landscapes, carinthia, tree, riverbank, water, summer, summer, summer, sunrise, sunrise, sunrise, sunrise, sun, sun, lake, lake, tree, tree, tree, tree, tree",
-        "src": "https://pixabay.com/get/g8ef895a68da6868af3a6ad3929f3cc65defb013abb3de96e1f1254b97da1bea9d91ef3209f49c1ad008593fd338c94c7aa2d4a9ea60b04478dde53f58c14bf6f_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gaf3b971ccc396428f9a233be551d0d383660bb44e210cbefaa32da4c79a8fa51305c401d1d878e5994857ce99387a68b0bb7a521f560de95990e9a48f5d42ca7_640.jpg"
-      },
-      {
-        "id": "pixabay-8686902",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/trees-lake-sunrise-mist-reflection-8686902/",
+        "pagina": "https://pixabay.com/photos/lake-autumn-sunset-fog-forest-7595738/",
         "fotografo": "jplenio",
         "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
-        "alt": "trees, nature background, nature wallpaper, lake, sunrise, mist, reflection, serenity, golden, mountains, calm, woodland, beautiful nature, hd wallpaper, ethereal, morning, 4k, nature, desktop wallpaper, landscape",
-        "src": "https://pixabay.com/get/g2bfad95790573a8966ba54e84e26d1f22defcc842a4862bc527ee31bfdaf00d17d0ffcceb70b8f9af403b430b7576377695463b359a103b608560a6603066049_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g408f506cf387257d98b25adc3c3bae16efd40c4cf3bc703106037bf1eee9f21c652c8eae330a6feecc6d2295126521541902127330621d4aab13dad96f676266_640.jpg"
+        "alt": "lake, autumn, sunset, fog, forest, nature, trees, water, reflection, fall, plants, beautiful, woods, landscape, dusk, grass, twilight, lake, autumn, autumn, autumn, autumn, autumn, sunset, forest, forest, forest, nature, plants, beautiful, beautiful, landscape",
+        "src": "https://pixabay.com/get/gf44fcc97b04307243a54fcd16c470688289d7f8bd020b0fe62eea20568ed222adc3c10bb5be782dd5ddb5d8cb2667c166e0c5f21abd7af0794863ce1cbaf9bf5_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5dbc868ed869089516d6e46f866dcae5a104552ce9277c3acfbf019adf103d306042c7466abd6ea0f4fb00acda7cd7390460d01c5e87bc988f09866f4cc17df0_640.jpg"
       },
       {
-        "id": "pixabay-3091991",
+        "id": "pixabay-3617527",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/nature-tree-fog-waters-snow-lake-3091991/",
+        "pagina": "https://pixabay.com/photos/lake-sunrise-tomorrow-water-3617527/",
+        "fotografo": "Tama66",
+        "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+        "alt": "lake, sunrise, tomorrow, water, reflection, landscape, quiet, mood, dawn, the atmosphere, abandoned, dreamy, empty, sailboat, nature, relaxation",
+        "src": "https://pixabay.com/get/g7e90e287be9d6f8519df808bac76e6ccb18795487f1da0b1f5baa3f4090f6ca136a252050114df6b2cb5450552c19751e3806d8ec51d62b2bf8ee6a44a300108_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3c092cd2c0cae9a2d0bcf53f019965e282890b86817aa6074323b12a1442713d88614345ec81647ffbe1c993f67c4fafb7daec7ea0d5a4f561b55c9d088b72e1_640.jpg"
+      },
+      {
+        "id": "pixabay-3535444",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-fog-foggy-riverbank-water-3535444/",
         "fotografo": "jplenio",
         "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
-        "alt": "nature, tree, fog, waters, snow, lake, water, reflection, panorama, haze, cold, frosty, landscape, winter, wintry, snow, winter, winter, winter, winter, winter",
-        "src": "https://pixabay.com/get/g9e5e3422a648064ea6ea32987b99d2eee08cfeaac90c11b2c686fa9ffd0688f47460ee12c07471f1c0bc3adb8650dd3e153e15b43bab814f114b8444196d32d3_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g762e2efb766b4509abdf1f473301ecae007761fe01c9ab0f12860d9c2882decccde1e432509cc4c44daf460adf4166b91224f670bd5d3f21146b0d6e3965c211_640.jpg"
+        "alt": "lake, fog, foggy, riverbank, water, nature, waters, mood, reflection, heaven, quiet, lighting mood, evening atmosphere, fog, foggy, foggy, foggy, foggy, foggy, heaven",
+        "src": "https://pixabay.com/get/g74536408b199f6701df090de834860e2cb84a0983c83a67e005e629427b418743fbf819e7b0763baae604a98883934dc5450a459222a256f4cf8cd0f0eec5f39_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g124d8b38de0971683ecf8f0cea7fdcb83bb6a4ec6e0dc0a5619df20068e2d89e27ce36423f4e17776a36ec64979129120041586978aba8f8d2f6c1be5b8e5c19_640.jpg"
       },
       {
-        "id": "pixabay-4386497",
+        "id": "pixabay-6959308",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/sea-lake-constance-port-pier-boats-4386497/",
-        "fotografo": "Nordseher",
-        "fotografo_url": "https://pixabay.com/users/Nordseher-6327161/",
-        "alt": "sea, lake constance, port, pier, boats, switzerland, water, gloomy, sky, nature, landscape, clouds, water surface, sea, lake constance, lake constance, port, port, port, pier, boats, boats, switzerland, switzerland, switzerland, switzerland, switzerland, Eschenz, Thurgau, Switzerland",
-        "src": "https://pixabay.com/get/g90fc2bf41c9e2ba4054efb996eeb01e75b307388078da6070cafbaa2e6477d255e77dce6d04b408684a3b52af915e2a8561a83602278980a564f84c009c150d5_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gcb2781b64c23afd8949a45be3e1006bbdd7a0de311ac05ae668ef79f7df6e1fdd255c20b7213dd579a7dda11256580cc37abfe5f3f68b64ae21ab5f7b08c4f25_640.jpg"
+        "pagina": "https://pixabay.com/photos/lake-fog-sunset-nature-trees-6959308/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "lake, fog, sunset, nature, trees, forest, water, reflection, foggy, winter, cold, scenic, dusk, forest, forest, foggy, winter, winter, winter, winter, winter",
+        "src": "https://pixabay.com/get/gb5a63612a8951994ca18f5c11b9b7b5d60b6b9d1120aba94272c13b260c3f1108b2b71e844bce76defb8ed40776731b761bfe52b166c6ac76ed9fd1971999cb7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g91c174378776404b8591959e38490147d55f4ab4e4bb24dced602486f789d0abb740c0714f5995f89e1b8d8c7fab8d6430ac848dd93a53298ef9190c45e8dc23_640.jpg"
       },
       {
-        "id": "pixabay-10338948",
+        "id": "pixabay-5318700",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/sunrise-quebec-lake-water-outdoors-10338948/",
-        "fotografo": "NUNZG",
-        "fotografo_url": "https://pixabay.com/users/NUNZG-38523823/",
-        "alt": "sunrise, quebec, lake, water, outdoors, boat, calm, morning, nature, reflection, sky, scenic, morning calm, silence, lonely, canoe, pond, light reflection, calm water, beautiful landscape, geographic location",
-        "src": "https://pixabay.com/get/gcb1ff0f83c203e90603a0ecf67dba40f584ab19b27248e721b3ef4946943cbf4a48516a1058828d377670a5274a1da645d0727e5ec33c74b4ebe4b93daae69c7_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g7f7a511ae9c14ac45780bb6b6bc1c1e0f3149fe9314c5bc04118c1e76583a20402f802593928af1a2f104b3a913837262d95d9ad4870b3e46f652fb59cbcc83a_640.jpg"
+        "pagina": "https://pixabay.com/photos/water-sun-fog-sunset-sunbeams-5318700/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "water, sun, fog, sunset, sunbeams, heaven, haze, nature, mood, lake, riverbank, web, boat, reed, shine, light, evening atmosphere, landscape, the atmosphere, quiet, romantic, atmospheric, mystical",
+        "src": "https://pixabay.com/get/g061cc83814da7eceef100fbce7ce1374a2b9f4cb583691659ddf876d38454466090ad8bd15b08c51748cae3d105a277c3d534ee0c5633ca9e379426710c1543d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga38b8a478eededc109d2747986882ffa9144d5920d8aade9fafbb3597ffd7157b3b978107a6080321d34a34fb5d87f667318b4a7b0da872adff72d72b51d6ba1_640.jpg"
       }
     ]
   }
