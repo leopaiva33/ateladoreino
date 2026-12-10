@@ -1,0 +1,183 @@
+{
+  "slug": "o-que-e-intimidade-com-deus",
+  "arte": "public/images/posts/o-que-e-intimidade-com-deus.png",
+  "miniatura": {
+    "titulo": "INTIMIDADE COM DEUS",
+    "subtitulo": "6 práticas simples"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Intimidade com Deus",
+          "subtitulo": "6 práticas simples",
+          "busca": "bench lake sunrise",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Conhecer a Deus, e não só saber sobre ele.",
+          "busca": "misty lake morning"
+        }
+      ]
+    },
+    {
+      "titulo": "O que é intimidade com Deus",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Chegai-vos a Deus, e ele se chegará a vós…",
+          "ref": "Tiago 4:8",
+          "busca": "sunrise meadow path"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "O segredo do Senhor é para os que o temem…",
+          "ref": "Salmos 25:14",
+          "busca": "quiet forest light"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…tenho-vos chamado amigos…",
+          "ref": "João 15:15",
+          "busca": "warm sunset meadow"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Tendo, pois, irmãos, ousadia para entrar no Santuário, pelo sangue de Jesus…",
+          "ref": "Hebreus 10:19",
+          "busca": "open door light"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Um presente, não uma conquista.",
+          "busca": "sunlight through trees"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Há dias de alegria e dias de silêncio.",
+          "busca": "fog lake calm"
+        }
+      ]
+    },
+    {
+      "titulo": "Exemplos na Bíblia",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "E falava o Senhor a Moisés face a face, como qualquer fala com o seu amigo…",
+          "ref": "Êxodo 33:11",
+          "busca": "desert dawn dunes"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Ó Deus, tu és o meu Deus; de madrugada te buscarei; a minha alma tem sede de ti…",
+          "ref": "Salmos 63:1",
+          "busca": "dry desert sunrise"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Quem andou perto",
+          "itens": [
+            "Moisés (Êxodo 33:11)",
+            "Davi (Salmos 63:1)",
+            "Maria (Lucas 10:42)",
+            "Jesus (Marcos 1:35)"
+          ],
+          "busca": "olive trees hills",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Muitos pequenos retornos.",
+          "busca": "footpath hills sunset"
+        }
+      ]
+    },
+    {
+      "titulo": "O que atrapalha",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "O que atrapalha",
+          "itens": [
+            "Pressa",
+            "Culpa",
+            "Aparência",
+            "Esperar emoção sempre"
+          ],
+          "busca": "storm clouds field",
+          "numerar": false
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça.",
+          "ref": "1 João 1:9",
+          "busca": "sunrise after rain"
+        }
+      ]
+    },
+    {
+      "titulo": "Seis práticas",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Seis práticas",
+          "itens": [
+            "Tempo a sós",
+            "Bíblia para conhecer Deus",
+            "Oração honesta",
+            "Silêncio",
+            "Obediência",
+            "Comunidade"
+          ],
+          "busca": "garden bench morning"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Aquietai-vos e sabei que eu sou Deus…",
+          "ref": "Salmos 46:10",
+          "busca": "still lake mountains"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Comece com uma ou duas práticas.",
+          "busca": "small plant sunlight"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, eu quero te conhecer de verdade, e não apenas saber sobre ti.",
+          "busca": "lake dawn mist"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Quando eu me sentir distante, lembra-me de que tu te aproximas de quem se chega a ti. Amém.",
+          "busca": "sun rising over water"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "open notebook morning table",
+          "peso": 4
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm lake sunset trees",
+          "peso": 10
+        }
+      ]
+    }
+  ]
+}

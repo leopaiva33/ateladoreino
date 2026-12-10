@@ -1,0 +1,198 @@
+{
+  "slug": "como-ter-um-devocional-diario",
+  "arte": "public/images/posts/como-ter-um-devocional-diario.png",
+  "miniatura": {
+    "titulo": "10 MINUTOS",
+    "subtitulo": "devocional diário"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Devocional diário",
+          "subtitulo": "em 10 minutos",
+          "busca": "coffee cup notebook morning light",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Metas menores, horário fixo e um plano para os dias difíceis.",
+          "busca": "sunrise window desk"
+        }
+      ]
+    },
+    {
+      "titulo": "O que é um devocional, e o que não é",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "…entra no teu aposento e, fechando a tua porta, ora a teu Pai…",
+          "ref": "Mateus 6:6",
+          "busca": "quiet room door light"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "O que não é",
+          "itens": [
+            "Estudo teológico",
+            "Substituto da igreja",
+            "Tarefa para riscar"
+          ],
+          "busca": "soft clouds light",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Simples, possível e repetível.",
+          "busca": "morning field path"
+        }
+      ]
+    },
+    {
+      "titulo": "Comece pequeno: dez minutos",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Dez minutos",
+          "itens": [
+            "1 min: silêncio",
+            "4 min: leitura",
+            "3 min: reflexão",
+            "2 min: oração e anotação"
+          ],
+          "busca": "alarm clock table morning",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Um horário fixo",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Quando",
+          "itens": [
+            "Ao acordar",
+            "No almoço",
+            "Antes de dormir"
+          ],
+          "busca": "sunrise bedroom window",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Deixe tudo pronto: Bíblia, caderno e modo não perturbe.",
+          "busca": "notebook pen desk lamp"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "E, levantando-se de manhã muito cedo, estando ainda escuro, saiu, e foi para um lugar deserto, e ali orava.",
+          "ref": "Marcos 1:35",
+          "busca": "dawn mountains mist"
+        }
+      ]
+    },
+    {
+      "titulo": "O método LEO, com um exemplo",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Método LEO",
+          "itens": [
+            "Leia",
+            "Explique",
+            "Oriente"
+          ],
+          "busca": "reading lamp warm light"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Lâmpada para os meus pés é tua palavra e luz, para o meu caminho.",
+          "ref": "Salmos 119:105",
+          "busca": "lantern night path"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Luz para o próximo passo.",
+          "busca": "footpath forest light"
+        }
+      ]
+    },
+    {
+      "titulo": "O que ler e como registrar",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Primeiras semanas",
+          "itens": [
+            "Semana 1: Marcos",
+            "Semana 2: Salmos 1 a 7",
+            "Semana 3: Provérbios"
+          ],
+          "busca": "plant desk morning",
+          "numerar": false
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Três linhas",
+          "itens": [
+            "Versículo",
+            "O que aprendi",
+            "Uma atitude"
+          ],
+          "busca": "pen paper wood table",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Quando você falhar",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Novas são cada manhã; grande é a tua fidelidade.",
+          "ref": "Lamentações 3:23",
+          "busca": "sunrise over lake"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Versão mínima: 1 versículo + 1 frase de oração.",
+          "busca": "small plant window light"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, obrigado por este novo dia e por falares comigo pela tua Palavra.",
+          "busca": "morning light curtains"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ajuda-me a ser constante, sem pressa e sem culpa. Amém.",
+          "busca": "golden field morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "open notebook morning table",
+          "peso": 4
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm sunrise meadow",
+          "peso": 10
+        }
+      ]
+    }
+  ]
+}

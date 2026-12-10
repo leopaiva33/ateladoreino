@@ -1,0 +1,200 @@
+{
+  "slug": "versiculos-de-forca-para-momentos-dificeis",
+  "arte": "public/images/posts/versiculos-de-forca-para-momentos-dificeis.png",
+  "miniatura": {
+    "titulo": "FORÇA PARA HOJE",
+    "subtitulo": "6 versículos com contexto"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Força para hoje",
+          "subtitulo": "6 versículos com contexto",
+          "busca": "lone tree hill storm light",
+          "peso": 2,
+          "aviso": "Conteúdo devocional. Não substitui ajuda profissional, médica ou pastoral."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Lidos com contexto, devagar e em oração.",
+          "busca": "clouds breaking sunlight"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmos 46:1: socorro bem presente",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Deus é o nosso refúgio e fortaleza, socorro bem-presente na angústia.",
+          "ref": "Salmos 46:1",
+          "busca": "rocky cliff sea waves"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…ainda que a terra se mude…",
+          "ref": "Salmos 46:2",
+          "busca": "mountains storm clouds"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Deus presente no meio do caos.",
+          "busca": "lighthouse storm waves"
+        }
+      ]
+    },
+    {
+      "titulo": "Isaías 41:10: não temas",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Não temas, porque eu sou contigo…",
+          "ref": "Isaías 41:10",
+          "busca": "sunrise mountain valley"
+        },
+        {
+          "tipo": "texto",
+          "texto": "“Senhor, tu estás comigo hoje. Fortalece-me para o próximo passo.”",
+          "busca": "path sunrise hills"
+        }
+      ]
+    },
+    {
+      "titulo": "Isaías 40:31: renovarão as suas forças",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Mas os que esperam no Senhor renovarão as suas forças…",
+          "ref": "Isaías 40:31",
+          "busca": "eagle flying sky"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Esperar: confiança ativa, não passividade.",
+          "busca": "calm lake reflection"
+        }
+      ]
+    },
+    {
+      "titulo": "2 Coríntios 12:9: a minha graça te basta",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "…A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza.",
+          "ref": "2 Coríntios 12:9",
+          "busca": "flower growing rocks"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O problema continuou. Deus sustentou.",
+          "busca": "tree roots rock"
+        }
+      ]
+    },
+    {
+      "titulo": "Filipenses 4:13: no contexto",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Posso todas as coisas naquele que me fortalece.",
+          "ref": "Filipenses 4:13",
+          "busca": "mountain summit clouds"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…tanto a ter abundância como a padecer necessidade.",
+          "ref": "Filipenses 4:12",
+          "busca": "wheat field wind"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmos 27:1: a quem temerei?",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "O Senhor é a minha luz e a minha salvação; a quem temerei?…",
+          "ref": "Salmos 27:1",
+          "busca": "sun rays forest"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Confiança e súplica juntas (Salmos 27:9).",
+          "busca": "lamp light dark room"
+        }
+      ]
+    },
+    {
+      "titulo": "Como ler sem tirar do lugar",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Para ler bem",
+          "itens": [
+            "Leia o parágrafo inteiro",
+            "Para quem foi escrito?",
+            "Não prometa além do texto",
+            "Ore com o texto"
+          ],
+          "busca": "open window morning breeze"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Para consolar alguém: primeiro, ouça.",
+          "busca": "two cups coffee table"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Exercício de 7 dias",
+          "itens": [
+            "Dias 1 a 6: um versículo por dia",
+            "Anote uma frase e uma oração",
+            "Dia 7: memorize um"
+          ],
+          "busca": "notebook pen morning light",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, estou cansado e preciso da tua força.",
+          "busca": "clouds parting light"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Renova as minhas forças hoje e dá-me coragem para o próximo passo. Amém.",
+          "busca": "sunrise horizon calm"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Precisa conversar? CVV: ligue 188 (grátis, 24 horas).",
+          "busca": "calm sea dusk",
+          "peso": 9
+        },
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "open notebook morning table",
+          "peso": 4
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm hills sunset",
+          "peso": 13
+        }
+      ]
+    }
+  ]
+}
