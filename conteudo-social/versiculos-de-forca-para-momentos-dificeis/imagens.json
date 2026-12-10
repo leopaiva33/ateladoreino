@@ -450,77 +450,77 @@
     ]
   },
   "3.2": {
-    "busca": "path sunrise hills",
+    "busca": "sunrise hills soft clouds",
     "escolhida": {
-      "id": "pixabay-5819652",
+      "id": "pixabay-7787981",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/mountains-fog-sky-clouds-5819652/",
-      "fotografo": "shogun",
-      "fotografo_url": "https://pixabay.com/users/shogun-1310047/",
-      "alt": "mountains, fog, sky, clouds, sea of clouds, hills, mountain range, grass, grassy, path, trail, mountain path, mountain trail, nature trail, nature path, people, silhouettes, horizon, mountain landscape, landscape, nature, foggy, morning fog, haze, mist, path, path, path, path, path, trail, mountain path, people",
-      "src": "https://pixabay.com/get/g3002afd1a6f628c45f30db9d321c534ee698c62395ff05156127a76f37449784a6a3a86bf684fcaa2c2633a221ad5a5a69cbb2a06655af894ebc5eb62738bfa7_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gdad83717c9870fa2c79ef7d8bdbc649218de8b0ef8dce0375dfa433d8d55bb86fddc5698eca90094542940e3f47f66982b5248b266084797bfe852f921b55480_640.jpg"
+      "pagina": "https://pixabay.com/photos/sunset-mountains-fog-nature-dusk-7787981/",
+      "fotografo": "RuslanSikunov",
+      "fotografo_url": "https://pixabay.com/users/RuslanSikunov-11647343/",
+      "alt": "sunset, mountains, fog, nature, dusk, outdoors",
+      "src": "https://pixabay.com/get/g15cae833c4c53226f8e2faa94a7772ba77e782df25049ec2c58a8c3e35312bafe6766309173833df0b84f0fe90fd6be7a31250798758ff5c56fc458e2e1b0a29_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g970f9a61eab559fa4ccbadab14c9b6b16ad4de92459c2c2ac313c542ffb08e135e1f84327b4f9072a5a7f8a85c947a60b47b1ac8d9f64a31e735798dfa79e689_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-5819652",
+        "id": "pixabay-7787981",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/mountains-fog-sky-clouds-5819652/",
-        "fotografo": "shogun",
-        "fotografo_url": "https://pixabay.com/users/shogun-1310047/",
-        "alt": "mountains, fog, sky, clouds, sea of clouds, hills, mountain range, grass, grassy, path, trail, mountain path, mountain trail, nature trail, nature path, people, silhouettes, horizon, mountain landscape, landscape, nature, foggy, morning fog, haze, mist, path, path, path, path, path, trail, mountain path, people",
-        "src": "https://pixabay.com/get/g3002afd1a6f628c45f30db9d321c534ee698c62395ff05156127a76f37449784a6a3a86bf684fcaa2c2633a221ad5a5a69cbb2a06655af894ebc5eb62738bfa7_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gdad83717c9870fa2c79ef7d8bdbc649218de8b0ef8dce0375dfa433d8d55bb86fddc5698eca90094542940e3f47f66982b5248b266084797bfe852f921b55480_640.jpg"
-      },
-      {
-        "id": "pixabay-8385773",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/landscape-mountains-autumn-fog-8385773/",
+        "pagina": "https://pixabay.com/photos/sunset-mountains-fog-nature-dusk-7787981/",
         "fotografo": "RuslanSikunov",
         "fotografo_url": "https://pixabay.com/users/RuslanSikunov-11647343/",
-        "alt": "landscape, mountains, autumn, fog, nature, travel, exploration, outdoors",
-        "src": "https://pixabay.com/get/g4317fedfaeef156c59289f584f8ba674075fdb23dc01efee81cdba4bdd45b6fa9b1d93519882597c283a5cd82a59e6450ce3aba7b4eddfcd1a9df633b8e3fb2a_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gcb9aec541947417968a1efb4308fc4a75ac74b067319e84ac76e8a92c1bbaf4ec84fe91dd7c6ba44da85f2d2eeb48cf4d6ee048f619354079a1229de5cf98896_640.jpg"
+        "alt": "sunset, mountains, fog, nature, dusk, outdoors",
+        "src": "https://pixabay.com/get/g15cae833c4c53226f8e2faa94a7772ba77e782df25049ec2c58a8c3e35312bafe6766309173833df0b84f0fe90fd6be7a31250798758ff5c56fc458e2e1b0a29_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g970f9a61eab559fa4ccbadab14c9b6b16ad4de92459c2c2ac313c542ffb08e135e1f84327b4f9072a5a7f8a85c947a60b47b1ac8d9f64a31e735798dfa79e689_640.jpg"
       },
       {
-        "id": "pixabay-5082316",
+        "id": "pixabay-7634631",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/lighthouse-sunrise-sky-landscape-5082316/",
-        "fotografo": "ddzphoto",
-        "fotografo_url": "https://pixabay.com/users/ddzphoto-5605533/",
-        "alt": "lighthouse, sunrise, sky, landscape, nature, clouds, light, dusk, mood, photoshop, composition, blending, lighthouse, lighthouse, photoshop, photoshop, photoshop, photoshop, photoshop, composition",
-        "src": "https://pixabay.com/get/g22b73f5ccff0b91ef6a022e59844e8dd4c47849e384369519ceda44d000c56f68b0ac9add1074ae6f3f67ba5ba70fa728cf61714c999724d8a9e75668ab926dc_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g5d326b990f0d9965b2e5eb3747d72878c2bd780f3eab933cfca7d751013ae41875ffa2dea6194c2453914f4b4611f8d85d681ce9505e92c4560be4248cfa3bf4_640.jpg"
-      },
-      {
-        "id": "pixabay-7461807",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/forest-fog-austria-nature-7461807/",
-        "fotografo": "Leonhard_Niederwimmer",
-        "fotografo_url": "https://pixabay.com/users/Leonhard_Niederwimmer-1131094/",
-        "alt": "forest, fog, austria, nature, lower austria, evening atmosphere, path, landscape, sunset, homeland, rappottenstein, grasslands, idyll, hike, forest, forest, forest, forest, forest, nature, nature, nature, landscape",
-        "src": "https://pixabay.com/get/gf3d56fd5c7f679219234c0d3cc2e63e1f6d53403645957e5495dafa5fc53947d550eea287bf9bdfbb829cf67ca05ab1b40a506d772a1ae5049aee40e7fd4598b_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g5979358daf43bcd9b82c0cb0b9ed165b6e19240547c9af8d2f91bc6349bca3a0f4c03e94d721736522988a10ffd51634447301912b66944450f9e0436d099909_640.jpg"
-      },
-      {
-        "id": "pixabay-10541588",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/landscape-tree-meadow-forest-field-10541588/",
+        "pagina": "https://pixabay.com/photos/fog-field-landscape-nature-germany-7634631/",
         "fotografo": "fietzfotos",
         "fotografo_url": "https://pixabay.com/users/fietzfotos-6795508/",
-        "alt": "landscape, tree, meadow, forest, field, path, autumn, nature, sunset, grass, shadow, sunlight, peaceful, countryside, travel, hiking, scenery, outdoor, calm",
-        "src": "https://pixabay.com/get/g79b4f221283c406efcdf45bf899ea0fffb0c940d6ff60004f35dd7759f2e666751d7719fb1edd69e15cbba562083f8da05911e8c57ff554c1ec6bd7efbc550a1_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g6a4398696cc1aac39c2d8def2cfeb4f6da740cf57dba04fe278923f19e3c8d3f6d949035dd4551276c14d166c5d1f227e39685d51f3a1af7cb4f5f5712c6c1f2_640.jpg"
+        "alt": "fog, field, landscape, nature, germany, bavaria, meadow, trees, clouds, dusk",
+        "src": "https://pixabay.com/get/g466ec55d80d0e00de4768255faf7904f596a96633783c3fa291d654123528bffb2230722a25ba2e57ab4534b7043eb58bd252153b5a73e85ed51c05be411140e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9a61229fc58f31d4cdb0dba3b4e7e55ae79ff1ecdbb23d21c83835d2263957a4cf82571aacb412ce184d56c550d961ef9cbc860dbd0fba10837c1ef8173c292c_640.jpg"
       },
       {
-        "id": "pixabay-8002732",
+        "id": "pixabay-5288537",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/bridge-road-path-8002732/",
-        "fotografo": "wal_172619",
-        "fotografo_url": "https://pixabay.com/users/wal_172619-12138562/",
-        "alt": "bridge, road, path, bridge, bridge, bridge, bridge, bridge",
-        "src": "https://pixabay.com/get/ga1b40291a25f9173f3d5738d9c6e63f5e1b911fc40d16136932526c5966e8eefc789a3feb97cd922d5e34cdc4f0a7fe47c8b290ff9ea5def88b3aed1887ce8de_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gce1594750ac30b57816edcd7f2d1f596867d88f09b26789b8d335a388993a20e637b7c5e88592b49c06404ebf525b0e374da7796a9fa83f94af79bc3a07c36ba_640.jpg"
+        "pagina": "https://pixabay.com/photos/fog-tree-landscape-forest-trees-5288537/",
+        "fotografo": "AJS1",
+        "fotografo_url": "https://pixabay.com/users/AJS1-13124781/",
+        "alt": "fog, tree, landscape, forest, trees, mist, dark, winter, magic, fall, light, mystical, environment, nature, sun, field, night, scenic, twilight, drink",
+        "src": "https://pixabay.com/get/g01e8c0fff9ba4cc81e84943d2c69d12773165183327615d14d2354eb29f1149ba4f7afc3511278272d98e3611a0ed73e0dd6079488a38f46d735287d435bdefc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf3068d4b5979c0589411349ee65fff3d7a07d88562a1b4d5d3926b259a015794e13dd3625f01c629144f0b0e382482d184c4f500e43ab47f40dc25b602041b6d_640.jpg"
+      },
+      {
+        "id": "pixabay-4775576",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/desert-mounts-nature-landscape-4775576/",
+        "fotografo": "GidonPico",
+        "fotografo_url": "https://pixabay.com/users/GidonPico-850967/",
+        "alt": "desert, mounts, nature, landscape, rock, sky, travel, clouds, space, israel, sunset, sun, yellow, sunshine, sunrise, sunny, sunlight, summer, light",
+        "src": "https://pixabay.com/get/gb4e7511645443c12fab3a62651799d2a010a7d44895ba7e8a3d89e09f7fe8a8f5dbaedad32abe6f55195f06554aa863517038ebd28f9f725ec653ae2d3ed7198_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g77daa50c36139925ddc730ade9d1470143fd812a963058c83d66f2a0444830b0a07b458cff1fbd24d34cbe81a36523c917144c532c51e8db363c91297adc7205_640.jpg"
+      },
+      {
+        "id": "pixabay-5195210",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cloud-sea-sky-mountain-the-scenery-5195210/",
+        "fotografo": "青釉",
+        "fotografo_url": "https://pixabay.com/users/青釉-15639137/",
+        "alt": "cloud, sea, sky, mountain, nature, the scenery, natural, sunset glow",
+        "src": "https://pixabay.com/get/g26ed04d69feef4175106b145795c32396b9fd29aaa908ee9a43eaa529937897ed618abacdb6166ab42b3de22a98adbb10ff29c5e850faf802e080a5111b55aa2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd50faef27f882ebc46f451f6c70e5f7be824d2e169e55bdb18bf8bc3d37803fea5e2a61b641e3d9f8f7f20e0293588623d0bf196c3ab9dac4c16ec7ca40737ef_640.jpg"
+      },
+      {
+        "id": "pixabay-1959229",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/nature-fog-outdoors-wilderness-1959229/",
+        "fotografo": "Hans",
+        "fotografo_url": "https://pixabay.com/users/Hans-2/",
+        "alt": "nature, fog, outdoors, wilderness, homberg, clouds, selva marine, sea of fog, fog lights, cloud cover, mood, landscape, mountains, sky, nature, fog, clouds, clouds, clouds, clouds, clouds, mountains, mountains, mountains",
+        "src": "https://pixabay.com/get/g2ca34f73a5685da99787f177d2f077d29bd57bc9b87632661d015be22bbc864b19657dfc21727ab606567f8e833427d91ff52c878dd1fe59a89dfeeae596733b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g71b00cbb7f2fc2a8f5b4ad76d929823f0e9e5ee3ebaff35f6aeb0d867d5f6ebe7ab3b58462f42aa1cde9487389ac6a4ccd1dca8e95f5ea86553de2bc21cb8cc6_640.jpg"
       }
     ]
   },
