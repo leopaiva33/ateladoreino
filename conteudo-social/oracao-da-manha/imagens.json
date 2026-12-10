@@ -1,0 +1,1577 @@
+{
+  "1.1": {
+    "busca": "sunrise window coffee cup",
+    "escolhida": {
+      "id": "pixabay-10177178",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/coffee-breakfast-morning-cup-steam-10177178/",
+      "fotografo": "PixelJourney1",
+      "fotografo_url": "https://pixabay.com/users/PixelJourney1-54616782/",
+      "alt": "coffee, breakfast, morning, cup, steam, hot, caffeine, table, sunlight, wood, lifestyle, cozy, drink, espresso, latte, aroma, relaxation, shadow, window, mug, interior, beverage, coffee cup, still life, minimalist, atmosphere, ai generated",
+      "src": "https://pixabay.com/get/g9fec300f54a43126c29c1995a884d8ca36f0c24333c9bf200e234ff7040f35f89672d36bec6528bd33c8d5a518abee9a7c463bd6ce1c24c7b060b0789eb70555_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g1a35f27ad3d7d2914adcf897cad25dfd85809af988e811f6137b19af442725e46699b989e67edacd0b66cd88843888278f0d8a6b8466f98c26ea27ac3e832a0a_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-865304",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/girl-drinking-tea-coffee-cup-865304/",
+        "fotografo": "Foundry",
+        "fotografo_url": "https://pixabay.com/users/Foundry-923783/",
+        "alt": "girl, drinking, tea, coffee cup, nature, sunset, sad woman, young, woman, sipping",
+        "src": "https://pixabay.com/get/g706f710c0f08e31437944c54786e4c6a926351ba629e8c0777e7a9f11cea36114fb1a7b0ee3cde435c6787f01a5e899d8fd4733ef4f0a09ee43cb7b731ba5f71_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g648c9618bd80b37ea375ee255213208ca6217dab975becdbd26cc993c53c8a0565c5d4532a1d804ecf18e9e343ffe40b_640.jpg"
+      },
+      {
+        "id": "pixabay-3166385",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/food-breakfast-morning-the-rays-3166385/",
+        "fotografo": "mielcar",
+        "fotografo_url": "https://pixabay.com/users/mielcar-1411441/",
+        "alt": "food, nature, breakfast, morning, the rays, in the morning, east, coffee cup, sunrise, dawn, coffee, packages, round table, cup, porcelain",
+        "src": "https://pixabay.com/get/g437a61c29c72ebe021c9bb43c48e3346202b79689b8138699ce64a2ec412e2f8f50cd26d607cbddcf5b4f21cbe42f3e48c0083638d72cdbb70f9a9d35abbc375_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gab17c6bf7047b75bde4e93f3de419af0811bcdf2f2c843689deb08a5c2fe3dcecf81f14a3043c37d2a183f58a570168c864fd7eadd02d75216527b3ab9b727ba_640.jpg"
+      },
+      {
+        "id": "pixabay-10177178",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-breakfast-morning-cup-steam-10177178/",
+        "fotografo": "PixelJourney1",
+        "fotografo_url": "https://pixabay.com/users/PixelJourney1-54616782/",
+        "alt": "coffee, breakfast, morning, cup, steam, hot, caffeine, table, sunlight, wood, lifestyle, cozy, drink, espresso, latte, aroma, relaxation, shadow, window, mug, interior, beverage, coffee cup, still life, minimalist, atmosphere, ai generated",
+        "src": "https://pixabay.com/get/g9fec300f54a43126c29c1995a884d8ca36f0c24333c9bf200e234ff7040f35f89672d36bec6528bd33c8d5a518abee9a7c463bd6ce1c24c7b060b0789eb70555_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1a35f27ad3d7d2914adcf897cad25dfd85809af988e811f6137b19af442725e46699b989e67edacd0b66cd88843888278f0d8a6b8466f98c26ea27ac3e832a0a_640.jpg"
+      },
+      {
+        "id": "pixabay-8207024",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/starbucks-cafe-man-sunset-8207024/",
+        "fotografo": "江南上-Jiangnanshang",
+        "fotografo_url": "https://pixabay.com/users/江南上-Jiangnanshang-38835310/",
+        "alt": "starbucks, cafe, man, sunset, sunset glow, nature, evening glow, ponder, thinking, coffee",
+        "src": "https://pixabay.com/get/g4e8eb101fe36626c562f79431737e7cf903e5c179fc643c843f563abcf4936e940d856150d456c43f2678b1cffb7219eba5de55823eba58b6fc65a176cc05181_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1e69cbde49daa94016b164b02f637342733db4e6a01e2a5eeb7b8303ffc90286d4e3420e504c1c37c1d99d008060a3c19b587928df36f5b67b63b6afa5838910_640.jpg"
+      },
+      {
+        "id": "pixabay-1276778",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-of-coffee-lifestyle-cup-1276778/",
+        "fotografo": "freephotocc",
+        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
+        "alt": "coffee, cup of coffee, lifestyle, cup, breakfast, relax, morning, coffee cup, tumblr wallpaper",
+        "src": "https://pixabay.com/get/gc49b2fa40292579b41e3c86bc8c7e5755db2bb7aa4be64a90db29960f3171aca4b9c7b098e6cac46c6d6d5664f4f0064a28b8897b43d6806146d3273d5c9672d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gaf0c77d77174b76837376cf22d185d7a57cb5ff021a113f7ce885002bb12f61118f27764c3dc97355bfca6c0fe83c27cf37b1b647670e7553857db1b5efa20ea_640.jpg"
+      },
+      {
+        "id": "pixabay-2714970",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/",
+        "fotografo": "cocoparisienne",
+        "fotografo_url": "https://pixabay.com/users/cocoparisienne-127419/",
+        "alt": "coffee, coffee cup, cup, drink, beans, coffee beans, wooden table, still life, cafe, aroma, coffee break, black coffee, brewed coffee, hot coffee, caffeine, morning coffee, coffee, coffee, coffee, coffee, coffee",
+        "src": "https://pixabay.com/get/g99a6f5470fd0fe302c319fc3dd043b24bd74553e53c7e58881225a214f7ae9e81cdfba1327841865964d18dd42d37ae28f3858aee984104bf362e9570bc70cb2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfd289e5ab2d938454311372cdd6904fcbb728382849acb400af5a38c35b1b6a2f12729c798ac4b2371d42e07c781ca5c9c0fea265a672b2e3b56b5722dfd0f39_640.jpg"
+      }
+    ]
+  },
+  "1.2": {
+    "busca": "morning bedroom window light",
+    "escolhida": {
+      "id": "pixabay-2585472",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/bed-room-pillow-blanket-reflection-2585472/",
+      "fotografo": "StockSnap",
+      "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+      "alt": "bed, room, pillow, blanket, reflection, sunlight, wooden, table, light, brown light, brown room, brown table, brown bed, brown lights, bed, bed, bed, blanket, blanket, blanket, blanket, blanket",
+      "src": "https://pixabay.com/get/gcd9ff7d6f50560c9cd2be86adea9bcfc8f3170393af8da81268a02ea93525f94941dee97f04b64ad7ff97941db539b80f134a547c354489428da56ead71a0913_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gfd7314ada74e512f1f5a86fc6a4ba90741dc942cc3aa743598a1a0370d5be5db4bf9495298e630e5b16d89938b7aa4b526627555da5113b06697ac30f32b5980_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-2585472",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bed-room-pillow-blanket-reflection-2585472/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "bed, room, pillow, blanket, reflection, sunlight, wooden, table, light, brown light, brown room, brown table, brown bed, brown lights, bed, bed, bed, blanket, blanket, blanket, blanket, blanket",
+        "src": "https://pixabay.com/get/gcd9ff7d6f50560c9cd2be86adea9bcfc8f3170393af8da81268a02ea93525f94941dee97f04b64ad7ff97941db539b80f134a547c354489428da56ead71a0913_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfd7314ada74e512f1f5a86fc6a4ba90741dc942cc3aa743598a1a0370d5be5db4bf9495298e630e5b16d89938b7aa4b526627555da5113b06697ac30f32b5980_640.jpg"
+      },
+      {
+        "id": "pixabay-2605149",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bed-sheet-pillow-blanket-room-2605149/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "bed, sheet, pillow, blanket, room, window, light, dark, brown light, brown window, brown room, brown dark, brown bed, brown lights, bed, bed, bed, bed, bed, blanket, blanket, blanket",
+        "src": "https://pixabay.com/get/ga399ae882cbc0628e45f490987bbd7215ed1ae90bb3cd53496b0af90a5cb950c212db3dc33da8f459b0c6262761cef195e67f04c598e7200e4395abc0a001798_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9f97a7305a04e45fb28e2ef26111b46ef79c94eba91b65b9b5f1099a9b34822126bc27a26d5120047e03c1a178d09af3d4f89f4397c2c2e8244256b3105fa4b6_640.jpg"
+      },
+      {
+        "id": "pixabay-10186539",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/meditation-yoga-meditate-peace-10186539/",
+        "fotografo": "u_c48rf6ybx8",
+        "fotografo_url": "https://pixabay.com/users/u_c48rf6ybx8-55127632/",
+        "alt": "meditation, yoga, meditate, peace, nature, woman, wellness, relax, spiritual, relaxation, calm, buddhism, mindfulness, peaceful, balance, meditating, exercise, lifestyle, sunset, rest, ai generated",
+        "src": "https://pixabay.com/get/gc395cc99c2ff61fb6e67c876ba16149b603c3301462fde3c1d949e878686ef186b06889347693752e6d528c9a3051c22148519dea5d7c4b31d68a7682435fd8f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g73258c868352b548d66defa426aacd34c571b3ad7ce9c2e4b22558eebdc2d297a7df217375ff4ec11ad7a3776f10acf3c5cd9abe42fb13a81cee4eabe1eebbfe_640.jpg"
+      },
+      {
+        "id": "pixabay-2567679",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bedroom-lampshade-curtain-2567679/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "bedroom, lampshade, curtain, brown bedroom, bedroom, bedroom, lampshade, curtain, curtain, curtain, curtain, curtain",
+        "src": "https://pixabay.com/get/g33cce7e78cecbc5baa4b993dea7ef7deac11a66ab03748af517c6a0ef1227c50cdf19112e55ef597f123832cbf22596654cc4459104b08b0fa73aee66cf42a30_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfae5f957308f24a0a15942139d932d969eee374dfbbc383306bf751b3aa5b25cab0476e9b344c523b60abf251091256051ce73f156662f212ae48eb842319176_640.jpg"
+      },
+      {
+        "id": "pixabay-7388055",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/baby-bed-baby-looking-out-window-7388055/",
+        "fotografo": "JillWellington",
+        "fotografo_url": "https://pixabay.com/users/JillWellington-334088/",
+        "alt": "baby, bed, baby looking out window, baby in bed, sheets, pillows, child in bed, bedtime, toddler, cute, window glow, waking up, wake up, awakening, child, bedtime, bedtime, waking up, waking up, waking up, wake up, wake up, wake up, wake up, wake up",
+        "src": "https://pixabay.com/get/g3c5be4639629514341f8e9c472fb2f87e744688ac1ef1372ba2e36927c6ba6ca6f0575904f68e7c5f7dd44c2e10b04940bf215fbdd2947cdc45debb05dd2ffce_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge409b1b43bda6e6a58c582148eabdfac383c9bb61c9d739858cdb98d9ffd9aac69c7375027f3eed8d7048ed87437b532242ae542ad354436f65c511252a8894c_640.jpg"
+      },
+      {
+        "id": "pixabay-4491220",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/break-sleeping-cute-girl-baby-4491220/",
+        "fotografo": "manbob86",
+        "fotografo_url": "https://pixabay.com/users/manbob86-2516790/",
+        "alt": "break, sleeping, cute, girl, baby, portrait, freshly born, child, woman, children's, nap, dream, bed, animal, young, people, face, nature, ruler, bedroom, tired, man, white, daughter, a little, adorable",
+        "src": "https://pixabay.com/get/g2f0e2c397c387a40da14e00e3ff8f5628806724cf8cd7c2d3edfcab77addc67dc4c3de58f56913976cd5d2b1dced3199a0db1d76f165df33d322dd681fede165_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfae021ceb863321200946ae148fd5bf2615a115fbcd621af596820364e2c62e5969af83062dee4aed7249d279e3f6eb1f0c336f72eaaa796109e1ee9c94c0b31_640.jpg"
+      }
+    ]
+  },
+  "2.1": {
+    "busca": "sunrise hills mist",
+    "escolhida": {
+      "id": "pixabay-10534213",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/pond-water-nature-steam-sunrise-10534213/",
+      "fotografo": "Zaimful",
+      "fotografo_url": "https://pixabay.com/users/Zaimful-2736382/",
+      "alt": "pond, nature wallpaper, full hd wallpaper, water, nature background, nature, 4k wallpaper, steam, sunrise, trees, laptop wallpaper, hills, contrast, 4k wallpaper 1920x1080, silhouette, bird, weeds, orange, windows wallpaper, wallpaper, free background, free wallpaper, background, reflection, mist, mac wallpaper, calm, wallpaper hd, wallpaper 4k, beautiful wallpaper, cool backgrounds, natural landscape, beautiful nature, golden, hd wallpaper, dawn, desktop backgrounds, peace",
+      "src": "https://pixabay.com/get/gb8529149e4f9167941ea817e81628246c57c9189e15d9ae4ded7b4c02251f454b537f594134b5865036e8325b8c96069f279e09498336660b968a71027fd1e55_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gfee268715b9ab0e2b15cdf1f5d1f44940088347a248840fbd2f44a5a300c4cd574d7bfc23019763be4ac5119130281f574d5b8e88fe2e2a594cc892a36ea31f8_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-10534213",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/pond-water-nature-steam-sunrise-10534213/",
+        "fotografo": "Zaimful",
+        "fotografo_url": "https://pixabay.com/users/Zaimful-2736382/",
+        "alt": "pond, nature wallpaper, full hd wallpaper, water, nature background, nature, 4k wallpaper, steam, sunrise, trees, laptop wallpaper, hills, contrast, 4k wallpaper 1920x1080, silhouette, bird, weeds, orange, windows wallpaper, wallpaper, free background, free wallpaper, background, reflection, mist, mac wallpaper, calm, wallpaper hd, wallpaper 4k, beautiful wallpaper, cool backgrounds, natural landscape, beautiful nature, golden, hd wallpaper, dawn, desktop backgrounds, peace",
+        "src": "https://pixabay.com/get/gb8529149e4f9167941ea817e81628246c57c9189e15d9ae4ded7b4c02251f454b537f594134b5865036e8325b8c96069f279e09498336660b968a71027fd1e55_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfee268715b9ab0e2b15cdf1f5d1f44940088347a248840fbd2f44a5a300c4cd574d7bfc23019763be4ac5119130281f574d5b8e88fe2e2a594cc892a36ea31f8_640.jpg"
+      },
+      {
+        "id": "pixabay-9017041",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-tea-hill-asia-vietnam-9017041/",
+        "fotografo": "MrBinZ",
+        "fotografo_url": "https://pixabay.com/users/MrBinZ-45765645/",
+        "alt": "sunset, tea, hill, asia, vietnam, nature, landscape",
+        "src": "https://pixabay.com/get/gf3746652c5ed545cbc9f33bbf8fd969160340fa0f83739cab0067cb7d5af1089ac6583387ff01e8e0e4a646ed70f88fe8003ba09901930c68f5406a8aa92a084_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g277db54454f5eab96f47cde01e71a861476c08d70ee59dce1b78a4847e027a8f8e1056ad486c550b2578d00bcb8703a278d0ee664799e3222dc71dee6591bcdc_640.jpg"
+      },
+      {
+        "id": "pixabay-404072",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-trees-hills-mountains-404072/",
+        "fotografo": "stevepb",
+        "fotografo_url": "https://pixabay.com/users/stevepb-282134/",
+        "alt": "sunset, desktop backgrounds, trees, laptop wallpaper, hd wallpaper, hills, mountains, conifers, windows wallpaper, wallpaper 4k, coniferous, conifer forest, forests, woods, silhouettes, 4k wallpaper 1920x1080, dusk, foggy, fog, mist, free background, free wallpaper, 4k wallpaper, wallpaper hd, scenery, mac wallpaper, landscape, cool backgrounds, rural, countryside, beautiful wallpaper, full hd wallpaper, nature, background",
+        "src": "https://pixabay.com/get/gf196dbe07c3e2b8d943a0f1827f62162851540717bd670a4e08bced54f0f983ba945152f1017140c24778737a2f4c2ddac3e4dc776cf8ff4123bcc26df073f46_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g19d3f65dc3ba856bb9bd76a3c5b48791ddcda2194c4cc8ff989268c61dfb518a73293a724a9598ebbd5412b806cfc297_640.jpg"
+      },
+      {
+        "id": "pixabay-10279027",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/jamniki-church-blue-hour-morning-10279027/",
+        "fotografo": "ninalozej",
+        "fotografo_url": "https://pixabay.com/users/ninalozej-55812084/",
+        "alt": "jamniki, church, blue hour, morning, sunrise, foggy, slovenia, landscape, mountains, nature, fog, dawn, sun, mountainous, chapel, natural, east, range, lonely",
+        "src": "https://pixabay.com/get/ga36d0b172d1347c3c4a22ea016d8489f9d09b2e4f7ca47a35ec462d65545cc3d7b30bfee57b476c4294e1a6d9eb37b0ee78d51e18f499e072eb1da8e7ccfedda_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g93299ee64043062586df40a460c40ca60db0dddbf62cd25ff1803c4945e350f7949d56e3698df3de27c4bb9539ce9b3612e0a149fe9c02d6901b489a3a9a36b9_640.jpg"
+      },
+      {
+        "id": "pixabay-2836301",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hills-india-nature-kodaikanal-2836301/",
+        "fotografo": "Yeskay1211",
+        "fotografo_url": "https://pixabay.com/users/Yeskay1211-6332528/",
+        "alt": "hills, india, mac wallpaper, nature, nature wallpaper, kodaikanal, windows wallpaper, wallpaper 4k, trees, full hd wallpaper, beautiful nature, landscape, 4k wallpaper 1920x1080, scenic, laptop wallpaper, 4k wallpaper, tamil nadu, scenery, hd wallpaper, free wallpaper, sunny, green, nature background, outdoors, morning, desktop backgrounds, wallpaper, beautiful wallpaper, free background, beautiful, sunset, wallpaper hd, cool backgrounds, sunrise, zoom background",
+        "src": "https://pixabay.com/get/gf536b5912db6c61231421dd9500754bb93af1b364ac7021fe24ca3e0850fcfb97fabb30abfa0ab5b0548909e13c0d6713017aacfd914d8c3f453357f06b43686_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga1cc239eb4e5e496c337609a9a2230f929bb6a53fbed19091760c142aae0bedbc859caed6bfa6cb8a66dddf07732427cc7d431dcc4c0008ce1718a16fb9473b5_640.jpg"
+      },
+      {
+        "id": "pixabay-7344887",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/tea-plantation-hills-dawn-sunrise-7344887/",
+        "fotografo": "sjoker13",
+        "fotografo_url": "https://pixabay.com/users/sjoker13-28845884/",
+        "alt": "tea plantation, hills, dawn, sunrise, morning, fog, fields, croplands, agriculture, cultivation, rural, countryside, nature, landscape, tea plantation, sunrise, sunrise, sunrise, sunrise, sunrise, morning, morning",
+        "src": "https://pixabay.com/get/gb2f969c0e5fbdcbe095997fb1eb1ec1bea2383c05742570becd84116fcb377bfce6d0a84fe0e4f06f834bd3bfc83e3b2e6f983ec94296028f0d2302d54a13ae0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6ebd1c8ff031b8b401f8c7dc7a6dd6ae3ca3606b40237c6ae5ab014ca9cbcac71492c2dc268f8e521a8d2441db495309fc0da3dcd43dc0a40d45c4581e0c64c6_640.jpg"
+      }
+    ]
+  },
+  "2.2": {
+    "busca": "dawn empty hills",
+    "escolhida": {
+      "id": "pixabay-8002732",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/bridge-road-path-8002732/",
+      "fotografo": "wal_172619",
+      "fotografo_url": "https://pixabay.com/users/wal_172619-12138562/",
+      "alt": "bridge, road, path, bridge, bridge, bridge, bridge, bridge",
+      "src": "https://pixabay.com/get/gfe3f1a58db5d8c468dfcbfaf201f931affc09f5e1a80e6a0e0b6473c068d94ce0872f807ca2c00c6e7c8594f6a9c5d4eeeecdaa7a9ae07f121b779eaafeba2d6_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gf414772b59fb5d87d55a2eda9ae32f60d68c66f1f0f01dd3ea4236f4e8045684521f60f162cb770b211d18c7d5ad8d1ea81c8ec9e253e1046433d0f72e055de9_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-8002732",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bridge-road-path-8002732/",
+        "fotografo": "wal_172619",
+        "fotografo_url": "https://pixabay.com/users/wal_172619-12138562/",
+        "alt": "bridge, road, path, bridge, bridge, bridge, bridge, bridge",
+        "src": "https://pixabay.com/get/gfe3f1a58db5d8c468dfcbfaf201f931affc09f5e1a80e6a0e0b6473c068d94ce0872f807ca2c00c6e7c8594f6a9c5d4eeeecdaa7a9ae07f121b779eaafeba2d6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf414772b59fb5d87d55a2eda9ae32f60d68c66f1f0f01dd3ea4236f4e8045684521f60f162cb770b211d18c7d5ad8d1ea81c8ec9e253e1046433d0f72e055de9_640.jpg"
+      },
+      {
+        "id": "pixabay-7015289",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-road-desert-nature-7015289/",
+        "fotografo": "Olga_Fil",
+        "fotografo_url": "https://pixabay.com/users/Olga_Fil-24350767/",
+        "alt": "sunset, road, desert, nature, mountains, california, united states of america, asphalt, outdoors",
+        "src": "https://pixabay.com/get/g0ef76ac31cee461a1ac0dcba7137e199fedbd0cf7753eedd4eacf797c1b397e27f2c9bdaab848f21f92829d3c114f653006bd62b079d722e905d282eca1c4c94_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc51118b61078b889a3c3d2f4034b631da03d60f94b46a6d20712a814c253cfe9fd921bade7c11a0da9b179ae027c783a73573f0d8c0c054887d2ba93c71cde19_640.jpg"
+      },
+      {
+        "id": "pixabay-1846181",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/asphalt-grass-hills-road-sky-1846181/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "asphalt, grass, hills, nature, road, sky, sunset, travel",
+        "src": "https://pixabay.com/get/g6750fe0409a72492c3b4cfae3f9b24b1bc8feb3c3d1770f0a5459b4c0ffd9fb6aead3a3d64f230784315d04355bdc54e1f5ebab54f3e0fab5037406beaf0879f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g81f26e79a9c2d3370ae49f0e56093343ddcdb684a1ab1e342273b8514eb10034ed7d4213b1f0c4e1a2888387c04b21ec6b0fcfd67fa462fb6e222ccc5f72660b_640.jpg"
+      },
+      {
+        "id": "pixabay-2309372",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/easter-tomb-stone-sunday-sunburst-2309372/",
+        "fotografo": "jeremai",
+        "fotografo_url": "https://pixabay.com/users/jeremai-4387515/",
+        "alt": "easter, tomb, nature, stone, sunday, sunburst, sun, christian, christianity, jesus, christ, religion, holy, faith, celebration, crucifixion, spring, design, holiday, resurrection, yellow spring, yellow sun, yellow design, yellow tomb, yellow stone, yellow celebrate",
+        "src": "https://pixabay.com/get/g1716e0a2fbcc77bf6bb6ecd373c1e0f17ca382665b5eb1dda9a71aed205133c81bc503632bc696870d9c891707d90ff1b7b2f76d33de87a90f94e8ffe87534c2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6375efda135dfbaf7185a83b177857e7cfd18ea7d7e48bff23866c32d8065dbfed25574767e5819e4a358a47079c2d4533537bb98071e03fba9ac7ef59bf8a2e_640.jpg"
+      },
+      {
+        "id": "pixabay-4811954",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/long-drive-sunset-highway-traffic-4811954/",
+        "fotografo": "Karuvadgraphy",
+        "fotografo_url": "https://pixabay.com/users/Karuvadgraphy-13124451/",
+        "alt": "long drive, sunset, highway, traffic, travel, nature, evening, street, transport, sky, red, long, fantasy, long way, mountains",
+        "src": "https://pixabay.com/get/ge57f6712b5a2f8c6622c3e0db21494d2ade4f3538dad743196b0939e8a8ad46fbb375a55521e4b823808d19d48c47c07a32e394b8463f4bab8f7e2b6d7a8694f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1109a72143316d62f2bada89812d103849eb73a88ee4228f0ad3a07a264cd88bb6cbed0015521aa97d920c932331e2ea8107f730744f074c36f80c760d78d567_640.jpg"
+      },
+      {
+        "id": "pixabay-2438807",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-bench-solitary-summer-2438807/",
+        "fotografo": "scottyuk30",
+        "fotografo_url": "https://pixabay.com/users/scottyuk30-4128407/",
+        "alt": "sunset, bench, solitary, summer, sitting, calm, nature, scenic",
+        "src": "https://pixabay.com/get/g911f803a81b8a202f3cd8659e10db8017d3930baceaca56c9a9735bb35cad1d87a9a8a8c86e3527c16fd4819903ea80aa6d854a5699deb3b6a642d7d066fa903_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4167415d0c42bab65f5f33e25e7f299597b6b46f1a2789dbfa2f9372e9833418762f1f0bd76745f5131fab982c751e8267714a2882ef0b2849f644bf75cdaa5e_640.jpg"
+      }
+    ]
+  },
+  "2.3": {
+    "busca": "morning light trees",
+    "escolhida": {
+      "id": "pixabay-7638656",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/landscape-field-chapel-forest-7638656/",
+      "fotografo": "Siegella",
+      "fotografo_url": "https://pixabay.com/users/Siegella-1286501/",
+      "alt": "landscape, field chapel, forest, meadow, nature, ripe, frosty weather",
+      "src": "https://pixabay.com/get/g95ce95589f0b474b47dbb6164f4e49f974da4447ad3dbb809e89733aa187341e1ed981d7332003e8ecfd5ec69baba070093a1c6315efbd6754ae6efa14736179_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gedb8bf9e4e1f146ec17c06f3047a7804f473a140340997b89bf43082d5fef9135ef28c911638cd50010bc14218dbe8fa05b9196b5bb2004dc0155ec5efa77a56_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-7638656",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/landscape-field-chapel-forest-7638656/",
+        "fotografo": "Siegella",
+        "fotografo_url": "https://pixabay.com/users/Siegella-1286501/",
+        "alt": "landscape, field chapel, forest, meadow, nature, ripe, frosty weather",
+        "src": "https://pixabay.com/get/g95ce95589f0b474b47dbb6164f4e49f974da4447ad3dbb809e89733aa187341e1ed981d7332003e8ecfd5ec69baba070093a1c6315efbd6754ae6efa14736179_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gedb8bf9e4e1f146ec17c06f3047a7804f473a140340997b89bf43082d5fef9135ef28c911638cd50010bc14218dbe8fa05b9196b5bb2004dc0155ec5efa77a56_640.jpg"
+      },
+      {
+        "id": "pixabay-10581227",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/forest-sunlight-sun-rays-trees-10581227/",
+        "fotografo": "Gewoon",
+        "fotografo_url": "https://pixabay.com/users/Gewoon-3800347/",
+        "alt": "forest, sunlight, sun rays, trees, nature, forest floor, forest path, morning light, mystical, peaceful, serene, green, quiet, natural light, ecology, calm",
+        "src": "https://pixabay.com/get/g7c28cfc022b8c139598054cd037301fde63f5f59681f0d0f7628453a9b99dce0d29bbdb560d0d09c3dc7e98862cfeff89978ef9bd158d03ce80e23939c2b1d09_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1624bd6ac1e75edd60c5e2fe2af3720bfb4b3032c9a6c9874c8c2b2ef0368a48141941a10082b1e5586a5d059b8c8cd8036d818601573881c30b659e3b8f67e6_640.jpg"
+      },
+      {
+        "id": "pixabay-10597170",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/landscape-sunrise-golden-hour-10597170/",
+        "fotografo": "WJ_Y2017fufu",
+        "fotografo_url": "https://pixabay.com/users/WJ_Y2017fufu-41862272/",
+        "alt": "landscape, sunrise, golden hour, grassland, hills, autumn, mist, ulan butong, inner mongolia, china, morning, sunlight, pastoral, birch grove, sun rays, nature",
+        "src": "https://pixabay.com/get/ge5a2d916d3ab5307c462bc72fc2bc2c85eabfdefaeb98cb4bfc511e71049454fb277c59f4eb6c845836b56985a10aa09cc0925c65b27dda0073e71140ad49904_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g07247959bf76660b3fdc47b5f699849b93ebcde293a56bf8054b0b870b96f57b0446f0c11429f4de83b3f7da98ed854a6cdbd7dbf35ac14096e43f63b0b06c1f_640.jpg"
+      },
+      {
+        "id": "pixabay-7427623",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-dawn-forest-fog-twilight-7427623/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "mountains, dawn, forest, nature, fog, twilight, sunset, landscape, trees, early morning",
+        "src": "https://pixabay.com/get/g123475c20b4fed62eeb894b7b7230c24f6fb8f6ea5b90d37f3f4726825a07e2eef469239a691dc1f770f36a4953a7caae885d55fb5b09142d507e55bd8c87f73_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1884d6088edb104b48310e93a55ccfb323e4f8173766754e3267a785197e8c509954dcf94846018cbd6e421fb7d2365b62ab81a912fde2558e11c130d4812121_640.jpg"
+      },
+      {
+        "id": "pixabay-1503340",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/trees-sunbeams-fog-morning-fog-1503340/",
+        "fotografo": "MonikaP",
+        "fotografo_url": "https://pixabay.com/users/MonikaP-2515080/",
+        "alt": "trees, sunbeams, fog, morning fog, foggy, haze, mist, misty, forest, woods, woodlands, foggy forest, morning, forest path, nature path, nature trail, forest trail, nature, forest, forest, forest, forest, forest, morning",
+        "src": "https://pixabay.com/get/g9dd7a6e5d55ebc19738c5ec3af5db4747a0d9e14e2438d6974c20d700deef08a4d78dd5aefc864181671e3df04f5f1a20c322f35c3d0d46fd65d6b9fd071a986_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g149e54b55b1eb489d0a8bba6de9dff2c0017d1dbf7e754bd2c3bebcbdd174e2e41a355c2960aa3867db37899b1d35bd63dfae7a3ab66277041adb78271484c18_640.jpg"
+      },
+      {
+        "id": "pixabay-240075",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fog-tree-cloudy-foggy-mist-nature-240075/",
+        "fotografo": "14398",
+        "fotografo_url": "https://pixabay.com/users/14398-14398/",
+        "alt": "fog, tree, cloudy, foggy, mist, nature, fog, fog, fog, fog, fog, mist",
+        "src": "https://pixabay.com/get/g3a6a9030a103a0efb1aa94135650a0cac74dff974de565d3c7aaa35ff06b133d1e7123139bc803300e9817dcf9aa5886e05601cb0f44c2dffab7de96b20e156b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9468a4cadd73e235a289dbb570e7b1e75fc7672a04dd0ec54895c64ae01cec3b635f18879a823a8178031b2a26e40d82_640.jpg"
+      }
+    ]
+  },
+  "3.1": {
+    "busca": "coffee cup sunrise table",
+    "escolhida": {
+      "id": "pixabay-2478361",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sky-coffe-cup-sunrise-morning-2478361/",
+      "fotografo": "costelbcc",
+      "fotografo_url": "https://pixabay.com/users/costelbcc-4206515/",
+      "alt": "sky, nature, coffe, cup, sunrise, morning, pigskin, sunset, water, naturally, feeash, travel, fine art, call, ocean, cafe, dark, relax",
+      "src": "https://pixabay.com/get/g191af2e7890740a96917cf07d78a262ec35f5b52d243ae9ac6cdeac692d1281fa1ab98b58e4548addef54c5166bd59533444972644fa02411d1fcce7ede2eec9_1280.jpg",
+      "miniatura": "https://pixabay.com/get/ga1b65734b1fbb6af0cb3f9201c09acdc697e64cd5d5f039d53b816ff1317a763c5933bc037033cc96c9271b0f3db62a611a43a249d0beb45f664036811e4e221_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-2478361",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sky-coffe-cup-sunrise-morning-2478361/",
+        "fotografo": "costelbcc",
+        "fotografo_url": "https://pixabay.com/users/costelbcc-4206515/",
+        "alt": "sky, nature, coffe, cup, sunrise, morning, pigskin, sunset, water, naturally, feeash, travel, fine art, call, ocean, cafe, dark, relax",
+        "src": "https://pixabay.com/get/g191af2e7890740a96917cf07d78a262ec35f5b52d243ae9ac6cdeac692d1281fa1ab98b58e4548addef54c5166bd59533444972644fa02411d1fcce7ede2eec9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga1b65734b1fbb6af0cb3f9201c09acdc697e64cd5d5f039d53b816ff1317a763c5933bc037033cc96c9271b0f3db62a611a43a249d0beb45f664036811e4e221_640.jpg"
+      },
+      {
+        "id": "pixabay-3166385",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/food-breakfast-morning-the-rays-3166385/",
+        "fotografo": "mielcar",
+        "fotografo_url": "https://pixabay.com/users/mielcar-1411441/",
+        "alt": "food, nature, breakfast, morning, the rays, in the morning, east, coffee cup, sunrise, dawn, coffee, packages, round table, cup, porcelain",
+        "src": "https://pixabay.com/get/g3e4a90e3666bf1428cc6c666b15e4b22d87c0abe8e6486e274a857ddbae6dbc6623d420498d8a858ce04b13cdfd7ac87f8a4ae7be54f6c317dc31dd7aa41c270_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g37d8083a5a5c4db595fb5a587d2e8de5d8912d7313858d846fb16dbfea43e907e2edf65c2cd1002b94b6c91160f25e1e85265240ce8cc13bf26a5dca2224df93_640.jpg"
+      },
+      {
+        "id": "pixabay-958410",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-morning-soft-light-garden-958410/",
+        "fotografo": "superdirk",
+        "fotografo_url": "https://pixabay.com/users/superdirk-1449893/",
+        "alt": "coffee, nature, morning, soft light, coffee cup, garden, cup",
+        "src": "https://pixabay.com/get/g706ead724b7b5298e950e3aa51188b9720de9b4f99158926fbd0f7a174602764f48d8f92b45f4fa3a5ada57b4c326041603fc7ac8c7cbb0ebd6ff6a697cd88de_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8c7936f39a051b7d8010cfe18e78d9168b271a8693dcdedce6962259cee225d03f95032769275cfe592eb463d9267514_640.jpg"
+      },
+      {
+        "id": "pixabay-10177178",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-breakfast-morning-cup-steam-10177178/",
+        "fotografo": "PixelJourney1",
+        "fotografo_url": "https://pixabay.com/users/PixelJourney1-54616782/",
+        "alt": "coffee, breakfast, morning, cup, steam, hot, caffeine, table, sunlight, wood, lifestyle, cozy, drink, espresso, latte, aroma, relaxation, shadow, window, mug, interior, beverage, coffee cup, still life, minimalist, atmosphere, ai generated",
+        "src": "https://pixabay.com/get/ge632f0b60071eb706001dd20db20b5287202dacc8158c8aba4b80cccd2d3923d9ae5c362938a46c6760b8b85b789f42755c5adc4c9bb628868a127288221919e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8b2c52966e6623b3b3738fbf3b4302a5e8edafb0d49c7e45e1df1e917b7c46c394005b21e9f0dc81b380b80fb63e86f220719739357ddb438842831229e3f016_640.jpg"
+      },
+      {
+        "id": "pixabay-6902557",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-flowers-chamomile-bay-sea-6902557/",
+        "fotografo": "l_dol",
+        "fotografo_url": "https://pixabay.com/users/l_dol-25030695/",
+        "alt": "coffee, flowers, chamomile, beautiful flowers, bay, flower background, sea, flower wallpaper, bridge, nature, peter, petersburg, st petersburg, russia, neva, sunset, sky",
+        "src": "https://pixabay.com/get/g1651d5d6ac516affe66c73b4cc36d24467f17245ff095c5f13fcc6fbecc1421f840831c44749e0dc6e024c9f80e5bd6e14305d7cc9359d58f40f01ce72e13e14_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0927d0498d211ce71e92cd6f60531d6af638f2f758b2194635d56a082c26b6d9d14c0a95c56084325db334f77cfe65b7fb86d81bbc16f3be63283518373a63ed_640.jpg"
+      },
+      {
+        "id": "pixabay-643961",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hospital-daily-life-life-coffee-643961/",
+        "fotografo": "jbom411",
+        "fotografo_url": "https://pixabay.com/users/jbom411-154149/",
+        "alt": "hospital, daily life, life, coffee, sweet, glow, sea, light, sunshine, hope, red, nature, autumn, winter, memory, sky, road, tree, sunset, gift, pain, world, bathchair, veteran, meritorious, national merit, age, bench, skinny, daily life, daily life, daily life, daily life, daily life, bathchair, skinny",
+        "src": "https://pixabay.com/get/g0522e6615db24a2c4c1b7b92d05a3fbc6a9330d1078d9de36708fbbc39e5a38094cec0c524320e35fcb0629f1bdb8addd1e35faf2068761abf2929792a62681c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge6d36e603891b5528a124e6b64f19c640cad689495b43cd6b23f248991b1b06242c52c47ddbab96a362fa1ec20bec1aa_640.jpg"
+      }
+    ]
+  },
+  "4.1": {
+    "busca": "clock morning light",
+    "escolhida": {
+      "id": "pixabay-2132264",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/alarm-clock-coffee-pot-time-wake-up-2132264/",
+      "fotografo": "pixel2013",
+      "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+      "alt": "alarm clock, coffee pot, time, wake up, time display, ring the bell, have breakfast, good morning, alarm clock time, stand up, tomorrow, clock, memory, moment, punctuality, in time, coffee break, light effects, sparkle, tender, romantic, wake up, good morning, good morning, good morning, good morning, good morning, clock",
+      "src": "https://pixabay.com/get/gc0618586b54618a6125486ab2d9dac9fafe7de179d747a0def2c566eafd655d0c7d384ecabbaca656d2207fcd4bde5b7826a36e9014b9b65d7b5823aa7631329_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gfdc52b349a33a95a7d7d25027dfeb3878952e7fc6915384e4b8b695bb155502c7fd029e34860a88e6d32e3d60f6ced3678801ce3a8988d83730725db7113e627_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-2132264",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/alarm-clock-coffee-pot-time-wake-up-2132264/",
+        "fotografo": "pixel2013",
+        "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+        "alt": "alarm clock, coffee pot, time, wake up, time display, ring the bell, have breakfast, good morning, alarm clock time, stand up, tomorrow, clock, memory, moment, punctuality, in time, coffee break, light effects, sparkle, tender, romantic, wake up, good morning, good morning, good morning, good morning, good morning, clock",
+        "src": "https://pixabay.com/get/gc0618586b54618a6125486ab2d9dac9fafe7de179d747a0def2c566eafd655d0c7d384ecabbaca656d2207fcd4bde5b7826a36e9014b9b65d7b5823aa7631329_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gfdc52b349a33a95a7d7d25027dfeb3878952e7fc6915384e4b8b695bb155502c7fd029e34860a88e6d32e3d60f6ced3678801ce3a8988d83730725db7113e627_640.jpg"
+      },
+      {
+        "id": "pixabay-5409840",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/alarm-clock-time-past-morning-5409840/",
+        "fotografo": "zs_photography_s",
+        "fotografo_url": "https://pixabay.com/users/zs_photography_s-17499396/",
+        "alt": "alarm, wallpaper hd, clock, time, past, morning, beautiful wallpaper, 4k wallpaper 1920x1080, free wallpaper, dial, hour, watch, sleep, arouse, pointer, jump, windows wallpaper, coffee, wallpaper 4k, minute, 4k wallpaper, hd wallpaper, hurry, free background, desktop backgrounds, cool backgrounds, hours, tired, wintertime, full hd wallpaper, transience, mac wallpaper, atmosphere, mystical, gloomy, magic, wallpaper, laptop wallpaper, background",
+        "src": "https://pixabay.com/get/g091390b25807cf82d891a0cc61a9a1d43ea957b548a687920816e34770746425407980dde0e715b6e01615db564d94e9dc2552d37ff90e6863b704d72d6809c2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga52ecacd4e04dd117597dae146088bc07ea36c84c6b46f420bc825cef991f6e372b0be03866c0ffae3a150a3e348639e62936471baa0c9b73320ddafab7f008f_640.jpg"
+      },
+      {
+        "id": "pixabay-7833768",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-morning-coffee-grinder-time-7833768/",
+        "fotografo": "RuslanSikunov",
+        "fotografo_url": "https://pixabay.com/users/RuslanSikunov-11647343/",
+        "alt": "coffee, morning, coffee grinder, time",
+        "src": "https://pixabay.com/get/g9d219e36c5e62bccc02b6fa3f092921628a761f32bf0e3507c8d1bcd75c88629e670eaf4e8875b62aa5578c8fbb1e9c88e31334e30f11bde6f1148cb5d9c4007_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge203ef56f4cc838690083aa6f9af89561a6064f5d4f24c4fb1a0feed19a3d06ea81d18967d9ef6b98212ae603bd6216f4e86bb3aa72ae0abf683c35beaa0cdd9_640.jpg"
+      },
+      {
+        "id": "pixabay-4472356",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/wake-up-in-the-morning-hour-s-time-4472356/",
+        "fotografo": "akirEVarga",
+        "fotografo_url": "https://pixabay.com/users/akirEVarga-8968314/",
+        "alt": "wake up, in the morning, hour s, time, alarm, accuracy, alarm clock, get, ring, sleep, dial, breakfast, bedroom, brain, red, phone, snooze, wake up, snooze, snooze, snooze, snooze, snooze",
+        "src": "https://pixabay.com/get/g30ef973d2ef1d62381362d64a97ffefe23e148732993d67bb6da0b8b873cadd42450e649c8af720ed4f9a95f1606ab2f0dd870091cab4904575d4c8d7a28c9b7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g624aa2495e5c134e1c0731a654e8b116377ea94cd04acc683fb123e9ba6ecb3bf3c4110d44ecab5af2c2aa70ff6e33283522e8bbeb721855bc66c2a7f161e768_640.jpg"
+      },
+      {
+        "id": "pixabay-5171487",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/vintage-clock-books-antiquity-5171487/",
+        "fotografo": "ALEJANDRAMACOL",
+        "fotografo_url": "https://pixabay.com/users/ALEJANDRAMACOL-14658577/",
+        "alt": "vintage, clock, books, antiquity, retro, ancient",
+        "src": "https://pixabay.com/get/gf42667602218e4c36ce24fd9df1929930663b02068a59993e7e52f1ddc353d1b124e5575a0cd413bb2038c33e01d88c701d8943dc959b07e2d75f1b959d19512_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga95e9e9e4afc5554081a35fa7d98c86dffbb384323f4c7600df71d29c3e98588691009595c618e18b0dae899d26e290843b5acdb0406372ee62e19757116baf5_640.jpg"
+      },
+      {
+        "id": "pixabay-1227824",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/alarm-clock-night-wake-up-morning-1227824/",
+        "fotografo": "3steph14",
+        "fotografo_url": "https://pixabay.com/users/3steph14-2072040/",
+        "alt": "alarm clock, night, wake up, morning, clock, alarm, time, bedroom, cup, snooze, snoozing, bed, sleep, home, brown sleep, brown sleeping, brown clock, brown bed, brown bedroom, snooze, snooze, snooze, snooze, snooze",
+        "src": "https://pixabay.com/get/g854edef022d11fe0c2fe1f52988da04ca7f40e3b32ee2e62cee83aa9e896001d05f7de5ab48c733f77091344fd35932e636cf0071265035a1f76eb99cfd01783_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5cc6ba0b0798d5ecefb9303b9d444f9b326037f2ee34be31bffa7ab61fd8691e2e44c6bcb75c611eb9a503cb1c596d08ece7fe306f13d84040733cf3bb21a268_640.jpg"
+      }
+    ]
+  },
+  "4.2": {
+    "busca": "sunrise meadow dew",
+    "escolhida": {
+      "id": "pixabay-5999566",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/grass-dew-sunrise-dewdrops-5999566/",
+      "fotografo": "Leolo212",
+      "fotografo_url": "https://pixabay.com/users/Leolo212-15013188/",
+      "alt": "grass, desktop backgrounds, dew, free background, sunrise, dewdrops, droplets, dawn, free wallpaper, morning, 4k wallpaper, mac wallpaper, mood, wallpaper 4k, floral background, beautiful wallpaper, plant, wallpaper hd, field, windows wallpaper, 4k wallpaper 1920x1080, meadow, nature, beautiful, cool backgrounds, laptop wallpaper, hd wallpaper, closeup, full hd wallpaper, background",
+      "src": "https://pixabay.com/get/g2e93e98d7e9073c908b40b7fc1d36ecc0ac5ff5ec7f8fae340f7eef1e465b5e1ba7b25a42b98dff8cd7c333551dd4a7cfe237366dfefc4687529d7a772877b1e_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g2ad74e160b3a45e0fe69daae2edbc35d112482050b2b566bb39ed024e68ff3517c0e4ba07c293c1442b56982790af4f0f0e317bc3df483307689a5dc7580d940_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-5999566",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/grass-dew-sunrise-dewdrops-5999566/",
+        "fotografo": "Leolo212",
+        "fotografo_url": "https://pixabay.com/users/Leolo212-15013188/",
+        "alt": "grass, desktop backgrounds, dew, free background, sunrise, dewdrops, droplets, dawn, free wallpaper, morning, 4k wallpaper, mac wallpaper, mood, wallpaper 4k, floral background, beautiful wallpaper, plant, wallpaper hd, field, windows wallpaper, 4k wallpaper 1920x1080, meadow, nature, beautiful, cool backgrounds, laptop wallpaper, hd wallpaper, closeup, full hd wallpaper, background",
+        "src": "https://pixabay.com/get/g2e93e98d7e9073c908b40b7fc1d36ecc0ac5ff5ec7f8fae340f7eef1e465b5e1ba7b25a42b98dff8cd7c333551dd4a7cfe237366dfefc4687529d7a772877b1e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2ad74e160b3a45e0fe69daae2edbc35d112482050b2b566bb39ed024e68ff3517c0e4ba07c293c1442b56982790af4f0f0e317bc3df483307689a5dc7580d940_640.jpg"
+      },
+      {
+        "id": "pixabay-3765172",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/grass-autumn-morning-dew-sunset-3765172/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "grass, 4k wallpaper, full hd wallpaper, desktop backgrounds, wallpaper hd, beautiful nature, free background, windows wallpaper, free wallpaper, laptop wallpaper, 4k wallpaper 1920x1080, autumn, morning dew, nature background, cool backgrounds, nature wallpaper, sunset, dewdrop, mac wallpaper, nature, wallpaper 4k, background, beautiful wallpaper, hd wallpaper, wallpaper",
+        "src": "https://pixabay.com/get/gf576677ba27781f3ad605d979c6f30061552a7af2679560fd5af19473e2975d58b83603433cd2d6475739f42419ebd6cb6e3da831e765f39076bda85ee67dc3a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd20088d256ab837d7a023fbcbf0e56da5b032d0b54b470c2f1eb8873da65f7dc0c358db9dee6ce03a01efc7d860d0a593e5748f03bc8ff2e831fbceda5d8adc6_640.jpg"
+      },
+      {
+        "id": "pixabay-4339191",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/grass-tree-nature-old-tree-4339191/",
+        "fotografo": "jnowlinsimonton",
+        "fotografo_url": "https://pixabay.com/users/jnowlinsimonton-13042314/",
+        "alt": "grass, tree, nature, old tree, fall leaves, morning mist, landscape, tree, tree, tree, tree, tree, nature, old tree, landscape",
+        "src": "https://pixabay.com/get/gcd4af6828601e5b59385be1989a2e85e19f4d6d6d20abfd2cf62017d5a451f1adcffff16a603b690642fcc667330c5e93a70ada2dcdb6bf8b17b3621c6ce0703_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gb5815a22e96c0ad9a347e5b9e8be826ccc9782715568f65b1d0efbe7fa5da31385b58cabac1175338ca66b830d01e7e56749ac30623b26e6f3e70343cc8d3cfc_640.jpg"
+      },
+      {
+        "id": "pixabay-546794",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/grass-sunrise-sun-nature-546794/",
+        "fotografo": "schuetz-mediendesign",
+        "fotografo_url": "https://pixabay.com/users/schuetz-mediendesign-608937/",
+        "alt": "grass, sunrise, sun, nature, backlighting, morning mood, new beginning, sunlight, the atmosphere, sunrise, new beginning, new beginning, new beginning, new beginning, new beginning, sunlight, sunlight",
+        "src": "https://pixabay.com/get/gc269625c6ee8db092d26c56842f84880e0aec86f02ddef943fcbb00a5e7373eebb6401212e84588644440faebb2c0de053d2f6de8cf2e7505eff78c57de4c2d3_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd5846141104fe01c3d601f2cfdf24f098f2010ab81ef0997bd2aef876e140aac4a1581018757abf5beb33b69f70787cf_640.jpg"
+      },
+      {
+        "id": "pixabay-4373803",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/daisy-flower-wildflower-sunset-4373803/",
+        "fotografo": "basilsmith",
+        "fotografo_url": "https://pixabay.com/users/basilsmith-13174056/",
+        "alt": "daisy, flower, wildflower, flower wallpaper, sunset, sunrise, beautiful flowers, sunny, grass, flower background, summer, blossom, flora, plant, garden, meadow, bloom, nature",
+        "src": "https://pixabay.com/get/g4c229e458f5ecb3d113d778d9285267d3264c3dfc96e22052535b423cc6c282fa1fa4169ce7c193d5cbb742c279dcefe90de3cc787b187b1a5b36351a39c6cc9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gcec498bbd985a9247ca807125cb44b837d02fdea5e625f8c097a78b6affc0039889880ebd1505ed3ba4071594dd746ec5ea7cf7b2c7ed241efd3c9aa78f6d7c9_640.jpg"
+      },
+      {
+        "id": "pixabay-4497745",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/morning-mist-mood-landscape-4497745/",
+        "fotografo": "KRiemer",
+        "fotografo_url": "https://pixabay.com/users/KRiemer-932379/",
+        "alt": "morning mist, full hd wallpaper, mood, free background, hd wallpaper, wallpaper 4k, laptop wallpaper, cool backgrounds, landscape, morning mood, beautiful wallpaper, early fog, nature, 4k wallpaper 1920x1080, desktop backgrounds, background, windows wallpaper, field, free wallpaper, grasses, wallpaper hd, 4k wallpaper, sunrise, mac wallpaper, morning hour",
+        "src": "https://pixabay.com/get/ge84a4cd890a7506fdc538655644082038948d78a00a3cf781f5504fbc7e5231de0dacfdb5453210cb0187c5548c359025fdb3a65a54ab92585394b72acb15848_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gffe052a402b2103e91e94136d179f6d313b67f58bd11b632fc4b225a2fced9265fd38ae1713f38e7ffef3e378229d2542a760f66fc5a0d49c1cc07528644aeaf_640.jpg"
+      }
+    ]
+  },
+  "5.1": {
+    "busca": "morning sky clouds",
+    "escolhida": {
+      "id": "pixabay-5189430",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sun-sunrise-beach-morning-sky-5189430/",
+      "fotografo": "TRINHDACTRUONG",
+      "fotografo_url": "https://pixabay.com/users/TRINHDACTRUONG-15871795/",
+      "alt": "sun, sunrise, beach, morning, sky, nature, landscape, clouds, sunrise, sunrise, sunrise, sunrise, sunrise, beach, morning, clouds, clouds",
+      "src": "https://pixabay.com/get/gfb8c3e2f80e29662313629a43531d1d81dc791d9ea81a74bcfd19457defbe3b58b0886ff1b7471f71431f29102ac4deea3351e6d5a53ef505592683116f03d4f_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g6d4bdb60f295ac5eb54931a6009094a6155c5d52cbe15cac59f8233209035aa2b532d2c9da9b59e5b16abae841be8b7945b118d9377023c3669be5d2ea811ba8_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-5189430",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sun-sunrise-beach-morning-sky-5189430/",
+        "fotografo": "TRINHDACTRUONG",
+        "fotografo_url": "https://pixabay.com/users/TRINHDACTRUONG-15871795/",
+        "alt": "sun, sunrise, beach, morning, sky, nature, landscape, clouds, sunrise, sunrise, sunrise, sunrise, sunrise, beach, morning, clouds, clouds",
+        "src": "https://pixabay.com/get/gfb8c3e2f80e29662313629a43531d1d81dc791d9ea81a74bcfd19457defbe3b58b0886ff1b7471f71431f29102ac4deea3351e6d5a53ef505592683116f03d4f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6d4bdb60f295ac5eb54931a6009094a6155c5d52cbe15cac59f8233209035aa2b532d2c9da9b59e5b16abae841be8b7945b118d9377023c3669be5d2ea811ba8_640.jpg"
+      },
+      {
+        "id": "pixabay-6574455",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/field-morning-sunrise-dawn-nature-6574455/",
+        "fotografo": "LagrangeHervé",
+        "fotografo_url": "https://pixabay.com/users/LagrangeHervé-22927133/",
+        "alt": "field, morning, sunrise, dawn, nature, landscape, sky, sunrise, nature, nature, nature, nature, nature, landscape, sky, sky",
+        "src": "https://pixabay.com/get/g0bf16acbb23cc6da12a79def85e3a5d50ef1f80361ffaee5f7125f0146f39b17b192fa9b6857ce264ec317474e25fd0293cd761aac1ec4aeeef0fd82db0f6e46_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4c61072a3b121f08d3085996366bfe22fc9fd8b3eabbfa65c2273ae00581253ccb3268d48206fa1e95338f50d31fe1d1bc50cce38bf52a0317ddc083e30cfe9b_640.jpg"
+      },
+      {
+        "id": "pixabay-449822",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/clouds-sunset-fog-mountains-449822/",
+        "fotografo": "DeltaWorks",
+        "fotografo_url": "https://pixabay.com/users/DeltaWorks-37465/",
+        "alt": "clouds, sunset, fog, mountains, sea of clouds, nature, sunrise, sun, dusk, dawn, twilight, skyscape, mist, atmosphere, weather",
+        "src": "https://pixabay.com/get/ge0bc79baebaf05bdc22c2d38f11bf526c8019f6b24fd13389f760a3d475407cd6671bfa0961659815348f4701c718203760e175907228a8a3f8b784d9d5be71f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc25d538a4b1d4606bccd5ac310c5c3ab925de0557b019cada0fe336b0e71dfe13a234ab566f30893e46a8f2ae051b75f_640.jpg"
+      },
+      {
+        "id": "pixabay-1014712",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunrise-boat-rowing-boat-nobody-1014712/",
+        "fotografo": "quangle",
+        "fotografo_url": "https://pixabay.com/users/quangle-1584596/",
+        "alt": "sunrise, boat, rowing boat, nobody, calm, tranquil, blue, sea, lake, water, phu quoc, ocean, sky, travel, tropical, summer, vietnam, blue sky, color, holiday, vacation, nature, reflection, evening, sunset, beautiful, landscape, dawn, morning",
+        "src": "https://pixabay.com/get/gdf6dc6c581875ba780c0294bdc9958e939e303be12927c63c199ce7a05abcc3c2fcf32a60ba5c02355ce2475fa3f6dfaf85f8a90315d75b04cf309798805d908_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g00e71de6e0187b68df153fca904cdf2629a084a89be764b93509f03810ec936cb98603993fbdcd4b559e9f67a110b45c69115bd92d9cdbb885bf3aa461de3d11_640.jpg"
+      },
+      {
+        "id": "pixabay-8764532",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/pink-clouds-pink-clouds-heaven-8764532/",
+        "fotografo": "Mylene2401",
+        "fotografo_url": "https://pixabay.com/users/Mylene2401-10328767/",
+        "alt": "pink clouds, free background, cool backgrounds, 4k wallpaper, pink, hd wallpaper, clouds, laptop wallpaper, mac wallpaper, heaven, nature, summer, dawn, 4k wallpaper 1920x1080, wallpaper hd, desktop backgrounds, beautiful wallpaper, full hd wallpaper, sunrise, beauty, template, wallpaper 4k, free wallpaper, background, windows wallpaper, euro summer contest, Rülzheim, Rhineland-Palatinate, Germany",
+        "src": "https://pixabay.com/get/g223babf014180138960288005965597c6dad4e8709ad85c4ee0f446d36e8297f7376d64bfc6a0a62121eedbf274748bee6fe227209151035227813a9bd3d4756_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8a0c51661780458295c371223df7a0d115178968a6c5f4265edadf3a9073a9de36e2445d9198e2038c6094f4a5a6325056b184b75968f1c8e1c4af737d3ac3ad_640.jpg"
+      },
+      {
+        "id": "pixabay-10357205",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountain-dawn-clouds-light-sky-10357205/",
+        "fotografo": "ignartonosbg",
+        "fotografo_url": "https://pixabay.com/users/ignartonosbg-21428489/",
+        "alt": "mountain, dawn, clouds, light, sky, horizon, morning, nature, scenery, beauty, sun, blue sky, sunrise, atmosphere, mist, purple, blue, pink, serenity, panorama",
+        "src": "https://pixabay.com/get/g6cb28b65b0710c30049a24628ce42a5fed84677afe134ac23eea88f65172d402b565200509ed46dc57a1333681050cc756c0b26682209cb8d39ff6dad0b11846_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9bb699467aaa3b45a7f156a042ee932e3e8258cc3758019f0f6b9189d629b7ce3c630d7a4996227948df0ad915b18d37e6872747f5958508a046081386955e11_640.jpg"
+      }
+    ]
+  },
+  "5.2": {
+    "busca": "open hands sunrise",
+    "escolhida": {
+      "id": "pixabay-201173",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/louvre-roller-shutter-open-gap-201173/",
+      "fotografo": "calimiel",
+      "fotografo_url": "https://pixabay.com/users/calimiel-76506/",
+      "alt": "louvre, roller shutter, open, gap, watch, sun, in the morning, sunlight, roller blind, light, and, the shade, lights, lighting, hand, nature, look out, weather",
+      "src": "https://pixabay.com/get/g23fab04dff6afe8759e7f6803580180bdf65ca59b2e003b23e74a18d100ddde850878fa63d57fd45ee5306e7bcc1b8dddad260f5e0fbde51fa23564a6d4b321a_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g63a2be8f4f2ea37e29938d98d64c82837ec14c1f2f370fba92954f2d3fc57741273e2d2be95481c513177784991f0b19_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-3452571",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hands-light-sky-heaven-religion-3452571/",
+        "fotografo": "geralt",
+        "fotografo_url": "https://pixabay.com/users/geralt-9301/",
+        "alt": "hands, light, sky, heaven, religion, faith, trust, pray, prayer, peace, soul, freedom, spirituality, nature, sunset",
+        "src": "https://pixabay.com/get/g8ef9f351e91c4e4e8915515898c3570bacc768a8297702bdacff8ff46c195e3e5d237628c025448715649c6ca92e9e36d086126c2a6f38fc9c912c19a7099861_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd6ffa7618329d253b6d10322161fc56e95a604d7625db9ff74d6f946b4528aa2b28e7860acf77e7a1be5aea84fac89d7d5a464cd016d6b90aa319690c1fb8b8e_640.jpg"
+      },
+      {
+        "id": "pixabay-201173",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/louvre-roller-shutter-open-gap-201173/",
+        "fotografo": "calimiel",
+        "fotografo_url": "https://pixabay.com/users/calimiel-76506/",
+        "alt": "louvre, roller shutter, open, gap, watch, sun, in the morning, sunlight, roller blind, light, and, the shade, lights, lighting, hand, nature, look out, weather",
+        "src": "https://pixabay.com/get/g23fab04dff6afe8759e7f6803580180bdf65ca59b2e003b23e74a18d100ddde850878fa63d57fd45ee5306e7bcc1b8dddad260f5e0fbde51fa23564a6d4b321a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g63a2be8f4f2ea37e29938d98d64c82837ec14c1f2f370fba92954f2d3fc57741273e2d2be95481c513177784991f0b19_640.jpg"
+      },
+      {
+        "id": "pixabay-2434001",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/earth-book-hand-globe-education-2434001/",
+        "fotografo": "Charnchai",
+        "fotografo_url": "https://pixabay.com/users/Charnchai-5376037/",
+        "alt": "earth, book, hand, globe, education, world, design, geography, global, science, nature, retouch, crack, green, plant, geography, geography, geography, geography, geography",
+        "src": "https://pixabay.com/get/gb68ba9913eab8f4c8b2961ced396f66ed2156add7b9bccd64378ac662f486b6e14436a24a471e27c5309c80ff883a3e7e7e386082fb5dc1129dfb7b911193045_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf3e1ba803985b58f8a688465a491c1f841059243ceae767f48d5e3e8dc29fdcd5426ae6cec13df49fc74d9314d01a8794d6b27f3e8f3f17232b2d698c21712fe_640.jpg"
+      },
+      {
+        "id": "pixabay-5241940",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/stocizmus-philosophy-book-reading-5241940/",
+        "fotografo": "Mikewildadventure",
+        "fotografo_url": "https://pixabay.com/users/Mikewildadventure-3422441/",
+        "alt": "stocizmus, philosophy, book, reading, wisdom, think, to read, literature, man, says, plato, knowledge, phronesis, awareness, madness, graphics, jimmy, deconinck, ebook, pinterest, techno, attention, reflection, perception, philosophy, plato, plato, plato, plato, plato",
+        "src": "https://pixabay.com/get/ga400b0d20689acab21b1b1117a168d21d67266feb6c43a69d65cd7f62025a7dd365d80d0ccd98840d61dc1b869cc54031d22e77f23f2a36bd772e80b234ea3e6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g7b0fa883df229926990dc9c78f3846eb80aaf6527d172a38ec9112133e5f8308c28ed08a6478e221955fe0384d6775687a9a11768aeeec8103f0b14ed3b35a93_640.jpg"
+      },
+      {
+        "id": "pixabay-4935519",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/praying-hands-pray-freedom-people-4935519/",
+        "fotografo": "doungtepro",
+        "fotografo_url": "https://pixabay.com/users/doungtepro-4575989/",
+        "alt": "praying, hands, pray, freedom, people, christian, worship, praying, pray, pray, pray, pray, pray, worship, worship, worship",
+        "src": "https://pixabay.com/get/g6db4857332574804f0a53526747ba9a248b761b3d2993aa871c7aa3aa1f5d11373d18e2a1694c74698d6eb218d1b1ce089892c75f40c5b2e7d3df90c75237ec1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga9ba58d6b4716176a3d8714cb0844560af9fc61c3563465d9083c53a63999e23acf728a4ba6b2008ccfeee18d90da963e243a944613ad48cd1606c854957656a_640.jpg"
+      },
+      {
+        "id": "pixabay-1053900",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/adventure-sunset-sky-sunlight-1053900/",
+        "fotografo": "dudeparetsong",
+        "fotografo_url": "https://pixabay.com/users/dudeparetsong-1612396/",
+        "alt": "adventure, nature, sunset, sky, sunlight, landscape, cave",
+        "src": "https://pixabay.com/get/g38e18c235afad29931f5beaea916788a942f0bf2fe08b587b5ccef0e802fa309a9448bb61f3087768e4a2cef5edf6f848eb0c02998fc704e1e26055c93cde910_1280.jpg",
+        "miniatura": "https://pixabay.com/get/geb493c48c5e863c3f215ceb33d3e62c9857950496f98811c7fbbcacdc3f1db0fbd16b97eb3150769cb577a9a83a9990449832537fe4daf2b4cbf6ed25798b8f3_640.jpg"
+      }
+    ]
+  },
+  "5.3": {
+    "busca": "path fog morning",
+    "escolhida": {
+      "id": "pixabay-1547273",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sunbeams-forest-fog-trees-woods-1547273/",
+      "fotografo": "pixifant",
+      "fotografo_url": "https://pixabay.com/users/pixifant-2995268/",
+      "alt": "sunbeams, forest, fog, trees, woods, woodlands, sunrays, sunlight, morning, morning fog, morning mist, misty, haze, foggy, sun, backlighting, nature, landscape, forest, forest, forest, forest, forest, fog, fog, morning, morning, morning, sun",
+      "src": "https://pixabay.com/get/g090ecf7120cea745d85c1e05677b5326038b88a66de575814daa66ac13eed894c4ce4a6c41a3f92b962f4c8b7f679f65f3d1e5e3381fe2e20c56b0dccf572167_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g37431adde8f82d593c6debb35c6d45a80f09245894e1b1f366110b0896d9d566a1286606e5a0f876a19fcfb3d3a57a6c046519591ddf0351e0662f6b6d65ea0e_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-815297",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/avenue-trees-path-sunbeams-sunrays-815297/",
+        "fotografo": "bertvthul",
+        "fotografo_url": "https://pixabay.com/users/bertvthul-1134851/",
+        "alt": "avenue, trees, path, sunbeams, sunrays, woods, woodlands, forest, trail, forest path, forest trail, nature path, nature trail, nature, landscape, netherlands, forest, forest, nature, nature, nature, nature, nature",
+        "src": "https://pixabay.com/get/gfad1c6005920db4d3f21eb984bcac687baa45dd7e942de571e73aa08bb92b9ecf612dc2814364e10c10679e2438a61879c76ab5891e5c653232a4c04bb1bf7ba_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g562dc72d6144e4917a60b2faa1b4cc8b03b67af396fca8b4c6347983e8b5e281550828297d73d8022a7b6b7433ed8c28_640.jpg"
+      },
+      {
+        "id": "pixabay-1547273",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunbeams-forest-fog-trees-woods-1547273/",
+        "fotografo": "pixifant",
+        "fotografo_url": "https://pixabay.com/users/pixifant-2995268/",
+        "alt": "sunbeams, forest, fog, trees, woods, woodlands, sunrays, sunlight, morning, morning fog, morning mist, misty, haze, foggy, sun, backlighting, nature, landscape, forest, forest, forest, forest, forest, fog, fog, morning, morning, morning, sun",
+        "src": "https://pixabay.com/get/g090ecf7120cea745d85c1e05677b5326038b88a66de575814daa66ac13eed894c4ce4a6c41a3f92b962f4c8b7f679f65f3d1e5e3381fe2e20c56b0dccf572167_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g37431adde8f82d593c6debb35c6d45a80f09245894e1b1f366110b0896d9d566a1286606e5a0f876a19fcfb3d3a57a6c046519591ddf0351e0662f6b6d65ea0e_640.jpg"
+      },
+      {
+        "id": "pixabay-10581227",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/forest-sunlight-sun-rays-trees-10581227/",
+        "fotografo": "Gewoon",
+        "fotografo_url": "https://pixabay.com/users/Gewoon-3800347/",
+        "alt": "forest, sunlight, sun rays, trees, nature, forest floor, forest path, morning light, mystical, peaceful, serene, green, quiet, natural light, ecology, calm",
+        "src": "https://pixabay.com/get/g87a9b2ceaaeb917a2cd28011f4c9ebbc8cf72703a30ccdc9716d73fb9dd8de36c3cddd4cc955d29fea7b48f8d63d3c678797d8f4a4953ab182342341f9db63b4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd48860293c22d29d2719d4a9f906a5c74d9c461504246ff3387054e352ef1e49f2727a86acba3a90758454538383c3f82cb2ef6eb72f0eef5107dd0f651db18b_640.jpg"
+      },
+      {
+        "id": "pixabay-4668099",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/snow-winter-forest-nature-cold-4668099/",
+        "fotografo": "Sonyuser",
+        "fotografo_url": "https://pixabay.com/users/Sonyuser-11407366/",
+        "alt": "snow, winter, forest, nature, cold, snow landscape, winter magic, wintry, mystical, fog, foggy, forest path, sun, branches, deciduous trees, mood, light rays, romantic, light, snow, snow, winter, winter, winter, winter, winter",
+        "src": "https://pixabay.com/get/g6f7bde7620b0d643e17cea1a1b9694f2d538170ba16ea59900a64478abfbd404f13a01f66f0845317dacbb11f9745715cda976f289c00c25f08ada5ce010c336_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gaa5fd6755f951a7ad3418c9ae96490d1a3f37a9c973921986465dda7475b506f86efeb1837e5d7c995f16be31c43e75a990a72575e6401ee816195be133363ef_640.jpg"
+      },
+      {
+        "id": "pixabay-3448818",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/forest-sunbeams-sunlight-trees-3448818/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "forest, sunbeams, sunlight, trees, autumn, landscape, nature, sunrise, woods, forest, forest, forest, forest, forest, trees, autumn, autumn, sunrise, sunrise",
+        "src": "https://pixabay.com/get/g531645851eaa06bd4c54f4fe4394ac29d8c15d4e46bf6e0812028e44f4dd0af4f2d9ac22d19064d9e249379c9ef4b72fb8937076f3aff57c9f2cff89eeec434e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4329209f30c219c576d315b6398cbf5f1c2d0be2fa6501f943bf629ba3f71170f6114b6d44e7e23081758703f00326a388cc26b25c601f5c9510bba075de1f6e_640.jpg"
+      },
+      {
+        "id": "pixabay-7341731",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/path-trees-forest-nature-leaves-7341731/",
+        "fotografo": "SimoneVomFeld",
+        "fotografo_url": "https://pixabay.com/users/SimoneVomFeld-1203972/",
+        "alt": "path, trees, forest, nature, leaves, summer, green, landscape, sunrise, sun, path, forest, sunrise, sunrise, sunrise, sunrise, sunrise",
+        "src": "https://pixabay.com/get/g21cbd44cf40b3190db37f5c638d1ad0a73f3448348f9ec9945c247bb06dcb3ff59ba8d6df2e6179f59170853926d11fe81f76a1c0369ceb6bc55520b109cadc3_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8bd393e503639bb18d570d0a2e9228a164785391edc00504bbe263e226ab47ce1d964b0318167bef4f2e668792eaf63fdb383b4eae7b4b2ec79ea0bf86862c72_640.jpg"
+      }
+    ]
+  },
+  "6.1": {
+    "busca": "bus window blur light",
+    "escolhida": {
+      "id": "pixabay-5366584",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/windshield-rain-glass-surface-5366584/",
+      "fotografo": "AveCalvar",
+      "fotografo_url": "https://pixabay.com/users/AveCalvar-17265152/",
+      "alt": "windshield, rain, glass, surface, raindrops, raining, glass window, wet, moist, nature, splash, water, drops, liquid, window, droplets",
+      "src": "https://pixabay.com/get/gf2522ca4b2a19bd143238705400b28c368ffef9bccef0e41492b3079049a69ceb8de29ae5982b853413f64b18f385f41ac700cfa901bcb2fb7b02b77e07183f8_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g6f3b0b4fb39465bde76efe19b8e094908f2de9fc9267f6301653422be60583d422cefb85b70d6bf073d847979981acb11c02363796a12ffcc50cbd3647d6709b_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-5160909",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bus-sad-car-door-chair-the-handle-5160909/",
+        "fotografo": "Hoangcan",
+        "fotografo_url": "https://pixabay.com/users/Hoangcan-16488555/",
+        "alt": "bus, sad, car door, chair, the handle",
+        "src": "https://pixabay.com/get/g5b9f828a6d8477e3a808eb9a926de7e7557400ccfe9a0896be83bd8e0cccd4841f87997bd5d93fca4bcaeb579fa1316a1f82e0d651807babf7a2c59a6f99533e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g96caf2a887ae012bd4e4d8d55fc222bbf3b0ce6db11d693c3d00aad1cc3af5930117e004cf255c53610001a9358f2c380bf4cca1984e6266891855d3d9665d4a_640.jpg"
+      },
+      {
+        "id": "pixabay-1868507",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bus-passengers-people-seats-metro-1868507/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "bus, passengers, people, seats, metro, commute, commuters, commuting, transportation, travel, vehicle, bus, bus, bus, bus, bus",
+        "src": "https://pixabay.com/get/g7dd80c7c6bad8431921d130663d5e1808417974e56b00269d775c7dba3d36f923458414f4b39071a90eb2f390d8289e0e67365e8198613a5551879da895a9967_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g0e692ddc9f7a61cff3f5eb9240724bfa9023e695da88ba10dfef5afde254d9f584d55ee37c14b3ba079e76c66fce328bc0281b2fdd5c64538aa8d1de6b2417b0_640.jpg"
+      },
+      {
+        "id": "pixabay-3127102",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/background-bokeh-rain-light-blur-3127102/",
+        "fotografo": "Gam-Ol",
+        "fotografo_url": "https://pixabay.com/users/Gam-Ol-2829280/",
+        "alt": "background, bokeh, rain, light, nature wallpaper, blur, drops, water, night lights, desktop backgrounds, drop, drops of water, free background, 4k wallpaper 1920x1080, laptop wallpaper, cool backgrounds, heat, macro, lights, texture, blurred background, wallpaper hd, beautiful nature, wallpaper, beautiful wallpaper, zoom background, mac wallpaper, full hd wallpaper, brown background, brown water, brown rain, nature, wallpaper 4k, 4k wallpaper, brown light, hd wallpaper, brown texture, free wallpaper, windows wallpaper, nature background, brown night, brown zoom, brown wallpaper, brown bokeh, brown lights",
+        "src": "https://pixabay.com/get/gde78af1705121f6d2ba0eb7ae132a0aa14eaae0d3d71d854d4d3e486380a58b3339c788c7fc47614913d8d1e4612adad5e294bb4fdd8193c61b7d2e95a47f1f0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge275ac04e3de99392c596e80a34a963818549b4683ed975fd2baea1760596c6a73ece9df6db060314caddccea941571c2bad269d36d8bebbda64a178becc88b9_640.jpg"
+      },
+      {
+        "id": "pixabay-4682289",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bokeh-raindrops-window-glass-wet-4682289/",
+        "fotografo": "analogicus",
+        "fotografo_url": "https://pixabay.com/users/analogicus-8164369/",
+        "alt": "bokeh, raindrops, window, glass, nature, beautiful wallpaper, wet, droplets, water, pattern, laptop wallpaper, 4k wallpaper, play of colors, colorful, light, points of light, free background, wallpaper hd, mac wallpaper, free wallpaper, desktop backgrounds, wallpaper 4k, glass window, 4k wallpaper 1920x1080, full hd wallpaper, hd wallpaper, windows wallpaper, abstract, cool backgrounds, closeup, background",
+        "src": "https://pixabay.com/get/g0b0be63c587c3c8688758e08b5dc526cd6d9b4eab6c9405067a1b5a70b6895604b4ac60be73792a5164fc05ed30a2ba2bfa7e4a58e8260d0a7be6679c4e68ac7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g94eea18e877e0ae11d09cc526f4613fc947abb79ee25d4b8376c90facdc0691aaf52c60c3e67fb0104695d0d7a18948e23adc00c271b2dffb2a1767e471e8af9_640.jpg"
+      },
+      {
+        "id": "pixabay-6803755",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/crosswalk-road-city-street-light-6803755/",
+        "fotografo": "Piozard",
+        "fotografo_url": "https://pixabay.com/users/Piozard-21496710/",
+        "alt": "crosswalk, road, city, street light, crosswalk, crosswalk, crosswalk, crosswalk, crosswalk, road, road, road, road, city, city, city, street light, street light",
+        "src": "https://pixabay.com/get/gaea2959d23848cb92259163d789252405d7defca1c6906eb36e8c9dcb4cb84131fca22426efe54149618edd6f20c5fcab39bd29a11d19c4b62de273d973300ff_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9a71329a3098e99c37eab4dc735716ac377975ac2266c87bb161abc5c7c365b1b54bfba3971d8f1da91d62f04913dc24304367a368513dc2c13d4572cb4b707d_640.jpg"
+      },
+      {
+        "id": "pixabay-5366584",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/windshield-rain-glass-surface-5366584/",
+        "fotografo": "AveCalvar",
+        "fotografo_url": "https://pixabay.com/users/AveCalvar-17265152/",
+        "alt": "windshield, rain, glass, surface, raindrops, raining, glass window, wet, moist, nature, splash, water, drops, liquid, window, droplets",
+        "src": "https://pixabay.com/get/gf2522ca4b2a19bd143238705400b28c368ffef9bccef0e41492b3079049a69ceb8de29ae5982b853413f64b18f385f41ac700cfa901bcb2fb7b02b77e07183f8_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6f3b0b4fb39465bde76efe19b8e094908f2de9fc9267f6301653422be60583d422cefb85b70d6bf073d847979981acb11c02363796a12ffcc50cbd3647d6709b_640.jpg"
+      }
+    ]
+  },
+  "6.2": {
+    "busca": "sunrise road",
+    "escolhida": {
+      "id": "pixabay-5731886",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/road-meadow-fog-sunset-dusk-field-5731886/",
+      "fotografo": "Franz26",
+      "fotografo_url": "https://pixabay.com/users/Franz26-1553839/",
+      "alt": "road, meadow, fog, sunset, dusk, field, hill, trees, foggy, mist, pavement, roadway, path, landscape, countryside, nature, road, road, road, road, road, hill, hill, hill, path, nature",
+      "src": "https://pixabay.com/get/g9feeba6ccfb2cf44516830176df4fa2d3f24c421a98a826559c008caa8362f4a1b461e8624813374e9a23a0e91ffe3c2788c7e4693ec7a0431ac0a64c3d25129_1280.jpg",
+      "miniatura": "https://pixabay.com/get/ga030eafea2f73b2e9a350362a0264619da479e1dc9a877212bef40f97d9b790e518a454858a68ca8dc0ef90ccaee0df197271fdfaef55aab58737652f0346072_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-3208158",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/dawn-road-fog-landscape-trees-3208158/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "dawn, road, fog, landscape, trees, nature, field, meadow, fields, in the morning, foggy, haze, sunrise, mood, backlighting, morning mood, morning sky, atmospheric, road, road, road, road, road, sunrise",
+        "src": "https://pixabay.com/get/g6e13f7f2d99564256fbb8530dfe5ec6434037a71049f7872deef089ce687f861a01733225097475747fbf4ee1163818323e817b5f4bf9abe4cfce85176b19b2f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf3d76b40c4c32097895a1a4af6d0c95d5d0c4c3508df05bfa60f40237a21d25bc3e082c8a226cb4164fa52190abbe777ca0f87bf4fd1f726cd5235b43bd4ae91_640.jpg"
+      },
+      {
+        "id": "pixabay-5731886",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/road-meadow-fog-sunset-dusk-field-5731886/",
+        "fotografo": "Franz26",
+        "fotografo_url": "https://pixabay.com/users/Franz26-1553839/",
+        "alt": "road, meadow, fog, sunset, dusk, field, hill, trees, foggy, mist, pavement, roadway, path, landscape, countryside, nature, road, road, road, road, road, hill, hill, hill, path, nature",
+        "src": "https://pixabay.com/get/g9feeba6ccfb2cf44516830176df4fa2d3f24c421a98a826559c008caa8362f4a1b461e8624813374e9a23a0e91ffe3c2788c7e4693ec7a0431ac0a64c3d25129_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga030eafea2f73b2e9a350362a0264619da479e1dc9a877212bef40f97d9b790e518a454858a68ca8dc0ef90ccaee0df197271fdfaef55aab58737652f0346072_640.jpg"
+      },
+      {
+        "id": "pixabay-8467482",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/autumn-mountain-landscape-8467482/",
+        "fotografo": "Leolo212",
+        "fotografo_url": "https://pixabay.com/users/Leolo212-15013188/",
+        "alt": "autumn, mountain, landscape, 4k wallpaper 1920x1080, background, free wallpaper, beautiful, cloud, countryside, mac wallpaper, wallpaper hd, full hd wallpaper, free background, environment, 4k wallpaper, forest, desktop backgrounds, wallpaper 4k, grass, meadow, morning, nature, windows wallpaper, laptop wallpaper, hd wallpaper, outdoor, cool backgrounds, peak, beautiful wallpaper, scenic",
+        "src": "https://pixabay.com/get/g4307287ca0d71b526c54c66d25ecc94a715064d02d30a4a3dca6568bdf895b23e0573c5b446268235f1ec68ae43eec1754654e5e3f0a9f18972c5f6d2e98d531_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g68b51ca57ead61c363fdf6ee617fd7d4742f23467258220d2c84569bfe330898b234fcd898913b5a9ea50555eafe7b3d3ac016ab581d6e6527958d9e2b28c4f3_640.jpg"
+      },
+      {
+        "id": "pixabay-3197686",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/winter-fog-dawn-sunset-nature-3197686/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "winter, fog, dawn, sunset, nature, landscape, jogger, road, path, tree, dusk, idyllic, eve, mood, evening atmosphere, heaven, cold, snow, evening sky, winter, winter, winter, winter, winter, road",
+        "src": "https://pixabay.com/get/g5996dc543d553c1f5c4317dd5611269c8a3032cb7a911808ec581d605f22f17be5ded7c66e4e9c23034282538c3a532b908a75afc5dcc26f1ab495c5e4dc21ba_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g48368fedb361758f148433cec96ddc14816c518732985c1f691ea847f0a66ddb4a8af25e4bd24a8614b930588bec793289a0675ba3bd64d6f418ad517037c866_640.jpg"
+      },
+      {
+        "id": "pixabay-6963584",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/road-path-tree-fog-sunrise-snow-6963584/",
+        "fotografo": "fietzfotos",
+        "fotografo_url": "https://pixabay.com/users/fietzfotos-6795508/",
+        "alt": "road, path, tree, fog, sunrise, snow, winter, nature, landscape, light, road, road, tree, tree, tree, tree, tree, nature",
+        "src": "https://pixabay.com/get/g2bd427fd1b7849a9262399a1460f6f26b3c191fe3f7c69b08b5526cf5ec4ce3919271016c23d1779b70db732bdaed50af0a3468139f25036f59148e350e2ba55_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf44915f4d06a6ece4d57610814d222db59e5cfcbba999248c81141087f924ea6ac56cea68a4854394c5e3d3468cbd2f3ef5554cd127f2208b48eae0c158b9286_640.jpg"
+      },
+      {
+        "id": "pixabay-5784006",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/road-pathway-trees-forest-sunset-5784006/",
+        "fotografo": "Franz26",
+        "fotografo_url": "https://pixabay.com/users/Franz26-1553839/",
+        "alt": "road, pathway, trees, forest, sunset, fields, meadow, nature, sky, cirrus, path, woods, dusk, landscape, road, road, road, road, road, pathway, forest, path, path",
+        "src": "https://pixabay.com/get/gd7f968e2cf6365218809834121d082c5e43eaa3659290a20b947fddfd5ac0f5d894a6cb5734043ad5a3ea35d7e6f409d7648e38db17a8e13028bed09fbfbfcdc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g79493b25c1d3266255b1bbf2d20f26b1a5ebe220ac5114a81afd1001519a496421b4008a771bce4eee43696eddcf93a7c7fb6cbc0354a10c47b7a7c577b5edf6_640.jpg"
+      }
+    ]
+  },
+  "7.1": {
+    "busca": "chair window morning",
+    "escolhida": {
+      "id": "pixabay-863166",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/life-beauty-scene-kitchen-seats-863166/",
+      "fotografo": "Foundry",
+      "fotografo_url": "https://pixabay.com/users/Foundry-923783/",
+      "alt": "life, beauty, scene, kitchen, seats, chairs, brown kitchen, brown life, brown beauty, kitchen, kitchen, kitchen, kitchen, kitchen",
+      "src": "https://pixabay.com/get/g841d5824f3acb1bab5ba07059613799496c2d34ae2f544782379b975aff397b11aaafb99d026c99f94c5e1c5c2f1cc4a0d1d6c94bbcbce23a1737f6138a14aa5_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gade45cf87d86b7d38c5da135e7eb6aa74b70b240d2165d32da885bcae3496e6a1aa5bc0188cb38eba5186fb19cd992e7_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-863166",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/life-beauty-scene-kitchen-seats-863166/",
+        "fotografo": "Foundry",
+        "fotografo_url": "https://pixabay.com/users/Foundry-923783/",
+        "alt": "life, beauty, scene, kitchen, seats, chairs, brown kitchen, brown life, brown beauty, kitchen, kitchen, kitchen, kitchen, kitchen",
+        "src": "https://pixabay.com/get/g841d5824f3acb1bab5ba07059613799496c2d34ae2f544782379b975aff397b11aaafb99d026c99f94c5e1c5c2f1cc4a0d1d6c94bbcbce23a1737f6138a14aa5_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gade45cf87d86b7d38c5da135e7eb6aa74b70b240d2165d32da885bcae3496e6a1aa5bc0188cb38eba5186fb19cd992e7_640.jpg"
+      },
+      {
+        "id": "pixabay-10177164",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-breakfast-morning-cup-steam-10177164/",
+        "fotografo": "PixelJourney1",
+        "fotografo_url": "https://pixabay.com/users/PixelJourney1-54616782/",
+        "alt": "coffee, breakfast, morning, cup, steam, hot, caffeine, table, sunlight, coffee cup, wood, lifestyle, cozy, drink, espresso, latte, aroma, relaxation, shadow, window, mug, interior, beverage, still life, minimalist, atmosphere, ai generated",
+        "src": "https://pixabay.com/get/gae2f92da819f0eaba607c6a8d192868185033951ec2b4e26abc4c7ab93e5928ff64719c9c5a34d9ed8be4694c049da09194040cc911c9013f949f8f43f7df6b9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gaee8cbfac492dfb6cb24da3d4f02eb46df5baa8ae481e156e53de066db5e5303a32538ff8fb0cc825471561c4edc04b058f8f218fc5644c2a87eb5fd77274994_640.jpg"
+      },
+      {
+        "id": "pixabay-854248",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/street-coffee-cafe-starbucks-854248/",
+        "fotografo": "LubosHouska",
+        "fotografo_url": "https://pixabay.com/users/LubosHouska-198496/",
+        "alt": "street, coffee, cafe, starbucks, street photography, solitary, morning, think, reflection, starbucks, starbucks, starbucks, starbucks, starbucks",
+        "src": "https://pixabay.com/get/gae39d116bb8a26602734c44095dfd9dc7e6ba875f5cf8972df41c01c843013661df3e801d8f61dcf79085486d8321d8f5c762263bb04b249bf47dcd2c51e2fbc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g35a90f964edf126fa74696a6fccb6a6a2bfe52e63b76ed374d82d1f815e0d68ec5b6e1a0845ac0daf0015eb5e87ed03e_640.jpg"
+      },
+      {
+        "id": "pixabay-3981599",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-kitchen-white-girl-woman-3981599/",
+        "fotografo": "shameenmiller",
+        "fotografo_url": "https://pixabay.com/users/shameenmiller-4374361/",
+        "alt": "coffee, kitchen, white, girl, woman, morning",
+        "src": "https://pixabay.com/get/g2641ab7a84345e8aefc0a07cb0048c412fc25395fb7c7a064c908347bde0b294ce4437cb9e053f6951dd59fd653e73fc9e68dbdbe4299de37c37f1ab0be02f8c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8ce64652945ca06f4a1b2fae4e1d4fbd53f9ffd6bcf34f1a9800f7a026e86a31216550ce5cc61508ecb2a34d393db77b47dd4648cd406412972700c93d576512_640.jpg"
+      },
+      {
+        "id": "pixabay-10177165",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-breakfast-morning-cup-steam-10177165/",
+        "fotografo": "PixelJourney1",
+        "fotografo_url": "https://pixabay.com/users/PixelJourney1-54616782/",
+        "alt": "coffee, breakfast, morning, cup, steam, hot, caffeine, coffee cup, table, sunlight, wood, lifestyle, cozy, drink, espresso, latte, aroma, relaxation, shadow, window, mug, interior, beverage, still life, minimalist, atmosphere, ai generated",
+        "src": "https://pixabay.com/get/ge24ac34273ee36044e3139a416a6fe0ac95ca3ad1f90a650001ef51bb661db5b7af57901c25f95a841f44ffd6cf3f6b5de6c0200915b7dd3fb2328e5d663839c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g29674be9291758779108de00bca503407f02ec8cccee5a717962f80a8618bbd637221ab12521e9877d5a7fdea95bca61557a6c26532d62904c8fdee5576c916d_640.jpg"
+      },
+      {
+        "id": "pixabay-3181710",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cute-the-simplicity-family-sofa-3181710/",
+        "fotografo": "MrJayW",
+        "fotografo_url": "https://pixabay.com/users/MrJayW-3715634/",
+        "alt": "cute, the simplicity, family, pet, sofa, indoor, domestic, animals, animal, nature, lifestyle, love, dog, see, dachshund",
+        "src": "https://pixabay.com/get/g935b8f00624a0bc428e1adffd2a46f778482ed36a618d01a8f2e0b354f869e885d0b899aec375489ce038b8da83b0c8c06950ed8be3f9052e7457c02152d1681_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g476b9b6290584e5fda3abdcc21abfffcb4ca2920358a235c9ba0a8f8295295662ccb2177aae72f4e3a5d3c7c1e8f87e4777806617d0c9736970fcbc2e5933c8d_640.jpg"
+      }
+    ]
+  },
+  "7.2": {
+    "busca": "quiet morning room",
+    "escolhida": {
+      "id": "pixabay-2181947",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/chairs-floor-furniture-indoors-2181947/",
+      "fotografo": "Pexels",
+      "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+      "alt": "chairs, floor, furniture, indoors, interior design, lamp, parquet, room, tables, windows, rug, interiors, home interior, home furniture, interior decoration, home, house, floor, interior design, room, room, home, home, home, house, house, house, house, house",
+      "src": "https://pixabay.com/get/g51a86b664c44f821543494e743d6ea27a1a3c1f069f7c8151005ed8e1d28a87e40480e0390d8503d12f8ec75b980a5058a251abfddaab2ba31b49d9cc178de5f_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g13db5149afdfdb4ee99cf25c56d09ee9883029a788ff811003013f020e7b26d1a8d211bc9fa9953758419e67427b4825637fd7f911d62dd4f1e9ba22b5c33715_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-2410125",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/picture-creative-studio-craft-2410125/",
+        "fotografo": "wabulos",
+        "fotografo_url": "https://pixabay.com/users/wabulos-5655518/",
+        "alt": "picture, creative, studio, craft, coloring",
+        "src": "https://pixabay.com/get/gc10922831d2956508217331877dd2a1310b89a006818e063cbfcd9c644e7a0db3261672023b870227b90344b6f7e61f55067e3d5286f1fb99f6eb491fe966c9d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1aafd0e928abdbaa476e3e86638f5afc787d826da1e8a0efbfc0fc7eda74232aed2ba0c8bc2f614ae498e00ce2511fd24daee8be9594a8304ec43307fda07d50_640.jpg"
+      },
+      {
+        "id": "pixabay-668257",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunlight-sun-sunny-sunrise-light-668257/",
+        "fotografo": "Sh1ra",
+        "fotografo_url": "https://pixabay.com/users/Sh1ra-107088/",
+        "alt": "sunlight, sun, sunny, sunrise, light, sunshine, window, blinds, room, rays, ray, heater, windows, lines, pattern, sunrise, blinds, blinds, blinds, blinds, blinds, room, heater, heater, heater",
+        "src": "https://pixabay.com/get/g2aa13696a635976bcb762772f46a8fffe0bc7720eefa368713a4ec38eb29d870dd873ec06ffe13dd0e437e425ebea647cd17af6a10f020b671204e11ea0d8a35_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g988df779889c118595bddcaf762067747a01659bbdc4e3bd9a627fb52ec862a57f7ab4ebc523d27dd40d12f0c59cc654_640.jpg"
+      },
+      {
+        "id": "pixabay-1281581",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/books-students-library-university-1281581/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "books, students, library, university, knowledge, literature, brown book, brown books, brown library, brown knowledge, books, library, library, library, library, library, university, university",
+        "src": "https://pixabay.com/get/g5ee728a8e82804dbae83ba67380056fb14ff36e878bdbb8e76d280517d71bf4446b1a3fb081c2d40b30ea8bceb41da944d06d735722333b6cf6d9b455473aba1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6055adced1e7c7b3fa559e4132919bf721a22a344d7b653a5d9279ab56ef84333ed7a43106194638478ae423bda0e1f3f7e09bc0a08bcf7f7140a39baec295bd_640.jpg"
+      },
+      {
+        "id": "pixabay-2181919",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/chairs-conference-room-empty-2181919/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "chairs, conference room, empty, indoors, tables, monitor, furniture, interior design, interior decoration, minimalist, minimalistic, conference room, conference room, conference room, conference room, conference room, furniture, furniture, interior design, interior design, interior design",
+        "src": "https://pixabay.com/get/ga386a76d3a9ae7914cb428fec9967de52dc35516f7cd618747a09c460af8336e9f54bf8e48bd0a97196023de50a34c306f5190497b445a6fdc45d88b630165ce_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g23e5e9c3c34eb42d3b7f86e25eea0227b44bf8bc8b30abeb1295618ea6b92d0dca4a9597adf0a64fe804d8182ead13114ae1e3edb2e090e0150d719977302c53_640.jpg"
+      },
+      {
+        "id": "pixabay-2181947",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/chairs-floor-furniture-indoors-2181947/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "chairs, floor, furniture, indoors, interior design, lamp, parquet, room, tables, windows, rug, interiors, home interior, home furniture, interior decoration, home, house, floor, interior design, room, room, home, home, home, house, house, house, house, house",
+        "src": "https://pixabay.com/get/g51a86b664c44f821543494e743d6ea27a1a3c1f069f7c8151005ed8e1d28a87e40480e0390d8503d12f8ec75b980a5058a251abfddaab2ba31b49d9cc178de5f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g13db5149afdfdb4ee99cf25c56d09ee9883029a788ff811003013f020e7b26d1a8d211bc9fa9953758419e67427b4825637fd7f911d62dd4f1e9ba22b5c33715_640.jpg"
+      },
+      {
+        "id": "pixabay-2181960",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/chairs-table-contemporary-furniture-2181960/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "chairs, table, contemporary, furniture, indoors, interior design, office, room, spacious, windows, interior decoration, office furniture, meeting room, boardroom, office, office, office, office, office",
+        "src": "https://pixabay.com/get/g4fc234fd79069202f0efe52bf501a263a852176728766df9eed8ff0340979fa55babf7a33abc2ed943e65409b97da62275175eabf245a77c3e63ad03021358fc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2004ae230a5eee236828f5853075ae15775e6c2d428c1a3c4384da251e7b0e7f3909bea6b4ef8415104ddc7d7b157d7f1ad2f59be1fb68f3eaec0b8acb772fdf_640.jpg"
+      }
+    ]
+  },
+  "7.3": {
+    "busca": "sunrise kitchen window",
+    "escolhida": {
+      "id": "pixabay-2556022",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/garlic-cactus-window-green-house-2556022/",
+      "fotografo": "TheVirtualDenise",
+      "fotografo_url": "https://pixabay.com/users/TheVirtualDenise-5804203/",
+      "alt": "garlic, cactus, window, green, house, cooking, farm, farmhouse, country, lifestyle, table, nutrition, wooden, plant, design, happy, garden, dinner, agriculture, meal, kitchen, natural, vegetable, home, organic, fresh, healthy, vegetarian, diet, salad, cook, tomato, food, nature, window, window, house, kitchen, kitchen, kitchen, kitchen, kitchen, home",
+      "src": "https://pixabay.com/get/gfab9255c856cf0582ba1318cf453d852d5a9becb7922329e5ea40b5a83ed160d7a0530e8bdb3b060de07938189b554697159d300fe74d92ac3101240e797404f_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g2dd82a47295d6840ac518afc49108e6e3fd450f5e3779f59bcb4fe908f71bd525d67fe7f58a07aee2459ac6842b3da30c529abf5e8bf431d5dcfbd6ca9b8719b_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-3243264",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bowl-tableware-food-container-3243264/",
+        "fotografo": "steve_a_johnson",
+        "fotografo_url": "https://pixabay.com/users/steve_a_johnson-8206634/",
+        "alt": "bowl, tableware, food, nature, container, still life, morning, dawn, breakfast, window, sunrise, nutrition, sunlight, cheerful, spoon, blue food, blue life, blue nutrition, blue breakfast",
+        "src": "https://pixabay.com/get/ga031d17a701640dd78b9269a24c7673696a5ecc7f1fe480bd5622b8c7aba8433f141a325a329946fe5b90e963860ce998dbe63bda266e7d0ebd06a7ec001ef54_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf219a367228685cbecf0f7c1531e1d8d650048a3c333b2aa5ba5f6860fea66f88c5d7a2013a9ad6df5f66e7f2275ec41db8ce52eb021415d966a19eb76b83be3_640.jpg"
+      },
+      {
+        "id": "pixabay-2165756",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/kitchen-home-interior-modern-room-2165756/",
+        "fotografo": "ClickerHappy",
+        "fotografo_url": "https://pixabay.com/users/ClickerHappy-324082/",
+        "alt": "kitchen, home, interior, modern, room, floor, furniture, counter, wood, living, kitchen interior, residential, table, brown home, brown kitchen, brown wood, brown room, brown table, brown interior, kitchen, kitchen, kitchen, kitchen, kitchen, home",
+        "src": "https://pixabay.com/get/gc0bf5e50667bd61d8ea03c00d6982c4ab19b5748fcc0a8168a9ff0a735e0c2699b9d3189a3096a977510a3a4552c3ef052e4e400f495309935b169a3c1c4e479_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g556e0478331b59ce29435f6739a9cb78d69abe35f68995afb2db0bd8398dbd245bcb03da126c0899c1188a8c9b7c22d5aec16eebdfe099ba2d8cacb09039e1e7_640.jpg"
+      },
+      {
+        "id": "pixabay-791172",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/tap-black-faucet-kitchen-sink-791172/",
+        "fotografo": "kaboompics",
+        "fotografo_url": "https://pixabay.com/users/kaboompics-1013994/",
+        "alt": "tap, black, nature, faucet, kitchen, sink, interior, design, modern, water",
+        "src": "https://pixabay.com/get/g79a1b9113f8e0a3f8a1ef1b2173ed91ac03c6b47d1229ec8253299409a27ed3e07edf1f9c24fc680de3d4a16045fde2fc1d8b0fb9de16818e445b8dce52b705f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g70b3b12dfce9b72d587b4c19c289979d1efe1dce51f3d23be67cd15fcd33d7919c77f8792c6832384e134f357c75976b_640.jpg"
+      },
+      {
+        "id": "pixabay-1336160",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/kitchen-dining-room-dining-table-1336160/",
+        "fotografo": "midascode",
+        "fotografo_url": "https://pixabay.com/users/midascode-2412635/",
+        "alt": "kitchen, dining room, dining table, furniture, home furniture, interior design, interior decoration, home, luxury kitchen, luxury home interior, home interior, tiles, contemporary, kitchen, kitchen, kitchen, kitchen, kitchen, interior design, home, home",
+        "src": "https://pixabay.com/get/g58eaa8f4c2397fdafd1f485231a33b7998b11ecfd259a3ca901a5c585f4d3d09eed95dede0dab2dac098cb662985bbc6ee7c8d6879dab6ded4ddc6657ed7c490_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9332c5c6df9d1135af48654464c5f88f5c9b438779579fafd7f6adf90fc35df9cdc0e5424e426b6376ea1ce3c6d7e7c1ab7353714b7f9468279e0dd51a5c9572_640.jpg"
+      },
+      {
+        "id": "pixabay-2556000",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cactus-kitchen-design-interior-2556000/",
+        "fotografo": "TheVirtualDenise",
+        "fotografo_url": "https://pixabay.com/users/TheVirtualDenise-5804203/",
+        "alt": "cactus, kitchen, design, interior, table, modern, sink, window, outside, inside, ledge, home, style, house, apartment, wooden, wood, estate, faucet, clean, dining, counter, indoor, lifestyle, brown home, brown house, brown kitchen, brown wood, brown window, brown table, brown design, brown interior, brown clean, cactus, kitchen, kitchen, kitchen, kitchen, kitchen, window, house, apartment",
+        "src": "https://pixabay.com/get/g55aa0edbaca915f351b0a3dc4c7d50b33d5287d50c2758a636ae702bddfe8f7adf7c96d06c0792187afffe45ac0e0673c491e1fb11c04ab69336fa91b844aca4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd8ab53678ac7ea4e4db4f3736bf0ff6c08639ea021f1aca99a5d4e05b65ae98871a4bb7931222daf7621df78453f1d37aed2be5d0c5e759e96ea4c69ae44a251_640.jpg"
+      },
+      {
+        "id": "pixabay-2556022",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/garlic-cactus-window-green-house-2556022/",
+        "fotografo": "TheVirtualDenise",
+        "fotografo_url": "https://pixabay.com/users/TheVirtualDenise-5804203/",
+        "alt": "garlic, cactus, window, green, house, cooking, farm, farmhouse, country, lifestyle, table, nutrition, wooden, plant, design, happy, garden, dinner, agriculture, meal, kitchen, natural, vegetable, home, organic, fresh, healthy, vegetarian, diet, salad, cook, tomato, food, nature, window, window, house, kitchen, kitchen, kitchen, kitchen, kitchen, home",
+        "src": "https://pixabay.com/get/gfab9255c856cf0582ba1318cf453d852d5a9becb7922329e5ea40b5a83ed160d7a0530e8bdb3b060de07938189b554697159d300fe74d92ac3101240e797404f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2dd82a47295d6840ac518afc49108e6e3fd450f5e3779f59bcb4fe908f71bd525d67fe7f58a07aee2459ac6842b3da30c529abf5e8bf431d5dcfbd6ca9b8719b_640.jpg"
+      }
+    ]
+  },
+  "8.1": {
+    "busca": "sunrise open window",
+    "escolhida": {
+      "id": "pixabay-2091671",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/landscape-cave-window-sunset-2091671/",
+      "fotografo": "hansbenn",
+      "fotografo_url": "https://pixabay.com/users/hansbenn-194001/",
+      "alt": "landscape, cave, nature, window, sunset, photomontage",
+      "src": "https://pixabay.com/get/g14aa3c253fba3781fcba710adb030d4f1ba074828bf90d817bc56feb8bdfd2d5ec1455b2e20c67406f2bd5bd94a29e81c2bca5d4889613b04b2b69fa03c5f14f_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g2e297bdb838c5ad1bbeced23b57d800ac8fb389b35511a961c03b84bb59e4840a11b832f08b2122902a095d9613a59bcf45766f0947a03cd4c2b48937442dd43_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-201173",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/louvre-roller-shutter-open-gap-201173/",
+        "fotografo": "calimiel",
+        "fotografo_url": "https://pixabay.com/users/calimiel-76506/",
+        "alt": "louvre, roller shutter, open, gap, watch, sun, in the morning, sunlight, roller blind, light, and, the shade, lights, lighting, hand, nature, look out, weather",
+        "src": "https://pixabay.com/get/gcf12bc7ca5b9746adfc323f8e4edff27ac15e58bc17e57f7200589ecf7b669a5bd2eca2848d358724b79992f274e4658c294246e42c7054896281f921a3cf29a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc11fe905cf505b6dfd7d8eee5a78785699aa42c435b9863ccb856001494be6e1302a474368333db8b0ca0ad0733f8145_640.jpg"
+      },
+      {
+        "id": "pixabay-2091671",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/landscape-cave-window-sunset-2091671/",
+        "fotografo": "hansbenn",
+        "fotografo_url": "https://pixabay.com/users/hansbenn-194001/",
+        "alt": "landscape, cave, nature, window, sunset, photomontage",
+        "src": "https://pixabay.com/get/g14aa3c253fba3781fcba710adb030d4f1ba074828bf90d817bc56feb8bdfd2d5ec1455b2e20c67406f2bd5bd94a29e81c2bca5d4889613b04b2b69fa03c5f14f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2e297bdb838c5ad1bbeced23b57d800ac8fb389b35511a961c03b84bb59e4840a11b832f08b2122902a095d9613a59bcf45766f0947a03cd4c2b48937442dd43_640.jpg"
+      },
+      {
+        "id": "pixabay-6464009",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/girl-fashion-volga-car-photoshoot-6464009/",
+        "fotografo": "Komarova_Anastasiya",
+        "fotografo_url": "https://pixabay.com/users/Komarova_Anastasiya-22123432/",
+        "alt": "girl, fashion, volga car, photoshoot, russian, car, auto, model, beauty, woman, car wallpapers, pose, style, automobile, vehicle, field, nature, meadow, grass, sunrise, sunset, russia",
+        "src": "https://pixabay.com/get/g952e40608e187b91a32f03b09076cfc1133b77676c27bf134e2f10bb4d11bbae2423071e2d0c4cedc882dc2f9531fd838fddb200bca93c29d3dd5b019f31a410_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gdf2507533886951bd9ad62fa3c22ec79709d8a8edac118ac167c802d080eb1a9ea2956e084f35f3b5f55bfa4b694297f5e4c278627f0d345f705a5e491a2ec3c_640.jpg"
+      },
+      {
+        "id": "pixabay-10504824",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/modern-fireplace-luxury-living-room-10504824/",
+        "fotografo": "afrian_nur",
+        "fotografo_url": "https://pixabay.com/users/afrian_nur-57549423/",
+        "alt": "modern fireplace, luxury living room, floor to ceiling windows, pool view, cream sofa, marble coffee table, contemporary lighting, high ceiling, modern home architecture, dream house concept, staircase design, outdoor swimming pool, sunset view, minimalist home decor, elegant furniture set, residential villa interior, indoor outdoor living",
+        "src": "https://pixabay.com/get/g0152ccab94bbe5a4f264a915ffcee982779f47e6ac3ea61a78355ce0169cbe176426d87daad29de8255830d11284fdec80c7e36dccc23bdd9168850f0ed74271_1280.png",
+        "miniatura": "https://pixabay.com/get/g9f095c19e9902aab54a99dabc72c8e31c1ba4ff9d7f57e9d2c453b5ebfacdbf4c4b6fd8ab9d8dfbf8ca647c2f043e1cd691c2f433017ed7b6d40ea10f4866b66_640.png"
+      },
+      {
+        "id": "pixabay-10497141",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/luxury-house-modern-interior-10497141/",
+        "fotografo": "Multispets",
+        "fotografo_url": "https://pixabay.com/users/Multispets-37065272/",
+        "alt": "luxury house, modern interior, open plan, natural materials, panoramic windows, contemporary furniture, spacious rooms, sophisticated style, luxury bathroom, designer lighting, bedroom, related architecture, private residence, terrace view, outdoor space, evening view, sunset view, inner terrace, relaxation, good view",
+        "src": "https://pixabay.com/get/g35e16cf8fd87e0873d984c6e1d4359457817a341f56144010510beb0586e4e97e850fd1b60cf2565710c2eb66f11355e3687e17fa8bccb038671a4526e5d133c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc2d690a482d9dbebd33e1f6dd1b31d8b4b4384b66939761f20bd491cabe5b576b73d8987da32c00d486a68219f72263c37e004d95f23ceaa3c8f72e974d944d3_640.jpg"
+      },
+      {
+        "id": "pixabay-2174149",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/nature-sun-sunset-evening-sky-2174149/",
+        "fotografo": "garten-gg",
+        "fotografo_url": "https://pixabay.com/users/garten-gg-201217/",
+        "alt": "nature, sun, sunset, evening sky, evening atmosphere, heaven, window, window views, casement, sea, lagoon, vacations, vacation, outlook, nature, casement, casement, casement, casement, casement",
+        "src": "https://pixabay.com/get/g252823a8cd999ebb871d5fa2a8d455dd147ec065cf7c46e1354cb0e5162697e12115cce1d22a51ad1b4d3019dbb26421cf007e331a94439710d7d8341cc1e9b2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gea5a3b56c94fd550bf2ea5527be6335001fb88f906e57f72ffa24bd3993e4c9e99ce6e6996cf636d1bf5e81f29e54ef0de044bbdf584c0c1b104ff6231db8cb1_640.jpg"
+      }
+    ]
+  },
+  "8.2": {
+    "busca": "golden morning field",
+    "escolhida": {
+      "id": "pixabay-2090495",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/village-sunlight-fields-town-2090495/",
+      "fotografo": "winterseitler",
+      "fotografo_url": "https://pixabay.com/users/winterseitler-4614559/",
+      "alt": "village, sunlight, fields, town, townscape, fog, landscape, nature, foggy, haze, misty, sunrise, morning fog, horizon, sunrise, sunrise, sunrise, sunrise, sunrise",
+      "src": "https://pixabay.com/get/g0f1c54933ba04146446e83a751f60b218d350e7d1c5e07d3a02120864f177113baf75a18282427ced6c5d456b06d5f5c70d55826f3c92da8e78732ee518bce3f_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gddf7ae2902d0505e99b49fe538afd8bddc5bd3887a6f3c9c5619f37524c22c288b89215a75e96745094390f1301922958b2b237f3fdf7b55d6742d735773f4d7_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1684052",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/barley-field-wheat-agriculture-plow-1684052/",
+        "fotografo": "kangbch",
+        "fotografo_url": "https://pixabay.com/users/kangbch-3007100/",
+        "alt": "barley field, wheat, agriculture, plow, tillage, farm, harvest, sunrise, morning, landscape, nature, ne young na-young, jeju travel, jeju island, agriculture, agriculture, farm, sunrise, sunrise, sunrise, morning, morning, nature, nature, nature, nature, nature",
+        "src": "https://pixabay.com/get/gf4d29067e0c875bd4a7e1a2c90fe3b75bd7c583eebdb238af574b306dce3e933fa9d84de7ecdefa1f343c0b46226bf78346369f0060a18518e203dc1ca19d992_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g83bfbac793694a4880d173fbd0a3b4acfc4a80909511f6403e74ba0d80acb80ac0801ffce6b2cce23e6fade905ee8b7686c221bfc26e106e5d3686aaac0fecbc_640.jpg"
+      },
+      {
+        "id": "pixabay-2090495",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/village-sunlight-fields-town-2090495/",
+        "fotografo": "winterseitler",
+        "fotografo_url": "https://pixabay.com/users/winterseitler-4614559/",
+        "alt": "village, sunlight, fields, town, townscape, fog, landscape, nature, foggy, haze, misty, sunrise, morning fog, horizon, sunrise, sunrise, sunrise, sunrise, sunrise",
+        "src": "https://pixabay.com/get/g0f1c54933ba04146446e83a751f60b218d350e7d1c5e07d3a02120864f177113baf75a18282427ced6c5d456b06d5f5c70d55826f3c92da8e78732ee518bce3f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gddf7ae2902d0505e99b49fe538afd8bddc5bd3887a6f3c9c5619f37524c22c288b89215a75e96745094390f1301922958b2b237f3fdf7b55d6742d735773f4d7_640.jpg"
+      },
+      {
+        "id": "pixabay-6750482",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hut-fog-nature-rural-countryside-6750482/",
+        "fotografo": "fietzfotos",
+        "fotografo_url": "https://pixabay.com/users/fietzfotos-6795508/",
+        "alt": "hut, fog, nature, rural, countryside, mountains, haze, grasslands, fields, hut, hut, nature, nature, nature, nature, nature",
+        "src": "https://pixabay.com/get/gf932e9e45a96a6e767b6cc94ce551efea04f5ee319269e124b9d191a923b784110d42a553d86029572a4004441e97f8be6abca0051662ca4cbafdf5e5702bfae_1280.jpg",
+        "miniatura": "https://pixabay.com/get/geae68eaa4935bb9d91b6466dd4ea0583597fe580f3308d7c81a93250c3389accd28839ae9eb509962d53e2e7fae22b4010742721fe9587ec4c6b9fa4668dd18f_640.jpg"
+      },
+      {
+        "id": "pixabay-5716127",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/horses-grazing-ranch-sunrise-5716127/",
+        "fotografo": "FotoRieth",
+        "fotografo_url": "https://pixabay.com/users/FotoRieth-837884/",
+        "alt": "horses, grazing, ranch, sunrise, animals, mammals, dawn, morning, pasture, grassland, fog, mist, field, nature, fence, rural, countryside",
+        "src": "https://pixabay.com/get/gbe4117da4d18014ed3d58f8c0ba6a107a6c73a89376385f5ae644f71447e0f6850d04c884f12e704d6ab29069c542024cc6a6ebac6f1939c7333c5cbc44a3f89_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g79fbbd2bdd2298ccbd1ff6242cb19981369dcf6b0be1322c024871faec3cbe0914e809f3d11600138968876fbd0d685fea627f29fa7236e059b20cf42430c5fb_640.jpg"
+      },
+      {
+        "id": "pixabay-5999566",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/grass-dew-sunrise-dewdrops-5999566/",
+        "fotografo": "Leolo212",
+        "fotografo_url": "https://pixabay.com/users/Leolo212-15013188/",
+        "alt": "grass, desktop backgrounds, dew, free background, sunrise, dewdrops, droplets, dawn, free wallpaper, morning, 4k wallpaper, mac wallpaper, mood, wallpaper 4k, floral background, beautiful wallpaper, plant, wallpaper hd, field, windows wallpaper, 4k wallpaper 1920x1080, meadow, nature, beautiful, cool backgrounds, laptop wallpaper, hd wallpaper, closeup, full hd wallpaper, background",
+        "src": "https://pixabay.com/get/g53d049f53e7587b0d225000852b59d3a6ef4e75a22dbf651537c8485623fe6db4cf656e68061c6969fcf7f633362cc91134a879343c06d8877230dc655fec21c_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g6a2e61e376524ea3ba0c7deb14be2def32b0bc75720397b4c455fc7ab6a461897e04a695e1f35e5806ca4a1703e52a1a494f7428c1d7b1645a0d25e6b61e927e_640.jpg"
+      },
+      {
+        "id": "pixabay-428041",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/vineyard-sunrise-sun-farm-428041/",
+        "fotografo": "alohamalakhov",
+        "fotografo_url": "https://pixabay.com/users/alohamalakhov-404388/",
+        "alt": "vineyard, sunrise, sun, farm, grapevines, sunlight, morning, vines, viticulture, plantation, farmland, field, rural, countryside, nature, landscape, tuscany, italy",
+        "src": "https://pixabay.com/get/g5f5c50bbe1a09a3414ce9cb70fcff3c093d10802c0746427e836db12964d9a13d519730bb3e6f80c9d7a6cf3f04ded99794b21a61f0b772b443d35c98614f81f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g51ef68aa48897adfff7af1444a60cdaa39e8e546a766ab7c7f2490b3861c99aa19fa065edcdfdaf87630a1fe07541309_640.jpg"
+      }
+    ]
+  },
+  "9.1": {
+    "busca": "morning coffee window",
+    "escolhida": {
+      "id": "pixabay-2557571",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/laptop-apple-macbook-computer-2557571/",
+      "fotografo": "StockSnap",
+      "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+      "alt": "laptop, apple, macbook, computer, browser, research, study, work, desk, people, woman, laptop, laptop, computer, computer, computer, research, research, research, research, study, study, study, study, study, work, work, work, work",
+      "src": "https://pixabay.com/get/g8e35ce152375b00a29a2cf694fd5507d98dab3e4bb950bc091b9064f1dee64f302ed320b05402620d2ba0772ef11ef0847fb25d441ac592c2202ce0608cd72cd_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g376bfc87795df7a27d3d7d5064c212d920b69240639f7ff046d986773492d7c7453046c64319857bca661fa4da9cdd4c9d379f181e3ecec2e745e0d2719d7c26_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-1276778",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-of-coffee-lifestyle-cup-1276778/",
+        "fotografo": "freephotocc",
+        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
+        "alt": "coffee, cup of coffee, lifestyle, cup, breakfast, relax, morning, coffee cup, tumblr wallpaper",
+        "src": "https://pixabay.com/get/g171438db368979f9c3f0d44f8362dc6853da675081154c966a337380aca6a662c1b451b06ed823927540bab98dae4802c6f8df71e102b05c9507f1dbc6c3254a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd97be89ba5827c0c9c6d5db2ad1fe3c9edb09226c8e2b95c54446f10ffb1fafbf6581ff519fcbbff9b05d5f59ce644d9de01ec187e6237cb6ff203832dafdc65_640.jpg"
+      },
+      {
+        "id": "pixabay-2557571",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/laptop-apple-macbook-computer-2557571/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "laptop, apple, macbook, computer, browser, research, study, work, desk, people, woman, laptop, laptop, computer, computer, computer, research, research, research, research, study, study, study, study, study, work, work, work, work",
+        "src": "https://pixabay.com/get/g8e35ce152375b00a29a2cf694fd5507d98dab3e4bb950bc091b9064f1dee64f302ed320b05402620d2ba0772ef11ef0847fb25d441ac592c2202ce0608cd72cd_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g376bfc87795df7a27d3d7d5064c212d920b69240639f7ff046d986773492d7c7453046c64319857bca661fa4da9cdd4c9d379f181e3ecec2e745e0d2719d7c26_640.jpg"
+      },
+      {
+        "id": "pixabay-1711431",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cold-weather-mug-morning-1711431/",
+        "fotografo": "israelbest",
+        "fotografo_url": "https://pixabay.com/users/israelbest-3433986/",
+        "alt": "coffee, cold weather, mug, morning, drink, coffee cup, cup, window, hot, coffee mug, window view",
+        "src": "https://pixabay.com/get/g1d3c606199de84ecb02777bae510af9fb14c1f209766ec3b4a45166c02fd08f9ca36a63d446be6269f592a5ebb71751c86f917fb3f210cb194241b1822d1a055_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge3aaf62449850f43d400e057e84489b12fbda7a03aef16cd82b8f2fe93785d84067e7ecda6540d6d296ea3594b08cfa76763927f052fedfc429b9675d986be1c_640.jpg"
+      },
+      {
+        "id": "pixabay-8420931",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bread-coffee-breakfast-home-8420931/",
+        "fotografo": "TheDesignLady87",
+        "fotografo_url": "https://pixabay.com/users/TheDesignLady87-30503507/",
+        "alt": "bread, coffee, breakfast, home, morning, pancakes, table, tea, flat lay",
+        "src": "https://pixabay.com/get/g3edee947929f1c0f0313bcb04160498a3257fc92ab17cdb77478ebfc658e2d15982aaa3b5534990f44a6c0bec415a6b1c920d85d504ffbbf9b74dcd452b132c0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5def6c9decdafd439e5656027707f0df8f5c848285e2a2eef8f09ee16343a38ee6e8adcd396934bae391ab8e972a1ea3f5047a217138f0d275e179daf1b2a6c8_640.jpg"
+      },
+      {
+        "id": "pixabay-6886599",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/self-care-woman-hijab-window-6886599/",
+        "fotografo": "IqbalStock",
+        "fotografo_url": "https://pixabay.com/users/IqbalStock-12845379/",
+        "alt": "self-care, woman, hijab, window, routine, habit, morning, coffee, muslim, smile, self-care, self-care, self-care, hijab, hijab, hijab, hijab, window, routine, habit, habit, coffee, muslim, muslim, muslim, muslim, muslim",
+        "src": "https://pixabay.com/get/g41f8b202b0c670f166e9c4e13d018a26445a71e2461a4b441442cc16a0f06dc5f10fbcae89c3ac21114e6443242a68795f2031a04ce2b2386ae40a9a00ca1c7f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5b0712e577147b680654acb1464db4544eecfe77c979686261d498a054db9ced0c65aca0414635f41a5002ff19b9f06055d3379772cb5a5bf583bfdc54a67c86_640.jpg"
+      },
+      {
+        "id": "pixabay-1174199",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-smoke-coffee-shop-morning-1174199/",
+        "fotografo": "eak_kkk",
+        "fotografo_url": "https://pixabay.com/users/eak_kkk-907811/",
+        "alt": "coffee, smoke, coffee shop, morning, comfortable, rest, fragrant, smell, hot coffee, black coffee, hot, chair, pad, coffee shop, coffee shop, coffee shop, coffee shop, coffee shop",
+        "src": "https://pixabay.com/get/ge43c2d0d993f0d8df55be3a71b1d599fd328f03bd7a62579a60821629784bfa92c3b2b811f912afa7f09ae00a183be493860228b20351e0ac0e1fb2af55bdf7b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gce85fdfbd96866f4c99aba7e6b90ea9183e088e98a3e5a60e49dd698b4d7b7880b03e39df441559eb2baea61cf1e5e7b3924fd1dafdfb263bbc539c07f48482b_640.jpg"
+      }
+    ]
+  },
+  "9.2": {
+    "busca": "open notebook morning table",
+    "escolhida": {
+      "id": "pixabay-2306471",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/coffee-pen-notebook-open-notebook-2306471/",
+      "fotografo": "Engin_Akyurt",
+      "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+      "alt": "coffee, pen, notebook, open notebook, empty notebook, caffeine, cup, cafe, coffee cup, latte, latte art, cappuccino, morning coffee, coffee break, beverage, coffee, coffee, coffee, coffee, coffee",
+      "src": "https://pixabay.com/get/g3f67f5b4cfcd2ad6d0c905106a9c6ab620a1c8f3efdb12a01f2cc256cb8b54b35e40afd0f8f8dc6edeedf7317c05d4e377a09f5bb75b36cc3561aab712648b34_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g7209687083b7d64a51b3b1c3fe03e485893ad6b67697b8611618fa6a2260c104404ecac0e9895e4d33abad6aa42733e779637a49b7c7176aeefa479b1c1c7bc6_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-2306471",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-pen-notebook-open-notebook-2306471/",
+        "fotografo": "Engin_Akyurt",
+        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "alt": "coffee, pen, notebook, open notebook, empty notebook, caffeine, cup, cafe, coffee cup, latte, latte art, cappuccino, morning coffee, coffee break, beverage, coffee, coffee, coffee, coffee, coffee",
+        "src": "https://pixabay.com/get/g3f67f5b4cfcd2ad6d0c905106a9c6ab620a1c8f3efdb12a01f2cc256cb8b54b35e40afd0f8f8dc6edeedf7317c05d4e377a09f5bb75b36cc3561aab712648b34_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g7209687083b7d64a51b3b1c3fe03e485893ad6b67697b8611618fa6a2260c104404ecac0e9895e4d33abad6aa42733e779637a49b7c7176aeefa479b1c1c7bc6_640.jpg"
+      },
+      {
+        "id": "pixabay-2608864",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-cappuccino-latte-2608864/",
+        "fotografo": "Engin_Akyurt",
+        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "alt": "coffee, cup, cappuccino, latte, latte art, coffee cup, caffeine, morning coffee, coffee break, drink, beverage, hot, cafe, morning, coffee, coffee, coffee, coffee, coffee, cafe, morning",
+        "src": "https://pixabay.com/get/g102562872c602970de803975937dfe080873eb73ae305bb53db78c37901cf29a67441891c500d15aecee4175cabd7ba4c377a7ff5ce0c27664e9725329b1c601_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g7cb7a1a4f8a99a95b4082cd5fe88268a8d5983787dfeec771d82a349ab4e65a2e237eac89838227d3dd0f4eac3e068d9ffd3d4c3284951fa94ac538b065c68dd_640.jpg"
+      },
+      {
+        "id": "pixabay-2847957",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-table-drink-beverage-2847957/",
+        "fotografo": "6689062",
+        "fotografo_url": "https://pixabay.com/users/6689062-6689062/",
+        "alt": "coffee, tea cup, cup, coffee cup, table, drink, beverage, espresso, tea, mug, journal, rustic, workspace, coffee break",
+        "src": "https://pixabay.com/get/gd3d2d05a98c747e6490281908594729ae4d001f80b2a8b72decf5d65223d904cda37d28c9da827a9a2df346b676a5c1c9b63cd8d188b65178deaa668cd1b4569_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g64d6c6533992d38b9d437c315ae5faed170abf6dd32cfe9c77ea006df68f92a4707f7246ef7c018f82b31d9c7280ca54cb98b8c8175c21cac9663d8099aed99c_640.jpg"
+      },
+      {
+        "id": "pixabay-1853259",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/apple-macbook-notebook-computer-1853259/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "apple, macbook, notebook, computer, data, desk, education, information, internet, laptop, mac, notes, office, technology, workspace, home office, work from home, apple, apple, macbook, macbook, education, education, education, education, education, mac, mac",
+        "src": "https://pixabay.com/get/g4c7d467ffa5b78e3aa3a5deead6cd005a0d8a55bdc97b2efc94b12c696fbf2488506422cd402cffde0a0b430ac1b0c39897fb7385789ab4f0a18ddd0e8afffbb_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g846466a4946b569d36983b3baf41a02fbe73a12a3a3d1622351c7e67a91000698a5999596fa9d29c265e0e087fc31b8ee3ab25a2dfdadc7e385836f1ef3a5d8d_640.jpg"
+      },
+      {
+        "id": "pixabay-581128",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/notebook-empty-paper-pages-581128/",
+        "fotografo": "markusspiske",
+        "fotografo_url": "https://pixabay.com/users/markusspiske-670330/",
+        "alt": "notebook, empty, paper, pages, open notebook, journal, diary, planner, empty notebook, empty pages, open, table, book pages, wooden table, notebook, notebook, notebook, notebook, paper, paper, paper, paper, paper, journal, journal, diary, table",
+        "src": "https://pixabay.com/get/ge61bb5a3d6183ba510bd27a9e0ba2c686d6bb12fdc6a32056fe80da97884e9449032a2b9ed36d45c4ee87490dd88333e04fde3cb275e9cb2f94bd28d8ec40651_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ged9f6c50077ba7217934ed991920737aca7bfa81e8d5146bd7098147ee1f791c03cf286ffe0e3026bd1d7d79bf82836c_640.jpg"
+      },
+      {
+        "id": "pixabay-595478",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/newspaper-coffee-vintage-retro-595478/",
+        "fotografo": "markusspiske",
+        "fotografo_url": "https://pixabay.com/users/markusspiske-670330/",
+        "alt": "newspaper, coffee, vintage, retro, table, tumblr wallpaper, brown coffee, brown table, brown wallpaper, brown vintage, brown retro, brown newspaper, newspaper, newspaper, newspaper, newspaper, newspaper",
+        "src": "https://pixabay.com/get/g5408ef2ca6da71ad5aa2416203f37546d62a97b2837e29e3fbfa98e72ad5858eb4fbfd54a057056b872f06c6e14398e235ee2e1bd1e8199607033d4e416988f4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g40b71e84526cf3d950cc5dcd8a732f93c29e2b7a9386cee7c526d485e5767e760c4a10096355886746c5e8f82ba6fefe_640.jpg"
+      }
+    ]
+  },
+  "9.3": {
+    "busca": "still lake dawn reeds",
+    "escolhida": {
+      "id": "pixabay-9456867",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/sunrise-morning-mood-dawn-mood-9456867/",
+      "fotografo": "ChiemSeherin",
+      "fotografo_url": "https://pixabay.com/users/ChiemSeherin-1425977/",
+      "alt": "sunrise, morning mood, dawn, mood, the atmosphere, morning sky, in the morning, morning light, lake, light, reed, lake landscape, nature, upper bavaria",
+      "src": "https://pixabay.com/get/ge31359464b12e422c11644f4f39866aa3c27e6f236aae16c284a59dea177bba6cb4f2e4a86fd660c91f4f7a3dae00eb138ba3783d35a729065236d0e76491ad9_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gd6e2be33ff22f48f2c817c67ee8cc9419f473acc7e5c364591dec20f1ad4afc10c5be67749ba8262e748d5ab839fd2f742315f1507a5dab546b24e06982266f0_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-9456867",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunrise-morning-mood-dawn-mood-9456867/",
+        "fotografo": "ChiemSeherin",
+        "fotografo_url": "https://pixabay.com/users/ChiemSeherin-1425977/",
+        "alt": "sunrise, morning mood, dawn, mood, the atmosphere, morning sky, in the morning, morning light, lake, light, reed, lake landscape, nature, upper bavaria",
+        "src": "https://pixabay.com/get/ge31359464b12e422c11644f4f39866aa3c27e6f236aae16c284a59dea177bba6cb4f2e4a86fd660c91f4f7a3dae00eb138ba3783d35a729065236d0e76491ad9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd6e2be33ff22f48f2c817c67ee8cc9419f473acc7e5c364591dec20f1ad4afc10c5be67749ba8262e748d5ab839fd2f742315f1507a5dab546b24e06982266f0_640.jpg"
+      },
+      {
+        "id": "pixabay-7595738",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-autumn-sunset-fog-forest-7595738/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "lake, autumn, sunset, fog, forest, nature, trees, water, reflection, fall, plants, beautiful, woods, landscape, dusk, grass, twilight, lake, autumn, autumn, autumn, autumn, autumn, sunset, forest, forest, forest, nature, plants, beautiful, beautiful, landscape",
+        "src": "https://pixabay.com/get/gf44fcc97b04307243a54fcd16c470688289d7f8bd020b0fe62eea20568ed222adc3c10bb5be782dd5ddb5d8cb2667c166e0c5f21abd7af0794863ce1cbaf9bf5_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5dbc868ed869089516d6e46f866dcae5a104552ce9277c3acfbf019adf103d306042c7466abd6ea0f4fb00acda7cd7390460d01c5e87bc988f09866f4cc17df0_640.jpg"
+      },
+      {
+        "id": "pixabay-3617527",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-sunrise-tomorrow-water-3617527/",
+        "fotografo": "Tama66",
+        "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+        "alt": "lake, sunrise, tomorrow, water, reflection, landscape, quiet, mood, dawn, the atmosphere, abandoned, dreamy, empty, sailboat, nature, relaxation",
+        "src": "https://pixabay.com/get/g7e90e287be9d6f8519df808bac76e6ccb18795487f1da0b1f5baa3f4090f6ca136a252050114df6b2cb5450552c19751e3806d8ec51d62b2bf8ee6a44a300108_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3c092cd2c0cae9a2d0bcf53f019965e282890b86817aa6074323b12a1442713d88614345ec81647ffbe1c993f67c4fafb7daec7ea0d5a4f561b55c9d088b72e1_640.jpg"
+      },
+      {
+        "id": "pixabay-3535444",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-fog-foggy-riverbank-water-3535444/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "lake, fog, foggy, riverbank, water, nature, waters, mood, reflection, heaven, quiet, lighting mood, evening atmosphere, fog, foggy, foggy, foggy, foggy, foggy, heaven",
+        "src": "https://pixabay.com/get/g74536408b199f6701df090de834860e2cb84a0983c83a67e005e629427b418743fbf819e7b0763baae604a98883934dc5450a459222a256f4cf8cd0f0eec5f39_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g124d8b38de0971683ecf8f0cea7fdcb83bb6a4ec6e0dc0a5619df20068e2d89e27ce36423f4e17776a36ec64979129120041586978aba8f8d2f6c1be5b8e5c19_640.jpg"
+      },
+      {
+        "id": "pixabay-6959308",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-fog-sunset-nature-trees-6959308/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "lake, fog, sunset, nature, trees, forest, water, reflection, foggy, winter, cold, scenic, dusk, forest, forest, foggy, winter, winter, winter, winter, winter",
+        "src": "https://pixabay.com/get/gb5a63612a8951994ca18f5c11b9b7b5d60b6b9d1120aba94272c13b260c3f1108b2b71e844bce76defb8ed40776731b761bfe52b166c6ac76ed9fd1971999cb7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g91c174378776404b8591959e38490147d55f4ab4e4bb24dced602486f789d0abb740c0714f5995f89e1b8d8c7fab8d6430ac848dd93a53298ef9190c45e8dc23_640.jpg"
+      },
+      {
+        "id": "pixabay-5318700",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/water-sun-fog-sunset-sunbeams-5318700/",
+        "fotografo": "jplenio",
+        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
+        "alt": "water, sun, fog, sunset, sunbeams, heaven, haze, nature, mood, lake, riverbank, web, boat, reed, shine, light, evening atmosphere, landscape, the atmosphere, quiet, romantic, atmospheric, mystical",
+        "src": "https://pixabay.com/get/g061cc83814da7eceef100fbce7ce1374a2b9f4cb583691659ddf876d38454466090ad8bd15b08c51748cae3d105a277c3d534ee0c5633ca9e379426710c1543d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga38b8a478eededc109d2747986882ffa9144d5920d8aade9fafbb3597ffd7157b3b978107a6080321d34a34fb5d87f667318b4a7b0da872adff72d72b51d6ba1_640.jpg"
+      }
+    ]
+  }
+}

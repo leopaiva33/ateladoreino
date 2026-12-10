@@ -1,0 +1,194 @@
+{
+  "slug": "como-ler-a-biblia-todos-os-dias",
+  "arte": "public/images/posts/como-ler-a-biblia-todos-os-dias.png",
+  "miniatura": {
+    "titulo": "COMECE AQUI",
+    "subtitulo": "ler a Bíblia todo dia"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Como ler a Bíblia",
+          "busca": "path hills golden markers",
+          "subtitulo": "todos os dias",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Horário fixo, ponto de partida simples e um método.",
+          "busca": "desk lamp warm light"
+        }
+      ]
+    },
+    {
+      "titulo": "Por que ler todos os dias",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Lâmpada para os meus pés é tua palavra e luz, para o meu caminho.",
+          "ref": "Salmos 119:105",
+          "busca": "lantern path night"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Toda Escritura divinamente inspirada é proveitosa para ensinar…",
+          "ref": "2 Timóteo 3:16",
+          "busca": "window light curtain morning"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…examinando cada dia nas Escrituras se estas coisas eram assim.",
+          "ref": "Atos 17:11",
+          "busca": "warm lamp desk"
+        }
+      ]
+    },
+    {
+      "titulo": "Três escolhas antes de começar",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Antes de começar",
+          "itens": [
+            "Uma tradução que você entenda",
+            "Horário e lugar fixos",
+            "10 a 15 minutos por dia"
+          ],
+          "busca": "coffee cup window morning"
+        },
+        {
+          "tipo": "texto",
+          "texto": "NTLH · NVI · NAA · ARC · ARA: escolha uma que você consiga ler com atenção.",
+          "busca": "warm lamp table evening"
+        }
+      ]
+    },
+    {
+      "titulo": "Por onde começar",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Um caminho simples",
+          "itens": [
+            "Marcos (16 capítulos)",
+            "Salmos",
+            "Filipenses (4) ou Tiago (5)",
+            "Provérbios (31)",
+            "Atos, João, Romanos"
+          ],
+          "busca": "trail hills sunrise"
+        }
+      ]
+    },
+    {
+      "titulo": "Um método em quatro passos",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Quatro passos",
+          "itens": [
+            "Ore",
+            "Leia duas vezes",
+            "Pergunte ao texto",
+            "Responda com uma ação"
+          ],
+          "busca": "notebook pen coffee"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Leia sempre os versículos de antes e de depois.",
+          "busca": "notebook pen table"
+        }
+      ]
+    },
+    {
+      "titulo": "Plano de quatro semanas",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Quatro semanas",
+          "itens": [
+            "Semana 1: Marcos 1 a 7",
+            "Semana 2: Marcos 8 a 14",
+            "Semana 3: Marcos 15 e 16 e Salmos",
+            "Semana 4: Filipenses e Salmos"
+          ],
+          "busca": "notebook pen table morning",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "A Bíblia toda: 1.189 capítulos, de três a quatro por dia em um ano.",
+          "busca": "window light curtain"
+        }
+      ]
+    },
+    {
+      "titulo": "Erros comuns e o mito dos 21 dias",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Erros comuns",
+          "itens": [
+            "Abrir ao acaso",
+            "Ler só versículos soltos",
+            "Querer entender tudo de uma vez",
+            "Ler com culpa"
+          ],
+          "busca": "cloudy sky light",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "18 a 254 dias para um hábito ficar automático (Lally e outros, 2010).",
+          "busca": "sunrise road long"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Perdeu um dia? Volte no seguinte. Constância, não perfeição.",
+          "busca": "footpath morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Deus, obrigado por falar comigo por meio da tua Palavra.",
+          "busca": "sunlight window room"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Abre o meu entendimento e ajuda-me a viver o que eu ler. Amém.",
+          "busca": "path hills sunrise"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Comece hoje: Marcos 1.",
+          "busca": "coffee cup morning table",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "open notebook morning table",
+          "peso": 4
+        },
+        {
+          "tipo": "arte",
+          "busca": "calm hills sunrise",
+          "peso": 10
+        }
+      ]
+    }
+  ]
+}
