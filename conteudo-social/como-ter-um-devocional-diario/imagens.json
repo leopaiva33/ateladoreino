@@ -1127,14 +1127,14 @@
   "7.2": {
     "busca": "bright window white curtain plant",
     "escolhida": {
-      "id": "pixabay-1872196",
+      "id": "pixabay-3001673",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/",
-      "fotografo": "manbob86",
-      "fotografo_url": "https://pixabay.com/users/manbob86-2516790/",
-      "alt": "bedroom, cupboard, bed, room, sofa, window, living room, modern, bedroom, bedroom, bedroom, bedroom, room, room, room, room, room, window, living room, living room, living room, living room",
-      "src": "https://pixabay.com/get/g41172e29c19914fa47fd680b18128e2728de397eba1fcefc72155836d787562a5ee86345534fa5b8aecf58830702e44bbd9ec3b8f55ab329406a67ff0a91bf6f_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g4d8d625e119599b9dfc5bc333dc1507f49be35e7d3629d5299052624364e0a3db26f44a3523630760727561f4ed1597ca19535453d4dcf5963ed38091c932f61_640.jpg"
+      "pagina": "https://pixabay.com/photos/december-fog-nature-3001673/",
+      "fotografo": "thierrycalmettes",
+      "fotografo_url": "https://pixabay.com/users/thierrycalmettes-7297136/",
+      "alt": "december, fog, nature, winter landscape, tree, mist, winter",
+      "src": "https://pixabay.com/get/gefb574b5e526e45cae8e5e8967ec4a89a1a39c0e5ef04486b8a3e98c2fd6489970a17ac9805cd70478f20b80200d03a9db5e8c141bb446903c0a2dc4ceba83cf_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g6520ceab3d132e4e593375291751b9479f1f9305d4cf25766fc1c05e5c21af372fba490de8e2626321dc045cd5b5b3656c032054668c1e7172f0d55d2c7d346a_640.jpg"
     },
     "candidatas": [
       {

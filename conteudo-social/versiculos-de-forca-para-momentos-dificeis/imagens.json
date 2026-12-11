@@ -527,14 +527,14 @@
   "4.1": {
     "busca": "clear sky soft clouds mountain peak",
     "escolhida": {
-      "id": "pixabay-9513725",
+      "id": "pixabay-10506842",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/clouds-weather-shapes-blue-9513725/",
-      "fotografo": "ELG21",
-      "fotografo_url": "https://pixabay.com/users/ELG21-3764790/",
-      "alt": "clouds, weather, shapes, nature, blue",
-      "src": "https://pixabay.com/get/g234ab00378f38e5dc33b56148e88d94ae5a31d45dbfc8c7a31eb6ec5152ecc2f7941d58cd090d47b70e6c49adc60e6cb508e2b2ada2847c0409e5efab0fd482d_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gc7e8f5bcc2f8ebe0a1c85e17f2e62bb99b829399374d849b9b218c83c77d9974d67df03e448eba39bb20c05df82f5ceb88eccb0cfc5899431222558d23543422_640.jpg"
+      "pagina": "https://pixabay.com/photos/night-sky-starry-sky-nature-space-10506842/",
+      "fotografo": "Tama66",
+      "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+      "alt": "night sky, starry sky, nature, space, stars, mountains, galaxy, sky, dawn, distant planet, moon, astronomy, cosmos, mood, beauty, panorama, landscape, rocks, natural beauty, silhouette, romantic",
+      "src": "https://pixabay.com/get/g21fcfbbc7b527f07d99750542027914849067302b5154c69d3073ad0d7319100f0115dc6e278c16fafe161d931094abd785d28d47f3d6fc81505f90a50eadb64_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gbbc7c88f5714716a27be84a913074be1af55ad8cc8f218d93f597f4d75600a5cf860a0f0dfbf776062b9fcdab5f390a226a97b9f22ac385b2da5a8613947bf0b_640.jpg"
     },
     "candidatas": [
       {

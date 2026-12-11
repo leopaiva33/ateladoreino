@@ -1127,14 +1127,14 @@
   "5.2": {
     "busca": "simple quiet room chair window light",
     "escolhida": {
-      "id": "pixabay-4465904",
+      "id": "pixabay-7517114",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/reading-woman-book-women-window-4465904/",
-      "fotografo": "julio_55",
-      "fotografo_url": "https://pixabay.com/users/julio_55-13483957/",
-      "alt": "reading, woman, book, women, window, read, women, women, women, women, women",
-      "src": "https://pixabay.com/get/g6ebfdadc31808af24a3ef9b1899f8c22876825305a9ca5e4aa4de56639d099cf6e7ae7e3bee526bfa29b16a08a9784172bb8da45a136646896a15cb2aaea3955_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gb99380f907572d7ebbc630b2242ffff07ffad3d2d81a902dcf9a4b991741dbe69d9e1328662bb18570aaf9f543dfe67c0c9c6d8fb22d3d5e6cb8cb4cbc45497b_640.jpg"
+      "pagina": "https://pixabay.com/photos/fall-fog-deciduous-trees-park-7517114/",
+      "fotografo": "jggrz",
+      "fotografo_url": "https://pixabay.com/users/jggrz-7998824/",
+      "alt": "fall, fog, deciduous trees, park, leaves, nature, woods",
+      "src": "https://pixabay.com/get/g95ec1b376ec8cdeb18f65cd3c56c5a6d9481a1310565c54b80f0cc360bb8b29e585ddf354a69ca8c58f2829b5276dd698d2bc3026d8dce85452ae2c53d6e837f_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g1234e3f3ccad0abe947e10bcf3813ac217255b7156a1162777e0031589500ba9bcbd5fcbf5cb80ecd664de9c9f1e8d69c066a28c671453d47e3c9fcf30a9347a_640.jpg"
     },
     "candidatas": [
       {
