@@ -82,10 +82,10 @@ Vamos orar. Senhor, estou cansado e preciso da tua força. Ajuda-me a lembrar qu
 
 **Na tela:** o texto da oração em frases curtas, sobre uma foto calma de céu abrindo.
 
-### 10. Encerramento (6:22 a 7:11)
+### 10. Encerramento (6:22 a 7:12)
 
 **Narração:**
-Este vídeo é devocional e não substitui o cuidado de um médico, de um psicólogo ou de um líder de confiança. Se a tristeza ou o desânimo persistirem, procure ajuda. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Escolha hoje o texto que mais responde ao que você está vivendo. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e envie para alguém que está atravessando um momento difícil. No próximo vídeo, veja como encontrar paz em meio à ansiedade. Um abraço, Leonardo Paiva, A Tela do Reino.
+Este vídeo é devocional e não substitui o cuidado de um médico, de um psicólogo ou de um líder de confiança. Se a tristeza ou o desânimo persistirem, procure ajuda. No Brasil, o CVV atende gratuitamente, 24 horas, pelo 188. O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Escolha hoje, entre os seis, o versículo que mais responde ao que você está vivendo. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino e envie para alguém que está atravessando um momento difícil. No próximo vídeo, veja como encontrar paz em meio à ansiedade. Um abraço, Leonardo Paiva, A Tela do Reino.
 
 **Na tela:** o texto "Precisa conversar? CVV: ligue 188 (grátis, 24 horas)." Cartão "Plano de leitura da Bíblia 2027 grátis: link na descrição". Últimos 20 segundos: imagem calma, sem texto importante (tela final com o próximo vídeo e o botão de inscrição).
 

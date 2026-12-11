@@ -56,30 +56,30 @@ Veja um exemplo com o Salmo 119, versículo 105: "Lâmpada para os meus pés é 
 
 **Na tela:** lista "Método LEO": "Leia", "Explique", "Oriente". Depois, Salmos 119:105 com a referência e o texto "Luz para o próximo passo."
 
-### 6. O que ler e como registrar (4:42 a 5:27)
+### 6. O que ler e como registrar (4:42 a 5:31)
 
 **Narração:**
-O que ler nas primeiras semanas? Escolha trechos curtos e completos. Na semana um, um capítulo do Evangelho de Marcos por dia. Na semana dois, um salmo por dia, por exemplo do Salmo 1 ao Salmo 7. Na semana três, um capítulo de Provérbios por dia. O livro tem 31 capítulos, bons para ler um por dia.
+O que ler nas primeiras semanas? Escolha trechos curtos e completos. Na semana um, um capítulo do Evangelho de Marcos por dia. Na semana dois, um salmo por dia, por exemplo do Salmo 1 ao Salmo 7. Na semana três, um capítulo de Provérbios por dia. O livro tem 31 capítulos, um para cada dia do mês, e você pode continuar nele até o fim do mês.
 
 E registre o que aprendeu. Três linhas bastam: o versículo, o que você aprendeu e uma atitude para o dia. Com o tempo, esse registro mostra como Deus foi falando com você em diferentes fases da vida, e ajuda a retomar o hábito depois de uma pausa.
 
 **Na tela:** lista "Primeiras semanas", sem numeração: "Semana 1: Marcos", "Semana 2: Salmos 1 a 7", "Semana 3: Provérbios". Depois, lista "Três linhas": "Versículo", "O que aprendi", "Uma atitude".
 
-### 7. Quando você falhar (5:27 a 6:09)
+### 7. Quando você falhar (5:31 a 6:14)
 
 **Narração:**
-Você vai perder dias. Isso acontece com todo mundo. A diferença está no retorno. Não tente compensar lendo capítulos inteiros de uma vez. Basta voltar no dia seguinte, com a mesma simplicidade. As misericórdias de Deus não dependem da sua sequência de dias. Lamentações 3:23 diz: "Novas são cada manhã; grande é a tua fidelidade." Uma dica: combine uma versão mínima para os dias corridos. Ler um único versículo, repetir uma frase em oração e seguir em frente. É melhor um devocional de dois minutos do que nenhum. O devocional se constrói com pequenos passos repetidos.
+Você vai perder dias. Isso acontece com todo mundo. A diferença está no retorno. Não tente compensar lendo vários capítulos de uma vez. Basta voltar no dia seguinte, com a mesma simplicidade. As misericórdias de Deus não dependem da sua sequência de dias. Lamentações 3:23 diz: "Novas são cada manhã; grande é a tua fidelidade." Uma dica: combine uma versão mínima para os dias corridos. Ler um único versículo, repetir uma frase em oração e seguir em frente. É melhor um devocional de dois minutos do que nenhum. O devocional se constrói com pequenos passos repetidos.
 
 **Na tela:** Lamentações 3:23 com a referência. Depois, o texto "Versão mínima: 1 versículo + 1 frase de oração."
 
-### 8. Oração final (6:09 a 6:31)
+### 8. Oração final (6:14 a 6:35)
 
 **Narração:**
 Vamos orar juntos. Senhor, obrigado por este novo dia e por falares comigo pela tua Palavra. Abre os meus olhos para entender o que vou ler e o meu coração para obedecer. Ajuda-me a ser constante, sem pressa e sem culpa. Que este tempo me aproxime de ti. Amém.
 
 **Na tela:** o texto da oração em frases curtas, sobre uma foto calma.
 
-### 9. Encerramento (6:31 a 7:02)
+### 9. Encerramento (6:35 a 7:06)
 
 **Narração:**
 O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Escolha um horário, separe dez minutos e comece pelo Evangelho de Marcos ou por um salmo. Não espere o momento perfeito. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja como ler a Bíblia todos os dias. Um abraço, Leonardo Paiva, A Tela do Reino.
@@ -99,9 +99,9 @@ Capítulos:
 2:40 Um horário fixo
 3:32 O método LEO, com um exemplo
 4:42 O que ler e como registrar
-5:27 Quando você falhar
-6:09 Oração final
-6:31 Encerramento
+5:31 Quando você falhar
+6:14 Oração final
+6:35 Encerramento
 
 Citações bíblicas: Almeida Revista e Corrigida (ARC).
 

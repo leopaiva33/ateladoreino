@@ -13,7 +13,7 @@
           "tipo": "arte",
           "titulo": "Devocional diário",
           "subtitulo": "em 10 minutos",
-          "busca": "coffee cup notebook morning light",
+          "busca": "open notebook coffee morning window",
           "peso": 2
         },
         {
@@ -30,7 +30,7 @@
           "tipo": "versiculo",
           "citacao": "…entra no teu aposento e, fechando a tua porta, ora a teu Pai…",
           "ref": "Mateus 6:6",
-          "busca": "quiet room door light"
+          "busca": "closed wooden door soft light"
         },
         {
           "tipo": "lista",
@@ -62,7 +62,7 @@
             "3 min: reflexão",
             "2 min: oração e anotação"
           ],
-          "busca": "alarm clock table morning",
+          "busca": "soft morning light empty table",
           "numerar": false
         }
       ]
@@ -84,7 +84,7 @@
         {
           "tipo": "texto",
           "texto": "Deixe tudo pronto: Bíblia, caderno e modo não perturbe.",
-          "busca": "notebook pen desk lamp"
+          "busca": "notebook pen wooden table top view"
         },
         {
           "tipo": "versiculo",
@@ -159,7 +159,7 @@
         {
           "tipo": "texto",
           "texto": "Versão mínima: 1 versículo + 1 frase de oração.",
-          "busca": "small plant window light"
+          "busca": "bright window white curtain plant"
         }
       ]
     },
