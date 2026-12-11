@@ -1,56 +1,26 @@
 {
   "1.1": {
-    "busca": "coffee cup notebook morning light",
+    "busca": "open notebook coffee morning window",
     "escolhida": {
-      "id": "pixabay-10229418",
+      "id": "pixabay-2557571",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/coffee-latte-art-workspace-laptop-10229418/",
-      "fotografo": "TheMathKing",
-      "fotografo_url": "https://pixabay.com/users/TheMathKing-55162175/",
-      "alt": "coffee, latte art, workspace, laptop, notebook, pen, glass table, office, productivity, work environment, minimalism, inspiration, professional, modern, desk, office supplies, efficiency, creativity, technology, hot beverage",
-      "src": "https://pixabay.com/get/g716dcb17247655213f3f9a35082f871a20749b3c06f6158bb988942a681a277cf10161856a2185db5089e2f3e59ed84f24eb8e3cc7756b11d2f70d7689cad8a6_1280.png",
-      "miniatura": "https://pixabay.com/get/g7c7501a7592b14aff8aa7ee143e3dfc1b22a4835785b9df533dc63880a54bc89177bf31ebe7853129242fd103e5e5db0e7aa63c9bf1abcc590ac6be995068696_640.png"
+      "pagina": "https://pixabay.com/photos/laptop-apple-macbook-computer-2557571/",
+      "fotografo": "StockSnap",
+      "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+      "alt": "laptop, apple, macbook, computer, browser, research, study, work, desk, people, woman, laptop, laptop, computer, computer, computer, research, research, research, research, study, study, study, study, study, work, work, work, work",
+      "src": "https://pixabay.com/get/gbecacebd5072e17d2c61c4cc7cec1fbb7868bb993f67fb83916ed93fe907dd0498e787633f024d66f61c2953f271de49e782e070179158ac06f10f18e39d5d73_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g76165b944d57b9ce10aea4dd2e1f01293fa4becff98d186a4ddd4200e83944db687450b0e412ff0625a6a11f227201bb1da53656f5676f0a4720a639f9241218_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-4558842",
+        "id": "pixabay-2557571",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/breakfast-food-morning-coffee-tea-4558842/",
-        "fotografo": "nad_dyagileva",
-        "fotografo_url": "https://pixabay.com/users/nad_dyagileva-3099082/",
-        "alt": "breakfast, food, morning, coffee, tea, drink, morning coffee, lunch, still life, window",
-        "src": "https://pixabay.com/get/gd01c5d14c4f6bd07b0c62da407559b95e16f7532557385e7cda139fe81fcb3ec3100f072d7a7b1b48b9fed77ff7d5126bd050f0622b5ff4dd6e65f4ff32ebbd3_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g813f921d169016c49f60b34900f2d600fc8c39c850d86877d0a7beb44fae28ac8ada479f924ff527d2de446ff387a88f17d8b458ed8f0f2fb4373e1e8375d0fa_640.jpg"
-      },
-      {
-        "id": "pixabay-10229418",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/coffee-latte-art-workspace-laptop-10229418/",
-        "fotografo": "TheMathKing",
-        "fotografo_url": "https://pixabay.com/users/TheMathKing-55162175/",
-        "alt": "coffee, latte art, workspace, laptop, notebook, pen, glass table, office, productivity, work environment, minimalism, inspiration, professional, modern, desk, office supplies, efficiency, creativity, technology, hot beverage",
-        "src": "https://pixabay.com/get/g716dcb17247655213f3f9a35082f871a20749b3c06f6158bb988942a681a277cf10161856a2185db5089e2f3e59ed84f24eb8e3cc7756b11d2f70d7689cad8a6_1280.png",
-        "miniatura": "https://pixabay.com/get/g7c7501a7592b14aff8aa7ee143e3dfc1b22a4835785b9df533dc63880a54bc89177bf31ebe7853129242fd103e5e5db0e7aa63c9bf1abcc590ac6be995068696_640.png"
-      },
-      {
-        "id": "pixabay-4623212",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/starbucks-coffee-laptop-leaf-4623212/",
-        "fotografo": "Engin_Akyurt",
-        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
-        "alt": "starbucks, coffee, laptop, leaf, autumn, hot, cafe, table, wooden, caffeine, delicious, espresso, restaurant, drink, break, food, breakfast, morning, nature, work",
-        "src": "https://pixabay.com/get/gaa6819ff71676a0067ae49fe72e7e35baeaa00efd8575a0b1af96f26ea77d72bdc6c5a4c7e59b181e5a401ff998a7f1c3e67752d9499f2eaf8705a59bad2852c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gc4c2828ccec3dc854b5e7b8d2afbf01144715122aa75e8b1d27b25b82e9db1af26d01d58ca11c22f45ad2f93053304d6d67ab22144238fb359692b4207935df5_640.jpg"
-      },
-      {
-        "id": "pixabay-5132842",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/coffee-laptop-work-computer-5132842/",
-        "fotografo": "Engin_Akyurt",
-        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
-        "alt": "coffee, laptop, work, computer, technology, table, keyboard, cafe, cup, modern, caffeine, drink, morning, coffee cup, espresso, cappuccino, wake, food, brown, good morning, core, restaurant, nutrition",
-        "src": "https://pixabay.com/get/g9a1cb5f0d92acb010e6ae04f053267181b8315c22583cef26c4423679d65ee8f7b664214162cc97188f71985c02eb26a7db025939f90270ec2d492c116ea973a_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g7c42caa21031a07abfd22d73bcabfb6abe6c8b48251664b9d5ff6feec76cd280fd0c602922f67fa51ff67f2d00956f6d5bdfc91856f916850f8cc522e79a1729_640.jpg"
+        "pagina": "https://pixabay.com/photos/laptop-apple-macbook-computer-2557571/",
+        "fotografo": "StockSnap",
+        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
+        "alt": "laptop, apple, macbook, computer, browser, research, study, work, desk, people, woman, laptop, laptop, computer, computer, computer, research, research, research, research, study, study, study, study, study, work, work, work, work",
+        "src": "https://pixabay.com/get/gbecacebd5072e17d2c61c4cc7cec1fbb7868bb993f67fb83916ed93fe907dd0498e787633f024d66f61c2953f271de49e782e070179158ac06f10f18e39d5d73_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g76165b944d57b9ce10aea4dd2e1f01293fa4becff98d186a4ddd4200e83944db687450b0e412ff0625a6a11f227201bb1da53656f5676f0a4720a639f9241218_640.jpg"
       },
       {
         "id": "pixabay-2306471",
@@ -59,8 +29,8 @@
         "fotografo": "Engin_Akyurt",
         "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
         "alt": "coffee, pen, notebook, open notebook, empty notebook, caffeine, cup, cafe, coffee cup, latte, latte art, cappuccino, morning coffee, coffee break, beverage, coffee, coffee, coffee, coffee, coffee",
-        "src": "https://pixabay.com/get/gff80c706d054dd913a6bb9c07a8e4a689b93ca1142f231841cc86eefb29abd126d9e59efb97ef26ae9e8c61fa9e9e1ebf0af71765eea091833045c8ef8d8baa2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g7cb77654540b0fd865eab2c645b207bf1492e99c2371c1a320b95434a16b322bc138feb33aff6b41dc6aee88e2fd654950af9c216eefbe3830563f366d00156c_640.jpg"
+        "src": "https://pixabay.com/get/g2de90df973916c7af4a9dd32f1edf39728cfc59d93a85f97b2ffb722dac606664ef8819dc72f05f968b836d63f9e601ee33048af26c8ffaf5bc8e2de0738fe05_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ged664ef502c6ca93afb77793eea25586326ae16922fe669037a9b641dd998da71b84804d077b4acc283333e53e4b5a231da67ed3d4de56f3f47652e7dcaa1dbc_640.jpg"
       },
       {
         "id": "pixabay-2608864",
@@ -69,8 +39,38 @@
         "fotografo": "Engin_Akyurt",
         "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
         "alt": "coffee, cup, cappuccino, latte, latte art, coffee cup, caffeine, morning coffee, coffee break, drink, beverage, hot, cafe, morning, coffee, coffee, coffee, coffee, coffee, cafe, morning",
-        "src": "https://pixabay.com/get/g4efb6adf3cedac9d24479c916fdefcda983b5ec900527c8d0d2de5272cecb389a1a07e79cc1c6191477e38d276be37dc78238c85ee0b910ea9c92eeaaa71561c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g375d512fac82d1a0e7e1b936f8e1a54e49c023f3ec356bc16c8882054dc67492a973ff3647ac3cfeea57283c609c4390305f07e555afe89b12724ecef0e2ed7a_640.jpg"
+        "src": "https://pixabay.com/get/g7787caea9bd9afc82ff465b6284fa8f46be4c560190de268330d0ef4abe2107b10426ac3a4a30146fa1ecbf122ea3e053593918f231aae40617ab7b146658c19_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2cd49fac1e92d4e96624ff72c9eadb04dda0d5706c50f4dd8a5bb589c9a6e7440c2d5b47b3dab63a7fd9addcf6eebb02205db8820ffe4845aa7ba38359fc2114_640.jpg"
+      },
+      {
+        "id": "pixabay-2847957",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-table-drink-beverage-2847957/",
+        "fotografo": "6689062",
+        "fotografo_url": "https://pixabay.com/users/6689062-6689062/",
+        "alt": "coffee, tea cup, cup, coffee cup, table, drink, beverage, espresso, tea, mug, journal, rustic, workspace, coffee break",
+        "src": "https://pixabay.com/get/g088eeaecd94250aff37e9622d4cfc19484e0a7b61049a94adc604c83353832f4ceab1b4e51c18dee70b1465a8093b9a677708f825dd9a75f016d5f194f745609_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf5465e90f7a4acf741fce5acade6ab9fe99831f0040b7f64b41f540179148fdf2cdb8db8c679dcb74d01e759d4148cb3858bef7ac157de8ea3bb3eb66830d860_640.jpg"
+      },
+      {
+        "id": "pixabay-1276778",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-of-coffee-lifestyle-cup-1276778/",
+        "fotografo": "freephotocc",
+        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
+        "alt": "coffee, cup of coffee, lifestyle, cup, breakfast, relax, morning, coffee cup, tumblr wallpaper",
+        "src": "https://pixabay.com/get/g366fb676c084b4b0612093bfaaec397efbe5e11d91a3681750447e285cc4e2c4478d52e1c399d75158b44bf81f66d18dfdaee138e5fcd1d57f23d0e2b01864ab_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g107b91cbbec4bbd945249efe5ea1604da526471b9843915275e787656a8c704913e7335cb1830ba72117fbe3804d0e41ab3ffffc89be58c2d2bba1505ad780dc_640.jpg"
+      },
+      {
+        "id": "pixabay-968592",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/diary-ipad-write-blog-workplace-968592/",
+        "fotografo": "Edar",
+        "fotografo_url": "https://pixabay.com/users/Edar-609103/",
+        "alt": "diary, ipad, write, blog, workplace, notebook, coffee mug, mockup, diary, blog, blog, blog, blog, blog",
+        "src": "https://pixabay.com/get/g6ef0d3664f1f6daec3b9a3d0ca9ad83908a9337297e803b83ea3fde72b8885adb1a3d5d210379a2cfe54f9e66c9236f87583b83da8280934a9ec514d523a1a12_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g94baf9faab3b5285e78c5436ff15529a00f95057978689eaf866433602db8f78790ca51c1d56e4d3b68b7f5d3fe17608_640.jpg"
       }
     ]
   },
@@ -150,77 +150,77 @@
     ]
   },
   "2.1": {
-    "busca": "quiet room door light",
+    "busca": "closed wooden door soft light",
     "escolhida": {
-      "id": "pixabay-1680800",
+      "id": "pixabay-3144351",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/home-modern-furniture-contemporary-1680800/",
-      "fotografo": "midascode",
-      "fotografo_url": "https://pixabay.com/users/midascode-2412635/",
-      "alt": "home, modern, furniture, contemporary, living room, interior design, interior decoration, table, hardwood floor, indoors, home furniture, home, home, home, home, home, living room, living room, living room, interior design",
-      "src": "https://pixabay.com/get/gbacefcc996c50d84c3fcd668cb43bffcd92af4b33eee6982d7b28d2d5cf48064f78f6af3bce2303a637ed2949028817b807a705072d3308dadff05c4a1cf8a36_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g3e27aa2dc11f18703c6752d3fda944c82342ec5f070884b71fdffa58d2c4e1b9bf2b134a48016a26adabdf0f1bacd2789157e0f0aaffabde0501fa6c7cb75c4a_640.jpg"
+      "pagina": "https://pixabay.com/photos/gate-portal-door-entrance-old-door-3144351/",
+      "fotografo": "Tama66",
+      "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+      "alt": "gate, portal, door, entrance, old door, old, old gate, access, inlet, locked, to, historical, blocked, rustic, decorated, facade, secret, artful, ornament, building, massive, opening, exit, antiquity, middle ages, mysterious, behind it, ancient, monastery, abbey brauweiler, germany, gate, door, door, door, door, door",
+      "src": "https://pixabay.com/get/gdbcdf1fddcbbf3261dd4a6578770a2acd6d4e97c47213dcabf3f69b17ab32c5b54f7b1bb15668873beff713ded76a7e2d08c5d802861b738e1c72834006168f8_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gc442cec705b3fe3684959bb901640eefe73bc34e36cd530b5ff73a4bd860e49283fa09dda55a2c54165530a5813a0797cea8b1374e851411076dea10167f0afd_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-1281581",
+        "id": "pixabay-3144351",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/books-students-library-university-1281581/",
-        "fotografo": "Pexels",
-        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
-        "alt": "books, students, library, university, knowledge, literature, brown book, brown books, brown library, brown knowledge, books, library, library, library, library, library, university, university",
-        "src": "https://pixabay.com/get/gac4f973014348fe8d8e639a4ff4fe839bd81732311bdbef5d5fbf94bed70d93faee7149586fccd2541c17123ad40432bf36b7b2a3e89404a54b277f36eb2699b_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g1d89e1b4d7f1024a118623261fb3bdfc530fef7c265ee56a826ac322c213a579c32b262215c9675d76cc5862659a9fae02442b8a77125b92d1ff0d17ece291f5_640.jpg"
+        "pagina": "https://pixabay.com/photos/gate-portal-door-entrance-old-door-3144351/",
+        "fotografo": "Tama66",
+        "fotografo_url": "https://pixabay.com/users/Tama66-1032521/",
+        "alt": "gate, portal, door, entrance, old door, old, old gate, access, inlet, locked, to, historical, blocked, rustic, decorated, facade, secret, artful, ornament, building, massive, opening, exit, antiquity, middle ages, mysterious, behind it, ancient, monastery, abbey brauweiler, germany, gate, door, door, door, door, door",
+        "src": "https://pixabay.com/get/gdbcdf1fddcbbf3261dd4a6578770a2acd6d4e97c47213dcabf3f69b17ab32c5b54f7b1bb15668873beff713ded76a7e2d08c5d802861b738e1c72834006168f8_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc442cec705b3fe3684959bb901640eefe73bc34e36cd530b5ff73a4bd860e49283fa09dda55a2c54165530a5813a0797cea8b1374e851411076dea10167f0afd_640.jpg"
       },
       {
-        "id": "pixabay-1755730",
+        "id": "pixabay-681835",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/wood-indoor-wooden-house-old-1755730/",
-        "fotografo": "T_Tide",
-        "fotografo_url": "https://pixabay.com/users/T_Tide-508681/",
-        "alt": "wood, indoor, wooden, house, old, china, window, wood window, wood door, history, ancient, room, culture, wood, house, china, china, china, china, china, window, history, room, room, room",
-        "src": "https://pixabay.com/get/ga07d714dcecf10f6b9e82b474a89ae44164963e695c4bafb254b8e991545ae66d18b76841b1f58c2694e171797364b099b1ad840f431d58b10d3f25c82478071_1280.jpg",
-        "miniatura": "https://pixabay.com/get/geb05f00b8352ac2f47c7d127f340cf01f4d7515a8cebae19e09e239be973991f141c0b81c242ffc57f2351a9835babf56ade6fb47e68938b5cb8f088b0bd9097_640.jpg"
+        "pagina": "https://pixabay.com/photos/door-entrance-facade-archway-arch-681835/",
+        "fotografo": "seth0s",
+        "fotografo_url": "https://pixabay.com/users/seth0s-816508/",
+        "alt": "door, entrance, facade, archway, arch, blue door, wooden, portal, door, door, door, door, door",
+        "src": "https://pixabay.com/get/g991e6d49426b1e83cc8d1aa5ff68ff1c1547c5b9d128b588346bf052c54900067b89d94a161e751a4eba42211d8fb6510e6c4db1039a005fb6a107e301a2f41f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2dc12881a6dd7d663da3c3e49ea8d8cd3652e08ed70965606847657e88b64e8f1d6b5bae0e8414a248be4e0aaf6c7164_640.jpg"
       },
       {
-        "id": "pixabay-8245250",
+        "id": "pixabay-1587863",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/traditional-door-room-house-8245250/",
-        "fotografo": "jplenio",
-        "fotografo_url": "https://pixabay.com/users/jplenio-7645255/",
-        "alt": "traditional, door, room, house, interior, architecture, japan, vintage, room, room, room, room, room",
-        "src": "https://pixabay.com/get/g74800ff27140d45ecfa1088b5d82ad7ceb9294bc7105bc62f7789f21ecd10b7b2149fa563932a10dd798f3632a20a988ac35fa1ee8ab6e7a16bcd33e64eb1680_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g524186ad7069b919fc9af15336f04120fcab0f0c3e20b480fe1f976caf84c4f2cb912020a6a37c38009812c87d4ee81ff4c7b44410538cf47d59c32df1e31f07_640.jpg"
+        "pagina": "https://pixabay.com/photos/door-lock-blue-door-rusted-1587863/",
+        "fotografo": "haalkab",
+        "fotografo_url": "https://pixabay.com/users/haalkab-3086546/",
+        "alt": "door, lock, blue door, rusted, rusty lock, rusty padlock, padlock, closed, rusty, entrance, wooden door, old, wooden, metal, antique, locked, protected, blue wood, door, door, door, door, door, lock, lock, lock, lock, closed, closed, closed",
+        "src": "https://pixabay.com/get/gb49eb55f3d940aca6ce4799b1e7b7b478383e022e91893ec01a4f5081c7fe6c9018546d611d35ba57388c738248035ec27485bb9048307aef2e3321bfe38eaa2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gcdaf986a17be93a916f8979175eedc27b98f9b9d979be674d23f4f3da78a0f263f33ac057db6d96454cf9c3a665dc5e2898d89719777a7dcc9cedb97a7cc7e94_640.jpg"
       },
       {
-        "id": "pixabay-4234071",
+        "id": "pixabay-1369446",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/indoors-vacation-table-wine-4234071/",
-        "fotografo": "palacioerick",
-        "fotografo_url": "https://pixabay.com/users/palacioerick-12046063/",
-        "alt": "indoors, vacation, table, wine, glasses, view, boutique hotel, hotel room, hotel room, hotel room, hotel room, hotel room, hotel room",
-        "src": "https://pixabay.com/get/g202a1ceb06f18275967d5b82f827548f9259711200ffbbc44062b664de3cfe2a2fc9c68d7b88e20a4007224bda73bd96cbd4b3794688330b4119dcccd766c6c8_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g0350f1da52983c898767cf5c70e2f0efb3dbab207a6d7302350fc1cb655d91e37bc558fbc6007305c1c15bd95de957fc4195ca1bb6fe61ea4352adacb3bc3631_640.jpg"
+        "pagina": "https://pixabay.com/photos/morning-girl-beautiful-femininity-1369446/",
+        "fotografo": "UniqueMarfa",
+        "fotografo_url": "https://pixabay.com/users/UniqueMarfa-2503692/",
+        "alt": "morning, girl, beautiful, femininity, tenderness, people, person, hair, woman, sensual, brown beauty, brown hair, brown morning",
+        "src": "https://pixabay.com/get/gc2bd4cf4faa253898e7da1d8f9735374bfa0cc65c51bad755faf740d8ecaabc972e302412dd5dc0533227a755e182d95d0589de71ad4b435289e5a2a2a16a995_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g82ad1bb2e57b1d9cce8cbbbc3ecf69fcc126e8eac3e96fa16a9d4242413563681ac6942240dbb4a7cb3c03e5fff2fe4af334b662deb072b03ce9521c25ba6fbc_640.jpg"
       },
       {
-        "id": "pixabay-2486092",
+        "id": "pixabay-8029231",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/home-interiors-kitchen-2486092/",
-        "fotografo": "user32212",
-        "fotografo_url": "https://pixabay.com/users/user32212-763448/",
-        "alt": "home, interiors, kitchen, kitchen counter, kitchen countertop, countertop, living room, house, home furniture, home interior, house interior, design, interior design, home, kitchen, kitchen, kitchen, kitchen, kitchen, living room, house, house, house, house, house interior, interior design",
-        "src": "https://pixabay.com/get/ge2ab576a2156de697c186ee0f554374cade4711f460dc74699931f43e37ea5e796eb6357d243813024bc99e2f699f932507c9581ae6b33dee9eb765759200918_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g3b7b5fe8825cdeb32c3133d6de571f2680404c3035ba792253bc6b631025d87920b61c42c8305e4677d3ce7a2b62fe1a96ced339b0cf77024d4a741ede2bbf9f_640.jpg"
+        "pagina": "https://pixabay.com/photos/door-entry-facade-street-blue-8029231/",
+        "fotografo": "lecreusois",
+        "fotografo_url": "https://pixabay.com/users/lecreusois-25340/",
+        "alt": "door, entry, facade, street, blue, stone, rustic, door, door, door, door, door, street, street",
+        "src": "https://pixabay.com/get/ga35707228286865083952dcc14c5046716e4903afaf5dba2e5475c8b0c773c03c41fcf56923911cffe1bdd3d972c9c2d1c6fcd26feb2d2377c99caf1eb9d6b6d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1355922845831557fbacbb4c46fe1fa43fe05a893683d038045d39504c36c5ab71deadf11755c7b0f78f2a76744cf14ecf986c3a2da61bf4aeac0ca47817e87f_640.jpg"
       },
       {
-        "id": "pixabay-1680800",
+        "id": "pixabay-7990937",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/home-modern-furniture-contemporary-1680800/",
-        "fotografo": "midascode",
-        "fotografo_url": "https://pixabay.com/users/midascode-2412635/",
-        "alt": "home, modern, furniture, contemporary, living room, interior design, interior decoration, table, hardwood floor, indoors, home furniture, home, home, home, home, home, living room, living room, living room, interior design",
-        "src": "https://pixabay.com/get/gbacefcc996c50d84c3fcd668cb43bffcd92af4b33eee6982d7b28d2d5cf48064f78f6af3bce2303a637ed2949028817b807a705072d3308dadff05c4a1cf8a36_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g3e27aa2dc11f18703c6752d3fda944c82342ec5f070884b71fdffa58d2c4e1b9bf2b134a48016a26adabdf0f1bacd2789157e0f0aaffabde0501fa6c7cb75c4a_640.jpg"
+        "pagina": "https://pixabay.com/photos/door-entry-bench-drink-wall-7990937/",
+        "fotografo": "lecreusois",
+        "fotografo_url": "https://pixabay.com/users/lecreusois-25340/",
+        "alt": "door, entry, bench, drink, wall, pierre, rustic, former, old, door, bench, bench, bench, wall, wall, wall, wall, wall",
+        "src": "https://pixabay.com/get/g68ea35c84dc3413a45e414e8bbce58f0619ee0f7e3704ef4903c50d6058726f6897a1c38f26c833676858370ba29c851b6ae67b6c288dc00a3a2e213647ba675_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g7b954d0af66da4cd9c13d271ec9deab0550576d7b54d4c2aeb489de77ef4247b43766550b09e7c028a299f3475006ae9c452447b809f3493d36332b531ab14fb_640.jpg"
       }
     ]
   },
@@ -375,28 +375,18 @@
     ]
   },
   "3.1": {
-    "busca": "alarm clock table morning",
+    "busca": "soft morning light empty table",
     "escolhida": {
-      "id": "pixabay-2116007",
+      "id": "pixabay-2132264",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/new-year-alarm-clock-cup-morning-2116007/",
-      "fotografo": "congerdesign",
-      "fotografo_url": "https://pixabay.com/users/congerdesign-509903/",
-      "alt": "new year, alarm clock, cup, morning, drink, beverage, clock, time, breakfast, coffee cup",
-      "src": "https://pixabay.com/get/g146a191c8a639cdd05e97c71a50eb9c582d5fa652ae6df9372114f99b6469d07b4ac1feacf87a5a754970360d3036e5d9a806a828d15d79ac4afd6cf220da980_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g26e74cf1cb923b3ac693421a07605e30984a92de6e4a68a23b546a6836ee84ef2cae2d6a8bff456ffd51f5533c00611bdc737b7b7aeac8cc203a339d528937ea_640.jpg"
+      "pagina": "https://pixabay.com/photos/alarm-clock-coffee-pot-time-wake-up-2132264/",
+      "fotografo": "pixel2013",
+      "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+      "alt": "alarm clock, coffee pot, time, wake up, time display, ring the bell, have breakfast, good morning, alarm clock time, stand up, tomorrow, clock, memory, moment, punctuality, in time, coffee break, light effects, sparkle, tender, romantic, wake up, good morning, good morning, good morning, good morning, good morning, clock",
+      "src": "https://pixabay.com/get/geb05dd3eeb6874210f236c579bbcfb09cc6a87953ecb24435364a2db1e772f63f99709abab6cec498fbbd0afd5ff77718093c29494a13eeedbc9599e2d316c42_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g7402da2cc608edf5eff5f09567029ba90dc2138fdacd8270b3a9e6374fc2119cca4104ec39ce4997a8034782429163eb2949e175f9bf2ce5a6b8dcb4db7799c7_640.jpg"
     },
     "candidatas": [
-      {
-        "id": "pixabay-2116007",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/new-year-alarm-clock-cup-morning-2116007/",
-        "fotografo": "congerdesign",
-        "fotografo_url": "https://pixabay.com/users/congerdesign-509903/",
-        "alt": "new year, alarm clock, cup, morning, drink, beverage, clock, time, breakfast, coffee cup",
-        "src": "https://pixabay.com/get/g146a191c8a639cdd05e97c71a50eb9c582d5fa652ae6df9372114f99b6469d07b4ac1feacf87a5a754970360d3036e5d9a806a828d15d79ac4afd6cf220da980_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g26e74cf1cb923b3ac693421a07605e30984a92de6e4a68a23b546a6836ee84ef2cae2d6a8bff456ffd51f5533c00611bdc737b7b7aeac8cc203a339d528937ea_640.jpg"
-      },
       {
         "id": "pixabay-2132264",
         "banco": "Pixabay",
@@ -404,48 +394,58 @@
         "fotografo": "pixel2013",
         "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
         "alt": "alarm clock, coffee pot, time, wake up, time display, ring the bell, have breakfast, good morning, alarm clock time, stand up, tomorrow, clock, memory, moment, punctuality, in time, coffee break, light effects, sparkle, tender, romantic, wake up, good morning, good morning, good morning, good morning, good morning, clock",
-        "src": "https://pixabay.com/get/ga9786e38f144b5cf787c23efdcaa4946133aa5795ced7338c7ca50993f1c115dcfb55833673f2a6454fc79d01dcc0cb01674762719bf17d413d0dc267d869c31_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g0ae4d3bc2c1d370783ada5c6e723bcaba617d085ea94fb26153532e77a050cad76cbc1d82bf508ba7eaf11cd2b4bde60bc5ec5c0fa88b2926cea3e22904c19c2_640.jpg"
+        "src": "https://pixabay.com/get/geb05dd3eeb6874210f236c579bbcfb09cc6a87953ecb24435364a2db1e772f63f99709abab6cec498fbbd0afd5ff77718093c29494a13eeedbc9599e2d316c42_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g7402da2cc608edf5eff5f09567029ba90dc2138fdacd8270b3a9e6374fc2119cca4104ec39ce4997a8034782429163eb2949e175f9bf2ce5a6b8dcb4db7799c7_640.jpg"
       },
       {
-        "id": "pixabay-1842652",
+        "id": "pixabay-1369446",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/alarm-clock-chair-clock-table-time-1842652/",
-        "fotografo": "Pexels",
-        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
-        "alt": "alarm clock, chair, clock, table, time, gray time, gray clock, gray table, alarm clock, alarm clock, alarm clock, alarm clock, alarm clock, clock, clock, clock, clock, table",
-        "src": "https://pixabay.com/get/ga23398c8bb235ee6c5e19590face61d4bb60a75ed20885c3b84567fc6c7973d5a8c8e5be3f8edef575492606fc1634ab448aa957ee32cfa9b87593a46a19fa73_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g8a9ae9aa72a0d1c51d531f288ba7f4da74f541b20349b26b39f776e3bf60715a99c54e1ea200a044f15444d7d49cca9f687bff5500a6078de8035bbcc399295b_640.jpg"
+        "pagina": "https://pixabay.com/photos/morning-girl-beautiful-femininity-1369446/",
+        "fotografo": "UniqueMarfa",
+        "fotografo_url": "https://pixabay.com/users/UniqueMarfa-2503692/",
+        "alt": "morning, girl, beautiful, femininity, tenderness, people, person, hair, woman, sensual, brown beauty, brown hair, brown morning",
+        "src": "https://pixabay.com/get/g8d3d7000020c90fa46c217e390ce9e64f4cce5c6a54a599dae05c041effd1be1262912fe48a76a8a426a10b98d257ef9bf59f6f5a1cdda457f39377f576fff26_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc491422f2a3b6cd2d43027a0475b40743ff697a1a1037511dc56a2e5c3c81eecbee3473e4d25be1743b2dd0366e7837f8c8dca7c2859eb0f40948a3f42331a3a_640.jpg"
       },
       {
-        "id": "pixabay-5433374",
+        "id": "pixabay-240075",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/alarm-clock-clock-time-minute-5433374/",
-        "fotografo": "kostkarubika005",
-        "fotografo_url": "https://pixabay.com/users/kostkarubika005-2530929/",
-        "alt": "alarm clock, clock, time, minute, alarm, call, wake up call, in the morning, watch, retro, ringtone, second, the passage of time, mechanical, shield, metal, ringtone, ringtone, ringtone, ringtone, ringtone",
-        "src": "https://pixabay.com/get/g63431a77e13f767a41325541fc9cc07a1a05015342dc322bd1a6525f361f9ee8f6d924505cd8f9b6bc417bbaca90ede244ab4e5f39ee20188429192d5e7c6305_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gaf248b3c3116d00dc18417f0f975fdfc063e6d9c937c6a779d0e63d18fcd1ea777efca97504830a8f684875338939999d449ac3dcfc79ab9f47e632c8b3ed591_640.jpg"
+        "pagina": "https://pixabay.com/photos/fog-tree-cloudy-foggy-mist-nature-240075/",
+        "fotografo": "14398",
+        "fotografo_url": "https://pixabay.com/users/14398-14398/",
+        "alt": "fog, tree, cloudy, foggy, mist, nature, fog, fog, fog, fog, fog, mist",
+        "src": "https://pixabay.com/get/g7dabd4fb65173610fb4de40f4d6bfa5d5343a286ea7bd718f04d9d98671eb7067df57926f4cfd6c7ae9785d03b6000f439322b8d7647c1e650cd700f5812a1fd_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd2a5429cf6fb9ba153c214783c945c001adb014a99185496a680a3010cb1bec64d92a67d2eed5bc3aa1058f9f515b1ae_640.jpg"
       },
       {
-        "id": "pixabay-1006526",
+        "id": "pixabay-6687144",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/bedroom-bed-alarm-clock-night-table-1006526/",
-        "fotografo": "ErikaWittlieb",
-        "fotografo_url": "https://pixabay.com/users/ErikaWittlieb-427626/",
-        "alt": "bedroom, bed, alarm clock, night table, night stand, lamp, clock, furniture, interior, house, pillow, bedding, interior design, home, decor, morning, waking up, gray home, gray house, gray night, gray clock, gray table, gray design, gray bed, gray bedroom, gray interior, gray morning, gray lamp, bedroom, bedroom, bedroom, bed, alarm clock, alarm clock, alarm clock, alarm clock, alarm clock, night stand, clock, pillow, interior design",
-        "src": "https://pixabay.com/get/g71b68351d12220342169433cff5f36d5569bb01ed13803232dda6a64cc97c6490fa6cc8edcee02d6d8806504628c509c48fbbd0ed62b2dc28e6424009ebe8ffb_1280.jpg",
-        "miniatura": "https://pixabay.com/get/ga31c673423f93b548c7e26eddd6e9d1182083f7f48e8a4224fa153f2ff51ad3b47c52c1e9d980c751de28ceb44972476a5e4955f089e9bae18f81b8a7bba10f7_640.jpg"
+        "pagina": "https://pixabay.com/photos/girl-woman-model-style-fashion-6687144/",
+        "fotografo": "nguyenhonstudio",
+        "fotografo_url": "https://pixabay.com/users/nguyenhonstudio-23737724/",
+        "alt": "girl, woman, model, style, fashion, female, portrait, girl, girl, girl, girl, woman, woman, model, model, model, model, model",
+        "src": "https://pixabay.com/get/g7bb356d81a5ec71f5e65f0815f5cf4fed627f468d2dc1087857687c1d4a457bda92d4969f1bde725863c94863b34083155618a070584d01b49fad50dd180ee39_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9e6b09b6e32d1c68f3f2efac869e130ffd7f73c5a1c4412f3b974adfb8186e481ec819f8e958e28f04664dba148ee7423843987513e43207c51adedf56f10bf5_640.jpg"
       },
       {
-        "id": "pixabay-1540196",
+        "id": "pixabay-7533015",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/alarm-clock-clock-time-wake-up-1540196/",
-        "fotografo": "webandi",
-        "fotografo_url": "https://pixabay.com/users/webandi-1460261/",
-        "alt": "alarm clock, clock, time, wake up, hour, time display",
-        "src": "https://pixabay.com/get/gba7a6d984c6e40039568f76ef02577053e0b915ec3be4709b38d165cd0886a3476f65f303ed95d1b260123986d0302d0e3283788ea08bb740e9135edee56fc9d_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g6a62673b64bdb3aa5f543e26f571d09ee399d83b36b0ab1ec09f0f397be8166d5908207c616ecd2defdd6d525209ef94dc2443a4a271f9a10539543c4753d5f2_640.jpg"
+        "pagina": "https://pixabay.com/photos/fog-lake-reeds-sunrise-autumn-7533015/",
+        "fotografo": "VitalyKobzun",
+        "fotografo_url": "https://pixabay.com/users/VitalyKobzun-25145253/",
+        "alt": "fog, lake, reeds, sunrise, autumn, nature, landscape",
+        "src": "https://pixabay.com/get/g192cf1efae84666cb43ae1e56b0268319785fd32df5101be0e7d628c6e8a3d25512e7f8113b83b5aa057646131ef143b1adfd4b0d11e67563448607db35c920e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gb64edf0b0123f2192f21dfa06184707d53832ce34825352918a9f9d3c7ffb9f7d1a86759ff01228928d05174559e8296d960168df6ec33e7762eedd138d8608d_640.jpg"
+      },
+      {
+        "id": "pixabay-2608864",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-cappuccino-latte-2608864/",
+        "fotografo": "Engin_Akyurt",
+        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "alt": "coffee, cup, cappuccino, latte, latte art, coffee cup, caffeine, morning coffee, coffee break, drink, beverage, hot, cafe, morning, coffee, coffee, coffee, coffee, coffee, cafe, morning",
+        "src": "https://pixabay.com/get/ga278cc07311918f3eff5c78c0454c75c2ac5b18509fe46ca9497d78fc25f209e19402a33639a57781549e439c6f802fa4cc74cd1d86068596fbd9e6a56d03a9b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g67e6de917e4a2c1defce836e296b586f06a796c24e8e23770e74e69ea60a82e080adda513b53b03b5e6ca13ae6d8c1c771cff066de0446220d8755af1b2f98d8_640.jpg"
       }
     ]
   },
@@ -525,77 +525,77 @@
     ]
   },
   "4.2": {
-    "busca": "notebook pen desk lamp",
+    "busca": "notebook pen wooden table top view",
     "escolhida": {
-      "id": "pixabay-1140699",
+      "id": "pixabay-2242264",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/desk-computer-modern-keyboard-1140699/",
-      "fotografo": "theglassdesk",
-      "fotografo_url": "https://pixabay.com/users/theglassdesk-149631/",
-      "alt": "desk, computer, modern, keyboard, screen, mockup, desk, desk, desk, computer, computer, computer, computer, computer",
-      "src": "https://pixabay.com/get/g52fe6ed1616c473685189b6123a9a1128d1a868668ae7a0fcfa7179a551fa6c47ffb5bf17ed5d4cd360ac3e19e6d6a104cedf0aa5115041481449ef48439a2f8_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g21db918c11b0adb645bc5de113905a5981d0e7ae030d4e816831cb26a92a7955353f2052153205f2bf582bf921b408034462205317725fc2f432fe8e91bc7658_640.jpg"
+      "pagina": "https://pixabay.com/photos/computer-laptop-notebook-pen-table-2242264/",
+      "fotografo": "Engin_Akyurt",
+      "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+      "alt": "computer, laptop, notebook, pen, desktop backgrounds, table, technology, close up, 4k wallpaper 1920x1080, 4k wallpaper, draft, note, take note, cool backgrounds, work, modern, keyboard, wallpaper hd, to read, cafe, background, full hd wallpaper, to write, photography, coffee, caffeine, mac wallpaper, laptop wallpaper, food, windows wallpaper, drink, cup, coffee cup, free background, morning, beautiful wallpaper, wake, espresso, cappuccino, brown, hd wallpaper, wallpaper 4k, good morning, course, free wallpaper, latte, restaurant, macro",
+      "src": "https://pixabay.com/get/g30212c7abd51d36f60acfa722921718b05ed080aa56f6be84cbd4d541ad1c5044a3de616b661c6683e1798a8db0e224d312e026aa9ead626127c2866e76b2d61_1280.jpg",
+      "miniatura": "https://pixabay.com/get/ga390abb5c3f7b95ec111173c64f86ff76e9c14cd45a08f3fcb0971722973656a3d4c33da4d236b1408e3607e85643fe98f68eab24ebd4b1496d1935a5d66aca1_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-789631",
+        "id": "pixabay-1854180",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/study-workroom-office-glimpse-789631/",
-        "fotografo": "donterase",
-        "fotografo_url": "https://pixabay.com/users/donterase-1070369/",
-        "alt": "study, workroom, office, glimpse, through, door, open, computer, laptop, desk, table, chair, work, business, art, brown business, brown computer, brown office, brown laptop, brown work, brown art, brown study, brown table, brown desk, brown door, brown studying, study, office, office, office, office, office, business",
-        "src": "https://pixabay.com/get/gec9ccb81e14e6e93fd9a998f5bd59f0c88d95b11a8a2d0897e3bbbcaacf89f3bbd21e883058d296d8f1ba51ee0e139104aa268ee30b398ae061f072d94dc4fb1_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gab5f0759c47771e75c2f3bf3c9f59e0fede6a506fe37580df39f658ebfc72d6f5ef7cdedd43f06a4e91b582cb4723b43_640.jpg"
+        "pagina": "https://pixabay.com/photos/board-desk-pen-surface-table-wood-1854180/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "board, desk, pen, surface, table, wood, wooden, coffee, brown coffee, brown wood, brown table, brown desk, brown board, desk, desk, desk, desk, desk, table, table, table, table, wood, coffee, coffee, coffee",
+        "src": "https://pixabay.com/get/g0e2f77a55f400dc1fade42905410fae7874424b02edfa95ae8703ba17be7806bb1b24fa8242b7dd52d994fe7bf99c7bc24bee0ee13f9342b00187fb76913c23e_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc409ea65be403f09842bc7f3a445cb3a13018cb7317e0ab5477256fbf4493858b7b3580b62f7d9891dc0a181b411dcb41aff8fdeb1440ea52b6d183bfa811f30_640.jpg"
       },
       {
-        "id": "pixabay-1140699",
+        "id": "pixabay-2242264",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/desk-computer-modern-keyboard-1140699/",
-        "fotografo": "theglassdesk",
-        "fotografo_url": "https://pixabay.com/users/theglassdesk-149631/",
-        "alt": "desk, computer, modern, keyboard, screen, mockup, desk, desk, desk, computer, computer, computer, computer, computer",
-        "src": "https://pixabay.com/get/g52fe6ed1616c473685189b6123a9a1128d1a868668ae7a0fcfa7179a551fa6c47ffb5bf17ed5d4cd360ac3e19e6d6a104cedf0aa5115041481449ef48439a2f8_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g21db918c11b0adb645bc5de113905a5981d0e7ae030d4e816831cb26a92a7955353f2052153205f2bf582bf921b408034462205317725fc2f432fe8e91bc7658_640.jpg"
+        "pagina": "https://pixabay.com/photos/computer-laptop-notebook-pen-table-2242264/",
+        "fotografo": "Engin_Akyurt",
+        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "alt": "computer, laptop, notebook, pen, desktop backgrounds, table, technology, close up, 4k wallpaper 1920x1080, 4k wallpaper, draft, note, take note, cool backgrounds, work, modern, keyboard, wallpaper hd, to read, cafe, background, full hd wallpaper, to write, photography, coffee, caffeine, mac wallpaper, laptop wallpaper, food, windows wallpaper, drink, cup, coffee cup, free background, morning, beautiful wallpaper, wake, espresso, cappuccino, brown, hd wallpaper, wallpaper 4k, good morning, course, free wallpaper, latte, restaurant, macro",
+        "src": "https://pixabay.com/get/g30212c7abd51d36f60acfa722921718b05ed080aa56f6be84cbd4d541ad1c5044a3de616b661c6683e1798a8db0e224d312e026aa9ead626127c2866e76b2d61_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga390abb5c3f7b95ec111173c64f86ff76e9c14cd45a08f3fcb0971722973656a3d4c33da4d236b1408e3607e85643fe98f68eab24ebd4b1496d1935a5d66aca1_640.jpg"
       },
       {
-        "id": "pixabay-767781",
+        "id": "pixabay-1276782",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/computer-macbook-tablet-editing-767781/",
-        "fotografo": "Lalmch",
-        "fotografo_url": "https://pixabay.com/users/Lalmch-1026205/",
-        "alt": "computer, macbook, tablet, editing, picture, lightroom, notebook, laptop, computer screen, computer desk, workspace, computer, computer, computer, computer, computer, editing, editing, editing, editing, laptop, laptop, laptop, laptop, computer screen",
-        "src": "https://pixabay.com/get/g79b8898d5100f128245b12ff0aab37d7cfc256258ce068e823908d20739b6bdef53e78cdf0d1f9488d0d24c1cc9a9fe5a514546cc1670130698122e981c8e117_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g95a12224e779cff772d26d54b916446d603371c07db32dd3e7c96a724dfc66cfccd5e645cae4ba37b835358bfb47e46f_640.jpg"
+        "pagina": "https://pixabay.com/photos/coffee-notebook-wooden-background-1276782/",
+        "fotografo": "freephotocc",
+        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
+        "alt": "coffee, notebook, wooden, background, orange, work, table, office, creative, laptop wallpaper, professional, notepad, free background, coffee table, hd wallpaper, free wallpaper, beautiful wallpaper, freelancer, creative office, full hd wallpaper, wallpaper hd, cup of coffee, windows wallpaper, workplace, cool backgrounds, mac wallpaper, pen, 4k wallpaper 1920x1080, wallpaper 4k, 4k wallpaper, fountain pen, lined, profession, desktop backgrounds, workspace",
+        "src": "https://pixabay.com/get/gee54e81825bd038c4e9dee6cf590e9e21861cb593bef6f6ecfe45820a05f1580d30f2c3b61f7c8d5740b92459d30dd34ff1fa2471d9df23b6da17679b9c506d0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9389d4947292fee916010e0c7f873e187058b07d3217467c72f33a52f7e612967f84fcc6f46152a2961c824dec4b46baf9601e464adb41d482ace36c5e85de6b_640.jpg"
       },
       {
-        "id": "pixabay-2557574",
+        "id": "pixabay-2894621",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/laptop-mac-computer-browser-2557574/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "laptop, mac, computer, browser, research, study, business, office, work, desk, books, magazine, coffee, brown business, brown computer, brown office, brown book, brown coffee, brown laptop, brown books, brown work, brown study, brown desk, brown research, brown company, brown studying, research, research, research, research, research, study, study, magazine",
-        "src": "https://pixabay.com/get/gb7ecc72be1b65a7ef7183920926d52c860b256ba73d339dc129cbc1021302cccbd83be400ee0df5e27538b2e7589a6989f60b6d6c21194ea5edc00471431b330_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g2053e8000e170d5e1ef4b7509af40f03d781e78be3ad0fedc39d1138ca9600efc1307bb76b072cfc44326977c5cccfdde9dc3a9a179b7c068a91a2d8e21de604_640.jpg"
+        "pagina": "https://pixabay.com/photos/geeks-macbook-pro-coffee-notepad-2894621/",
+        "fotografo": "rahu",
+        "fotografo_url": "https://pixabay.com/users/rahu-4725201/",
+        "alt": "geeks, macbook pro, coffee, notepad, pen, wooden background, web banner, brown background, brown coffee, brown banner, brown web, notepad, wooden background, wooden background, wooden background, wooden background, wooden background",
+        "src": "https://pixabay.com/get/g6fdffa522789df8c3fc380c1bd4f6ec2cbe92f734808edeed883e16d3aec964d355a1162fd0cc72e392f16d19a8d9a8c09968b4d42726c79d3a0ff0e18fdcf1f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbb6b888a24c2605a67974c9b84bad9b71c5fa49eaf1eb007677108979ff0fab935e792cb43991d54576a1508acb351642a2610c77295c79dad081274c0a0ea13_640.jpg"
       },
       {
-        "id": "pixabay-10146097",
+        "id": "pixabay-2846206",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/workspace-home-office-laptop-mockup-10146097/",
-        "fotografo": "DreamFlowLoops",
-        "fotografo_url": "https://pixabay.com/users/DreamFlowLoops-54614657/",
-        "alt": "workspace, 4k wallpaper, home office, laptop mockup, laptop wallpaper, blank screen, desk setup, cozy workspace, night work, productivity, remote work, wallpaper 4k, freelancer, content creator, free background, minimal desk, coffee cup, 4k wallpaper 1920x1080, free wallpaper, notebook, wallpaper hd, windows wallpaper, rain on window, desktop backgrounds, full hd wallpaper, beautiful wallpaper, moody lighting, hd wallpaper, home interior, modern workspace, mac wallpaper, study setup, background, cool backgrounds, ai generated",
-        "src": "https://pixabay.com/get/g0348bfd53708615d374f64b71d488c13854dbc1b4b09128bf94621c9501599ad04dc95e82debb76e1f940b80b894e8df573a0b4ed7b361a201230e6bbdeb277a_1280.png",
-        "miniatura": "https://pixabay.com/get/g4f0fb63b2d74255f014cfa88a41c5d8bcbe980a707f9fded0adaf903cd96bcce78180ea6f5840a53d637149bfafffd6b163de46317db2028714fe5e4a65a2562_640.png"
+        "pagina": "https://pixabay.com/photos/background-notebook-business-2846206/",
+        "fotografo": "6689062",
+        "fotografo_url": "https://pixabay.com/users/6689062-6689062/",
+        "alt": "background, notebook, business, 4k wallpaper 1920x1080, mac wallpaper, full hd wallpaper, cool backgrounds, computer, windows wallpaper, free wallpaper, data, desk, electronics, internet, iphone, journal, wallpaper 4k, keyboard, laptop, macbook, smartphone, technology, telephone, top view, workspace, gray background, desktop backgrounds, gray business, laptop wallpaper, gray computer, gray technology, hd wallpaper, gray laptop, gray phone, beautiful wallpaper, gray data, gray mobile, gray internet, gray desk, wallpaper hd, gray company, gray keyboard, gray smartphone, 4k wallpaper, gray telephone, free background, gray iphone",
+        "src": "https://pixabay.com/get/g7c986f9d3a2b8a40247ccbd5665de2fa74b66d6cbfbea45da7e76f0a8d5153ac2d85bb13f9820127d0fb90d3f09113364128df315dcdb6538a8f684174af31f4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g28ac77e92217d12f88bbe3241763919243bedc20b361d0f1317b4713549dc0875fceb170891939e207e8250464a240375b88d47b80a9ebce716078ccacaaaee6_640.jpg"
       },
       {
-        "id": "pixabay-923169",
+        "id": "pixabay-2694903",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/office-desk-wood-stationary-923169/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "office, desk, coffee cup, wood, stationary, pencils, pens, lamp, coffee, cup, mug, notepad, macbook, laptop, computer, technology, business, gray business, gray computer, gray office, gray technology, gray coffee, gray laptop, gray wood, gray desk, gray company, gray cup, gray lamp",
-        "src": "https://pixabay.com/get/gb76ee5f44b95f51d00c786f3ed2314214b312fe77e6e5fe037c09d0b3057cdf0faf1205ddecad63ed3b9acdf15ff8bc650aa0364ad3b206ac59eb5628631d612_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g9574c41f92354f26be48fdb7a783a7392130871f01e954160905719efdc8b83fff10b55249a9aab46c9362d17192340f_640.jpg"
+        "pagina": "https://pixabay.com/photos/notebook-pen-blue-literature-map-2694903/",
+        "fotografo": "Engin_Akyurt",
+        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "alt": "notebook, pen, blue, literature, map, writing, to read, the draw, note, take note, work, book, course, to write, paper, page, draft, table, color, nobody, backgrounds, school, macro, pencil, office, drawing, white, paint, journalist, picture, author, course, pencil, journalist, journalist, journalist, journalist, journalist, author, author",
+        "src": "https://pixabay.com/get/g5d092e505f3cb5b9180b283b341b59de93121ae253d85d83f444219292b948099a01059543e1689f34da1a85aed441ff2652284484a3b7b4565f3d4b4b83fa92_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4420272c228a08a675ea0c105a7c788e92892dc31918a86c735370bcce39df5ad92fd653e12c7cf85fb29631250c03563000c659fb6cd8e1bff01770c5aa3d47_640.jpg"
       }
     ]
   },
@@ -1125,77 +1125,77 @@
     ]
   },
   "7.2": {
-    "busca": "small plant window light",
+    "busca": "bright window white curtain plant",
     "escolhida": {
-      "id": "pixabay-2609600",
+      "id": "pixabay-1872196",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/home-house-interior-design-living-2609600/",
-      "fotografo": "karishea",
-      "fotografo_url": "https://pixabay.com/users/karishea-10087552/",
-      "alt": "home, house, nature, interior, design, living, bedroom, side, table, ceramic, pots, potted, plants, cactus, aloe",
-      "src": "https://pixabay.com/get/g2a81d2699347079df62beb56699ed0971e6c345741870323a8c054de439c88caea583ee0ced6785619002eb6abc89ffc619f0622d2acf8ba92ea2baeac1f6504_1280.jpg",
-      "miniatura": "https://pixabay.com/get/ga286af4fc2ee5a6f58270d19ee3ac13c603f3e4f001f1018a29c9569e3f8f53c717e1e874e7b2a19313ff66d4c2625a7b7c9183a69c18af652cf62bdc664c501_640.jpg"
+      "pagina": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/",
+      "fotografo": "manbob86",
+      "fotografo_url": "https://pixabay.com/users/manbob86-2516790/",
+      "alt": "bedroom, cupboard, bed, room, sofa, window, living room, modern, bedroom, bedroom, bedroom, bedroom, room, room, room, room, room, window, living room, living room, living room, living room",
+      "src": "https://pixabay.com/get/g41172e29c19914fa47fd680b18128e2728de397eba1fcefc72155836d787562a5ee86345534fa5b8aecf58830702e44bbd9ec3b8f55ab329406a67ff0a91bf6f_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g4d8d625e119599b9dfc5bc333dc1507f49be35e7d3629d5299052624364e0a3db26f44a3523630760727561f4ed1597ca19535453d4dcf5963ed38091c932f61_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-1854110",
+        "id": "pixabay-1872196",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/curtains-decoration-indoors-plant-1854110/",
+        "pagina": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/",
+        "fotografo": "manbob86",
+        "fotografo_url": "https://pixabay.com/users/manbob86-2516790/",
+        "alt": "bedroom, cupboard, bed, room, sofa, window, living room, modern, bedroom, bedroom, bedroom, bedroom, room, room, room, room, room, window, living room, living room, living room, living room",
+        "src": "https://pixabay.com/get/g41172e29c19914fa47fd680b18128e2728de397eba1fcefc72155836d787562a5ee86345534fa5b8aecf58830702e44bbd9ec3b8f55ab329406a67ff0a91bf6f_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4d8d625e119599b9dfc5bc333dc1507f49be35e7d3629d5299052624364e0a3db26f44a3523630760727561f4ed1597ca19535453d4dcf5963ed38091c932f61_640.jpg"
+      },
+      {
+        "id": "pixabay-2685521",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/interior-living-room-furniture-2685521/",
+        "fotografo": "4787421",
+        "fotografo_url": "https://pixabay.com/users/4787421-4787421/",
+        "alt": "interior, living room, furniture, neoclassical, design, luxury, room, home, architecture, interior design, interior decoration, home furniture, render, 3d, interior, living room, living room, living room, living room, furniture, luxury, room, home, home, home, home, home, interior design, interior design, interior design",
+        "src": "https://pixabay.com/get/g91a7dddd86fdc92296bcf522143840239c72a0b415171b4be5507f18e068ae041180a3b30b5229dd90a22dd59d5ab1834170f60763fbd08ed30a61df89e399b0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf43c00e83d2e78656af92028c924a4c73c17bb00ca546fe867baee0f55374028d494a46497716edcea763ad90aa69bac93a44c4ca5a524d0c04a1a563b8bdce8_640.jpg"
+      },
+      {
+        "id": "pixabay-1839183",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bed-bedroom-carpet-curtains-1839183/",
         "fotografo": "Pexels",
         "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
-        "alt": "curtains, decoration, indoors, plant, potted plant, nature, window, minimalist, minimalistic, interior decoration, indoor plant",
-        "src": "https://pixabay.com/get/ga0bbce67abea4ccb4bf96a74384bf2d4691db34cc6dcd4f24089d790b2672a2e9fdfbd25019377649c374228e3870dc00eb523be71223cd3e4c39bbb0e50cae4_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g673b6f3ceebc2826bc3904d6acf557b4c78cf460361ec02be256846a0d9a667e1c5f1a563036db410b2c4e303d027dd345ca7cb530e1fbea60a4f78dbbf2eb29_640.jpg"
+        "alt": "bed, bedroom, carpet, curtains, pillows, cushions, interior, interior design, interior decoration, bedroom furniture, furniture, beddings, bed, bed, bedroom, bedroom, bedroom, bedroom, bedroom, curtains",
+        "src": "https://pixabay.com/get/g9bdf5a6b18d8761d91f501bbd1f0ead00d2d48380c3926629a512dd41a7545090c550b9e3ee19e2882258a2210be82ade0dee9d86c51193c95f1587587dc1c32_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3e579b89fa871ea8c35a408fdf2d93bfc16475f3a8fdfba8e95c5141e937574c2dd0f4e45f005a6628c712a56d155287af26159d1a45be4bc20a5c75d8143496_640.jpg"
       },
       {
-        "id": "pixabay-6803755",
+        "id": "pixabay-1622401",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/crosswalk-road-city-street-light-6803755/",
-        "fotografo": "Piozard",
-        "fotografo_url": "https://pixabay.com/users/Piozard-21496710/",
-        "alt": "crosswalk, road, city, street light, crosswalk, crosswalk, crosswalk, crosswalk, crosswalk, road, road, road, road, city, city, city, street light, street light",
-        "src": "https://pixabay.com/get/gdddd43e9fbe4d3343e3cad94e50e5cc9ad435de86d84dd1cc35e92169059638ad5dcecd3695e4a159b13648373546e33756f069d50b248fbdd30bce85540c1d2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g0bd638cbd8266131f62b7b152e0f10276663ee004a0bef4c9b46367fd04bcf2e9780f63ac62e8fa2b69217aafa3912de20e1ebfc01be645372b6a1eb0218104d_640.jpg"
+        "pagina": "https://pixabay.com/photos/home-sofa-living-room-decoration-1622401/",
+        "fotografo": "leemelina08",
+        "fotografo_url": "https://pixabay.com/users/leemelina08-2806126/",
+        "alt": "home, sofa, living room, decoration, room, indoors, house, furniture, luxury home, home furniture, interiors, home interiors, interior design, interior decoration, couch, home, home, home, living room, living room, living room, living room, living room, room, house, house, house, house, furniture, interior design, interior design",
+        "src": "https://pixabay.com/get/g96764563d3678148261a862d0878171251b3f8b8cf180a48d2be7b5bdc989ccc7feae055e26d70e750486f93a8cb45d886ee728a862e950b4592ecdfa5b87cca_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc21e16320e1fbe25529a1c18ea7a0cf28d2505e594460eef5668955cf1fe36ec82e985064b11dffa04a5cd727acca45b1bf4f118463b0662c256be6ff1e05851_640.jpg"
       },
       {
-        "id": "pixabay-2556022",
+        "id": "pixabay-4048225",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/garlic-cactus-window-green-house-2556022/",
-        "fotografo": "TheVirtualDenise",
-        "fotografo_url": "https://pixabay.com/users/TheVirtualDenise-5804203/",
-        "alt": "garlic, cactus, window, green, house, cooking, farm, farmhouse, country, lifestyle, table, nutrition, wooden, plant, design, happy, garden, dinner, agriculture, meal, kitchen, natural, vegetable, home, organic, fresh, healthy, vegetarian, diet, salad, cook, tomato, food, nature, window, window, house, kitchen, kitchen, kitchen, kitchen, kitchen, home",
-        "src": "https://pixabay.com/get/g6c2cadac33e62941de8d597978aeb611f072a38fd4f8f4757fd46d375b1fdd8f5b4513a5edf4305c44a5ebd070120af649b5cc6fa98d4bb128aa0202ce4d651d_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g69e5143b37100ed01ad242ba842be55545b86eec4feebb8c13b774fa7ae383fc8b76b9dc3931d11bfbc69569ccf1a6fbc9f0d13e27c1b967f1acd81339e09325_640.jpg"
+        "pagina": "https://pixabay.com/photos/ikea-table-dining-chair-lamp-4048225/",
+        "fotografo": "tianya1223",
+        "fotografo_url": "https://pixabay.com/users/tianya1223-4833799/",
+        "alt": "ikea, nature, table, dining, chair, lamp, plant, natural, lifestyle, life, live, living, room, restaurant, simple, white",
+        "src": "https://pixabay.com/get/g529f5f5bef672818f2bf04062724dd54a924cad443b76757bfb37c4346b60b55ed574eb6d2ef88bf8f49c095195a7aeff27e168536fa74fad02bc64df6bd3cbd_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g19839d12902c88171f5fdf8785de434504056523deb496dc04d4711840b94c8f7df8130dcb7eba74e95bd1ec8f4b347670e5b8b265e3c0f2a04178b5b3aba1e8_640.jpg"
       },
       {
-        "id": "pixabay-2618511",
+        "id": "pixabay-2181960",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/home-indoors-decor-design-creative-2618511/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "home, indoors, decor, design, creative, business, office, girl, woman, fashion, model, hat, computer, laptop, macbook, gray business, gray computer, gray office, gray home, gray laptop, gray fashion, gray model, gray design, gray company, gray creative, home, home, home, home, home, office",
-        "src": "https://pixabay.com/get/g0a007c810536a4d33402f5a67dfcdadc93905907f1d67da655087e982b9146f5cf3dee981c8b2b38c5db5af02c8b3b7b4de3a8a87346db6bdbc517a55fb8954a_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gb18d34d629d69e531bd59db9b2a0c1aa505c7371f2090739cebec159e78378d418aef31fa84757651c2489389d39a6ba97f749ab981dbc6d346bee22bb8bb8c7_640.jpg"
-      },
-      {
-        "id": "pixabay-4483435",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/building-window-architecture-old-4483435/",
-        "fotografo": "mac231",
-        "fotografo_url": "https://pixabay.com/users/mac231-5473271/",
-        "alt": "building, window, architecture, old, wall, structure, house, exterior, design, frame, open, bars, small, closed, texture, white, green, decorative, wall, wall, wall, wall, wall, house, frame, frame, frame, texture, texture",
-        "src": "https://pixabay.com/get/g81f2403c18fa80d9816e9336f77192928f46893b89680a2d96c22a45f2eb400541eac47b82c4504128ea03526af5fca2569874d61704b4544888573ff9528bdc_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g9ea8dd473e1671767386e766aac6e057e5e73a1ce0cc7f34ca545e13a4119359b78bfa54480f9ed375e78df2cc9af00e5d6e4f1f86130e442a86006437861e7f_640.jpg"
-      },
-      {
-        "id": "pixabay-2609600",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/home-house-interior-design-living-2609600/",
-        "fotografo": "karishea",
-        "fotografo_url": "https://pixabay.com/users/karishea-10087552/",
-        "alt": "home, house, nature, interior, design, living, bedroom, side, table, ceramic, pots, potted, plants, cactus, aloe",
-        "src": "https://pixabay.com/get/g2a81d2699347079df62beb56699ed0971e6c345741870323a8c054de439c88caea583ee0ced6785619002eb6abc89ffc619f0622d2acf8ba92ea2baeac1f6504_1280.jpg",
-        "miniatura": "https://pixabay.com/get/ga286af4fc2ee5a6f58270d19ee3ac13c603f3e4f001f1018a29c9569e3f8f53c717e1e874e7b2a19313ff66d4c2625a7b7c9183a69c18af652cf62bdc664c501_640.jpg"
+        "pagina": "https://pixabay.com/photos/chairs-table-contemporary-furniture-2181960/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "chairs, table, contemporary, furniture, indoors, interior design, office, room, spacious, windows, interior decoration, office furniture, meeting room, boardroom, office, office, office, office, office",
+        "src": "https://pixabay.com/get/g1cde72f22caf89939c00b6e46bcedae76d05e5c31c539b43c4f57e2379854f5bc5ef5735b61e2b50a644f00adfb7c37bacf1735955322ba400d43ead0a20c72d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gb16041d348cf7abfaf0c4b2850cb739950c4779b42b3150febc735fe312abe3f83261c6235dd0772a3ded3b9aabd604d522ed1db5615884d0c55657edfffb593_640.jpg"
       }
     ]
   },

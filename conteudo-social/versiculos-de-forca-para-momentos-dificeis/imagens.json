@@ -525,28 +525,18 @@
     ]
   },
   "4.1": {
-    "busca": "eagle flying sky",
+    "busca": "eagle soaring distant sky",
     "escolhida": {
-      "id": "pixabay-10238352",
+      "id": "pixabay-7827680",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/white-tailed-eagle-sea-eagle-10238352/",
-      "fotografo": "pen_ash",
-      "fotografo_url": "https://pixabay.com/users/pen_ash-5526837/",
-      "alt": "white-tailed eagle, sea eagle, bird of prey, rausu, hokkaido, japan, nature, snow, winter, mountains, wild, wildlife, flying, flight, feathers, wings, haliaeetus albicilla, raptor, predator, eagle, bird",
-      "src": "https://pixabay.com/get/g918914c6adc613e1986f96f9309f78023cae02773cf5a634fda3c594c45e931821b6895354d08c9225cd48e8ec46d6b447498efb5018953d9750d014fa3667d8_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g53931e764e9ac52f3c9d17645b3fbf4d15c06ddb42236bb36ea22e5856cd6e4cd3d42894095ece93da280432df08aa0a40ce9e47bd7a9e0ced3b7ad2f01813bf_640.jpg"
+      "pagina": "https://pixabay.com/photos/bird-eagle-ornithology-species-7827680/",
+      "fotografo": "Anilsharma26",
+      "fotografo_url": "https://pixabay.com/users/Anilsharma26-13475484/",
+      "alt": "bird, eagle, nature, ornithology, species, fauna, avian, animal, beak, wildlife, wings, blue sky, brown, bird in flight, flying",
+      "src": "https://pixabay.com/get/g55cc6b27356c4b4036ea3c764c7992430d68b1810ce5d88a6345a8daba497f5dd043b6f9047afdc32f5e521c1348c7f587a0767626df32e4ca454e97e2b94500_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gd535139d632c78a8020d4ad45b4a58cf751b15204247a4084e900c0d021478549c162c80f31126c7def6d3783c10978e42668be0b01c627052b7244300a44750_640.jpg"
     },
     "candidatas": [
-      {
-        "id": "pixabay-10238352",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/white-tailed-eagle-sea-eagle-10238352/",
-        "fotografo": "pen_ash",
-        "fotografo_url": "https://pixabay.com/users/pen_ash-5526837/",
-        "alt": "white-tailed eagle, sea eagle, bird of prey, rausu, hokkaido, japan, nature, snow, winter, mountains, wild, wildlife, flying, flight, feathers, wings, haliaeetus albicilla, raptor, predator, eagle, bird",
-        "src": "https://pixabay.com/get/g918914c6adc613e1986f96f9309f78023cae02773cf5a634fda3c594c45e931821b6895354d08c9225cd48e8ec46d6b447498efb5018953d9750d014fa3667d8_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g53931e764e9ac52f3c9d17645b3fbf4d15c06ddb42236bb36ea22e5856cd6e4cd3d42894095ece93da280432df08aa0a40ce9e47bd7a9e0ced3b7ad2f01813bf_640.jpg"
-      },
       {
         "id": "pixabay-7827680",
         "banco": "Pixabay",
@@ -554,18 +544,38 @@
         "fotografo": "Anilsharma26",
         "fotografo_url": "https://pixabay.com/users/Anilsharma26-13475484/",
         "alt": "bird, eagle, nature, ornithology, species, fauna, avian, animal, beak, wildlife, wings, blue sky, brown, bird in flight, flying",
-        "src": "https://pixabay.com/get/gfe060b2c77247b3aa176058c67cfaae2af1e708cbf9e0bbd7e2b89f880b857c3721c4b82c63fc73acaf5a46f7f17fd665cb1a198565fa065dcadcfda8ff2809e_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g8ce435da0717599490f4cb0536732a667f8c7a334e7d7d725ec8cae0ec062db537d53bba4d84a34fbec7757b094819c2da8738e6f24f5e365921fc28c1cc6f0b_640.jpg"
+        "src": "https://pixabay.com/get/g55cc6b27356c4b4036ea3c764c7992430d68b1810ce5d88a6345a8daba497f5dd043b6f9047afdc32f5e521c1348c7f587a0767626df32e4ca454e97e2b94500_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd535139d632c78a8020d4ad45b4a58cf751b15204247a4084e900c0d021478549c162c80f31126c7def6d3783c10978e42668be0b01c627052b7244300a44750_640.jpg"
       },
       {
-        "id": "pixabay-1753002",
+        "id": "pixabay-217591",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/eagle-bird-bird-of-prey-wings-1753002/",
-        "fotografo": "3493568",
-        "fotografo_url": "https://pixabay.com/users/3493568-3493568/",
-        "alt": "eagle, bird, bird of prey, wings, flight, flying eagle, flying, feathers, plumage, ave, avian, ornithology, bird watching, animal world, wildlife, wildlife photography, nature, blue sky",
-        "src": "https://pixabay.com/get/g6fc2b9807929c849747f917fe074c37851b7e4c5713fea3479d4020d9fc4523a369a1efaea29a033c36b3df9011e476999a1a627ed63e23ed50160b311245bcf_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gbb6f94717bf2a26ce1738046327f42658e2fe79eff969a6b18137feeab0c8451549e0879c0c09283124a432b828632583f715e8b926f38a20143adf1379b31b4_640.jpg"
+        "pagina": "https://pixabay.com/photos/eagle-bird-flying-flight-217591/",
+        "fotografo": "vasile_pralea",
+        "fotografo_url": "https://pixabay.com/users/vasile_pralea-98292/",
+        "alt": "eagle, bird, flying, flight, nature, bird of prey, animal, wildlife, plumage",
+        "src": "https://pixabay.com/get/gac6328727e1edfb084cfd37e66d1185ea1f85fd332ad9e5b46941b9bc3f6f3a2741fae0c7f79e53bef90c7a7a75682e8f992a72b6d876f3177a492fd34c2c7e9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g18fabe80dc2493446d631d34786b0369a74e36e7ff10416f233e9cca6e0e66ab5950e626d71f5df567ba8044bdcc51da_640.jpg"
+      },
+      {
+        "id": "pixabay-10238352",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/white-tailed-eagle-sea-eagle-10238352/",
+        "fotografo": "pen_ash",
+        "fotografo_url": "https://pixabay.com/users/pen_ash-5526837/",
+        "alt": "white-tailed eagle, sea eagle, bird of prey, rausu, hokkaido, japan, nature, snow, winter, mountains, wild, wildlife, flying, flight, feathers, wings, haliaeetus albicilla, raptor, predator, eagle, bird",
+        "src": "https://pixabay.com/get/gae5f4924a8e862e1909b25d5447b88847f14934e21bde92b34dd1d144d1228381fe057df9e88275b387c873d5ecd93fd7dd6ee73c556482a27ec3826fdbf9c90_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g1ca113b1a2e576f3c393a0c3e21c3a55444006d82a67ae2410dcebb44281f23a8820930ec7e555a66e2efeb1e50611df6cd48d11878e9cbdb34564daa7ee31fd_640.jpg"
+      },
+      {
+        "id": "pixabay-2015098",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/white-tailed-eagle-fish-hunting-2015098/",
+        "fotografo": "cocoparisienne",
+        "fotografo_url": "https://pixabay.com/users/cocoparisienne-127419/",
+        "alt": "white tailed eagle, fish, hunting, huner, adler, bald eagle, raptor, flying, predator, prey, sea, flight, wings, bird, attack, fishing, water, underwater, swim, nature, animal, fish, fish, fish, fish, fish, bird, fishing, water, underwater",
+        "src": "https://pixabay.com/get/ga84bb67bf8a9415f775706582435ebab428ccdad078727f5ea93019356e87e5d0b6835e50e13f95ce031c0171caaca1cb1f1a55fb91f3b54a46015c1bc6301b4_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g950f970a2b9bafc3f8f657178c33f544ec4964203f055c396e7a405ed0a8963835042895cc108e8f3a76631da08d40b195745eb4c4a9103e04ae05036711a669_640.jpg"
       },
       {
         "id": "pixabay-2776081",
@@ -574,28 +584,18 @@
         "fotografo": "Seaq68",
         "fotografo_url": "https://pixabay.com/users/Seaq68-4191072/",
         "alt": "eagle, raptor, birds of prey, bird, feathers, close up, wild animal, wildlife, nature, bald eagle, white-tailed eagle, bird flight, eagle, eagle, eagle, eagle, eagle, bald eagle",
-        "src": "https://pixabay.com/get/g1c08f4efa487706d8c41992911bc1a7b82ed8b7185e7fac6372b94b596c7231c50c4717ea231cbc08637f1e3e69aede74dae5a18838042403ad62c17bf78fdc9_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g8fce45eaa6125aea24b2f1a9a8dfec1d38ed06263e00753b31f70949bdf1a2da2e104a388d800b1d81bc9d891d683753a9c896aa61fcf6d2739c27fae7b6a920_640.jpg"
+        "src": "https://pixabay.com/get/g46ffb6f3f1da957c6f967794c079b9044cf5aff74ec7b12b13bc65ace9a7f4e91e6c3becf7d868c114eb29d1865234e9c8d8b627dee07d3d68c8be28b9852db6_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd5387fbaf3b590e771e753e4c5852a00fc51c8dee2cfedbbeac630f476fa22b6706dda1907f3965720e7a0406eefb76f3b1a9752c3c646f6a2608a9986444787_640.jpg"
       },
       {
-        "id": "pixabay-1029908",
+        "id": "pixabay-864725",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/eagle-eagle-flying-soar-bird-1029908/",
-        "fotografo": "stacyvitallo",
-        "fotografo_url": "https://pixabay.com/users/stacyvitallo-1612169/",
-        "alt": "eagle, eagle flying, soar, bird, nature, bald, flight, wildlife, freedom, symbol, bald eagle, america, feather, flying, eagle, eagle, eagle, eagle, eagle, eagle flying",
-        "src": "https://pixabay.com/get/g60a4979b570ca49a4005b1e007269d2839b82c833dad850759a15ada3ee65ea94b94a447081651c80688dce50258959e8da313fbe0df524bec3da58f34a874f7_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g1da4492f21029e4fb86a64e9ff22c428ae4905d00b6e5d2fce618152d1cc614f620069363f0048fc43b76c03505605d9846756a42b2618a0b59f8b273ba975b2_640.jpg"
-      },
-      {
-        "id": "pixabay-10078713",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/eagle-wildlife-animal-nature-avian-10078713/",
-        "fotografo": "Veronika_Andrews",
-        "fotografo_url": "https://pixabay.com/users/Veronika_Andrews-16688553/",
-        "alt": "eagle, wildlife, animal, nature, avian, feathers, blue sky, beak, birdwatching, tree, bald eagle, fly, sky, blue, freedom, wings, young",
-        "src": "https://pixabay.com/get/gb9803f1cf6b1245738b24b6b765f9cec66c1f77ef46b22635a82aa2eae1367e2e3ce1c77cbe63478230e8d205278d49c179307b0e61ba0e84b6d9010cf206229_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g473248bc258603cd89f34e85e6c627ee220ffa358d42b37e31e1655b16557a1f1a372db3597cbc605dd8fc47dc0943dc65489e2bf2b1e3afe21a2bb36c49dd0e_640.jpg"
+        "pagina": "https://pixabay.com/photos/eagle-fly-bird-symbol-american-864725/",
+        "fotografo": "theSOARnet",
+        "fotografo_url": "https://pixabay.com/users/theSOARnet-878669/",
+        "alt": "eagle, fly, bird, symbol, american, flying, predator, nature, blue birds, eagle, eagle, eagle, eagle, eagle",
+        "src": "https://pixabay.com/get/gdf6d358eb09ca0c8472c8711cac6956cd04e8d9ac1b1e884cca51d70dab6d99f84eaec13bbd8ffdd79ad4bc1a7707161cb95cdf922848851cc3c3b93edbd218d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g72abd3fb208145baaa098614eed6b0e7b2e4b3bc73713aac2cf7c57747ebad0ca6af9a3bf0a0c18f751326647588578d_640.jpg"
       }
     ]
   },
@@ -1125,77 +1125,77 @@
     ]
   },
   "8.1": {
-    "busca": "open window morning breeze",
+    "busca": "soft morning window light",
     "escolhida": {
-      "id": "pixabay-7924525",
+      "id": "pixabay-1369446",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/window-wall-brick-wall-building-7924525/",
-      "fotografo": "wal_172619",
-      "fotografo_url": "https://pixabay.com/users/wal_172619-12138562/",
-      "alt": "window, wall, brick wall, building, house, shelter, window, wall, wall, wall, wall, wall, brick wall, brick wall, brick wall",
-      "src": "https://pixabay.com/get/ga0fb3e7479878b220567e6ac3b22a3b58800834c3feb3dd5329c6fa58f55d5c37eccdb94a72362456eb1349362086969d835a321c4883939cfc557b42ce3b234_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g95091ecd4729fa22515a8917c8dabd8f9a722da13997adc4f35da72f140fa76bf7a12dc8aad0da367de27c660d7920c53400c7ca21b1307f8f471efddebaa73b_640.jpg"
+      "pagina": "https://pixabay.com/photos/morning-girl-beautiful-femininity-1369446/",
+      "fotografo": "UniqueMarfa",
+      "fotografo_url": "https://pixabay.com/users/UniqueMarfa-2503692/",
+      "alt": "morning, girl, beautiful, femininity, tenderness, people, person, hair, woman, sensual, brown beauty, brown hair, brown morning",
+      "src": "https://pixabay.com/get/g353a51813c660c129a810b48b0891785a9237229e15dbdb9ef34c61e74fc3b09ebb2d9dfa55e3b50d3e0e1d8500e82aa0e9547ee456abd3d1cc2ee0a27e4857a_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g4e523994d79df0582ef8f9dd4d3c14f8f5137f6e6f8bac75c3c7947adc278b078d01453c8fa4ac0502826ec1f1ec045158cbc114446790807b4cf884cf6b1145_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-8032702",
+        "id": "pixabay-1369446",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/sign-open-sign-signage-business-8032702/",
-        "fotografo": "timmossholder",
-        "fotografo_url": "https://pixabay.com/users/timmossholder-2282482/",
-        "alt": "sign, open sign, signage, business, shop, shopping, open sign, open sign, open sign, open sign, open sign, shop, shop, shop, shop, shop, shopping",
-        "src": "https://pixabay.com/get/gc9b62a805ec2bd26c4ab21efeab66ba16a238a785744ef99a1e37fcdf87137a5779111011a3f5768e3d1bd18463b1f2e42808110a416f2316b99a3d985ff2957_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g12fa278a4ae4a9fe336eea935752e2327844bb44b5957bde883802cec80cef8a44c069460a00a5dc60301898279efa4556297bc6e9c41654c54b24cac1c641fb_640.jpg"
+        "pagina": "https://pixabay.com/photos/morning-girl-beautiful-femininity-1369446/",
+        "fotografo": "UniqueMarfa",
+        "fotografo_url": "https://pixabay.com/users/UniqueMarfa-2503692/",
+        "alt": "morning, girl, beautiful, femininity, tenderness, people, person, hair, woman, sensual, brown beauty, brown hair, brown morning",
+        "src": "https://pixabay.com/get/g353a51813c660c129a810b48b0891785a9237229e15dbdb9ef34c61e74fc3b09ebb2d9dfa55e3b50d3e0e1d8500e82aa0e9547ee456abd3d1cc2ee0a27e4857a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4e523994d79df0582ef8f9dd4d3c14f8f5137f6e6f8bac75c3c7947adc278b078d01453c8fa4ac0502826ec1f1ec045158cbc114446790807b4cf884cf6b1145_640.jpg"
       },
       {
-        "id": "pixabay-7924525",
+        "id": "pixabay-2570933",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/window-wall-brick-wall-building-7924525/",
-        "fotografo": "wal_172619",
-        "fotografo_url": "https://pixabay.com/users/wal_172619-12138562/",
-        "alt": "window, wall, brick wall, building, house, shelter, window, wall, wall, wall, wall, wall, brick wall, brick wall, brick wall",
-        "src": "https://pixabay.com/get/ga0fb3e7479878b220567e6ac3b22a3b58800834c3feb3dd5329c6fa58f55d5c37eccdb94a72362456eb1349362086969d835a321c4883939cfc557b42ce3b234_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g95091ecd4729fa22515a8917c8dabd8f9a722da13997adc4f35da72f140fa76bf7a12dc8aad0da367de27c660d7920c53400c7ca21b1307f8f471efddebaa73b_640.jpg"
-      },
-      {
-        "id": "pixabay-2616673",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/baby-child-father-parent-2616673/",
+        "pagina": "https://pixabay.com/photos/interior-house-home-curtain-2570933/",
         "fotografo": "StockSnap",
         "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "baby, child, father, parent, fatherhood, parenthood, family, nature, guy, man, people, love, silhouette, sunrise, morning, fathers day",
-        "src": "https://pixabay.com/get/g89fc54ca56e10b0a5722b1303c394e2df1014579fb8c527fb8efb743b1a157d907f53603d04fb280a9cc724601a264898b93a97862d7cfba9f580e662faec87c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g5ff10cf40ee9f1dd27bc09f1358913ac983286e1845acd76af24bce4c424e32c7e1ebe2f69b9f63000ba97716e75d2551b4c0f7a79a34c8d7cf7331bd7091ef1_640.jpg"
+        "alt": "interior, house, home, curtain, sunlight, curtain, curtain, curtain, curtain, curtain",
+        "src": "https://pixabay.com/get/gdea799f03ffef805685701b436263d0502e278bb2fe538f2c21abc53d93f924472ad83f45fdc196ba863aec8e00bf180bdd8263e4354187b63cd52af115aaa22_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g24d83a0306306c0060aef131603620a07fe28686e87f673bb0c937b706ef0c7dc5ba6c6d096a9a0ba0cec4e6d56ca986d3633287c1f673e23cb9bef9ade491ec_640.jpg"
       },
       {
-        "id": "pixabay-2557571",
+        "id": "pixabay-2567679",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/laptop-apple-macbook-computer-2557571/",
+        "pagina": "https://pixabay.com/photos/bedroom-lampshade-curtain-2567679/",
         "fotografo": "StockSnap",
         "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "laptop, apple, macbook, computer, browser, research, study, work, desk, people, woman, laptop, laptop, computer, computer, computer, research, research, research, research, study, study, study, study, study, work, work, work, work",
-        "src": "https://pixabay.com/get/ga4609a7a0a16b042af0f2b4d135d694aa5778f56e56f622afce305622e4996cbf0f9615c6a5159886a403f4aeab3e205858f4daf3ec236453acf3eb3a354ad7d_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g56ca41f1d0acf7b1b94c269aaba0101a101de0552864ed2969d5cf245d9c3da2ba8238f433f75b024c4b967eeb0ddcfe7f09b7f7af3fe23a2ed3a39474166b30_640.jpg"
+        "alt": "bedroom, lampshade, curtain, brown bedroom, bedroom, bedroom, lampshade, curtain, curtain, curtain, curtain, curtain",
+        "src": "https://pixabay.com/get/gea81560d0bd39a54464d631d7c0273f0f5928f6efcda3e7f474683a02c1af162fd35cf0eaa9656546b092035b64032abf930002329ddd9ae0182194c1ba2f2d3_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf0281786ec828e441f1d41168269fe556424f900bd4536c64eb5b344f256e54297e3e56c011308f7699d5bc04eb8054d5d8c9c7a19909a260c4dd8ff96fcf3ad_640.jpg"
       },
       {
-        "id": "pixabay-1533513",
+        "id": "pixabay-7388055",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/window-old-abandoned-ivy-overgrown-1533513/",
-        "fotografo": "Bertsz",
-        "fotografo_url": "https://pixabay.com/users/Bertsz-1667539/",
-        "alt": "window, old, abandoned, ivy, overgrown, shadow, frame, wall, lost places, window, window, window, window, window, frame, wall, wall, wall",
-        "src": "https://pixabay.com/get/g36975329e9585e1a24062b82c70a04f08c0b544640a3534e46440441729628906bd44689116be464695eeca5ff0694e3353c2470798f2f27de1ca99a23db9a85_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gabdbf8677a497983d719d42f315c30e08e0c11c4446fd2a225e8ddffeb7210bb0e9b5bf34bcc184bdf7a145a7d9541849f0e2dd2c4855fefe5a495847e075e98_640.jpg"
+        "pagina": "https://pixabay.com/photos/baby-bed-baby-looking-out-window-7388055/",
+        "fotografo": "JillWellington",
+        "fotografo_url": "https://pixabay.com/users/JillWellington-334088/",
+        "alt": "baby, bed, baby looking out window, baby in bed, sheets, pillows, child in bed, bedtime, toddler, cute, window glow, waking up, wake up, awakening, child, bedtime, bedtime, waking up, waking up, waking up, wake up, wake up, wake up, wake up, wake up",
+        "src": "https://pixabay.com/get/g4fbf382d52cff14c2fc1489fc2c39cb618ee9ad5d1ec0a176c2d84e903668fae408ac2e2c9b1af0aed5245faef1153cbeca72ca3001a5fd0711067ed0b7115ae_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc323c5b14a51b5585951afacab5228175db26a39b328392eaa832cc70e311a8075a1bad498f5d9d685752df09ef8d3b7a2d9b98d5db97be7b99b99896e57b9f0_640.jpg"
       },
       {
-        "id": "pixabay-1711431",
+        "id": "pixabay-2761980",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/coffee-cold-weather-mug-morning-1711431/",
-        "fotografo": "israelbest",
-        "fotografo_url": "https://pixabay.com/users/israelbest-3433986/",
-        "alt": "coffee, cold weather, mug, morning, drink, coffee cup, cup, window, hot, coffee mug, window view",
-        "src": "https://pixabay.com/get/gff6a3e3151c36f9afe513f3146fda9f03540f5f82c504b1acbf5e06d68656cf74c6a40466a987bc69d4f51ddfb103be7c5cb5b69f20291fa053102baddf4211b_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g28b0f79a0e8030f42958d6b1a7100348076a8b2cd76ce2659a958df77cd916edad9e61e64d1046ea776c73e10912f6d19a2e39f8eaa5bc302e2cc2882841589b_640.jpg"
+        "pagina": "https://pixabay.com/photos/flower-violet-window-sun-light-2761980/",
+        "fotografo": "yanochkandreeva",
+        "fotografo_url": "https://pixabay.com/users/yanochkandreeva-6474512/",
+        "alt": "flower, violet, window, sun, light, counter, nature, violets, in a pot, flower background, beautiful flowers, flower wallpaper, indoor plant",
+        "src": "https://pixabay.com/get/ga3cd540791f2e2616fee40f36ca177b7b9fe550cbda58627c85809471d69f0b23088c7a8747aef51108489a94f2a96fe27a84b9b8f211a7241a93695508c8be1_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf43d953e44edd6672c98cb56b3843c1d1c323e011d330912367ce124ba9335739bf163bf0d922e230ba61a2a5967a65840cce731728fa3c8df5cc04d7085e903_640.jpg"
+      },
+      {
+        "id": "pixabay-2380133",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/camera-raw-retoch-stock-hotgirl-2380133/",
+        "fotografo": "loidinh",
+        "fotografo_url": "https://pixabay.com/users/loidinh-5483498/",
+        "alt": "camera raw, retoch, stock, hotgirl, hotgirl, hotgirl, hotgirl, hotgirl, hotgirl",
+        "src": "https://pixabay.com/get/g17f5669398b2281b073ed4e6a19269e159f3b4a6ec6d0a76c98fc1f9733a53093cd5ef77a69fa3b3f00e6e9cb73a71343c993e4b571cb4d1be9c911145fe53d9_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g872f576095558907256b5052c0fce61a8422cd8a9b37147b3bed4d34bfc86494735144343547719d5f11499f6436e5967ef674356d414774a749d41a626a8597_640.jpg"
       }
     ]
   },
@@ -1275,77 +1275,77 @@
     ]
   },
   "8.3": {
-    "busca": "notebook pencil window light",
+    "busca": "plain notebook top view",
     "escolhida": {
-      "id": "pixabay-4120309",
+      "id": "pixabay-4304049",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/isolated-kitchen-old-table-glass-4120309/",
-      "fotografo": "YuryRymko",
-      "fotografo_url": "https://pixabay.com/users/YuryRymko-12123719/",
-      "alt": "isolated, kitchen, old, table, glass, metal, white, brown, antique, black, lamp, book, coffee table, light, pencil, pen, night, room, dark, evening",
-      "src": "https://pixabay.com/get/g03a826d8610e9777ee6c3953a2b7ec754c5ed88ad30eed7aa68d9a40839c8470b85eb4973e99cabf538c2f3dcbb89fe956de5cdffb12ffe690fcc2655633d742_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gf1a2a81b6220a47a59a3772bcd05e91980a67aae330260744a1fe9ba5a0e1fac0651f0c68138250a336b2f04677db77bb29e32bcfa167d4b5074122134157807_640.jpg"
+      "pagina": "https://pixabay.com/photos/open-book-book-open-spread-4304049/",
+      "fotografo": "BRRT",
+      "fotografo_url": "https://pixabay.com/users/BRRT-122519/",
+      "alt": "open book, book, 4k wallpaper, open, beautiful wallpaper, windows wallpaper, wallpaper hd, mac wallpaper, spread, knowledge, desktop backgrounds, literature, study, read, education, reading, 4k wallpaper 1920x1080, old, paper, full hd wallpaper, research, page, wisdom, information, notebook, school, free background, library, hd wallpaper, free wallpaper, retro, pages, template, wallpaper 4k, background, vintage, cool backgrounds, laptop wallpaper, design",
+      "src": "https://pixabay.com/get/ge20fb2892bdd7f9520db27add0b3b35c29e32efbade31c9896fb5b7be7763d2d51618bd4b9e163176731f20b18a8a0759f43ce6f0bc3d1ce2e22cde62de05758_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g4caddc285662dcff2746b864551e0399f4ffffbf14f39a8a2270160f02daeabb4942e3ef56945d5096e42f3b10699361713d0e642f24a6431172e86158e1b9ad_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-4120309",
+        "id": "pixabay-4304049",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/isolated-kitchen-old-table-glass-4120309/",
-        "fotografo": "YuryRymko",
-        "fotografo_url": "https://pixabay.com/users/YuryRymko-12123719/",
-        "alt": "isolated, kitchen, old, table, glass, metal, white, brown, antique, black, lamp, book, coffee table, light, pencil, pen, night, room, dark, evening",
-        "src": "https://pixabay.com/get/g03a826d8610e9777ee6c3953a2b7ec754c5ed88ad30eed7aa68d9a40839c8470b85eb4973e99cabf538c2f3dcbb89fe956de5cdffb12ffe690fcc2655633d742_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gf1a2a81b6220a47a59a3772bcd05e91980a67aae330260744a1fe9ba5a0e1fac0651f0c68138250a336b2f04677db77bb29e32bcfa167d4b5074122134157807_640.jpg"
+        "pagina": "https://pixabay.com/photos/open-book-book-open-spread-4304049/",
+        "fotografo": "BRRT",
+        "fotografo_url": "https://pixabay.com/users/BRRT-122519/",
+        "alt": "open book, book, 4k wallpaper, open, beautiful wallpaper, windows wallpaper, wallpaper hd, mac wallpaper, spread, knowledge, desktop backgrounds, literature, study, read, education, reading, 4k wallpaper 1920x1080, old, paper, full hd wallpaper, research, page, wisdom, information, notebook, school, free background, library, hd wallpaper, free wallpaper, retro, pages, template, wallpaper 4k, background, vintage, cool backgrounds, laptop wallpaper, design",
+        "src": "https://pixabay.com/get/ge20fb2892bdd7f9520db27add0b3b35c29e32efbade31c9896fb5b7be7763d2d51618bd4b9e163176731f20b18a8a0759f43ce6f0bc3d1ce2e22cde62de05758_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g4caddc285662dcff2746b864551e0399f4ffffbf14f39a8a2270160f02daeabb4942e3ef56945d5096e42f3b10699361713d0e642f24a6431172e86158e1b9ad_640.jpg"
       },
       {
-        "id": "pixabay-1891732",
+        "id": "pixabay-2325627",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/pencil-notebook-crumpled-paper-1891732/",
-        "fotografo": "congerdesign",
-        "fotografo_url": "https://pixabay.com/users/congerdesign-509903/",
-        "alt": "pencil, notebook, crumpled, paper, paper ball, write, notepad, writing tool, spiral notebook, memo, closeup, pencil, pencil, pencil, pencil, pencil, notebook, notebook, paper, paper, paper, paper, write, write",
-        "src": "https://pixabay.com/get/g6cd76eebafd51ebf1052472356f82a2fba43f28133b6c5f25e85b5e991f68313716fca7af53ba2599fc1dddf3b04a5bdd9327fe227ae54e9eff7f5137c796ca8_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g0701bfee234ecd7706c7c3a9d26a2b5c9c9cb077488a6e974f83738e6297811eef4646c173613bb92f26b0e386a73b50ec544ba85fb73c3277c323dc0cb7214d_640.jpg"
+        "pagina": "https://pixabay.com/photos/desk-office-space-workspace-tidy-2325627/",
+        "fotografo": "theglassdesk",
+        "fotografo_url": "https://pixabay.com/users/theglassdesk-149631/",
+        "alt": "desk, office space, workspace, tidy, clean, copy space, flat lay, desk, desk, desk, desk, desk",
+        "src": "https://pixabay.com/get/g4dbfb7db640b6bcb71b3d152b5ecbf03c0c6ecbd2ef5f081251ac73784b03f6f32f8ae26627148cb77806473ef6f2a6036afb7dd1fbe88edc58345ff77e3ec10_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g53bff95a29a460145ca3cf9446f588c1c2f46340d915daa9df00cc113ea76625efb7fdf1b8ff618733ca876dc93aa271b55e4403444451ea997ecb92a1354be2_640.jpg"
       },
       {
-        "id": "pixabay-1130743",
+        "id": "pixabay-1205256",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/notepad-glasses-travel-planning-1130743/",
-        "fotografo": "DariuszSankowski",
-        "fotografo_url": "https://pixabay.com/users/DariuszSankowski-1441456/",
-        "alt": "notepad, glasses, travel, planning, page, notes, paper, vacation, trip, desk, photographs, write, concept, old, retro, antique, vintage, classic, travel, travel, travel, travel, travel, planning, paper, write, vintage",
-        "src": "https://pixabay.com/get/g5ef23a5f6daa18b8770f32e7b5564bde1d91845508912413e77eda31a8a498735014a3d78654b7b9f4e7b7a43d9bc68efb4924b11134e6c10ac21968df84173b_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g2680300bfd2a0b501eca528fc42ced4d5ad8f372e9ca136467b4ba932cf3151efb08bdb3d04616888234e54cd49adc6ecdd360950a3d329d3d6cfd93180a1aaf_640.jpg"
+        "pagina": "https://pixabay.com/photos/laptop-coffee-arm-desktop-notebook-1205256/",
+        "fotografo": "27707",
+        "fotografo_url": "https://pixabay.com/users/27707-27707/",
+        "alt": "laptop, coffee, arm, desktop, notebook, writing, computer, technology, internet, business, communication, cup, desk, connection, working, online, screen, portable, person, coffee cup, laptop screen, keyboard, cup of coffee, break, office, computer screen, mockup, gray business, gray computer, gray office, gray technology, gray coffee, gray laptop, gray work, gray writing, gray online, gray community, gray internet, gray communication, gray desk, gray company, gray keyboard, gray cup, laptop, laptop, laptop, laptop, laptop, coffee, desktop, writing, writing, writing, computer, computer, computer, computer, technology, business, business, online, online, online, office",
+        "src": "https://pixabay.com/get/gf2829c5221124a3526e30cee8eea9a87a9f9fadb9624c2a00c6f6b2d46085a8dd882ee623b96fbc9d4e7d3ad52d94c005941adb48110fd56148a66da993ee460_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5c7e74c44a91d09ff3d0364aece707a45e45b61aed79e1637c566222ffaa171f42d3c9a06fa2e6ca11e8514c206747381e05080bb9d8561d05a6812efe6ca402_640.jpg"
       },
       {
-        "id": "pixabay-1093758",
+        "id": "pixabay-1850613",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/merry-christmas-kids-girls-writing-1093758/",
-        "fotografo": "klimkin",
-        "fotografo_url": "https://pixabay.com/users/klimkin-1298145/",
-        "alt": "merry christmas, kids, girls, writing, pencil, drawing, notebook, study, friends, hands, childhood, joy, school, lesson, learn, draw, concentrate, friendship day",
-        "src": "https://pixabay.com/get/g1b3b972dee9af0a46b4abd5079f5e19268cc02015d1e4008b3993edf571d166ffd7dcb9840719783c9e17cec6d3af2bf47e8363c8a7e178f5d1e9edfc945c121_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gcd5140f44e1f933467d0ed872bc4a7991387baf045a1c4d99f820efcffd701ceec30114ed4d085a2957de1bb0d7a64f426c90290d3e113f5e54b62610c8c4211_640.jpg"
+        "pagina": "https://pixabay.com/photos/notebook-typing-coffee-computer-1850613/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "notebook, typing, coffee, computer, hands, laptop, macbook, macbook pro, screen, spreadsheet, study, work, working, typing, typing, typing, computer, computer, computer, laptop, laptop, spreadsheet, spreadsheet, spreadsheet, spreadsheet, spreadsheet, study, study, study, work",
+        "src": "https://pixabay.com/get/ga8856465b37ccb76f18f32831791b266db1b1f522c06f1aa15936c870855b549e3791240324e1186017f7ebc0e5b7b5d4e077ec258999f7103ae8676e552b8b0_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g362205d6a0f60806051b10cfbb495af554670d15b85f106f962188aac4d9f9692047005941a1be8590654198b8778825cc48ee6fbe28c55b248f9ff641c5e547_640.jpg"
       },
       {
-        "id": "pixabay-851328",
+        "id": "pixabay-1280538",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/school-work-write-still-life-851328/",
-        "fotografo": "mozlase__",
-        "fotografo_url": "https://pixabay.com/users/mozlase__-1218014/",
-        "alt": "school work, write, still life, assignment, pen, pencils, alarm clock, school bag, notebook, ink, table, desk, study, letter, retro, study, study, study, study, study",
-        "src": "https://pixabay.com/get/gf2fa1e2ca6eabb668620f5743692907f6e17e19106d5163587d6f7e5b5edf24a98df1b5a5c5d28412d5c98cba5b822dd54a045f17e1c80e7b8faf863c94ce4f9_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gb07683d26b47064432580cff1b6bc01269c3ac5cddd3cd5fc4ba0fa8846277c84718fa50a373fe7d7aaaa28c1c0bf4a9_640.jpg"
+        "pagina": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/",
+        "fotografo": "freephotocc",
+        "fotografo_url": "https://pixabay.com/users/freephotocc-2275370/",
+        "alt": "workspace, coffee, laptop, macbook, eyeglasses, coffee cup, flat lay, cup, gadgets, technology, wireless, internet, wooden table, computer, work place, mockup, coffee, laptop, laptop, laptop, technology, technology, computer, computer, computer, computer, computer",
+        "src": "https://pixabay.com/get/gf17ae198866980f761ae73b5e04fa303666e39223d2e1676862348249f650a94d726618d4281912630e447a658930668997fde0b7997bca891eed0d799fe690b_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g24e9ebc625dcb14c63a96cdeacaae1f0c50a7224ee58ae8f45729db2813b569a33ecc5b5b2edc08f8f903d49b3d87cc0d7c7cdbf8efbc8c20d990581aeef77d6_640.jpg"
       },
       {
-        "id": "pixabay-1130732",
+        "id": "pixabay-1337986",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/journey-adventure-photo-map-old-1130732/",
-        "fotografo": "DariuszSankowski",
-        "fotografo_url": "https://pixabay.com/users/DariuszSankowski-1441456/",
-        "alt": "journey, adventure, photo, map, old, retro, antique, vintage, classic, notes, travel, vacation, paper, trip, desk, write, concept, notepad, page, glasses, planning, mockup, tumblr wallpaper, brown travel, brown paper, brown writing, brown map, brown glass, brown wallpaper, brown desk, brown vintage, brown plan, brown glasses, brown retro, brown planning, brown old, brown note, journey, adventure, map, travel, travel, travel, travel, travel",
-        "src": "https://pixabay.com/get/ga2d11dcbf1f25ab64fd6fb4f36c3e7b90fb17596dec0a2d331d35dad0fc2f7d2600de6a750f27d4be8fd0f79b744015879810b6b1f0fc13c060bda47e86c4027_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gbbd17ec2e8aa649d3073071f667e87c726731442c8d7bc847808fa652fb71e60dc62f7acad0e8a8e0e2034e697ba33d76c7cfaff03052a731754736d9b52a3bd_640.jpg"
+        "pagina": "https://pixabay.com/photos/turntable-computer-workspace-1337986/",
+        "fotografo": "theglassdesk",
+        "fotografo_url": "https://pixabay.com/users/theglassdesk-149631/",
+        "alt": "turntable, computer, workspace, workstation, flat lay, laptop, top view, audio, equipment, music, record, notebook, table, mockup, computer, music, music, music, music, music",
+        "src": "https://pixabay.com/get/gdb72b79c44105e330915f86b0c6a51391901dadd560768f27403a4442217598c19504a0a599894898248464ba7763ae7c83eb87593eeacdbdb8e3648e5834b37_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g38955252ca2d96c383f66dc726426c176a0bb84412bc871181bbc24d8fc90283cfcfdf9cdfd4185af7dcfcccdbc1a7c541572c601f3e9ee3f04bcea89634b173_640.jpg"
       }
     ]
   },
