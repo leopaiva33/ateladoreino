@@ -602,14 +602,14 @@
   "3.1": {
     "busca": "desert dunes dusk dark",
     "escolhida": {
-      "id": "pixabay-5009868",
+      "id": "pixabay-6811874",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/moon-camels-fantasy-star-landscape-5009868/",
-      "fotografo": "ELG21",
-      "fotografo_url": "https://pixabay.com/users/ELG21-3764790/",
-      "alt": "moon, camels, fantasy, star, landscape, moon, moon, moon, moon, moon, camels, camels, fantasy",
-      "src": "https://pixabay.com/get/g2debf1b71611e921a506e68e09e1a1e8536e41cb73eea15b357cd137fa6d23d53158ba2ad38b628f788a9c19f304e6e6c6db51931553cf8512be6241cb13f7e3_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gf8cf92e2f74d1f5e320f96f663617ca9c74a6f597086937666a4ceab0407e46e0d82af82367332dad5177254bd152add84cc56781ed403ee6e14e1e4633a125c_640.jpg"
+      "pagina": "https://pixabay.com/photos/sky-stars-galaxy-milky-way-night-6811874/",
+      "fotografo": "Venrike",
+      "fotografo_url": "https://pixabay.com/users/Venrike-24434403/",
+      "alt": "sky, stars, night sky, galaxy, milky way, night, mountain, nature, moon, space, desert, dunes",
+      "src": "https://pixabay.com/get/g056b8ec2670844b0524c808671a1b487920ccd72924ae739a7f3f2f09aa4b3f0702e615d6531ae65cd6571bdca2a4c1a8adc73bb4cd78a9df00c9d29f5eac0f9_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g9684c4aa32e19b30bab1be821a63559d2c1e585d25c7f35abcffebb10a10fdbc65045af6f301c480142379f94384c47f37d1a9649dafbcfe9a654ff62cbd356e_640.jpg"
     },
     "candidatas": [
       {
