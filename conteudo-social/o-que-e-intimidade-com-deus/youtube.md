@@ -33,27 +33,27 @@ E intimidade envolve conhecer, não só sentir. Ela cresce quando você conhece 
 
 **Na tela:** Tiago 4:8 com a referência. Depois, Salmos 25:14 e João 15:15, cada um com a referência. Em seguida, Hebreus 10:19 e o texto "Um presente, não uma conquista." Por fim, o texto "Há dias de alegria e dias de silêncio."
 
-### 3. Exemplos na Bíblia (2:18 a 3:33)
+### 3. Exemplos na Bíblia (2:18 a 3:36)
 
 **Narração:**
 A Bíblia mostra pessoas que andaram perto de Deus. Moisés: o texto de Êxodo diz que o Senhor falava com ele face a face, como qualquer fala com o seu amigo.
 
 Davi levava a Deus tudo o que sentia. No deserto de Judá, escreveu: "Ó Deus, tu és o meu Deus; de madrugada te buscarei; a minha alma tem sede de ti", no Salmo 63.
 
-Maria, irmã de Marta, ficou sentada aos pés de Jesus, ouvindo, enquanto Marta se ocupava com o serviço. Jesus disse que Maria escolheu a boa parte. O serviço importa, mas a intimidade começa por ouvir.
+Maria, irmã de Marta, ficou sentada aos pés de Jesus, ouvindo, enquanto Marta se ocupava com o serviço. Jesus disse que Maria escolheu a boa parte, "a qual não lhe será tirada". O serviço importa, mas a intimidade começa por ouvir.
 
 E o próprio Jesus, mesmo com a agenda cheia, buscava o Pai a sós. Marcos conta que, de madrugada, ainda escuro, ele saiu para um lugar deserto e ali orava. Moisés, Davi e Maria não eram perfeitos, mas voltavam a Deus com frequência. Moisés voltava à tenda, Davi voltava em oração, Maria voltava aos pés de Jesus. A intimidade não nasce de um grande momento isolado, mas de muitos pequenos retornos ao longo da vida.
 
 **Na tela:** Êxodo 33:11 com a referência. Depois, Salmos 63:1 com a referência. Em seguida, lista "Quem andou perto", sem numeração: "Moisés (Êxodo 33:11)", "Davi (Salmos 63:1)", "Maria (Lucas 10:42)", "Jesus (Marcos 1:35)". Por fim, o texto "Muitos pequenos retornos."
 
-### 4. O que atrapalha (3:33 a 4:16)
+### 4. O que atrapalha (3:36 a 4:18)
 
 **Narração:**
 Algumas coisas costumam atrapalhar essa proximidade. A pressa: relacionamentos precisam de tempo, e uma vida sem pausas deixa pouco espaço para ouvir. A culpa: quem se sente indigno tende a se afastar, mas a Bíblia convida a confessar e voltar, porque Deus é fiel para perdoar, como diz Primeira João 1:9. A religião de aparência: Jesus advertiu contra orar para ser visto, em Mateus 6:5, e ensinou a orar em secreto. E a expectativa de emoção constante: há dias em que Deus parece distante, e a intimidade continua na fidelidade dos dias comuns.
 
 **Na tela:** lista "O que atrapalha": "Pressa", "Culpa", "Aparência", "Esperar emoção sempre". Depois, 1 João 1:9 com a referência.
 
-### 5. Seis práticas (4:16 a 6:03)
+### 5. Seis práticas (4:18 a 6:06)
 
 **Narração:**
 Não há fórmula, mas há hábitos que abrem espaço para essa amizade crescer. Um: separe um tempo a sós. Jesus ensinou, em Mateus 6:6: "entra no teu aposento e, fechando a tua porta, ora a teu Pai". Dez minutos com o celular longe já fazem diferença. Dois: leia a Bíblia para conhecer Deus. Pergunte: o que este texto mostra sobre quem ele é? Três: ore com honestidade, como nos Salmos, levando gratidão, tristeza e perguntas. Quatro: pratique o silêncio. O Salmo 46 diz: "Aquietai-vos e sabei que eu sou Deus". No contexto, é uma ordem às nações em guerra; por extensão, o verso nos lembra de parar e confiar. Cinco: obedeça no que já sabe. Jesus liga o amor a ele a guardar a sua palavra, em João 14:23. Seis: caminhe com outros, na família e na igreja.
@@ -62,14 +62,14 @@ Uma dica para começar: não tente fazer as seis práticas ao mesmo tempo. Escol
 
 **Na tela:** lista "Seis práticas": "Tempo a sós", "Bíblia para conhecer Deus", "Oração honesta", "Silêncio", "Obediência", "Comunidade". Depois, Mateus 6:6 e Salmos 46:10, cada um com a referência. Por fim, o texto "Comece com uma ou duas práticas."
 
-### 6. Oração final (6:03 a 6:25)
+### 6. Oração final (6:06 a 6:28)
 
 **Narração:**
 Vamos orar. Senhor, eu quero te conhecer de verdade, e não apenas saber sobre ti. Ensina-me a parar, a ouvir a tua Palavra e a falar contigo com sinceridade. Quando eu me sentir distante, lembra-me de que tu te aproximas de quem se chega a ti. Em nome de Jesus, amém.
 
 **Na tela:** o texto da oração em frases curtas, sobre uma foto calma de lago ao amanhecer.
 
-### 7. Encerramento (6:25 a 6:59)
+### 7. Encerramento (6:28 a 7:02)
 
 **Narração:**
 O plano de leitura da Bíblia 2027, grátis em PDF, está no link logo abaixo do vídeo, na descrição. Se você se afastou, lembre-se do filho pródigo, em Lucas 15: o pai correu ao encontro dele. O caminho de volta começa com uma oração sincera. Se este vídeo ajudou você, inscreva-se no canal A Tela do Reino. No próximo vídeo, veja como ter um devocional diário em dez minutos. Um abraço, Leonardo Paiva, A Tela do Reino.
@@ -86,10 +86,10 @@ Capítulos:
 0:00 Abertura
 0:37 O que é intimidade com Deus
 2:18 Exemplos na Bíblia
-3:33 O que atrapalha
-4:16 Seis práticas
-6:03 Oração final
-6:25 Encerramento
+3:36 O que atrapalha
+4:18 Seis práticas
+6:06 Oração final
+6:28 Encerramento
 
 Citações bíblicas: Almeida Revista e Corrigida (ARC).
 
