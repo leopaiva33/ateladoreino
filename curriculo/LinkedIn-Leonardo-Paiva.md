@@ -17,7 +17,8 @@ O que faço:
 • Desenvolvimento em ADVPL: pontos de entrada, gatilhos, interfaces, rotinas automáticas e dicionário de dados
 • Integrações do Protheus com sistemas de terceiros (MasterSaf, SOA, Maximo) e Web Services
 • Suporte e melhoria contínua nos módulos Financeiro, Compras, Estoque, Faturamento, Contabilidade, Fiscal e Ativo
-• Gestão de chamados e priorização com as áreas de negócio
+• Liderança técnica de um time de 4 desenvolvedores e priorização com as áreas de negócio
+• [Somente se for verdade: uso de IA (ex.: Claude Code, Copilot) para analisar, refatorar e documentar código ADVPL/TLPP, com revisão humana]
 
 Formação: MBA em Gestão de TI (Unopar, 2021), pós-graduação em Gestão de Sistemas de Informação com SAP (Infnet) e graduação em Análise e Desenvolvimento de Sistemas (UniverCidade).
 
@@ -27,7 +28,7 @@ Contato: leopaiva33@gmail.com
 
 ## Experiência
 **Tech Lead do Time Protheus — Haytek Lentes Oftálmicas** · 06/2026 – atual
-Liderança técnica do time de desenvolvimento Protheus: distribuição das demandas, apoio técnico e alinhamento com as áreas de negócio. [Inclua: tamanho do time e 1 resultado.]
+Liderança técnica de um time de 4 desenvolvedores Protheus: distribuição das demandas, apoio técnico e alinhamento com as áreas de negócio. [Inclua 1 resultado do time.]
 
 **Desenvolvedor Sênior / Analista Master — Haytek Lentes Oftálmicas** · 04/2018 – 05/2026
 Quatro promoções em oito anos (Analista Sênior, Master, Desenvolvedor Sênior, IV e V). Gestão dos chamados da TI e melhoria contínua. Customizações no Protheus (pontos de entrada, gatilhos, interfaces, rotinas automáticas, Web Services), suporte a Financeiro, Folha de Ponto, Compras, Faturamento e Contabilidade e integrações com terceiros.
