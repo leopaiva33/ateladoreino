@@ -15,7 +15,7 @@ Atuei em consultorias, na própria TOTVS e em empresa de distribuição, com cli
 
 O que faço:
 • Desenvolvimento em ADVPL: pontos de entrada, gatilhos, interfaces, rotinas automáticas e dicionário de dados
-• Integrações do Protheus com sistemas de terceiros (MasterSaf, SOA, Maximo) e Web Services
+• Integração do Protheus com o CRM HubSpot e com outros sistemas (MasterSaf, SOA, Maximo) e Web Services
 • Suporte e melhoria contínua nos módulos Financeiro, Compras, Estoque, Faturamento, Contabilidade, Fiscal e Ativo
 • Liderança técnica de um time de 4 desenvolvedores e priorização com as áreas de negócio
 • Uso de IA (Claude Code) para analisar, refatorar e documentar código ADVPL/TLPP, com revisão humana, ganhando agilidade e apoiando a condução dos projetos
@@ -31,7 +31,7 @@ Contato: leopaiva33@gmail.com
 Liderança técnica de um time de 4 desenvolvedores Protheus: distribuição das demandas, apoio técnico e alinhamento com as áreas de negócio. [Inclua 1 resultado do time.]
 
 **Desenvolvedor Sênior / Analista Master — Haytek Lentes Oftálmicas** · 04/2018 – 05/2026
-Quatro promoções em oito anos (Analista Sênior, Master, Desenvolvedor Sênior, IV e V). Gestão dos chamados da TI e melhoria contínua. Customizações no Protheus (pontos de entrada, gatilhos, interfaces, rotinas automáticas, Web Services), suporte a Financeiro, Folha de Ponto, Compras, Faturamento e Contabilidade e integrações com terceiros.
+Quatro promoções em oito anos (Analista Sênior, Master, Desenvolvedor Sênior, IV e V). Gestão dos chamados da TI e melhoria contínua. Customizações no Protheus (pontos de entrada, gatilhos, interfaces, rotinas automáticas, Web Services), suporte a Financeiro, Folha de Ponto, Compras, Faturamento e Contabilidade, e integração do Protheus com o CRM HubSpot. [Inclua o que a integração faz: ex. sincronização de clientes, pedidos ou propostas.]
 Competências: ADVPL · TOTVS Protheus · Web Services · Integração de sistemas
 
 **Desenvolvedor Pleno — TOTVS** · 01/2017 – 03/2018
@@ -56,7 +56,7 @@ Levantamento de requisitos, objetos em Oracle e intranet em .NET.
 
 ## Competências (fixe as 3 primeiras)
 1. ADVPL  2. TOTVS Protheus  3. Integração de sistemas
-Depois: Inteligência artificial, Claude Code, TLPP, ERP, Web Services, Oracle, SQL, Levantamento de requisitos, Gestão de projetos, Governança de TI, .NET
+Depois: HubSpot, Inteligência artificial, Claude Code, TLPP, ERP, Web Services, Oracle, SQL, Levantamento de requisitos, Gestão de projetos, Governança de TI, .NET
 [Confirme TLPP e acrescente REST API, Protheus 12 e SQL Server só se você realmente usa.]
 
 ## Foto, banner e configurações
