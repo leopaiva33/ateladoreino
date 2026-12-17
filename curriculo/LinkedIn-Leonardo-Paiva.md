@@ -3,7 +3,7 @@
 Itens entre [colchetes] são para você confirmar ou preencher. Não inclua o que não for verdade.
 
 ## Título (até 220 caracteres)
-Tech Lead Protheus | Desenvolvedor ADVPL Sênior | Integrações de ERP | MBA em Gestão de TI
+Tech Lead Protheus | ADVPL/TLPP | Integrações de ERP | IA aplicada a desenvolvimento (Claude Code) | MBA em Gestão de TI
 
 ## Localização e setor
 Rio de Janeiro e região · Setor: Tecnologia da Informação e Serviços
@@ -18,7 +18,7 @@ O que faço:
 • Integrações do Protheus com sistemas de terceiros (MasterSaf, SOA, Maximo) e Web Services
 • Suporte e melhoria contínua nos módulos Financeiro, Compras, Estoque, Faturamento, Contabilidade, Fiscal e Ativo
 • Liderança técnica de um time de 4 desenvolvedores e priorização com as áreas de negócio
-• [Somente se for verdade: uso de IA (ex.: Claude Code, Copilot) para analisar, refatorar e documentar código ADVPL/TLPP, com revisão humana]
+• Uso de IA (Claude Code) para analisar, refatorar e documentar código ADVPL/TLPP, com revisão humana, ganhando agilidade e apoiando a condução dos projetos
 
 Formação: MBA em Gestão de TI (Unopar, 2021), pós-graduação em Gestão de Sistemas de Informação com SAP (Infnet) e graduação em Análise e Desenvolvimento de Sistemas (UniverCidade).
 
@@ -56,8 +56,8 @@ Levantamento de requisitos, objetos em Oracle e intranet em .NET.
 
 ## Competências (fixe as 3 primeiras)
 1. ADVPL  2. TOTVS Protheus  3. Integração de sistemas
-Depois: ERP, Web Services, Oracle, SQL, Levantamento de requisitos, Gestão de projetos, Governança de TI, .NET
-[Só acrescente TLPP, REST API, Protheus 12 e SQL Server se você realmente usa.]
+Depois: Inteligência artificial, Claude Code, TLPP, ERP, Web Services, Oracle, SQL, Levantamento de requisitos, Gestão de projetos, Governança de TI, .NET
+[Confirme TLPP e acrescente REST API, Protheus 12 e SQL Server só se você realmente usa.]
 
 ## Foto, banner e configurações
 - Foto: rosto de frente, fundo neutro, roupa profissional.
