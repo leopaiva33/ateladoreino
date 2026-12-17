@@ -3,13 +3,13 @@
 Itens entre [colchetes] são para você confirmar ou preencher. Não inclua o que não for verdade.
 
 ## Título (até 220 caracteres)
-Analista de Sistemas Sênior | Desenvolvedor ADVPL | TOTVS Protheus | Integrações de ERP | MBA em Gestão de TI
+Tech Lead Protheus | Desenvolvedor ADVPL Sênior | Integrações de ERP | MBA em Gestão de TI
 
 ## Localização e setor
 Rio de Janeiro e região · Setor: Tecnologia da Informação e Serviços
 
 ## Sobre
-Há mais de 20 anos em TI e 15 dedicados ao ERP TOTVS Protheus, transformo necessidades do negócio em sistemas que funcionam no dia a dia.
+Há mais de 20 anos em TI e 15 dedicados ao ERP TOTVS Protheus, hoje lidero tecnicamente o time de Protheus da Haytek e transformo necessidades do negócio em sistemas que funcionam no dia a dia.
 
 Atuei em consultorias, na própria TOTVS e em empresa de distribuição, com clientes de óleo e gás (Queiroz Galvão), mineração (Ferroport, multinacional) e saúde (Caberj). Meu trabalho vai do levantamento de requisitos ao desenvolvimento, à integração entre sistemas e ao suporte dos usuários.
 
@@ -26,8 +26,11 @@ Busco novos desafios em projetos e planejamento de TI, onde eu una conhecimento 
 Contato: leopaiva33@gmail.com
 
 ## Experiência
-**Analista de Sistemas / Desenvolvedor Sênior — Haytek Lentes Oftálmicas** · 04/2018 – atual
-Gestão dos chamados da TI e melhoria contínua. Customizações no Protheus (pontos de entrada, gatilhos, interfaces, rotinas automáticas, Web Services) e suporte a Financeiro, Folha de Ponto, Compras, Faturamento e Contabilidade. [Inclua 1 resultado: quantas rotinas/integrações entregou, tempo reduzido, usuários atendidos.]
+**Tech Lead do Time Protheus — Haytek Lentes Oftálmicas** · 06/2026 – atual
+Liderança técnica do time de desenvolvimento Protheus: distribuição das demandas, apoio técnico e alinhamento com as áreas de negócio. [Inclua: tamanho do time e 1 resultado.]
+
+**Desenvolvedor Sênior / Analista Master — Haytek Lentes Oftálmicas** · 04/2018 – 05/2026
+Quatro promoções em oito anos (Analista Sênior, Master, Desenvolvedor Sênior, IV e V). Gestão dos chamados da TI e melhoria contínua. Customizações no Protheus (pontos de entrada, gatilhos, interfaces, rotinas automáticas, Web Services), suporte a Financeiro, Folha de Ponto, Compras, Faturamento e Contabilidade e integrações com terceiros.
 Competências: ADVPL · TOTVS Protheus · Web Services · Integração de sistemas
 
 **Desenvolvedor Pleno — TOTVS** · 01/2017 – 03/2018
