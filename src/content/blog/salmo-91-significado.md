@@ -4,6 +4,7 @@ description: "O que o Salmo 91 significa, seu contexto e estrutura, como lê-lo 
 pubDate: 2026-11-28T07:00:00-03:00
 image: "/images/posts/salmo-91-significado.png"
 imageAlt: "Ilustração de grandes asas abertas protegendo uma luz dourada num céu noturno sobre colinas"
+video: "X8xuZ3450Kk"
 category: "Esperança"
 tags: ["Salmo 91", "salmos", "proteção", "confiança em Deus"]
 ---
