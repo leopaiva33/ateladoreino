@@ -225,77 +225,77 @@
     ]
   },
   "2.2": {
-    "busca": "old letters texture",
+    "busca": "olive tree hill sunset",
     "escolhida": {
-      "id": "pixabay-2808775",
+      "id": "pixabay-4452538",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/a-book-writing-old-book-still-life-2808775/",
-      "fotografo": "cocoparisienne",
-      "fotografo_url": "https://pixabay.com/users/cocoparisienne-127419/",
-      "alt": "book, open-book, page, handwriting, manuscript, vintage, antique, old-paper, blossom, flower, branch, still-life, sepia, retro, aged, calligraphy, letter, romantic, nostalgic, texture",
-      "src": "https://pixabay.com/get/ge496408416a71cc0f055465c8562255fd44a6fee0cbdfd965a0d0f8ee8b35238529a79b179c16e48107edc528f5d114e193cb8350a1fd98a76261ccedb81a376_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g07618b9d1ebf36eec52448edad6ec22a829c90c6b33f1eba560b0801fab1743536374e0107c21c09e68c154c5af59a55248bb9afaa1a3fef5994908c092ddf76_640.jpg"
+      "pagina": "https://pixabay.com/photos/field-trees-nature-sunset-4452538/",
+      "fotografo": "Chikilino",
+      "fotografo_url": "https://pixabay.com/users/Chikilino-9126931/",
+      "alt": "field, trees, nature, sunset, wilderness, forest, woods, outdoors, field, field, forest, forest, forest, forest, forest",
+      "src": "https://pixabay.com/get/g44af3ee4815db9a30dafd5050739e40fb988a7d726faea4d62e025f0755f25a9db35052d2c0568cc8ee311afc2b78c7a4b6e4e2252490df2341fc4feae8f1c8a_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gda3914108db63b2254cb019f6955f83636038514e58c358434aaf0c4c8b7bfae8910d0d3fc2395301dd65ee793c6ee55423923f1ebe663dac2ae615cb25e26c2_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-2956789",
+        "id": "pixabay-4452538",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/background-texture-a-book-writing-2956789/",
-        "fotografo": "cocoparisienne",
-        "fotografo_url": "https://pixabay.com/users/cocoparisienne-127419/",
-        "alt": "background, laptop wallpaper, texture, beautiful wallpaper, a book, hd wallpaper, writing, free background, letterpress, free wallpaper, antique, old german, hymn book, desktop backgrounds, 4k wallpaper, mac wallpaper, faith, letters, wallpaper hd, book page, paper, pressure, cool backgrounds, wallpaper 4k, 4k wallpaper 1920x1080, old, full hd wallpaper, yellowed, text, windows wallpaper, bible",
-        "src": "https://pixabay.com/get/gf9ccc421bd0a8f6df4f3e2c7c0c6f029b34090b01849596212fad4b3383cb33abfbbd496e3f8ca169cc2034f25460cc7ac92cec1bb5eaee1c6fdb7dc13210cb3_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g89a0bf3bcec66e71b675a5f8bdb6e6c776225c2e16968394e9a67199e77960d51ebf072c14d2d31e4defca129f867a9f9200be30a187072b575d7c1c643fead6_640.jpg"
+        "pagina": "https://pixabay.com/photos/field-trees-nature-sunset-4452538/",
+        "fotografo": "Chikilino",
+        "fotografo_url": "https://pixabay.com/users/Chikilino-9126931/",
+        "alt": "field, trees, nature, sunset, wilderness, forest, woods, outdoors, field, field, forest, forest, forest, forest, forest",
+        "src": "https://pixabay.com/get/g44af3ee4815db9a30dafd5050739e40fb988a7d726faea4d62e025f0755f25a9db35052d2c0568cc8ee311afc2b78c7a4b6e4e2252490df2341fc4feae8f1c8a_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gda3914108db63b2254cb019f6955f83636038514e58c358434aaf0c4c8b7bfae8910d0d3fc2395301dd65ee793c6ee55423923f1ebe663dac2ae615cb25e26c2_640.jpg"
       },
       {
-        "id": "pixabay-991676",
+        "id": "pixabay-4454758",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/postcard-antique-vintage-paper-991676/",
-        "fotografo": "autumnsgoddess0",
-        "fotografo_url": "https://pixabay.com/users/autumnsgoddess0-1086126/",
-        "alt": "postcard, vintage, antique, retro, paper, aged, blank, correspondence, letter, texture, background, sepia, french, paris, stamp, postmark, carte-postale, old-paper, nostalgia, grunge",
-        "src": "https://pixabay.com/get/g1ac527073a581fa338a35b12cb77c954ee34aef71a6f44acff1b5e1b89ff1a1d20bbab82275b2847edef540f8ea617c5425ffefd2cc22e73359ec8d2bbdb0bf6_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g081ea4c65fe6898ace4ca9c187ca35958f7a2bbf4a955ac1bd42f755b8aece784477ddfa3d8f86251ef221cbdc8fe316_640.jpg"
+        "pagina": "https://pixabay.com/photos/plantation-olive-trees-olive-grove-4454758/",
+        "fotografo": "Chikilino",
+        "fotografo_url": "https://pixabay.com/users/Chikilino-9126931/",
+        "alt": "plantation, olive trees, olive grove, agriculture, olivo, tree, olives, green, mediterranean, landscape, italy, trees, nature, vegetation, oil, field",
+        "src": "https://pixabay.com/get/g8f1cda4d59012d509ab8032770a16ea9f5add8892825bb7a9447c7daac4b0c10b3f68fbe03cc833dfbc2f8bc7b3ab8b4e187bedb06dae34f48e179d23d45da72_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ged1e0e2464906b4d5fb506b1b74c2b4bdc8b0f0db2e62c1d9cd986ced1f9b87a6369b7278972e05ac78a5271232fb65cd77c14a5698d80240fced9162a90345b_640.jpg"
       },
       {
-        "id": "pixabay-2808775",
+        "id": "pixabay-559434",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/a-book-writing-old-book-still-life-2808775/",
-        "fotografo": "cocoparisienne",
-        "fotografo_url": "https://pixabay.com/users/cocoparisienne-127419/",
-        "alt": "book, open-book, page, handwriting, manuscript, vintage, antique, old-paper, blossom, flower, branch, still-life, sepia, retro, aged, calligraphy, letter, romantic, nostalgic, texture",
-        "src": "https://pixabay.com/get/ge496408416a71cc0f055465c8562255fd44a6fee0cbdfd965a0d0f8ee8b35238529a79b179c16e48107edc528f5d114e193cb8350a1fd98a76261ccedb81a376_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g07618b9d1ebf36eec52448edad6ec22a829c90c6b33f1eba560b0801fab1743536374e0107c21c09e68c154c5af59a55248bb9afaa1a3fef5994908c092ddf76_640.jpg"
+        "pagina": "https://pixabay.com/photos/landscape-tree-sunset-559434/",
+        "fotografo": "losxo",
+        "fotografo_url": "https://pixabay.com/users/losxo-631835/",
+        "alt": "olive-tree, tree, sunset, landscape, hill, countryside, meadow, grass, sky, sunlight, backlit, silhouette, nature, rural, scenic, horizon, valley, dusk, outdoor, panorama",
+        "src": "https://pixabay.com/get/g4389b11e1dd54e3f3ec2c13f7f81f7d4b6bb18adc04471781ba086c731e79222b3ed16c6f11d880eebe25e02117126e9769919c19c28a36a6ff6d3e9b74ed685_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g2cf6cb8328f6a0a026fd8314787d2a53031be60d63ff72bb8268023a94ee7d0a228717ad6a104964e9835fecd3f52d89_640.jpg"
       },
       {
-        "id": "pixabay-968849",
+        "id": "pixabay-4452497",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/coffee-stain-paper-texture-text-968849/",
-        "fotografo": "Incygneia",
-        "fotografo_url": "https://pixabay.com/users/Incygneia-1060883/",
-        "alt": "coffee, stain, paper, parchment, handwriting, letter, manuscript, vintage, aged, antique, texture, brown, sepia, grunge, damaged, old, script, ink, burnt, page",
-        "src": "https://pixabay.com/get/gc103c4c1fed3735d67b038bccbcb96e67b5c032391ef1686f279ef5e327aa55d3a77d06dd0ed49324cbba394551a2dfc2f030e23160b17f6a5d086b165c1d333_1280.jpg",
-        "miniatura": "https://pixabay.com/get/ge772a887bb805cfad31b12f68bf8d58b18225924da07478add9e41dc5e0219cf73debf7e8250c5a13638e02b69677e6a_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-plantation-nature-plant-4452497/",
+        "fotografo": "Chikilino",
+        "fotografo_url": "https://pixabay.com/users/Chikilino-9126931/",
+        "alt": "sunset, plantation, nature, plant, panorama, olivo, green, trees, scenic, landscape, outdoors, olives, tree, lawn, dawn",
+        "src": "https://pixabay.com/get/g4869f6cacb2dea191b28bdc69ef59966e9988883e1496be0da7043b03de21f4bdf205394c1e54d6dba17d4d9f4410772cad531e35b51bae24ecabb0093fab915_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g29b907e0733020b8662ac7f4816f0cd4c5a3e89c194bd84003317d6d9a3b1a2db56ba0a3071467708b4df282e557becdc6eadae8734ace8d105529d6d3c06631_640.jpg"
       },
       {
-        "id": "pixabay-1809324",
+        "id": "pixabay-2026754",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/texture-handwriting-s%C3%BCtterlin-1809324/",
-        "fotografo": "cocoparisienne",
-        "fotografo_url": "https://pixabay.com/users/cocoparisienne-127419/",
-        "alt": "antique, vintage, old, book, open-book, page, paper, handwriting, cursive, script, manuscript, letter, journal, historical, aged, sepia, texture, document, calligraphy, archive",
-        "src": "https://pixabay.com/get/gdf1bb86e6b14039777263f8b7cce174b6669d4ef9b48e38f71814e68c7cfa6ffe601e4f07636df2c19f2c90aa6563848121ccf8375231a2efc530896bc1b9a60_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g6196240c52716ec388aafda042aa041ba07aa9f4a4a49a1642d656bad2efcfc3e0965ec2d012c0d7af97a3af4aeeeb799f423c825856b136df81f992d061cd5f_640.jpg"
+        "pagina": "https://pixabay.com/photos/landscape-italy-tuscany-summer-2026754/",
+        "fotografo": "khfalk",
+        "fotografo_url": "https://pixabay.com/users/khfalk-36012/",
+        "alt": "landscape, italy, tuscany, sunset, evening, golden-hour, hill, mountain, valley, olive-grove, olive-tree, tree, countryside, rural, nature, summer, sunlight, haze, scenic, travel",
+        "src": "https://pixabay.com/get/gbc12f36887e406b8903a5759dbe785a9ddb967cf3667184c3f1945fd11d5fe717e47ba90c961e6ef756258aa4255f0300d1d3f56d124f7e8e87309797413fc46_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga78520f6d1534c250e1720ab89d846b17a3e086f9e959b62eb71a085af9f56486782dce422f703e87aa437acbb4c851a0667c251f5e1b7a200614048b430d671_640.jpg"
       },
       {
-        "id": "pixabay-1362872",
+        "id": "pixabay-4433467",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/texture-handwriting-s%C3%BCtterlin-1362872/",
-        "fotografo": "cocoparisienne",
-        "fotografo_url": "https://pixabay.com/users/cocoparisienne-127419/",
-        "alt": "handwriting, sütterlin, kurrent, script, letter, paper, stationery, book-page, texture, vintage, antique, nostalgia, historical, document, manuscript, close-up, background, old, writing, sepia",
-        "src": "https://pixabay.com/get/gf89a962bcf8dbd25372708e4a9fba9077f68eb38471b971f58566179414448673993232c4a71c3cafb7fe93554f9b38e670b4ea49a4ea5db765bcbeeeec516bc_1280.jpg",
-        "miniatura": "https://pixabay.com/get/ge7db7e2f57b0ff9422aa369f4e0cce86fd02728bb9cdf49b7ec19f681010979a039ffbe116e25c97d051a88da04bdfc797f36ce4eff869aa0a997d900e114100_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-olivo-agriculture-olive-4433467/",
+        "fotografo": "Domebil",
+        "fotografo_url": "https://pixabay.com/users/Domebil-13060081/",
+        "alt": "sunset, olivo, agriculture, olive, olives, nature, summer, country, romantic, panorama, field, green, backlight, italy, olive tree, sun, oil, olive tree, olive tree, olive tree, olive tree, olive tree",
+        "src": "https://pixabay.com/get/g3b82883979df483199a41dcda947c8a6ee9fe4b35e4cb7805f3953d76f0a8a06fb0bce769189f85d1e2b970fc89f6925d6fd91f0fb6f8882e26e954b66ba2b80_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g9abe0ba719dafe493131657cc514f33cf28da641ee39b35dacef9a06b3d210ff917c3940fce63857bf48e9d6b0a5a5477d51a029d6d498d7d84fa44b0fb75173_640.jpg"
       }
     ]
   },
@@ -1575,77 +1575,77 @@
     ]
   },
   "8.1": {
-    "busca": "window light morning",
+    "busca": "sunlight through window plants",
     "escolhida": {
-      "id": "pixabay-1369446",
+      "id": "pixabay-1867663",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/morning-girl-beautiful-femininity-1369446/",
-      "fotografo": "UniqueMarfa",
-      "fotografo_url": "https://pixabay.com/users/UniqueMarfa-2503692/",
-      "alt": "woman, female, portrait, brunette, hair, long-hair, face, closed-eye, soft-light, window-light, indoors, sweater, cozy, morning, natural, beauty, tenderness, serene, relaxed, lifestyle",
-      "src": "https://pixabay.com/get/g1d984280ca37ad2006a8d1f1753ee265bc20ea321cc961f8d60763863fdf11009db7ea845c5aa20d64186ba00b8047432e883dc8591f9dce4711f3419327de1c_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g9ea66064709ca3d60f32a02eed9cf088e91f2573ce8921b4f4df9a7d3906d61daa13eaebbe889452fb8f12ed699cec58c36e5f83e139a895c261b285baccbf8f_640.jpg"
+      "pagina": "https://pixabay.com/photos/kitchen-tap-sink-faucet-furniture-1867663/",
+      "fotografo": "Pexels",
+      "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+      "alt": "kitchen, sink, faucet, countertop, plant, houseplant, potted-plant, interior, home, indoors, stainless-steel, modern, dark, moody, green, leaf, sunlight, window, domestic, decor",
+      "src": "https://pixabay.com/get/gd65f28a0f6107400d2103ef5a94667df0d5834b5b99f4f8eebd4e29589ec3a236e7f22b020efe35536b0d588861de92bd39f0ec6b72642b417df17796af407cd_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g19b0c4773152468e8d04b2a6b80ab83284595971aa593ac92fb9dd1bc05c46e7b52e65b2e4269e5d5afed0b6477cf773693fffb952bd5a28ca72f926b7202088_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-1369446",
+        "id": "pixabay-1867663",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/morning-girl-beautiful-femininity-1369446/",
-        "fotografo": "UniqueMarfa",
-        "fotografo_url": "https://pixabay.com/users/UniqueMarfa-2503692/",
-        "alt": "woman, female, portrait, brunette, hair, long-hair, face, closed-eye, soft-light, window-light, indoors, sweater, cozy, morning, natural, beauty, tenderness, serene, relaxed, lifestyle",
-        "src": "https://pixabay.com/get/g1d984280ca37ad2006a8d1f1753ee265bc20ea321cc961f8d60763863fdf11009db7ea845c5aa20d64186ba00b8047432e883dc8591f9dce4711f3419327de1c_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g9ea66064709ca3d60f32a02eed9cf088e91f2573ce8921b4f4df9a7d3906d61daa13eaebbe889452fb8f12ed699cec58c36e5f83e139a895c261b285baccbf8f_640.jpg"
+        "pagina": "https://pixabay.com/photos/kitchen-tap-sink-faucet-furniture-1867663/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "kitchen, sink, faucet, countertop, plant, houseplant, potted-plant, interior, home, indoors, stainless-steel, modern, dark, moody, green, leaf, sunlight, window, domestic, decor",
+        "src": "https://pixabay.com/get/gd65f28a0f6107400d2103ef5a94667df0d5834b5b99f4f8eebd4e29589ec3a236e7f22b020efe35536b0d588861de92bd39f0ec6b72642b417df17796af407cd_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g19b0c4773152468e8d04b2a6b80ab83284595971aa593ac92fb9dd1bc05c46e7b52e65b2e4269e5d5afed0b6477cf773693fffb952bd5a28ca72f926b7202088_640.jpg"
       },
       {
-        "id": "pixabay-2585472",
+        "id": "pixabay-1872196",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/bed-room-pillow-blanket-reflection-2585472/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "bedroom, bed, pillow, blanket, bedding, interior, minimal, cozy, sunlight, shadow, window-light, morning, wall, nightstand, lamp, wooden, white, home, rest, linen",
-        "src": "https://pixabay.com/get/gfa7107482df7e04a67ef9c5710d2d29d179b678a1f8e7131af1d7752501612f5d6158bd9eb1d7fb92c9cd1bdd891a9c1483ff6e3b051b363420283c14eb9e944_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g96e8f9503ee61233b946f14d7793bdcb79c5e7402e50b5af8f26f3b183e3827543dc8ae4d0f2e716271f1f6237740b6cd3a7e097db224229320a2787af535de1_640.jpg"
+        "pagina": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/",
+        "fotografo": "manbob86",
+        "fotografo_url": "https://pixabay.com/users/manbob86-2516790/",
+        "alt": "bedroom, interior, bed, sofa, window, modern, bright, minimal, cozy, home, furniture, dresser, curtain, sunlight, apartment, white, wooden, bedspread, cushion, plant",
+        "src": "https://pixabay.com/get/ged05e5252b514b1921da1b3472c46474d61450d5e9393f7358b215f6b8a2b5c3973d2975112eccd9a6e95bfb25aac6e681888be52d9a5bf04059c499ac00dff8_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ge911818d235abee9671cc6c7c98a9cfbe201dbcb7f3cb47cb95fbca91213c55dc7c2de11becaa4437f543d099c79c354a83b7335933e3e4b81d08c7b078eeb8a_640.jpg"
       },
       {
-        "id": "pixabay-2350472",
+        "id": "pixabay-7209119",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/window-sunflower-pitcher-morning-2350472/",
-        "fotografo": "bstad",
-        "fotografo_url": "https://pixabay.com/users/bstad-3630924/",
-        "alt": "sunflower, bouquet, pitcher, vase, flower, floral, still-life, window, windowsill, rustic, yellow, leaf, fern, arrangement, indoors, decor, home, ceramic, morning, natural-light",
-        "src": "https://pixabay.com/get/gc90c8696681c75b5ddfec7ad809fce50c65817ada108184eef681fdd07d84cdcc89498ec1e3bdf8d5a21fe17fd6c9f147b06e97dfed7eac2affff3128cf7ac8e_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g5720e02a7ff626b2d84c589fcfce6c83f55c838f44e252572767952e8c33f86b3318c7445b36d1a8028bbe6cc77b0187b3905c208e9b4f89eb2bfac68a1adc88_640.jpg"
+        "pagina": "https://pixabay.com/photos/window-flower-pots-potted-plants-7209119/",
+        "fotografo": "Kranich17",
+        "fotografo_url": "https://pixabay.com/users/Kranich17-11197573/",
+        "alt": "window, flower pots, potted plants, plants, window sill, outlook, nature, insight, to water",
+        "src": "https://pixabay.com/get/gc93d6cbc29492a72c1b5ca8ab4bc673b4779787db09b33991b941bed05af69f9885fe2650309dabaaba7ba196a6afbfd701b3262b8a67b2e7944d5d50c905ecc_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g3b51e4ee1c5100dfa8c52e193d3765e61dba86cf9a3cf7ee960b8befc02597357d1b616ad5c81b287be72a957588ca2d481d19749f492db3b66eb9b0b19aa361_640.jpg"
       },
       {
-        "id": "pixabay-2609484",
+        "id": "pixabay-2556000",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/house-home-residential-windows-2609484/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "window, windowsill, potted-plant, sunlight, sunbeam, interior, home, house, garden, greenery, leaf, glass, frame, reflection, bright, morning, natural-light, cozy, indoor, view",
-        "src": "https://pixabay.com/get/gf166559035dd959c8b5e5a7769e0890e42dbfdfacf1cb03d17317d90acd3496acaf6f8fb3d47df8358e5d5bb0d1de416090cae0718591f0ca42e86045857c231_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gf94cd4a6809dc44b536473e446433c2de54b63855ffabf822dfce053505e82a78dc8972a3059c3304ed3b421f2a4f55377e67275d29accb725ff5c7e7bfc5965_640.jpg"
+        "pagina": "https://pixabay.com/photos/cactus-kitchen-design-interior-2556000/",
+        "fotografo": "TheVirtualDenise",
+        "fotografo_url": "https://pixabay.com/users/TheVirtualDenise-5804203/",
+        "alt": "cactus, succulent, houseplant, potted, terracotta, windowsill, kitchen, sink, faucet, window, wooden, rustic, interior, home, indoor, decor, plant, sunlight, cozy, natural",
+        "src": "https://pixabay.com/get/gfc30f4b23a21e2ace4ec6dde5170941cba3a3f56dbcaf96c686ce83dd5887b1437167466be5450c49197ac16a2545a0c9f0d00098643d9b5bab7850060ba9805_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g50227c27635e73357d33eb210f3a959d97e00feb61a539b101ef8580c9fedced692f92f9fb3c5480baad6502c1187e48b750ad076248e822d31f66d51b927e95_640.jpg"
       },
       {
-        "id": "pixabay-2570933",
+        "id": "pixabay-1840526",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/interior-house-home-curtain-2570933/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "curtain, window, sunlight, shadow, sheer, fabric, interior, home, floor, wooden, sunbeam, light, morning, minimal, cozy, soft, texture, drape, domestic, natural",
-        "src": "https://pixabay.com/get/g29a7d7694dc7611ee6cf316178b41804e770c890726429ca9c7d45db1ff1c644fe5fd844885ddb50c494e9acc0c6e781b6afb0206aaf544ee78ac657b8145c99_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g7a626346316aa8377adc3302a31006f9dd8d29d410403841dd28e79440021a295ca6c54d644e95df9a5225b52e5dddefa6ba8b0c9f990782244eaa5c11846ece_640.jpg"
+        "pagina": "https://pixabay.com/photos/chair-cottage-country-style-1840526/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "greenhouse, garden, chair, floral, vintage, rustic, cottage, window, door, wooden-floor, plant, vine, sunlight, cozy, interior, conservatory, weathered, country-style, home, old",
+        "src": "https://pixabay.com/get/gbc47aef014bf18d06ff2c273fb62b2262ac267fb87ff0ea1c78a1a570e08b8f675a402d4098dd85ddd415b8433b0a33c01259fd4dbf3dcffe5cffdcfa69afb8d_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g407109acdbeb0e945662e5c1c9191714464ac96def8fdf3da7ca5397b57e844f354e9fcbc9042d37450003753325bd4f000d6fa656bdaf091cf67c99d27b38d5_640.jpg"
       },
       {
-        "id": "pixabay-2605149",
+        "id": "pixabay-1840463",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/bed-sheet-pillow-blanket-room-2605149/",
-        "fotografo": "StockSnap",
-        "fotografo_url": "https://pixabay.com/users/StockSnap-894430/",
-        "alt": "bedroom, bed, pillow, blanket, bedding, window, sunlight, shadow, dark, moody, cozy, interior, wood, wood-panel, rustic, cabin, empty, morning, brown, low-light",
-        "src": "https://pixabay.com/get/gd9348e0d921ce00709cda77cca73379be874702a66bf5c46f3d5021b21864f736bdd702a61399a88baa00436ac77226e9037b7785a06bd8aa34fdd2db958e2ec_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g4b45ca084a8240b0c55284548a24293cd11f5cc7449a3ad4a7b61b7f6aa307323f87b08f1e04a37271cc57f24548af4398062e45aa9e6f5a97500da230af7b2b_640.jpg"
+        "pagina": "https://pixabay.com/photos/furniture-table-chairs-1840463/",
+        "fotografo": "Pexels",
+        "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
+        "alt": "dining-table, chair, interior, home, apartment, sunlight, window, houseplant, potted-plant, modern, minimal, wooden-floor, round-table, seating, cozy, bright, scandinavian, workspace, furniture, indoor",
+        "src": "https://pixabay.com/get/ga2051c973239d90dda3ff7276726d8df5fac2bb21a955d646cbacac2901be35e9a05e178b2c132fcf143e809c99484b269f149227ba767badd5902c3b5e01914_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g21a766aadfca3554e6d148e2c882d0e3b64af5062164e2fd9b45f9a68ccc6c4f65e32875b8142e6dc9e2bd13064fd7e3290a4e44ff5ceaef55f56d011bfd029c_640.jpg"
       }
     ]
   },
@@ -1800,27 +1800,47 @@
     ]
   },
   "9.2": {
-    "busca": "calm sunset field",
+    "busca": "evening field haze calm",
     "escolhida": {
-      "id": "pixabay-10573999",
+      "id": "pixabay-4698673",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/sunset-orange-sky-grass-silhouette-10573999/",
-      "fotografo": "Wolfgang_Hasselmann",
-      "fotografo_url": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
-      "alt": "sunset, orange sky, sun, horizon, meadow, grass, wildflower, silhouette, dusk, evening, sunset glow, landscape, nature, landscape view, golden hour, calm, picturesque, backlight, field, summer",
-      "src": "https://pixabay.com/get/gec2a8fc29a139edb47415b7d5fc8b3639daad7b57e13035c833fffbf5e79e2dd0c5a7146a3df9a21e85f40aff97abf87335e87b6517fe7a8520f7374fba58aea_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g359025c71ff66a1996e4177eb8801539b7ee7cfb0c164908b3e0d55abb32f06b016563dedca59ef63e548cfb67b10ad3895bcf03403a1a20c027ebac388dd375_640.jpg"
+      "pagina": "https://pixabay.com/photos/eve-light-heaven-sunset-nature-4698673/",
+      "fotografo": "schauhi",
+      "fotografo_url": "https://pixabay.com/users/schauhi-2509795/",
+      "alt": "eve, light, heaven, sunset, nature, landscape, dusk, mood",
+      "src": "https://pixabay.com/get/g0c45092d8cf043d7c856645870f36889a86a107ed88c4ec78451816fce8ca2d215fca134ce115a829fbdb5ec9e8d5178cd2b43008e0d02550d1c9c408dd8d0a3_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gc359d5a036df09ea50f0677324d4d027b902653e5ad438f9dc017d201f9e26af5dd6db26a090f018f1b96901ef98961f06101566585fa5a1c70191d41c8a6c2d_640.jpg"
     },
     "candidatas": [
       {
-        "id": "pixabay-10573999",
+        "id": "pixabay-4698673",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/sunset-orange-sky-grass-silhouette-10573999/",
-        "fotografo": "Wolfgang_Hasselmann",
-        "fotografo_url": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
-        "alt": "sunset, orange sky, sun, horizon, meadow, grass, wildflower, silhouette, dusk, evening, sunset glow, landscape, nature, landscape view, golden hour, calm, picturesque, backlight, field, summer",
-        "src": "https://pixabay.com/get/gec2a8fc29a139edb47415b7d5fc8b3639daad7b57e13035c833fffbf5e79e2dd0c5a7146a3df9a21e85f40aff97abf87335e87b6517fe7a8520f7374fba58aea_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g359025c71ff66a1996e4177eb8801539b7ee7cfb0c164908b3e0d55abb32f06b016563dedca59ef63e548cfb67b10ad3895bcf03403a1a20c027ebac388dd375_640.jpg"
+        "pagina": "https://pixabay.com/photos/eve-light-heaven-sunset-nature-4698673/",
+        "fotografo": "schauhi",
+        "fotografo_url": "https://pixabay.com/users/schauhi-2509795/",
+        "alt": "eve, light, heaven, sunset, nature, landscape, dusk, mood",
+        "src": "https://pixabay.com/get/g0c45092d8cf043d7c856645870f36889a86a107ed88c4ec78451816fce8ca2d215fca134ce115a829fbdb5ec9e8d5178cd2b43008e0d02550d1c9c408dd8d0a3_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gc359d5a036df09ea50f0677324d4d027b902653e5ad438f9dc017d201f9e26af5dd6db26a090f018f1b96901ef98961f06101566585fa5a1c70191d41c8a6c2d_640.jpg"
+      },
+      {
+        "id": "pixabay-8544333",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sailboat-lake-constance-haze-8544333/",
+        "fotografo": "olleaugust",
+        "fotografo_url": "https://pixabay.com/users/olleaugust-4857856/",
+        "alt": "sailboat, lake constance, haze, langenargen, sailboat, sailboat, sailboat, sailboat, sailboat",
+        "src": "https://pixabay.com/get/gec904c1c6ab5eb111a91e6ebc72559d76eb8767a86d5fef052cad22bd3083ff389ec22ee94a97efa91f8fcce76949b6491be587ba1009963f74c3e85d0ecc6cf_1280.jpg",
+        "miniatura": "https://pixabay.com/get/ga5da6a119307ce7898bd0c686d0ac3165ccc3badcaa5e9c441b9a61d10d6ed3a533fd80cbfa1c9bbb22decf5201bcfd98e03b00044862f4bec7c1ce69a65e785_640.jpg"
+      },
+      {
+        "id": "pixabay-1362198",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sky-hot-air-balloons-sunset-1362198/",
+        "fotografo": "Tabor",
+        "fotografo_url": "https://pixabay.com/users/Tabor-1546010/",
+        "alt": "hot-air-balloon, balloon, sunset, dusk, twilight, sky, cloud, landscape, field, countryside, rural, valley, horizon, mist, fog, haze, nature, travel, scenic, evening",
+        "src": "https://pixabay.com/get/gc8d66c9cc7fdf079717687254a9a1a0ee0b4489260ebf6a7072cd09ae29d8d78268c8815b56300e59e72afd33a3894eb54d053b5c22e3f05aa98483d35948351_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g5215bdc5189a18781a23cab53e0c19bf5bb5d153d1d567d45375803bbd396af821c591ccb6cab0ac8ded1d5f62d16d6864a79b0207cd372a059c33c98f4cebd9_640.jpg"
       },
       {
         "id": "pixabay-4315445",
@@ -1829,48 +1849,28 @@
         "fotografo": "klickblick",
         "fotografo_url": "https://pixabay.com/users/klickblick-8872450/",
         "alt": "evening atmosphere, grass, sunset, nature, meadow, dusk, landscape, twilight, sunset, sunset, sunset, sunset, sunset, nature, meadow, landscape",
-        "src": "https://pixabay.com/get/ge2bf37a61fc5fc54aa7a26af9f2b2bc24dd6746a9cd6457d0229414147f647d98e2becb0f1fd7a7799f354699cade59a67ad95956b90e2d74526818e5fbb03a3_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g6f1667633cf0cadcd809dbe9b4f6b5f1cfad6c6148eefb40453417c34d7d8136ef1609a653833c6e01c99edf7b1d643794850d131b87bad68917e51430699c39_640.jpg"
+        "src": "https://pixabay.com/get/gd801c8a5d82b27b08a0b3431d66ac830a681a25a8dfafd1fde881f315be5064c003a8e6c18170db6c08d8fb278180a21266e4a6ec23da9eca95fa0d482178e19_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf3ecb08c8bbb0a84d0b9e6163d1e0830db16c55cc06877fa381ca19948d444e172e44e1f63dd816ffe78eb0a539124be06ad0f9e9248c958171a5817157edd52_640.jpg"
       },
       {
-        "id": "pixabay-7347044",
+        "id": "pixabay-10573999",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/shilouette-trees-sky-nature-7347044/",
-        "fotografo": "Michael_Pointner",
-        "fotografo_url": "https://pixabay.com/users/Michael_Pointner-28601164/",
-        "alt": "shilouette, trees, sky, nature, landscape, morning, evening, sunset, sundawn, sun, orange, black, field, park, calm, sky, sky, nature, nature, nature, evening, evening, evening, sunset, sun, black, black, black, black, black, park, calm, calm",
-        "src": "https://pixabay.com/get/ga286f8e9197b6e7c1684c955c62dc1c64391a36fcb73cc470aad33e1e0aaa92dc0194149877e4185dc7ec0f6a464377b216adf43ff76dbaa837174d8eaa253ae_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gc36c486255941207db9cdc189db2917b7a2a037c44b439338f7763894dce185318024267a614f4ffa9d851ec45b7fb99d075ffe4b525c5a0ba3f7d18709120de_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-orange-sky-grass-silhouette-10573999/",
+        "fotografo": "Wolfgang_Hasselmann",
+        "fotografo_url": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
+        "alt": "sunset, orange sky, sun, horizon, meadow, grass, wildflower, silhouette, dusk, evening, sunset glow, landscape, nature, landscape view, golden hour, calm, picturesque, backlight, field, summer",
+        "src": "https://pixabay.com/get/g582b185eac00a4ac8ab181c7c0a0f1a27083decd1ca43c240eb39df5a087e696cb5588be015c549ba961390b5af9737c25c78b5ded529fcefb8d7778e75362f7_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g8577b51109b6012f2f1d17fd0d176b19d2794a2da83d9df164071212811be6593a5fe65393dd686d413e37bc5817532f192b595e4c4163e8a9e43616d144f929_640.jpg"
       },
       {
-        "id": "pixabay-10401662",
+        "id": "pixabay-7744216",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/fog-solitude-sunset-trees-rural-10401662/",
-        "fotografo": "wvrede",
-        "fotografo_url": "https://pixabay.com/users/wvrede-17806843/",
-        "alt": "fog, solitude, sunset, trees, rural, peace, farmhouse, autumn, mystical, twilight, cottage, house, winter, field, horizon, morning, house in fog, peaceful, meadow, countryside, nature, mysterious",
-        "src": "https://pixabay.com/get/gac4c5a8b2b5c10fb11cdf396f3aa5629324d2292258392108f20f6f7d518dde2891900fb26121ad740d3eaf997d1a2b7d0b222bee885f6cb63139864b4c95ace_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gb639e3f500c217d2ea4ece2440332087931d04a8ac083e3bae6b10e517fc796a84ea4dd9b1237f6e00b80bb9396989d73184d84ac7ca757c62e593e3a0c53a56_640.jpg"
-      },
-      {
-        "id": "pixabay-3548765",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/poppies-red-plain-flower-nature-3548765/",
-        "fotografo": "AdinaVoicu",
-        "fotografo_url": "https://pixabay.com/users/AdinaVoicu-485024/",
-        "alt": "poppies, flower background, flower wallpaper, red, plain, flower, beautiful flowers, nature, sunset",
-        "src": "https://pixabay.com/get/g1041c9a1ea3d16361c74080d6db07b18cafa1c6eb80f1cad87bccc22395f22e4ddfd743cf29c33464ee4c9486754071393a6c6398be05cc73d5315b661bf7dc4_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gfeecc0ff853d2caf4e999016c402fc50e2186c5965a64868fec0512e63e75b83b18d744ff30b393c127c374bcc9adf6e8004d82e43789db74eec85485e3d32cc_640.jpg"
-      },
-      {
-        "id": "pixabay-1992141",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/tree-landscape-silence-sunset-1992141/",
-        "fotografo": "earthroom",
-        "fotografo_url": "https://pixabay.com/users/earthroom-3765404/",
-        "alt": "tree, landscape, sunset, afterglow, nature, sky, dirt-road, twilight, rural, field, meadow, solitary, silhouette, golden, orange, purple, calm, scene, autumn, evening-light",
-        "src": "https://pixabay.com/get/gd54b69e3318a91681eae260e58674b7a8639319331791083ce971f53832f771c4eee83ba4d407f615550a0af10a107bc8b04c49a12776ec158d1d1aa527e41d1_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gf139a11907eba2cf5aa3f607c079d14d40915495f85f50e53c466d195444a7aae1eacd9218d7182fab564a9e47d2fc6375c1b963dd276e26bd18d0aa99e89fb5_640.jpg"
+        "pagina": "https://pixabay.com/photos/landscape-sea-darling-dusk-clouds-7744216/",
+        "fotografo": "ELG21",
+        "fotografo_url": "https://pixabay.com/users/ELG21-3764790/",
+        "alt": "landscape, sea, darling, dusk, clouds, fog, mist, star, light, nature, lighting",
+        "src": "https://pixabay.com/get/g713968f89f1f7b28bb3b698bc3f8956dc66826d00951f0bb4fb5c23b7d6b8411360bca1f32cc73ae6716d62242b1eb0fdc66cd960660e7a924e2b6268467d790_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g80f839f1849af6cb7facb61920d4bddcb1ca84ab052df0a50a56f6eb8e199f4639a81cff090e91d0acc4314a66cf05dc405522a3bd4b81a3effe5e907701e254_640.jpg"
       }
     ]
   }
