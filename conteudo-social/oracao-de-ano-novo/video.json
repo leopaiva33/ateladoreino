@@ -13,7 +13,7 @@
           "tipo": "arte",
           "titulo": "Oração de Ano Novo",
           "subtitulo": "4 passos bíblicos",
-          "busca": "first sunrise hills",
+          "busca": "new day sunrise countryside",
           "peso": 2
         },
         {
@@ -45,7 +45,7 @@
         },
         {
           "tipo": "texto",
-          "texto": "Rosh Hashaná: o primeiro dia do sétimo mês (Levítico 23:24).",
+          "texto": "Festa das Trombetas: 1º dia do 7º mês (Levítico 23:24).",
           "busca": "autumn vineyard hills"
         },
         {
@@ -127,13 +127,14 @@
           "tipo": "versiculo",
           "citacao": "As misericórdias do Senhor são a causa de não sermos consumidos… Novas são cada manhã; grande é a tua fidelidade.",
           "ref": "Lamentações 3:22-23",
-          "busca": "morning light over fields"
+          "busca": "morning light over fields",
+          "peso": 3
         },
         {
           "tipo": "versiculo",
           "citacao": "…esquecendo-me das coisas que atrás ficam e avançando para as que estão diante de mim, prossigo para o alvo…",
           "ref": "Filipenses 3:13-14",
-          "busca": "runner track sunrise empty"
+          "busca": "mountain summit trail morning"
         },
         {
           "tipo": "texto",
@@ -153,18 +154,19 @@
             "Revisão a cada trimestre",
             "Bíblia com um plano"
           ],
-          "busca": "desk plant notebook"
+          "busca": "desk plant notebook",
+          "peso": 3
+        },
+        {
+          "tipo": "texto",
+          "texto": "Oração não é amuleto nem simpatia.",
+          "busca": "sunbeams through clouds"
         },
         {
           "tipo": "versiculo",
           "citacao": "E, orando, não useis de vãs repetições, como os gentios, que pensam que, por muito falarem, serão ouvidos.",
           "ref": "Mateus 6:7",
           "busca": "foggy forest path"
-        },
-        {
-          "tipo": "texto",
-          "texto": "Oração não é amuleto nem simpatia.",
-          "busca": "sunbeams through clouds"
         }
       ]
     },
@@ -194,7 +196,7 @@
         },
         {
           "tipo": "arte",
-          "busca": "sunrise over hills calm",
+          "busca": "golden hour meadow soft",
           "peso": 10
         }
       ]

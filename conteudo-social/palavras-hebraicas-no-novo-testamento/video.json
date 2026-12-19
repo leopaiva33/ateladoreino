@@ -47,7 +47,7 @@
         {
           "tipo": "texto",
           "texto": "Palavras de oração e palavras ditas por Jesus.",
-          "busca": "old letters texture"
+          "busca": "olive tree hill sunset"
         }
       ]
     },
@@ -63,12 +63,14 @@
           "tipo": "versiculo",
           "citacao": "Porque todas quantas promessas há de Deus são nele sim; e por ele o Amém, para glória de Deus, por nós.",
           "ref": "2 Coríntios 1:20",
-          "busca": "sunrise mountain peak"
+          "busca": "sunrise mountain peak",
+          "peso": 1.5
         },
         {
           "tipo": "texto",
           "texto": "Aleluia: louvai a Yah.",
-          "busca": "sky clouds sunlight"
+          "busca": "sky clouds sunlight",
+          "peso": 0.7
         },
         {
           "tipo": "versiculo",
@@ -112,7 +114,8 @@
           "tipo": "versiculo",
           "citacao": "…Achamos o Messias (que, traduzido, é o Cristo).",
           "ref": "João 1:41",
-          "busca": "olive oil jar"
+          "busca": "olive oil jar",
+          "peso": 2
         },
         {
           "tipo": "texto",
@@ -134,7 +137,7 @@
       ]
     },
     {
-      "titulo": "As palavras de Jesus em aramaico",
+      "titulo": "Palavras de Jesus em aramaico e hebraico",
       "cenas": [
         {
           "tipo": "versiculo",
@@ -170,11 +173,11 @@
           "itens": [
             "Mateus 1 (Emanuel)",
             "João 1 (Rabi, Messias)",
-            "Mateus 21 + Salmo 118",
+            "Mateus 21 (Hosana)",
             "Marcos 7 (Efatá)",
-            "Marcos 14 + Romanos 8",
-            "Mateus 27 + Salmo 22",
-            "Apocalipse 19 e 22"
+            "Marcos 14 (Aba)",
+            "Mateus 27 (Eli, Eli)",
+            "Apocalipse 19 e 22 (Aleluia)"
           ],
           "busca": "open book coffee morning"
         }
@@ -186,7 +189,7 @@
         {
           "tipo": "texto",
           "texto": "Aba, Pai, obrigado por estares conosco em Jesus, o Emanuel.",
-          "busca": "window light morning"
+          "busca": "sunlight through window plants"
         },
         {
           "tipo": "texto",
@@ -206,7 +209,7 @@
         },
         {
           "tipo": "arte",
-          "busca": "calm sunset field",
+          "busca": "evening field haze calm",
           "peso": 10
         }
       ]

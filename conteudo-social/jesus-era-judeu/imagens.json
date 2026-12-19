@@ -750,81 +750,6 @@
     ]
   },
   "4.1": {
-    "busca": "ancient stone ruins",
-    "escolhida": {
-      "id": "pixabay-10460078",
-      "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/banteay-srei-pink-sandstone-10460078/",
-      "fotografo": "ahmetyuksek",
-      "fotografo_url": "https://pixabay.com/users/ahmetyuksek-45995253/",
-      "alt": "ancient temple, Khmer architecture, temple tower, Cambodia, Angkor, sandstone, stone ruin, historic site, archaeological site, ancient civilization, heritage, religious architecture, weathered stone, orange stone, tower, ruin, Southeast Asia, travel destination, blue sky, sunlight",
-      "src": "https://pixabay.com/get/g7f6b4c6c6d785b24f3851f9adc262cf9bac32975246813f8890f22a2aaaa5604109639416ac49f6889781aec062d23d655a33d1a5a80b71e561872be5d9808f2_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gf7f41e7b4692677d9bf6cec5f53ea155da413bdcd798b3ec1f605bd9913af3d0acd1e5e869b8464a4538847ad1f3ba2ca6fb62af85265502b190c477a842f5f3_640.jpg"
-    },
-    "candidatas": [
-      {
-        "id": "pixabay-10460078",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/banteay-srei-pink-sandstone-10460078/",
-        "fotografo": "ahmetyuksek",
-        "fotografo_url": "https://pixabay.com/users/ahmetyuksek-45995253/",
-        "alt": "ancient temple, Khmer architecture, temple tower, Cambodia, Angkor, sandstone, stone ruin, historic site, archaeological site, ancient civilization, heritage, religious architecture, weathered stone, orange stone, tower, ruin, Southeast Asia, travel destination, blue sky, sunlight",
-        "src": "https://pixabay.com/get/g7f6b4c6c6d785b24f3851f9adc262cf9bac32975246813f8890f22a2aaaa5604109639416ac49f6889781aec062d23d655a33d1a5a80b71e561872be5d9808f2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gf7f41e7b4692677d9bf6cec5f53ea155da413bdcd798b3ec1f605bd9913af3d0acd1e5e869b8464a4538847ad1f3ba2ca6fb62af85265502b190c477a842f5f3_640.jpg"
-      },
-      {
-        "id": "pixabay-9869855",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/historical-ruins-ancient-wall-city-9869855/",
-        "fotografo": "Engin_Akyurt",
-        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
-        "alt": "historical, ruins, ancient, wall, city, history, old, archaeological, nature, caliper, novel, culture, heritage, greek, marble, hellenistic, beauty, travel, stone, rock, building, structure, past, antalya, turkey, summer",
-        "src": "https://pixabay.com/get/gba0a4f44bfeb6af337dd8c95089ac1765980b21110ef9180893116a8af0043419753579b659064932a8e70de3eb02f44036f25f0c09614e24ccd6a09f3ba0a37_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gbcdce6120333454fed69fd1f91f38735d12c06d16baa1c3d066ec08d4d63d5c01389721b536de4f12a68ccbca35899c7b6e08990dbc024c0ba94c3d0b62c543b_640.jpg"
-      },
-      {
-        "id": "pixabay-1594689",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/greece-parthenon-temple-ruins-1594689/",
-        "fotografo": "nonbirinonko",
-        "fotografo_url": "https://pixabay.com/users/nonbirinonko-3101900/",
-        "alt": "greece, athens, acropolis, parthenon, temple, ruin, architecture, ancient, greek, classical, column, pillar, landmark, heritage, historic, monument, stone, travel, tourism, sky",
-        "src": "https://pixabay.com/get/g0a029f7e930e57683863c0c858e76b5fec1c152a3f9cef2ed4d992d434655a866416b534ec95e0d569379099b410b429a25b20856d28142b7387a153396adfd5_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gbccb30719afa5ebe30fe92e26b02946ca63c43d2c118c4ada0366d0bd29ce2e1dc7653cad53603be8e4126a4688cfa7c0b116a64f1abdbb79ab1e1ef649063fa_640.jpg"
-      },
-      {
-        "id": "pixabay-9505450",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/italy-rome-colosseum-sunset-9505450/",
-        "fotografo": "MARTINOPHUC",
-        "fotografo_url": "https://pixabay.com/users/MARTINOPHUC-13713779/",
-        "alt": "italy, rome, colosseum, sunset, ancient architecture, travel, nature, roman arena, tourists",
-        "src": "https://pixabay.com/get/g7aa3ef62905f66c1ee352952ec02ddf165a5519837c689709e2aba5b5f8259ca1e45fde69ba6560c24add639d79839dadf511bb07e41148a13087bc71955e9a2_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g19a901569f6bbbcb938fe2efa2b47be212cf066ffe1c22fb272b109d425e814d068a76f808eac0ee9fbc86b71da23ea49ee3e0a0e652bc70c21904ff8eb64fbe_640.jpg"
-      },
-      {
-        "id": "pixabay-2725918",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/acropolis-athens-greece-ancient-2725918/",
-        "fotografo": "Anestiev",
-        "fotografo_url": "https://pixabay.com/users/Anestiev-2736923/",
-        "alt": "acropolis, athens, greece, parthenon, temple, ruin, ancient, classical, greek, architecture, monument, landmark, heritage, historic, column, marble, stone, archaeology, unesco, travel",
-        "src": "https://pixabay.com/get/gec6048f03f8e5bc4870247b3157605775e2a42f9ac78f4c539d1c3a3dc19e0379b16088179c18e69e348cae41d0cc1d66ffc6926b62ff5b024e916e38bfc5862_1280.jpg",
-        "miniatura": "https://pixabay.com/get/g52b41eb6433f0b5bb4f27cffe13318fa697dbaf3009521213a7a199cd4777f24d3b759f6e9d1bb678e365a6e4100558440f65958779ae318b8fc347892b1f90c_640.jpg"
-      },
-      {
-        "id": "pixabay-5410319",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/buddha-statue-thailand-buddhism-5410319/",
-        "fotografo": "qimono",
-        "fotografo_url": "https://pixabay.com/users/qimono-1962238/",
-        "alt": "buddha, statue, thailand, buddhism, meditation, buddha purnima, ruins, landmark",
-        "src": "https://pixabay.com/get/g2a710c89449fb660d5f6ed770dcfd33a2ff9c8de045f706032cc86c284c1d2b45efb789f2db9233b81de495e59c9cc1be67ad317424fef3249876b4bc3ea18b8_1280.jpg",
-        "miniatura": "https://pixabay.com/get/gd487d342748b994435c048b85f798d38884d3cbc5b3ce9d417d5926d6e68edd0e36ab06acfc156a94bf9a62f2cd9d5e389bee6abbdf1c083845692cfdabd6ad9_640.jpg"
-      }
-    ]
-  },
-  "4.2": {
     "busca": "dirt road evening hills",
     "escolhida": {
       "id": "pixabay-3536337",
@@ -899,17 +824,17 @@
       }
     ]
   },
-  "4.3": {
+  "4.2": {
     "busca": "old city stone street",
     "escolhida": {
-      "id": "pixabay-2004494",
+      "id": "pixabay-4205751",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/urban-montreal-downtown-streetscape-2004494/",
-      "fotografo": "scottwebb",
-      "fotografo_url": "https://pixabay.com/users/scottwebb-30630/",
-      "alt": "montreal, canada, old-montreal, street, streetscape, facade, storefront, restaurant, bar, building, architecture, historic, urban, downtown, road, window, doorway, stone, arch, city",
-      "src": "https://pixabay.com/get/g4f2c2deebbe45507e38d817e64304e7c29e5b1389eea9a15c71bbbff1d15a62f9e810dcf03c1fabda3186556d8c7581570532407a3df2d0f91a1b0ee6d02bf3f_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g4c86cfc6d62d2a7ad695dd9ae2cc8edb2d20da7b66930a7e61d6fa96a8d7f17f9390d27389a812bff610d846c7606ec4f383a128bd13534a6f6c25f8e9306c0c_640.jpg"
+      "pagina": "https://pixabay.com/photos/street-cat-rural-architecture-city-4205751/",
+      "fotografo": "Daniel_Nebreda",
+      "fotografo_url": "https://pixabay.com/users/Daniel_Nebreda-3841176/",
+      "alt": "street, cat, rural, architecture, city, housing, houses, old, facade, window, townhouse, pet, animal, home, apartment, community, stone, rustic",
+      "src": "https://pixabay.com/get/g3935b60bc29786782fcf1bbfdbe28ff463288d72500fb2fc370957cfd2b3f96457ee7718865f7cbf6d278ab618d89a2caa6bbd30c24ed940c739432a2e5dfea8_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gc3c12aeeb6ceccbec6dd72e243ea862622905ae0c666644ebd34fad60c4a228d49cf35121d53b8b6aca931bd3572dc11aadd617f8b38d26da5b2d2d5a4b5c670_640.jpg"
     },
     "candidatas": [
       {
@@ -974,17 +899,92 @@
       }
     ]
   },
+  "4.3": {
+    "busca": "ancient stone ruins",
+    "escolhida": {
+      "id": "pixabay-9869855",
+      "banco": "Pixabay",
+      "pagina": "https://pixabay.com/photos/historical-ruins-ancient-wall-city-9869855/",
+      "fotografo": "Engin_Akyurt",
+      "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+      "alt": "historical, ruins, ancient, wall, city, history, old, archaeological, nature, caliper, novel, culture, heritage, greek, marble, hellenistic, beauty, travel, stone, rock, building, structure, past, antalya, turkey, summer",
+      "src": "https://pixabay.com/get/gba0a4f44bfeb6af337dd8c95089ac1765980b21110ef9180893116a8af0043419753579b659064932a8e70de3eb02f44036f25f0c09614e24ccd6a09f3ba0a37_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gbcdce6120333454fed69fd1f91f38735d12c06d16baa1c3d066ec08d4d63d5c01389721b536de4f12a68ccbca35899c7b6e08990dbc024c0ba94c3d0b62c543b_640.jpg"
+    },
+    "candidatas": [
+      {
+        "id": "pixabay-10460078",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/banteay-srei-pink-sandstone-10460078/",
+        "fotografo": "ahmetyuksek",
+        "fotografo_url": "https://pixabay.com/users/ahmetyuksek-45995253/",
+        "alt": "ancient temple, Khmer architecture, temple tower, Cambodia, Angkor, sandstone, stone ruin, historic site, archaeological site, ancient civilization, heritage, religious architecture, weathered stone, orange stone, tower, ruin, Southeast Asia, travel destination, blue sky, sunlight",
+        "src": "https://pixabay.com/get/g7f6b4c6c6d785b24f3851f9adc262cf9bac32975246813f8890f22a2aaaa5604109639416ac49f6889781aec062d23d655a33d1a5a80b71e561872be5d9808f2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gf7f41e7b4692677d9bf6cec5f53ea155da413bdcd798b3ec1f605bd9913af3d0acd1e5e869b8464a4538847ad1f3ba2ca6fb62af85265502b190c477a842f5f3_640.jpg"
+      },
+      {
+        "id": "pixabay-9869855",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/historical-ruins-ancient-wall-city-9869855/",
+        "fotografo": "Engin_Akyurt",
+        "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "alt": "historical, ruins, ancient, wall, city, history, old, archaeological, nature, caliper, novel, culture, heritage, greek, marble, hellenistic, beauty, travel, stone, rock, building, structure, past, antalya, turkey, summer",
+        "src": "https://pixabay.com/get/gba0a4f44bfeb6af337dd8c95089ac1765980b21110ef9180893116a8af0043419753579b659064932a8e70de3eb02f44036f25f0c09614e24ccd6a09f3ba0a37_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbcdce6120333454fed69fd1f91f38735d12c06d16baa1c3d066ec08d4d63d5c01389721b536de4f12a68ccbca35899c7b6e08990dbc024c0ba94c3d0b62c543b_640.jpg"
+      },
+      {
+        "id": "pixabay-1594689",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/greece-parthenon-temple-ruins-1594689/",
+        "fotografo": "nonbirinonko",
+        "fotografo_url": "https://pixabay.com/users/nonbirinonko-3101900/",
+        "alt": "greece, athens, acropolis, parthenon, temple, ruin, architecture, ancient, greek, classical, column, pillar, landmark, heritage, historic, monument, stone, travel, tourism, sky",
+        "src": "https://pixabay.com/get/g0a029f7e930e57683863c0c858e76b5fec1c152a3f9cef2ed4d992d434655a866416b534ec95e0d569379099b410b429a25b20856d28142b7387a153396adfd5_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gbccb30719afa5ebe30fe92e26b02946ca63c43d2c118c4ada0366d0bd29ce2e1dc7653cad53603be8e4126a4688cfa7c0b116a64f1abdbb79ab1e1ef649063fa_640.jpg"
+      },
+      {
+        "id": "pixabay-9505450",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/italy-rome-colosseum-sunset-9505450/",
+        "fotografo": "MARTINOPHUC",
+        "fotografo_url": "https://pixabay.com/users/MARTINOPHUC-13713779/",
+        "alt": "italy, rome, colosseum, sunset, ancient architecture, travel, nature, roman arena, tourists",
+        "src": "https://pixabay.com/get/g7aa3ef62905f66c1ee352952ec02ddf165a5519837c689709e2aba5b5f8259ca1e45fde69ba6560c24add639d79839dadf511bb07e41148a13087bc71955e9a2_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g19a901569f6bbbcb938fe2efa2b47be212cf066ffe1c22fb272b109d425e814d068a76f808eac0ee9fbc86b71da23ea49ee3e0a0e652bc70c21904ff8eb64fbe_640.jpg"
+      },
+      {
+        "id": "pixabay-2725918",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/acropolis-athens-greece-ancient-2725918/",
+        "fotografo": "Anestiev",
+        "fotografo_url": "https://pixabay.com/users/Anestiev-2736923/",
+        "alt": "acropolis, athens, greece, parthenon, temple, ruin, ancient, classical, greek, architecture, monument, landmark, heritage, historic, column, marble, stone, archaeology, unesco, travel",
+        "src": "https://pixabay.com/get/gec6048f03f8e5bc4870247b3157605775e2a42f9ac78f4c539d1c3a3dc19e0379b16088179c18e69e348cae41d0cc1d66ffc6926b62ff5b024e916e38bfc5862_1280.jpg",
+        "miniatura": "https://pixabay.com/get/g52b41eb6433f0b5bb4f27cffe13318fa697dbaf3009521213a7a199cd4777f24d3b759f6e9d1bb678e365a6e4100558440f65958779ae318b8fc347892b1f90c_640.jpg"
+      },
+      {
+        "id": "pixabay-5410319",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/buddha-statue-thailand-buddhism-5410319/",
+        "fotografo": "qimono",
+        "fotografo_url": "https://pixabay.com/users/qimono-1962238/",
+        "alt": "buddha, statue, thailand, buddhism, meditation, buddha purnima, ruins, landmark",
+        "src": "https://pixabay.com/get/g2a710c89449fb660d5f6ed770dcfd33a2ff9c8de045f706032cc86c284c1d2b45efb789f2db9233b81de495e59c9cc1be67ad317424fef3249876b4bc3ea18b8_1280.jpg",
+        "miniatura": "https://pixabay.com/get/gd487d342748b994435c048b85f798d38884d3cbc5b3ce9d417d5926d6e68edd0e36ab06acfc156a94bf9a62f2cd9d5e389bee6abbdf1c083845692cfdabd6ad9_640.jpg"
+      }
+    ]
+  },
   "5.1": {
     "busca": "olive tree field",
     "escolhida": {
-      "id": "pixabay-4452538",
+      "id": "pixabay-5174546",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/field-trees-nature-sunset-4452538/",
-      "fotografo": "Chikilino",
-      "fotografo_url": "https://pixabay.com/users/Chikilino-9126931/",
-      "alt": "field, trees, nature, sunset, wilderness, forest, woods, outdoors, field, field, forest, forest, forest, forest, forest",
-      "src": "https://pixabay.com/get/gce5055765b71eeae308250aeb4af208ebde7261ebd1eebb256a219c5552b614abcb838ef4e959027a939f952a8a05cf92a29efb51515901e9bf019a209b92435_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g46d2ea86ffa45e963265f631e675a2cad5e7f1e12afe9ee12ac2152d5eb3759b18036a954001e3320ffbb34e02aac88a929b27311c1cffc41c09b47880d2f01b_640.jpg"
+      "pagina": "https://pixabay.com/photos/landscape-field-olives-olive-5174546/",
+      "fotografo": "ELG21",
+      "fotografo_url": "https://pixabay.com/users/ELG21-3764790/",
+      "alt": "landscape, field, olives, olive, nature, rural, green, olives, olive, olive, olive, olive, olive",
+      "src": "https://pixabay.com/get/g13de6c593be488bde6a97f1a0841f12fb9248e1088d1d08bf4f2a2e2431e6eb5fd363fa7b0cba6bdf5f89801d7ac0f7f305578d323fc76c10433a934062f950a_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g54266cfa78b82ba7a8f1dcdf3423746cf8f3d9b21341e61f9ba3fc1bc6cc00ab8b92d73b9c1c5ddbbbd2b2dc3f10670163f70b2dcf483cb2629946e757d9c7a5_640.jpg"
     },
     "candidatas": [
       {
@@ -1052,14 +1052,14 @@
   "5.2": {
     "busca": "open book light",
     "escolhida": {
-      "id": "pixabay-1869164",
+      "id": "pixabay-2160539",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/bible-blur-book-close-up-open-1869164/",
-      "fotografo": "Pexels",
-      "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
-      "alt": "bible, book, open-book, scripture, reading, study, page, paper, text, religion, faith, christianity, devotion, spirituality, wisdom, knowledge, learning, close-up, blur, light",
-      "src": "https://pixabay.com/get/g09e45393d7d772ce314635c150126d8d668edef809e6de6bb611add0094ec4f1c7b5fe251ae65ab1631eda10acc90f9dcb4ebdf65001b95bf0b42db16e0e3732_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gbbaf909d9c6d469fc151554e9df6c980a3b9244d11c7c8b97cd6a54cc806863ec7ecb7988c33944b8b5a2361b12a9f8eedb54094cedeb124ccb5c20a8f706eef_640.jpg"
+      "pagina": "https://pixabay.com/photos/a-book-stars-open-book-magic-read-2160539/",
+      "fotografo": "pixel2013",
+      "fotografo_url": "https://pixabay.com/users/pixel2013-2364555/",
+      "alt": "book, open-book, magic, reading, literature, fantasy, sparkle, glow, bokeh, green, page, storybook, fairytale, mystical, light, shimmer, knowledge, imagination, background, copy-space",
+      "src": "https://pixabay.com/get/gd8e0ed86bcbbae6ec343dcd3fe00bdb46c7c0589afb3177be0a3659ae6f906154e941043c19b21b1c9dcbb51d4bcd4be32d3ee8f35a379816af87a82aae6608c_1280.png",
+      "miniatura": "https://pixabay.com/get/gf1ae5bbed1276b6fd7793c0cd65c78d5fa2ec27f8942bdf36f73cbfcf536466924e1bb63efe1136ab3415f9d00314d4946d66b268090864a0be01a8f4c1f44d2_640.png"
     },
     "candidatas": [
       {
@@ -1427,14 +1427,14 @@
   "8.2": {
     "busca": "hills dusk landscape calm",
     "escolhida": {
-      "id": "pixabay-523912",
+      "id": "pixabay-2839120",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/ocean-sunset-sea-silhouette-dusk-523912/",
-      "fotografo": "LalalaB",
-      "fotografo_url": "https://pixabay.com/users/LalalaB-563801/",
-      "alt": "sunset, sea, ocean, water, horizon, coast, shore, silhouette, hill, landscape, seascape, dusk, twilight, golden, orange, sky, cloud, reflection, calm, nature",
-      "src": "https://pixabay.com/get/gbbafed8cd22d02ed9a0d8384bc1d070829b85a429b8da822d743152910199902cc68df37f1083fc53e1c490184c1b039060ed99439a6e550f7fcc2f1af659300_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gb81a2975be9b745af16408dc191d098abec96da43c9b392d37922fde1d8bf62caf2ab34f42d530dd0d2a379b5674f904_640.jpg"
+      "pagina": "https://pixabay.com/photos/sunset-cows-pasture-cheesy-2839120/",
+      "fotografo": "lukasbieri",
+      "fotografo_url": "https://pixabay.com/users/lukasbieri-4664461/",
+      "alt": "sunset, cow, pasture, silhouette, meadow, spruce, forest, hill, rural, dusk, twilight, sky, cloud, landscape, nature, grass, evening, pink, orange, calm",
+      "src": "https://pixabay.com/get/g0b72a0cad55279a2250965569688407e0a9c40f37575c430f9102f92169d287b76dd305435a2b3d23b7fc1a39a6625e8afdf3874dba9322c9bb39963100de978_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gd779ff9725a93aa7ffff49b29b252ffc3316d91eecaf804ab25750fee59da5f1cc420bf425a8ba2644579c333f9750dd8c4ae4307c0b17236fa527e74c2cc46b_640.jpg"
     },
     "candidatas": [
       {
