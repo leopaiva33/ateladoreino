@@ -1,0 +1,63 @@
+{
+  "slug": "parasha-tetsave-em-5-minutos",
+  "arte": "public/images/posts/parasha-da-semana.png",
+  "clima": "calma",
+  "legenda": "Por quem você vai orar todos os dias nesta semana? Conte nos comentários, sem citar nomes.\n\nEnvie para alguém por quem você ora.\n\nLeia o texto completo em ateladoreino.com (link na bio).\n\nGrátis: o Plano de leitura da Bíblia 2027 em PDF, em ateladoreino.com/links.\n\n#ParashaDaSemana #Tetsave #Êxodo #Oração #EstudoBíblico #ATelaDoReino",
+  "slides": [
+    {
+      "tipo": "capa",
+      "chapeu": "Parashá da semana",
+      "titulo": "Tetsave: *nomes sobre o coração*",
+      "apoio": "Êxodo 27:20 a 30:10, lida neste sábado. Em 5 minutos.",
+      "isca": "Deslize"
+    },
+    {
+      "tipo": "texto",
+      "busca": "ancient clay oil lamp flame",
+      "titulo": "Uma lâmpada *que não se apaga*.",
+      "texto": "Azeite puro de oliveiras, para as lâmpadas arderem continuamente (Êxodo 27:20).",
+      "isca": "Depois, as vestes",
+      "foto": "https://cdn.pixabay.com/photo/2017/08/02/17/36/kerosene-lamp-2572573_1280.png"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "gemstones colorful",
+      "citacao": "Assim, Arão levará os nomes dos filhos de Israel no peitoral do juízo sobre o seu coração, quando entrar no santuário, para memória diante do Senhor continuamente.",
+      "ref": "Êxodo 28:29",
+      "destaque": "Cada nome *levado diante de Deus.*",
+      "isca": "Uma palavra hebraica",
+      "foto": "https://cdn.pixabay.com/photo/2026/01/23/12/15/jewellery-10084336_1280.jpg"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Tamid: *continuamente*.",
+      "texto": "A lâmpada, o incenso e os nomes no coração: tudo “sempre”, todos os dias.",
+      "isca": "E onde está Jesus?"
+    },
+    {
+      "tipo": "versiculo",
+      "busca": "sunrise clouds rays",
+      "citacao": "Portanto, pode também salvar perfeitamente os que por ele se chegam a Deus, vivendo sempre para interceder por eles.",
+      "ref": "Hebreus 7:25",
+      "destaque": "Jesus, o sumo sacerdote que *intercede sempre.*",
+      "isca": "Ore agora",
+      "foto": "https://cdn.pixabay.com/photo/2020/05/12/10/16/sunrise-5162263_1280.jpg"
+    },
+    {
+      "tipo": "oracao",
+      "busca": "lamp flame window dusk",
+      "titulo": "Ore agora, com estas palavras",
+      "texto": "Senhor Jesus, obrigado porque tu intercedes por nós. Ensina-me a levar diante de ti, todos os dias, os nomes de quem eu amo. Amém.",
+      "isca": "Para este sábado",
+      "foto": "https://cdn.pixabay.com/photo/2017/06/25/19/50/sunset-2441776_1280.jpg"
+    },
+    {
+      "tipo": "final",
+      "busca": "olive grove sunrise warm light",
+      "titulo": "Salve e leia *neste sábado.*",
+      "texto": "Envie para quem está lendo Êxodo com você.",
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2016/01/02/02/07/tribe-1117664_1280.jpg"
+    }
+  ]
+}

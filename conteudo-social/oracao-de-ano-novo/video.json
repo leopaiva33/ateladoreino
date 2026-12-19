@@ -1,0 +1,205 @@
+{
+  "slug": "oracao-de-ano-novo",
+  "arte": "public/images/posts/oracao-de-ano-novo.png",
+  "miniatura": {
+    "titulo": "ORAÇÃO DE ANO NOVO",
+    "subtitulo": "4 passos bíblicos"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Oração de Ano Novo",
+          "subtitulo": "4 passos bíblicos",
+          "busca": "new day sunrise countryside",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Uma conversa honesta, não uma fórmula.",
+          "busca": "sunrise valley mist"
+        }
+      ]
+    },
+    {
+      "titulo": "O que a Bíblia diz sobre começar um ano",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Começar um ano, segundo a Bíblia",
+          "itens": [
+            "Deus foi fiel",
+            "O futuro é dele",
+            "A misericórdia se renova"
+          ],
+          "busca": "dawn countryside road",
+          "numerar": false
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Este mesmo mês vos será o princípio dos meses; este vos será o primeiro dos meses do ano.",
+          "ref": "Êxodo 12:2",
+          "busca": "spring wheat field"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Festa das Trombetas: 1º dia do 7º mês (Levítico 23:24).",
+          "busca": "autumn vineyard hills"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Lembrar e voltar o coração para Deus.",
+          "busca": "calm sea horizon morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Passo 1: olhe para trás e agradeça",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "15 a 20 minutos, uma Bíblia, papel e caneta.",
+          "busca": "notebook pen wooden table"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Então, tomou Samuel uma pedra… e chamou o seu nome Ebenézer, e disse: Até aqui nos ajudou o Senhor.",
+          "ref": "1 Samuel 7:12",
+          "busca": "stacked stones cairn"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Anote de 3 a 5 cuidados de Deus neste ano.",
+          "busca": "open notebook window light"
+        }
+      ]
+    },
+    {
+      "titulo": "Passo 2: entregue os planos",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Confia ao Senhor as tuas obras, e teus pensamentos serão estabelecidos.",
+          "ref": "Provérbios 16:3",
+          "busca": "path through field sunrise"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Em lugar do que devíeis dizer: Se o Senhor quiser, e se vivermos, faremos isto ou aquilo.",
+          "ref": "Tiago 4:15",
+          "busca": "mountain trail clouds"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Planejar, sim. Com humildade.",
+          "busca": "winding road hills"
+        }
+      ]
+    },
+    {
+      "titulo": "Passo 3: peça sabedoria",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio.",
+          "ref": "Salmos 90:12",
+          "busca": "hourglass sand"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Onde gastar bem",
+          "itens": [
+            "As horas",
+            "A atenção",
+            "O dinheiro"
+          ],
+          "busca": "quiet morning lake",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Passo 4: recomece com a misericórdia de Deus",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "As misericórdias do Senhor são a causa de não sermos consumidos… Novas são cada manhã; grande é a tua fidelidade.",
+          "ref": "Lamentações 3:22-23",
+          "busca": "morning light over fields",
+          "peso": 3
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…esquecendo-me das coisas que atrás ficam e avançando para as que estão diante de mim, prossigo para o alvo…",
+          "ref": "Filipenses 3:13-14",
+          "busca": "mountain summit trail morning"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Seguir em frente sem carregar o que Deus já perdoou.",
+          "busca": "open road horizon"
+        }
+      ]
+    },
+    {
+      "titulo": "O ano todo, sem fórmulas",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "O ano todo",
+          "itens": [
+            "Lista de gratidão",
+            "Revisão a cada trimestre",
+            "Bíblia com um plano"
+          ],
+          "busca": "desk plant notebook",
+          "peso": 3
+        },
+        {
+          "tipo": "texto",
+          "texto": "Oração não é amuleto nem simpatia.",
+          "busca": "sunbeams through clouds"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "E, orando, não useis de vãs repetições, como os gentios, que pensam que, por muito falarem, serão ouvidos.",
+          "ref": "Mateus 6:7",
+          "busca": "foggy forest path"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor, obrigado por este ano. Até aqui o Senhor me ajudou.",
+          "busca": "dawn over lake"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ensina-me a contar os meus dias e a viver cada um perto de ti. Amém.",
+          "busca": "golden sunrise meadow"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "calendar desk morning light",
+          "peso": 4
+        },
+        {
+          "tipo": "arte",
+          "busca": "golden hour meadow soft",
+          "peso": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "slug": "palavras-hebraicas-no-novo-testamento",
+  "arte": "public/images/posts/palavras-hebraicas-no-novo-testamento.png",
+  "miniatura": {
+    "titulo": "AMÉM, HOSANA, ABA",
+    "subtitulo": "o que significam"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Palavras hebraicas",
+          "subtitulo": "no Novo Testamento",
+          "busca": "old blank paper sunlight desk",
+          "peso": 2
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Neste vídeo",
+          "itens": [
+            "Amém",
+            "Hosana",
+            "Aba",
+            "Maranata"
+          ],
+          "busca": "ink quill paper",
+          "numerar": false
+        }
+      ]
+    },
+    {
+      "titulo": "Por que essas palavras ficaram",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Três línguas",
+          "itens": [
+            "Aramaico: o dia a dia",
+            "Hebraico: a sinagoga",
+            "Grego: o Império"
+          ],
+          "busca": "ancient road landscape",
+          "numerar": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Palavras de oração e palavras ditas por Jesus.",
+          "busca": "olive tree hill sunset"
+        }
+      ]
+    },
+    {
+      "titulo": "Amém e aleluia",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Amém: é firme, é verdade.",
+          "busca": "rock cliff sea"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Porque todas quantas promessas há de Deus são nele sim; e por ele o Amém, para glória de Deus, por nós.",
+          "ref": "2 Coríntios 1:20",
+          "busca": "sunrise mountain peak",
+          "peso": 1.5
+        },
+        {
+          "tipo": "texto",
+          "texto": "Aleluia: louvai a Yah.",
+          "busca": "sky clouds sunlight",
+          "peso": 0.7
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Aleluia! Salvação, e glória, e honra, e poder pertencem ao Senhor, nosso Deus…",
+          "ref": "Apocalipse 19:1",
+          "busca": "sun rays clouds sky"
+        }
+      ]
+    },
+    {
+      "titulo": "Hosana e maranata",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Hosana: salva, por favor.",
+          "busca": "palm trees sunset"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor! Hosana nas alturas!",
+          "ref": "Mateus 21:9",
+          "busca": "palm leaves"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Maranata: nosso Senhor, vem!",
+          "busca": "dawn horizon sea"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Certamente, cedo venho. Amém! Ora, vem, Senhor Jesus!",
+          "ref": "Apocalipse 22:20",
+          "busca": "morning star sky dawn"
+        }
+      ]
+    },
+    {
+      "titulo": "Nomes e títulos de Jesus",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "…Achamos o Messias (que, traduzido, é o Cristo).",
+          "ref": "João 1:41",
+          "busca": "olive oil jar",
+          "peso": 2
+        },
+        {
+          "tipo": "texto",
+          "texto": "Jesus Cristo = Jesus, o Messias.",
+          "busca": "olive branch light"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…ele será chamado pelo nome de Emanuel. (Emanuel traduzido é: Deus conosco).",
+          "ref": "Mateus 1:23",
+          "busca": "starry night hills"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Raboni (que quer dizer Mestre)!",
+          "ref": "João 20:16",
+          "busca": "garden sunrise dew"
+        }
+      ]
+    },
+    {
+      "titulo": "Palavras de Jesus em aramaico e hebraico",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "…Aba, Pai, todas as coisas te são possíveis…",
+          "ref": "Marcos 14:36",
+          "busca": "olive trees night"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Aba: pai, com proximidade e respeito.",
+          "busca": "lone tree sunset field"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "E, levantando os olhos ao céu, suspirou e disse: Efatá, isto é, abre-te.",
+          "ref": "Marcos 7:34",
+          "busca": "sky looking up clouds"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Eli, Eli, lemá sabactâni, isto é, Deus meu, Deus meu, por que me desamparaste?",
+          "ref": "Mateus 27:46",
+          "busca": "dark clouds hill"
+        }
+      ]
+    },
+    {
+      "titulo": "Um exercício de sete dias",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "7 dias",
+          "itens": [
+            "Mateus 1 (Emanuel)",
+            "João 1 (Rabi, Messias)",
+            "Mateus 21 (Hosana)",
+            "Marcos 7 (Efatá)",
+            "Marcos 14 (Aba)",
+            "Mateus 27 (Eli, Eli)",
+            "Apocalipse 19 e 22 (Aleluia)"
+          ],
+          "busca": "open book coffee morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Aba, Pai, obrigado por estares conosco em Jesus, o Emanuel.",
+          "busca": "sunlight through window plants"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Salva-nos, Senhor. Maranata: vem, Senhor Jesus. Amém.",
+          "busca": "sunrise clouds golden"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "desk lamp books",
+          "peso": 4
+        },
+        {
+          "tipo": "arte",
+          "busca": "evening field haze calm",
+          "peso": 10
+        }
+      ]
+    }
+  ]
+}
