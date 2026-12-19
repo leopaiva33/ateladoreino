@@ -1,0 +1,387 @@
+{
+  "2": {
+    "busca": "desert mountain dusk",
+    "candidatas": [
+      {
+        "id": "pixabay-4970738",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/death-valley-bad-water-dry-badwater-4970738/",
+        "fotografo": "KevinSchmid",
+        "tags": "death valley, badwater basin, salt flat, salt pan, evaporation, desert, landscape, sunset, dusk, reflection, polygon, crust, arid, california, national park, mountain, horizon, sky, nature, remote",
+        "src": "https://cdn.pixabay.com/photo/2020/03/26/15/23/death-valley-4970738_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/03/26/15/23/death-valley-4970738_640.jpg"
+      },
+      {
+        "id": "pixabay-4965456",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/namibia-africa-desert-nature-4965456/",
+        "fotografo": "KevinSchmid",
+        "tags": "namibia, africa, desert, landscape, sunrise, dawn, mountain, tree, silhouette, arid, dry, wilderness, plain, horizon, pastel, sky, nature, scenic, remote, savanna",
+        "src": "https://cdn.pixabay.com/photo/2020/03/24/20/41/namibia-4965456_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/03/24/20/41/namibia-4965456_640.jpg"
+      },
+      {
+        "id": "pixabay-4993835",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hot-air-balloon-africa-desert-4993835/",
+        "fotografo": "KevinSchmid",
+        "tags": "hot air balloon, africa, desert, sahara, nature, safari, etosha, phone wallpaper, iphone wallpaper, aesthetic wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, iphone wallpaper",
+        "src": "https://cdn.pixabay.com/photo/2020/04/02/07/38/hot-air-balloon-4993835_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/04/02/07/38/hot-air-balloon-4993835_640.jpg"
+      },
+      {
+        "id": "pixabay-6719996",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cactus-desert-hill-clouds-nature-6719996/",
+        "fotografo": "kantolphotos",
+        "tags": "cactus, desert, hill, clouds, nature, arizona, landscape, cactus, cactus, cactus, cactus, cactus, arizona, arizona, arizona",
+        "src": "https://cdn.pixabay.com/photo/2021/10/18/02/43/cactus-6719996_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/10/18/02/43/cactus-6719996_640.jpg"
+      },
+      {
+        "id": "pixabay-4908109",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cactus-desert-succulent-nature-4908109/",
+        "fotografo": "urbancowboy",
+        "tags": "cactus, desert, succulent, nature, landscape, mountains, outdoor, hike, travel, scenery, adventure, national park, saguaro, saguaro national park, scenic, saguaro, saguaro, saguaro, saguaro, saguaro, saguaro national park",
+        "src": "https://cdn.pixabay.com/photo/2020/03/06/20/38/cactus-4908109_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/03/06/20/38/cactus-4908109_640.jpg"
+      },
+      {
+        "id": "pixabay-6724061",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cacti-desert-sunset-mountains-6724061/",
+        "fotografo": "kantolphotos",
+        "tags": "cacti, desert, sunset, mountains, landscape, clouds, nature, desert, desert, desert, desert, desert",
+        "src": "https://cdn.pixabay.com/photo/2021/10/19/16/42/cacti-6724061_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/10/19/16/42/cacti-6724061_640.jpg"
+      },
+      {
+        "id": "pixabay-3311931",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/flower-nature-sky-outdoors-field-3311931/",
+        "fotografo": "OlivePrints",
+        "tags": "california-poppy, poppy, wildflower, flower, bloom, blossom, orange, meadow, field, desert, mountain, moon, sky, outdoors, nature, spring, dusk, sunset, bokeh, closeup",
+        "src": "https://cdn.pixabay.com/photo/2018/04/11/22/13/flower-3311931_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2018/04/11/22/13/flower-3311931_640.jpg"
+      },
+      {
+        "id": "pixabay-5035791",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/desert-sky-landscape-nature-dry-5035791/",
+        "fotografo": "periaswamy",
+        "tags": "desert, sky, landscape, nature, dry, sand, hot, california, travel, clouds, away, mountains, dune, yellow, geology, drought, outdoors, scenic, orange",
+        "src": "https://cdn.pixabay.com/photo/2020/04/12/20/42/desert-5035791_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/04/12/20/42/desert-5035791_640.jpg"
+      }
+    ]
+  },
+  "3": {
+    "busca": "mountain sunrise clouds",
+    "candidatas": [
+      {
+        "id": "pixabay-7367539",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/alps-road-sunset-clouds-italy-7367539/",
+        "fotografo": "fdr-images",
+        "tags": "alps, road, sunset, nature, clouds, italy, outdoors, mountains",
+        "src": "https://cdn.pixabay.com/photo/2022/08/05/20/24/alps-7367539_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/08/05/20/24/alps-7367539_640.jpg"
+      },
+      {
+        "id": "pixabay-4320647",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountain-clouds-fog-landscape-4320647/",
+        "fotografo": "marcinjozwiak",
+        "tags": "mountain, clouds, fog, landscape, landmark, vacation, sunset, mist, teneriffe, forest, scenery, volcano, nature, australia, mountains, queensland",
+        "src": "https://cdn.pixabay.com/photo/2019/07/06/15/29/mountain-4320647_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/07/06/15/29/mountain-4320647_640.jpg"
+      },
+      {
+        "id": "pixabay-4993835",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hot-air-balloon-africa-desert-4993835/",
+        "fotografo": "KevinSchmid",
+        "tags": "hot air balloon, africa, desert, sahara, nature, safari, etosha, phone wallpaper, iphone wallpaper, aesthetic wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, iphone wallpaper",
+        "src": "https://cdn.pixabay.com/photo/2020/04/02/07/38/hot-air-balloon-4993835_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/04/02/07/38/hot-air-balloon-4993835_640.jpg"
+      },
+      {
+        "id": "pixabay-6118182",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-snow-trail-couple-sunset-6118182/",
+        "fotografo": "RyanK14",
+        "tags": "mountains, snow, trail, couple, sunset, sunrise, ice, frost, clouds, landscape, sky, winter, nature, iphone wallpaper, phone wallpaper, aesthetic wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, phone wallpaper, phone wallpaper",
+        "src": "https://cdn.pixabay.com/photo/2021/03/23/17/21/mountains-6118182_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/03/23/17/21/mountains-6118182_640.jpg"
+      },
+      {
+        "id": "pixabay-4420635",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cliff-mountain-sunset-sea-ocean-4420635/",
+        "fotografo": "deceptionpics",
+        "tags": "cliff, nature, mountain, sunset, sea, ocean, island, landscape, early morning",
+        "src": "https://cdn.pixabay.com/photo/2019/08/21/09/17/cliff-4420635_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/08/21/09/17/cliff-4420635_640.jpg"
+      },
+      {
+        "id": "pixabay-2987578",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/girl-mount-agung-smoke-bali-2987578/",
+        "fotografo": "alitdesign",
+        "tags": "volcano, eruption, ash-cloud, smoke, mountain, silhouette, woman, traveler, hiker, outdoor, landscape, nature, sunrise, morning, bali, indonesia, mount-agung, kintamani, dramatic, adventure",
+        "src": "https://cdn.pixabay.com/photo/2017/11/30/04/21/girl-2987578_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/11/30/04/21/girl-2987578_640.jpg"
+      },
+      {
+        "id": "pixabay-970704",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountain-summit-clouds-970704/",
+        "fotografo": "DeltaWorks",
+        "tags": "mountain, ridge, summit, cloudscape, sea-of-cloud, caldera, volcano, trail, path, road, landscape, nature, grassland, highland, sunrise, mist, valley, aso, kumamoto, japan, Japan, Kumamoto, Aso",
+        "src": "https://cdn.pixabay.com/photo/2015/10/04/06/52/mountain-970704_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2015/10/04/06/52/mountain-970704_640.jpg"
+      },
+      {
+        "id": "pixabay-7992161",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/road-mountain-landscape-7992161/",
+        "fotografo": "sanoojck",
+        "tags": "road, mountain, landscape, nature, infrastructure, hill, sky, sunset, curvy, curve, highway, car wallpapers, trip, car",
+        "src": "https://cdn.pixabay.com/photo/2023/05/14/07/36/road-7992161_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2023/05/14/07/36/road-7992161_640.jpg"
+      }
+    ]
+  },
+  "5": {
+    "busca": "light through clouds valley",
+    "candidatas": [
+      {
+        "id": "pixabay-10501308",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/kanas-xinjiang-china-horseman-10501308/",
+        "fotografo": "YaoMuyu",
+        "tags": "kanas, xinjiang, horse, rider, meadow, lake, reflection, mountain, forest, pasture, grassland, valley, peak, sky, cloud, nature, landscape, summer, scenic, outdoor",
+        "src": "https://cdn.pixabay.com/photo/2026/10/01/03/55/03-55-53-147_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/10/01/03/55/03-55-53-147_640.jpg"
+      },
+      {
+        "id": "pixabay-8292685",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-trees-forest-fog-haze-8292685/",
+        "fotografo": "danny51chen",
+        "tags": "mountain, forest, mist, fog, cloud, tree, woodland, landscape, nature, outdoor, hill, evergreen, pine, conifer, moody, green, wilderness, valley, morning, scenic",
+        "src": "https://cdn.pixabay.com/photo/2023/10/04/02/55/mountains-8292685_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2023/10/04/02/55/mountains-8292685_640.jpg"
+      },
+      {
+        "id": "pixabay-8347890",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-landscape-nature-forest-8347890/",
+        "fotografo": "rieracanler",
+        "tags": "mountains, landscape, nature, forest, fog, fall, sunset, landscape, landscape, landscape, landscape, landscape, nature",
+        "src": "https://cdn.pixabay.com/photo/2023/10/28/16/27/mountains-8347890_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2023/10/28/16/27/mountains-8347890_640.jpg"
+      },
+      {
+        "id": "pixabay-10320942",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-nature-landscape-hiking-10320942/",
+        "fotografo": "SkyBlue_777",
+        "tags": "mountains, nature, landscape, hiking, forest, horse, rider, path, meadow, snow, alpine, summit, clouds, sky, summer, horse riding, outdoor, travel, adventure, scenery, pasture",
+        "src": "https://cdn.pixabay.com/photo/2026/06/08/17/16/17-16-45-164_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/06/08/17/16/17-16-45-164_640.jpg"
+      },
+      {
+        "id": "pixabay-10201703",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/landscape-woman-nature-georgia-10201703/",
+        "fotografo": "Moroznaya_Photo",
+        "tags": "landscape, woman, nature, georgia, mountains, woman in pattern, dress, clouds, sky, view, summit, georgian, rock formation, in the mountains, solitary, peaceful, travel, hiking, remote, person",
+        "src": "https://cdn.pixabay.com/photo/2026/03/31/09/57/09-57-22-678_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/03/31/09/57/09-57-22-678_640.jpg"
+      },
+      {
+        "id": "pixabay-7989160",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-appenzell-switzerland-7989160/",
+        "fotografo": "GernotBra",
+        "tags": "mountains, appenzell, switzerland, adventure, freedom, nature, landscape, switzerland, switzerland, switzerland, switzerland, switzerland, nature",
+        "src": "https://cdn.pixabay.com/photo/2023/05/12/19/02/mountains-7989160_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2023/05/12/19/02/mountains-7989160_640.jpg"
+      },
+      {
+        "id": "pixabay-9223041",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-valley-landscape-houses-9223041/",
+        "fotografo": "sergeigussev",
+        "tags": "mountains, valley, landscape, houses, nature, sky, rock, summer, green, alps, clouds, grass, hill, alpine, travel, river, panorama, forest, norway",
+        "src": "https://cdn.pixabay.com/photo/2024/11/25/10/38/mountains-9223041_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2024/11/25/10/38/mountains-9223041_640.jpg"
+      },
+      {
+        "id": "pixabay-6706182",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/alps-mountains-fog-clouds-nature-6706182/",
+        "fotografo": "chriszwettler",
+        "tags": "mountain, fog, mist, cloud, forest, pine, tree, landscape, valley, hill, road, cabin, moody, dramatic, morning, dawn, nature, wilderness, evergreen, alpine",
+        "src": "https://cdn.pixabay.com/photo/2021/10/13/10/55/alps-6706182_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/10/13/10/55/alps-6706182_640.jpg"
+      }
+    ]
+  },
+  "6": {
+    "busca": "calm lake morning",
+    "candidatas": [
+      {
+        "id": "pixabay-5011715",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-water-calm-nature-landscape-5011715/",
+        "fotografo": "JessicaKwok",
+        "tags": "lake, water, calm, nature, landscape, reflection, blue calm, lake, lake, lake, water, calm, calm, calm, nature, nature, nature, nature, nature, landscape",
+        "src": "https://cdn.pixabay.com/photo/2020/04/07/01/30/lake-5011715_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/04/07/01/30/lake-5011715_640.jpg"
+      },
+      {
+        "id": "pixabay-6208614",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-sunrise-sunset-bavaria-6208614/",
+        "fotografo": "fleglsebastian7",
+        "tags": "lake, paddleboard, sup, stand-up-paddle, sunset, sunrise, golden-hour, silhouette, water, reflection, outdoor, nature, summer, travel, recreation, calm, evening, morning, shoreline, backlight",
+        "src": "https://cdn.pixabay.com/photo/2021/04/26/10/48/lake-6208614_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2021/04/26/10/48/lake-6208614_640.jpg"
+      },
+      {
+        "id": "pixabay-2506378",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/italy-mountains-boat-lake-water-2506378/",
+        "fotografo": "12019",
+        "tags": "mountain, lake, boat, dock, reflection, alpine, landscape, turquoise, water, sunrise, morning, forest, peak, travel, nature, scenic, calm, person, wooden, italy",
+        "src": "https://cdn.pixabay.com/photo/2017/07/15/12/43/italy-2506378_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/07/15/12/43/italy-2506378_640.jpg"
+      },
+      {
+        "id": "pixabay-7414288",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/windows-lake-constance-sunrise-lake-7414288/",
+        "fotografo": "Paale",
+        "tags": "windows, lake constance, sunrise, nature, lake, early morning, dawn",
+        "src": "https://cdn.pixabay.com/photo/2022/08/27/11/31/windows-7414288_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/08/27/11/31/windows-7414288_640.jpg"
+      },
+      {
+        "id": "pixabay-4562797",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/water-tomorrow-reflection-nature-4562797/",
+        "fotografo": "schauhi",
+        "tags": "water, tomorrow, reflection, nature, sunrise, landscape, heaven, lake, quiet, lovely, reflections",
+        "src": "https://cdn.pixabay.com/photo/2019/10/20/06/29/water-4562797_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/10/20/06/29/water-4562797_640.jpg"
+      },
+      {
+        "id": "pixabay-4469102",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/landscape-nature-clouds-the-water-4469102/",
+        "fotografo": "AlainAudet",
+        "tags": "landscape, nature, clouds, the water, lake, scenic, trees, mood, sky, morning, fall, environment, atmospheric, natural, colors, reflections, quebec, canada, morning, morning, morning, morning, morning, canada, canada",
+        "src": "https://cdn.pixabay.com/photo/2019/09/11/15/56/landscape-4469102_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/09/11/15/56/landscape-4469102_640.jpg"
+      },
+      {
+        "id": "pixabay-4599826",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lake-morning-sunrise-water-mist-4599826/",
+        "fotografo": "ajs1980518",
+        "tags": "lake, morning, sunrise, water mist, nature, water, reflections, pond, peaceful, scenery, landscape, beautiful",
+        "src": "https://cdn.pixabay.com/photo/2019/11/03/23/20/lake-4599826_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/11/03/23/20/lake-4599826_640.jpg"
+      },
+      {
+        "id": "pixabay-1043221",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/pond-surface-lake-day-light-1043221/",
+        "fotografo": "lhotsky",
+        "tags": "lake, pond, mist, fog, sunlight, reflection, water, surface, tree, branch, leaf, silhouette, forest, morning, dawn, nature, calm, tranquil, backlit, outdoor",
+        "src": "https://cdn.pixabay.com/photo/2015/11/14/14/21/nature-1043221_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2015/11/14/14/21/nature-1043221_640.jpg"
+      }
+    ]
+  },
+  "7": {
+    "busca": "mountain path sunrise",
+    "candidatas": [
+      {
+        "id": "pixabay-5649827",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountain-sunrise-sun-clouds-alpine-5649827/",
+        "fotografo": "zapCulture",
+        "tags": "mountain, sunrise, sun, nature, clouds, alpine, weather, freedom, hiking, people, Germany, Bavaria, Obermaiselstein",
+        "src": "https://cdn.pixabay.com/photo/2020/10/12/19/10/mountain-5649827_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/10/12/19/10/mountain-5649827_640.jpg"
+      },
+      {
+        "id": "pixabay-970704",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountain-summit-clouds-970704/",
+        "fotografo": "DeltaWorks",
+        "tags": "mountain, ridge, summit, cloudscape, sea-of-cloud, caldera, volcano, trail, path, road, landscape, nature, grassland, highland, sunrise, mist, valley, aso, kumamoto, japan, Japan, Kumamoto, Aso",
+        "src": "https://cdn.pixabay.com/photo/2015/10/04/06/52/mountain-970704_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2015/10/04/06/52/mountain-970704_640.jpg"
+      },
+      {
+        "id": "pixabay-1145525",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/person-human-child-girl-toboggan-1145525/",
+        "fotografo": "Pezibear",
+        "tags": "child, girl, sledge, sled, winter, snow, snowfall, cold, outdoor, mountain, forest, path, twilight, scarf, beanie, coat, boot, play, alpine, wooden",
+        "src": "https://cdn.pixabay.com/photo/2016/01/17/20/23/person-1145525_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/01/17/20/23/person-1145525_640.jpg"
+      },
+      {
+        "id": "pixabay-5845320",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/samaria-gorge-path-mountains-trail-5845320/",
+        "fotografo": "fietzfotos",
+        "tags": "samaria gorge, path, mountains, trail, railing, rocky, wooden fence, bushes, trees, view, mountain range, idyllic, sunset, dusk, evening, evening atmosphere, landscape, nature, crete, greece, samaria gorge, samaria gorge, samaria gorge, samaria gorge, samaria gorge, crete, crete, crete, greece",
+        "src": "https://cdn.pixabay.com/photo/2020/12/19/20/55/samaria-gorge-5845320_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/12/19/20/55/samaria-gorge-5845320_640.jpg"
+      },
+      {
+        "id": "pixabay-7666546",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/winter-winter-landscape-switzerland-7666546/",
+        "fotografo": "Juncala",
+        "tags": "winter, snow, Alps, mountain, mountain landscape, winter landscape, snowy path, wooden fence, hut, chalet, tree, deciduous tree, coniferous forest, sunlight, morning light, dusk, tranquility, nature, frost, valley",
+        "src": "https://cdn.pixabay.com/photo/2022/12/19/21/04/winter-7666546_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/12/19/21/04/winter-7666546_640.jpg"
+      },
+      {
+        "id": "pixabay-2269357",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/broccoli-house-vegetable-food-2269357/",
+        "fotografo": "thommas68",
+        "tags": "broccoli, house, fantasy, surreal, vegetable, home, cottage, path, signpost, mountain, sunset, dark, moody, conceptual, composite, whimsical, dreamlike, landscape, family, adventure",
+        "src": "https://cdn.pixabay.com/photo/2017/04/28/20/23/broccoli-house-2269357_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/04/28/20/23/broccoli-house-2269357_640.jpg"
+      },
+      {
+        "id": "pixabay-4526269",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/bridge-autumn-landscape-nature-4526269/",
+        "fotografo": "johnNaturePhotos",
+        "tags": "lakeside, promenade, walkway, lamppost, streetlamp, waterfront, lake, mountain, sunset, dusk, twilight, cloud, evening, landscape, scenic, tranquil, illumination, railing, path, reflection",
+        "src": "https://cdn.pixabay.com/photo/2019/10/04/18/34/bridge-4526269_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/10/04/18/34/bridge-4526269_640.jpg"
+      },
+      {
+        "id": "pixabay-4948063",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/ricefield-landscape-mountain-4948063/",
+        "fotografo": "hartantomaman",
+        "tags": "ricefield, landscape, mountain, nature, natural",
+        "src": "https://cdn.pixabay.com/photo/2020/03/19/16/58/field-4948063_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/03/19/16/58/field-4948063_640.jpg"
+      }
+    ]
+  }
+}
