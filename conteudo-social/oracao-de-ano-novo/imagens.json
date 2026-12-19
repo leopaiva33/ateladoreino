@@ -902,14 +902,14 @@
   "5.1": {
     "busca": "hourglass sand",
     "escolhida": {
-      "id": "pixabay-5235953",
+      "id": "pixabay-1703330",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/indoor-time-waiting-classic-mood-5235953/",
-      "fotografo": "sunbeamphoto",
-      "fotografo_url": "https://pixabay.com/users/sunbeamphoto-16431709/",
-      "alt": "indoor, time, waiting, classic, mood, white, hourglass, pacific, time, time, time, time, time, waiting, waiting, waiting, hourglass",
-      "src": "https://pixabay.com/get/gc072f2ef9ccecd95c6acbd86debe96a5b47cc0e54ff1f35d323884991fa8b6100e3a7c240b4ca99664da43691746b50c626ea078b5801cd046f5462e14b04e26_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g179e5e6ed81ef64aae1373a15d18854c0b0d64e4b097515876b9543d6a30f4a7acbfc0c4bdedecb099d6dd0c5fec7462a0b866eea163888205e4a41a75d8979b_640.jpg"
+      "pagina": "https://pixabay.com/photos/hourglass-clock-time-deadline-hour-1703330/",
+      "fotografo": "stevepb",
+      "fotografo_url": "https://pixabay.com/users/stevepb-282134/",
+      "alt": "hourglass, sandglass, timer, timepiece, clock, time, countdown, deadline, urgency, schedule, appointment, measurement, reminder, retro, vintage, pink, glass, sand, time-management, still-life",
+      "src": "https://pixabay.com/get/g3e74c778a3d6ff3a6d905f3a776c89af78ed718017e1eb8e68a94b2b93dceb00cc9750d35e07a109292e67c9f40488a6ff248df7caf746461994019886ee9c08_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gaa2b37d521719e38250ea948cd8e9fa7e95f74d19fc7b899429ad9e68451c62108ba7a12a7cc5359d386176f77ee805d379367df70ffe10881e638e17c8fc9ee_640.jpg"
     },
     "candidatas": [
       {
