@@ -16,7 +16,8 @@
       "busca": "wheat field farm morning",
       "titulo": "Leis para *o dia a dia*.",
       "texto": "Depois do Sinai, a Torá fala de trabalho, dívidas, brigas e tribunais (Êxodo 21 a 23).",
-      "isca": "Quem a lei protege?"
+      "isca": "Quem a lei protege?",
+      "foto": "https://cdn.pixabay.com/photo/2021/02/08/22/30/wheat-5996781_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -24,7 +25,8 @@
       "citacao": "O estrangeiro não afligirás, nem o oprimirás; pois estrangeiros fostes na terra do Egito.",
       "ref": "Êxodo 22:21",
       "destaque": "A memória da escravidão *vira compaixão.*",
-      "isca": "Uma palavra hebraica"
+      "isca": "Uma palavra hebraica",
+      "foto": "https://cdn.pixabay.com/photo/2020/02/27/17/55/earth-4885423_1280.jpg"
     },
     {
       "tipo": "texto",
@@ -38,21 +40,24 @@
       "citacao": "Porque isto é o meu sangue, o sangue do Novo Testamento, que é derramado por muitos, para remissão dos pecados.",
       "ref": "Mateus 26:28",
       "destaque": "Jesus ecoa o *sangue da aliança* do Sinai (Êxodo 24:8).",
-      "isca": "Ore agora"
+      "isca": "Ore agora",
+      "foto": "https://cdn.pixabay.com/photo/2020/04/22/22/08/cafe-5080266_1280.jpg"
     },
     {
       "tipo": "oracao",
       "busca": "open book window light",
       "titulo": "Ore agora, com estas palavras",
       "texto": "Senhor, que me tiraste da servidão, faze de mim alguém justo nas coisas pequenas e acolhedor com quem está de fora. Amém.",
-      "isca": "Para este sábado"
+      "isca": "Para este sábado",
+      "foto": "https://cdn.pixabay.com/photo/2017/08/01/11/52/window-2564685_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "hills sunrise path",
       "titulo": "Salve e leia *neste sábado.*",
       "texto": "Envie para quem está lendo Êxodo com você.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2019/03/21/11/23/landscape-4070831_1280.jpg"
     }
   ]
 }

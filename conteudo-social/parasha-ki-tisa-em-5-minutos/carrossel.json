@@ -16,7 +16,8 @@
       "busca": "desert mountain dusk",
       "titulo": "Um bezerro *de ouro*.",
       "texto": "Moisés demora no monte, e o povo pede: “faze-nos deuses que vão adiante de nós” (Êxodo 32:1).",
-      "isca": "Depois da queda"
+      "isca": "Depois da queda",
+      "foto": "https://cdn.pixabay.com/photo/2020/03/26/15/23/death-valley-4970738_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -24,7 +25,8 @@
       "citacao": "…Jeová, o Senhor, Deus misericordioso e piedoso, tardio em iras e grande em beneficência e verdade…",
       "ref": "Êxodo 34:6",
       "destaque": "Depois da queda, Deus *revela quem ele é.*",
-      "isca": "Uma palavra hebraica"
+      "isca": "Uma palavra hebraica",
+      "foto": "https://cdn.pixabay.com/photo/2019/08/21/09/17/cliff-4420635_1280.jpg"
     },
     {
       "tipo": "texto",
@@ -38,21 +40,24 @@
       "citacao": "Porque a lei foi dada por Moisés; a graça e a verdade vieram por Jesus Cristo.",
       "ref": "João 1:17",
       "destaque": "“Graça e verdade”: *um eco de Êxodo 34.*",
-      "isca": "Ore agora"
+      "isca": "Ore agora",
+      "foto": "https://cdn.pixabay.com/photo/2023/05/12/19/02/mountains-7989160_1280.jpg"
     },
     {
       "tipo": "oracao",
       "busca": "calm lake morning",
       "titulo": "Ore agora, com estas palavras",
       "texto": "Senhor, misericordioso e piedoso, obrigado porque tu não desistes de mim quando eu falho. Transforma o meu coração. Amém.",
-      "isca": "Para este sábado"
+      "isca": "Para este sábado",
+      "foto": "https://cdn.pixabay.com/photo/2015/11/14/14/21/nature-1043221_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "mountain path sunrise",
       "titulo": "Salve e leia *neste sábado.*",
       "texto": "Envie para quem está lendo Êxodo com você.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2020/12/19/20/55/samaria-gorge-5845320_1280.jpg"
     }
   ]
 }

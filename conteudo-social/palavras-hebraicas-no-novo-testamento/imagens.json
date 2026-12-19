@@ -227,14 +227,14 @@
   "2.2": {
     "busca": "olive tree hill sunset",
     "escolhida": {
-      "id": "pixabay-4452538",
+      "id": "pixabay-559434",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/field-trees-nature-sunset-4452538/",
-      "fotografo": "Chikilino",
-      "fotografo_url": "https://pixabay.com/users/Chikilino-9126931/",
-      "alt": "field, trees, nature, sunset, wilderness, forest, woods, outdoors, field, field, forest, forest, forest, forest, forest",
-      "src": "https://pixabay.com/get/g44af3ee4815db9a30dafd5050739e40fb988a7d726faea4d62e025f0755f25a9db35052d2c0568cc8ee311afc2b78c7a4b6e4e2252490df2341fc4feae8f1c8a_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gda3914108db63b2254cb019f6955f83636038514e58c358434aaf0c4c8b7bfae8910d0d3fc2395301dd65ee793c6ee55423923f1ebe663dac2ae615cb25e26c2_640.jpg"
+      "pagina": "https://pixabay.com/photos/landscape-tree-sunset-559434/",
+      "fotografo": "losxo",
+      "fotografo_url": "https://pixabay.com/users/losxo-631835/",
+      "alt": "olive-tree, tree, sunset, landscape, hill, countryside, meadow, grass, sky, sunlight, backlit, silhouette, nature, rural, scenic, horizon, valley, dusk, outdoor, panorama",
+      "src": "https://pixabay.com/get/g4389b11e1dd54e3f3ec2c13f7f81f7d4b6bb18adc04471781ba086c731e79222b3ed16c6f11d880eebe25e02117126e9769919c19c28a36a6ff6d3e9b74ed685_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g2cf6cb8328f6a0a026fd8314787d2a53031be60d63ff72bb8268023a94ee7d0a228717ad6a104964e9835fecd3f52d89_640.jpg"
     },
     "candidatas": [
       {
@@ -1127,14 +1127,14 @@
   "5.4": {
     "busca": "garden sunrise dew",
     "escolhida": {
-      "id": "pixabay-10496386",
+      "id": "pixabay-2364624",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/bee-flower-dew-morning-sunny-10496386/",
-      "fotografo": "ms9498",
-      "fotografo_url": "https://pixabay.com/users/ms9498-56517333/",
-      "alt": "bee, flower, dew, morning, sunny, macro, nature, beauty, light, flower background, vibrant, sunset, delicate, beautiful flowers, countryside, wildflower, branch, insect, garden, joyful, flower wallpaper, relaxation, fresh",
-      "src": "https://pixabay.com/get/g5cbde5ec4e2d15f8c3d154613ae11bde360d423660852cb834fa8877ab1e4dec2214c99e47862a25bb9bb3a9427ca14d75a073ae0cd2a042da151ad66476a44f_1280.jpg",
-      "miniatura": "https://pixabay.com/get/ga4c1d18ae405f34b5bbfbd86b7c35cde0077aa239763c49ab61815a58e37be4ed2ad953b7edb197c26635832bc530808258bb3207e6bf55202ddcf51a40f3a33_640.jpg"
+      "pagina": "https://pixabay.com/photos/grass-spiders-web-dew-dawn-2364624/",
+      "fotografo": "Arcaion",
+      "fotografo_url": "https://pixabay.com/users/Arcaion-2057886/",
+      "alt": "grass, meadow, dew, spiderweb, morning, sunrise, mist, nature, summer, field, backlit, sunlight, wildflower, green, outdoor, countryside, tranquil, dawn, plant, garden",
+      "src": "https://pixabay.com/get/g2b23d31420fa7e5ba67892f2e68d4d9fccab1e9a3556694a4cedbd042731dad98507ed6f8ce4779071296382c5546b1c5ccd086c5e431bf1585e83a3ff071a43_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gb54d759e8cbd1c295d26272a90b7bc48073d4b01e2686097e9e0cfb906995bb5c7e3e8d6ed65c0eba09394f2901f0b3aa3ce0ae8f329c3c1b9b0c17536e6b507_640.jpg"
     },
     "candidatas": [
       {
@@ -1202,14 +1202,14 @@
   "6.1": {
     "busca": "olive trees night",
     "escolhida": {
-      "id": "pixabay-1707194",
+      "id": "pixabay-10590655",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/toscana-mood-in-the-evening-1707194/",
-      "fotografo": "kasabubu",
-      "fotografo_url": "https://pixabay.com/users/kasabubu-1559919/",
-      "alt": "tuscany, olive-tree, night, evening, illuminated, historic, architecture, church, chapel, stone, archway, door, italy, landmark, outdoor, blue, shadow, tranquil, mediterranean, moody",
-      "src": "https://pixabay.com/get/gf43caf4e1ca6e4f62b193455438203fa0b3982cb3ddcb069e74d6c81d17029d8c2050eeaf2025f45519339e55a64a93719b9d123ce8ba971380572d6a633dd6b_1280.jpg",
-      "miniatura": "https://pixabay.com/get/gadf9c266c2d42103a5225e83f384fec06c7cfb03978670dcb1c6d5a086bd39fcc93bfd49b7f713ab6bf83680b2f98748fe041b4657e9e85babd27b83769abb68_640.jpg"
+      "pagina": "https://pixabay.com/photos/olives-basket-green-harvest-grass-10590655/",
+      "fotografo": "Engin_Akyurt",
+      "fotografo_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+      "alt": "olive, green olive, harvest, basket, woven basket, fresh, green, fruit, agriculture, food, ingredient, Mediterranean, nature, grass, weave, close-up, olive fruit, plant, picking, rustic",
+      "src": "https://pixabay.com/get/g868dee06e06658972329a7c460180d8e7ddb5cb6f7cf8c97e76b22cdd27d063579660463640e94815258448fb55a4759aaf45cfe8906344744ac7349e7614df4_1280.jpg",
+      "miniatura": "https://pixabay.com/get/ga84f524ac3dd320ca5fca78bebb978782dd4329c7b25ac75b967e40de4fc4ca1828a5c3d2b4cd0b3486cbb791e4eaaba9e41036d876c0440ee457fe6b3620bd8_640.jpg"
     },
     "candidatas": [
       {
@@ -1577,14 +1577,14 @@
   "8.1": {
     "busca": "sunlight through window plants",
     "escolhida": {
-      "id": "pixabay-1867663",
+      "id": "pixabay-7209119",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/kitchen-tap-sink-faucet-furniture-1867663/",
-      "fotografo": "Pexels",
-      "fotografo_url": "https://pixabay.com/users/Pexels-2286921/",
-      "alt": "kitchen, sink, faucet, countertop, plant, houseplant, potted-plant, interior, home, indoors, stainless-steel, modern, dark, moody, green, leaf, sunlight, window, domestic, decor",
-      "src": "https://pixabay.com/get/gd65f28a0f6107400d2103ef5a94667df0d5834b5b99f4f8eebd4e29589ec3a236e7f22b020efe35536b0d588861de92bd39f0ec6b72642b417df17796af407cd_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g19b0c4773152468e8d04b2a6b80ab83284595971aa593ac92fb9dd1bc05c46e7b52e65b2e4269e5d5afed0b6477cf773693fffb952bd5a28ca72f926b7202088_640.jpg"
+      "pagina": "https://pixabay.com/photos/window-flower-pots-potted-plants-7209119/",
+      "fotografo": "Kranich17",
+      "fotografo_url": "https://pixabay.com/users/Kranich17-11197573/",
+      "alt": "window, flower pots, potted plants, plants, window sill, outlook, nature, insight, to water",
+      "src": "https://pixabay.com/get/gc93d6cbc29492a72c1b5ca8ab4bc673b4779787db09b33991b941bed05af69f9885fe2650309dabaaba7ba196a6afbfd701b3262b8a67b2e7944d5d50c905ecc_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g3b51e4ee1c5100dfa8c52e193d3765e61dba86cf9a3cf7ee960b8befc02597357d1b616ad5c81b287be72a957588ca2d481d19749f492db3b66eb9b0b19aa361_640.jpg"
     },
     "candidatas": [
       {

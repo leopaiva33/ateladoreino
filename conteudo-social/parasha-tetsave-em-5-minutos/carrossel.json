@@ -16,7 +16,8 @@
       "busca": "oil lamp flame dark",
       "titulo": "Uma lâmpada *que não se apaga*.",
       "texto": "Azeite puro de oliveira, para as lâmpadas arderem continuamente (Êxodo 27:20).",
-      "isca": "Depois, as vestes"
+      "isca": "Depois, as vestes",
+      "foto": "https://cdn.pixabay.com/photo/2018/11/16/17/26/diya-3819887_1280.jpg"
     },
     {
       "tipo": "versiculo",
@@ -24,7 +25,8 @@
       "citacao": "Assim, Arão levará os nomes dos filhos de Israel no peitoral do juízo sobre o seu coração, quando entrar no santuário, para memória diante do Senhor continuamente.",
       "ref": "Êxodo 28:29",
       "destaque": "Cada nome *levado diante de Deus.*",
-      "isca": "Uma palavra hebraica"
+      "isca": "Uma palavra hebraica",
+      "foto": "https://cdn.pixabay.com/photo/2026/01/23/12/15/jewellery-10084336_1280.jpg"
     },
     {
       "tipo": "texto",
@@ -38,21 +40,24 @@
       "citacao": "Portanto, pode também salvar perfeitamente os que por ele se chegam a Deus, vivendo sempre para interceder por eles.",
       "ref": "Hebreus 7:25",
       "destaque": "Jesus, o sumo sacerdote que *intercede sempre.*",
-      "isca": "Ore agora"
+      "isca": "Ore agora",
+      "foto": "https://cdn.pixabay.com/photo/2020/05/12/10/16/sunrise-5162263_1280.jpg"
     },
     {
       "tipo": "oracao",
       "busca": "candle window evening",
       "titulo": "Ore agora, com estas palavras",
       "texto": "Senhor Jesus, obrigado porque tu intercedes por nós. Ensina-me a levar diante de ti, todos os dias, os nomes de quem eu amo. Amém.",
-      "isca": "Para este sábado"
+      "isca": "Para este sábado",
+      "foto": "https://cdn.pixabay.com/photo/2023/06/12/00/11/smartphone-8057248_1280.jpg"
     },
     {
       "tipo": "final",
       "busca": "olive trees sunrise",
       "titulo": "Salve e leia *neste sábado.*",
       "texto": "Envie para quem está lendo Êxodo com você.",
-      "rodape": "Texto completo: ateladoreino.com · link na bio"
+      "rodape": "Texto completo: ateladoreino.com · link na bio",
+      "foto": "https://cdn.pixabay.com/photo/2023/04/15/14/21/bird-7927829_1280.jpg"
     }
   ]
 }
