@@ -1,0 +1,179 @@
+{
+  "slug": "jesus-era-judeu",
+  "arte": "public/images/posts/jesus-era-judeu.png",
+  "miniatura": {
+    "titulo": "JESUS ERA JUDEU?",
+    "subtitulo": "o que isso muda"
+  },
+  "secoes": [
+    {
+      "titulo": "Abertura",
+      "cenas": [
+        {
+          "tipo": "arte",
+          "titulo": "Jesus era judeu?",
+          "subtitulo": "o que isso muda na leitura",
+          "busca": "stone road hills sunset",
+          "peso": 2
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "Livro da geração de Jesus Cristo, Filho de Davi, Filho de Abraão.",
+          "ref": "Mateus 1:1",
+          "busca": "old parchment texture"
+        }
+      ]
+    },
+    {
+      "titulo": "O que os evangelhos mostram",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "E, quando os oito dias foram cumpridos para circuncidar o menino, foi-lhe dado o nome de Jesus…",
+          "ref": "Lucas 2:21",
+          "busca": "olive grove morning"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "A vida judaica de Jesus",
+          "itens": [
+            "Circuncidado ao oitavo dia",
+            "Peregrino nas festas",
+            "Na sinagoga, no sábado",
+            "Chamado de Rabi"
+          ],
+          "busca": "old stone wall texture warm",
+          "numerar": false
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "E, chegando a Nazaré, onde fora criado, entrou num dia de sábado, segundo o seu costume, na sinagoga e levantou-se para ler.",
+          "ref": "Lucas 4:16",
+          "busca": "galilee hills"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Deus enviou seu Filho, nascido de mulher, nascido sob a lei…",
+          "ref": "Gálatas 4:4",
+          "busca": "desert hills dawn"
+        }
+      ]
+    },
+    {
+      "titulo": "Costumes que passam despercebidos",
+      "cenas": [
+        {
+          "tipo": "versiculo",
+          "citacao": "…tocou a orla da sua veste…",
+          "ref": "Mateus 9:20",
+          "busca": "linen fabric texture"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Tsitsit: as franjas que lembravam os mandamentos (Números 15:38-39).",
+          "busca": "woven wool threads"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Ouve, Israel, o Senhor, nosso Deus, é o único Senhor.",
+          "ref": "Marcos 12:29",
+          "busca": "sunrise over desert"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Talitá cumi: Menina, levanta-te (Marcos 5:41).",
+          "busca": "lake galilee morning"
+        }
+      ]
+    },
+    {
+      "titulo": "O que isso muda na leitura",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "O que muda",
+          "itens": [
+            "O Antigo Testamento é a Bíblia de Jesus",
+            "Fariseus: debates entre judeus",
+            "As festas ganham sentido",
+            "Nada de ler contra os judeus"
+          ],
+          "busca": "ancient stone ruins"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "E, começando por Moisés e por todos os profetas, explicava-lhes o que dele se achava em todas as Escrituras.",
+          "ref": "Lucas 24:27",
+          "busca": "dirt road evening hills"
+        },
+        {
+          "tipo": "versiculo",
+          "citacao": "…Varões irmãos, eu sou fariseu, filho de fariseu!…",
+          "ref": "Atos 23:6",
+          "busca": "old city stone street"
+        }
+      ]
+    },
+    {
+      "titulo": "O que não muda",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Contexto não é obrigação.",
+          "busca": "olive tree field"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Entender o contexto não troca a fé. Aprofunda a leitura.",
+          "busca": "open book light"
+        }
+      ]
+    },
+    {
+      "titulo": "Como começar a ler com esse olhar",
+      "cenas": [
+        {
+          "tipo": "lista",
+          "titulo": "Para começar",
+          "itens": [
+            "Vá ao texto citado",
+            "Repare nas festas e nos dias",
+            "Acompanhe a Torá semana a semana"
+          ],
+          "busca": "reading lamp desk"
+        }
+      ]
+    },
+    {
+      "titulo": "Oração final",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Senhor Jesus, obrigado por teres vindo como um de nós, numa família, num povo e numa história.",
+          "busca": "hills sunset golden"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Abre os meus olhos para ler as Escrituras como tu as lias. Amém.",
+          "busca": "oil lamp flame"
+        }
+      ]
+    },
+    {
+      "titulo": "Encerramento",
+      "cenas": [
+        {
+          "tipo": "texto",
+          "texto": "Plano de leitura da Bíblia 2027 grátis: link na descrição.",
+          "busca": "wooden table morning light",
+          "peso": 4
+        },
+        {
+          "tipo": "arte",
+          "busca": "hills dusk landscape calm",
+          "peso": 10
+        }
+      ]
+    }
+  ]
+}
