@@ -16,6 +16,10 @@ Leia antes: `.claude/guia-da-marca.md` (temas e limites da marca) e a pauta atua
 - Agrupe por assunto. Os grupos atuais giram em torno de: oração; ler e estudar a Bíblia;
   contexto judaico (Torá, parashá da semana, festas bíblicas, palavras hebraicas); Jesus e os
   evangelhos; avivamentos e história da igreja; esperança nas provações; Salmos; família.
+- Equilibre o mês pelos **pilares editoriais** do guia da marca (35% estudos e contexto,
+  25% Torá e raízes judaicas, 15% Jesus e NT, 10% profecias, 10% vida cristã, 5% história e
+  avivamento). Os pesos orientam, não obrigam: uma busca forte ou uma data do ano pode
+  pesar mais. Anote o pilar na coluna "Grupo" quando não for óbvio.
 - Para cada grupo, defina o **artigo principal** (o mais completo, que responde à busca
   mais ampla, como "como orar") e os **artigos de apoio** (buscas mais específicas, como
   "oração da manhã"). Grupo sem artigo principal é a primeira lacuna a fechar.

@@ -15,6 +15,20 @@ Entregue em `conteudo-social/<slug-do-artigo>/`:
 Modelo completo e aprovado: `.claude/skills/carrossel-instagram/exemplo-carrossel.json`
 (oração de gratidão). Abra-o antes de escrever.
 
+## Série, pilar e o que ensinar
+- Antes de escrever, defina a **série** e o **pilar** do carrossel (tabela "Linha
+  editorial" em `.claude/skills/redes-sociais/instagram.md`) e anote os dois no topo do
+  `carrossel.md`. Quando a série for o benefício, ela pode ser o `chapeu` da capa
+  ("O Mundo de Jesus", "Você Sabia?").
+- Cada carrossel ensina pelo menos **um contexto** do artigo (costume, palavra original,
+  lugar, época) que o leitor não sabia. Se o artigo é devocional, procure esse contexto
+  nele; se não houver, um slide com o contexto da passagem principal resolve.
+- Escreva para dois leitores: o iniciante entende cada slide sem saber teologia; quem já
+  estuda encontra a referência e o detalhe. Termo hebraico ou grego vem sempre explicado
+  em poucas palavras.
+- Tradição judaica (Talmude, Mishná) aparece como tradição, com a época, nunca como texto
+  bíblico (veja "Regras bíblicas" no guia).
+
 ## Como prender a atenção (sem ferir o guia)
 - **Capa = gancho.** Um título curto que dá vontade de deslizar, com uma palavra
   em destaque (`*simples*`); um selo (`chapeu`) com o formato ou o benefício
