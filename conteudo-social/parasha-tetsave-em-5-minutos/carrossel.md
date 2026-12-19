@@ -14,7 +14,7 @@ Série: Entendendo a Torá · Pilar: Torá e raízes judaicas
 ## Slide 2 (texto)
 
 - **titulo:** Uma lâmpada *que não se apaga*.
-- **texto:** Azeite puro de oliveira, para as lâmpadas arderem continuamente (Êxodo 27:20).
+- **texto:** Azeite puro de oliveiras, para as lâmpadas arderem continuamente (Êxodo 27:20).
 - **isca:** Depois, as vestes
 
 ## Slide 3 (versiculo)
@@ -27,7 +27,7 @@ Série: Entendendo a Torá · Pilar: Torá e raízes judaicas
 ## Slide 4 (texto)
 
 - **titulo:** Tamid: *continuamente*.
-- **texto:** A lâmpada, o incenso e os nomes no coração: tudo “sempre”, de manhã e à tarde.
+- **texto:** A lâmpada, o incenso e os nomes no coração: tudo “sempre”, todos os dias.
 - **isca:** E onde está Jesus?
 
 ## Slide 5 (versiculo)
@@ -51,7 +51,7 @@ Série: Entendendo a Torá · Pilar: Torá e raízes judaicas
 
 ## Legenda
 
-Por quem você vai orar todos os dias nesta semana? Escreva o primeiro nome nos comentários.
+Por quem você vai orar todos os dias nesta semana? Conte nos comentários, sem citar nomes.
 
 Envie para alguém por quem você ora.
 

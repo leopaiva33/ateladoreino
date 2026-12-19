@@ -14,7 +14,7 @@ Série: Entendendo a Torá · Pilar: Torá e raízes judaicas
 ## Slide 2 (texto)
 
 - **titulo:** Leis para *o dia a dia*.
-- **texto:** Depois do Sinai, a Torá fala de trabalho, dívidas, brigas e tribunais (Êxodo 21 a 23).
+- **texto:** Depois dos Dez Mandamentos, a Torá fala de trabalho, dívidas, brigas e tribunais (Êxodo 21 a 23).
 - **isca:** Quem a lei protege?
 
 ## Slide 3 (versiculo)
@@ -34,7 +34,7 @@ Série: Entendendo a Torá · Pilar: Torá e raízes judaicas
 
 - **citacao:** Porque isto é o meu sangue, o sangue do Novo Testamento, que é derramado por muitos, para remissão dos pecados.
 - **ref:** Mateus 26:28
-- **destaque:** Jesus ecoa o *sangue da aliança* do Sinai (Êxodo 24:8).
+- **destaque:** Testamento, aqui, é aliança: Jesus ecoa o *sangue do concerto* (Êxodo 24:8).
 - **isca:** Ore agora
 
 ## Slide 6 (oracao)

@@ -27,14 +27,14 @@ Série: Entendendo a Torá · Pilar: Torá e raízes judaicas
 ## Slide 4 (texto)
 
 - **titulo:** Chesed: *amor leal*.
-- **texto:** A bondade de quem é fiel à aliança, mesmo quando o outro falhou.
+- **texto:** Em Êxodo 34:6, “beneficência” é chesed: a bondade de quem é fiel à aliança, mesmo quando o outro falhou.
 - **isca:** E onde está Jesus?
 
 ## Slide 5 (versiculo)
 
 - **citacao:** Porque a lei foi dada por Moisés; a graça e a verdade vieram por Jesus Cristo.
 - **ref:** João 1:17
-- **destaque:** “Graça e verdade”: *um eco de Êxodo 34.*
+- **destaque:** Muitos leem em “graça e verdade” *um eco de Êxodo 34.*
 - **isca:** Ore agora
 
 ## Slide 6 (oracao)

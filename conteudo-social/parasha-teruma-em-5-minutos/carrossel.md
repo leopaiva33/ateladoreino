@@ -40,7 +40,7 @@ Série: Entendendo a Torá · Pilar: Torá e raízes judaicas
 ## Slide 6 (oracao)
 
 - **titulo:** Ore agora, com estas palavras
-- **texto:** Senhor, obrigado por quereres habitar no meio do teu povo. Recebe o que eu tenho, com alegria, e faze de mim um lugar onde tu habitas. Amém.
+- **texto:** Senhor, obrigado por quereres habitar no meio do teu povo. Recebe o que eu tenho e faze de mim um lugar onde tu habitas. Amém.
 - **isca:** Para este sábado
 
 ## Slide 7 (final)

@@ -2,14 +2,14 @@
   "1.1": {
     "busca": "old blank paper sunlight desk",
     "escolhida": {
-      "id": "pixabay-1891732",
+      "id": "pixabay-792125",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/pencil-notebook-crumpled-paper-1891732/",
-      "fotografo": "congerdesign",
-      "fotografo_url": "https://pixabay.com/users/congerdesign-509903/",
-      "alt": "pencil, eraser, notebook, spiral-notebook, graph-paper, crumpled-paper, paper-ball, writing, stationery, school, education, office, blank, closeup, yellow, desk, draft, mistake, editing, idea",
-      "src": "https://pixabay.com/get/gba921c9256f00111f09d4425166c3abd86b76c92e0c8b2bb348f1f446d6fd353aae554089a40d654db522bd0860b48bf7b8b78f2bdec811f43af0402ddc38650_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g203f1077dfb80e692e26bd10fa17b204b2592d816c6b31349ee35aaff7a14e52afb256788bebbeb580765dfec5c3f5d077828d756c44c5fb29c3c1ab61208656_640.jpg"
+      "pagina": "https://pixabay.com/photos/blank-paper-pen-coffee-work-792125/",
+      "fotografo": "olkbp",
+      "fotografo_url": "https://pixabay.com/users/olkbp-1013994/",
+      "alt": "blank, paper, pen, coffee, notepad, workspace, desk, wooden, table, copy-space, mockup, stationery, writing, cup, beverage, autumn, berry, leaf, rustic, white",
+      "src": "https://pixabay.com/get/g16d959fc6d4475409711795b86e9251a3ac722b4b120969293c62f5f472f7fd0065777fc830331b08572e1fd17c448002c588c985ea3e34892e716f804c6fc0d_1280.jpg",
+      "miniatura": "https://pixabay.com/get/g643a63eb62fdead952470bf2dca5fff44995c5b43e26047687d758a4ea575702f77677976e9e00585de5b0c0bd54d192_640.jpg"
     },
     "candidatas": [
       {
@@ -902,14 +902,14 @@
   "5.1": {
     "busca": "olive oil jar",
     "escolhida": {
-      "id": "pixabay-1694688",
+      "id": "pixabay-1475223",
       "banco": "Pixabay",
-      "pagina": "https://pixabay.com/photos/homemade-italy-mediterranean-1694688/",
-      "fotografo": "SeppH",
-      "fotografo_url": "https://pixabay.com/users/SeppH-1859049/",
-      "alt": "sun-dried-tomato, preserve, jar, olive-oil, garlic, basil, homemade, mediterranean, italian, pickled, tomato, glass, lid, kitchen, food, ingredient, herb, garden, canning, infused-oil",
-      "src": "https://pixabay.com/get/g1074913b7aba040be64c4f87c5705682a279e842a6a7aca55c15ca7e7b7f1ef54d5001325e79b17eef2ca9e6689ad9248d676d07f06b468d77ae26940ea51337_1280.jpg",
-      "miniatura": "https://pixabay.com/get/g45afbc70adc305d4440de2d3199cd33c463a23b445be29df6a66a6bf731a3347057ba926a693db0d89daa34cb0137a48f92e1bc9515fd31f28e57612340bea1b_640.jpg"
+      "pagina": "https://pixabay.com/photos/food-grapes-onion-olive-oil-1475223/",
+      "fotografo": "DanielaElenaTentis",
+      "fotografo_url": "https://pixabay.com/users/DanielaElenaTentis-2743349/",
+      "alt": "still-life, food, apple, grape, onion, garlic, walnut, olive-oil, jar, pepper-paste, cutting-board, wooden-spoon, wooden-fork, kitchen, rustic, harvest, autumn, fresh, vegetarian, organic",
+      "src": "https://pixabay.com/get/g5fc4deb11418bf4a298cbf73e00c85e95e75ec3febe49f338d55b299635dbbcb9007e54d3a67b9c8274d730949d62045eb252dc6f6284f57dc783dc3df1307dd_1280.jpg",
+      "miniatura": "https://pixabay.com/get/gc1591a957b7df39390bd262d8df24164d6ca3bcb5e81ffad4d156292a086e22d745d64830e635d3401d0f2bc64db2d868c16ffff3633fb030b17b96f14e4cb99_640.jpg"
     },
     "candidatas": [
       {
