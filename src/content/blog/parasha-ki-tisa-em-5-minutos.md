@@ -16,18 +16,18 @@ Esta é a série **A parashá da semana em 5 minutos**: toda sexta-feira, a por�
 
 ## O que acontece em Ki Tisa
 
-- **Meio siclo por pessoa.** Na contagem do povo, cada um dá "a metade de um siclo" (Êxodo 30:13), rico ou pobre, o mesmo valor.
+- **Meio siclo por pessoa.** Na contagem do povo, cada um dá "a metade de um siclo" (Êxodo 30:13), rico ou pobre, o mesmo valor (Êxodo 30:15).
 - **Um artesão cheio do Espírito.** Deus escolhe Bezalel para fazer o tabernáculo e diz: "o enchi do Espírito de Deus, de sabedoria, e de entendimento, e de ciência em todo artifício" (Êxodo 31:3).
 - **O sábado como sinal.** "Certamente guardareis meus sábados, porquanto isso é um sinal entre mim e vós" (Êxodo 31:13).
 - **O bezerro de ouro.** Moisés demora no monte, e o povo pede a Arão: "faze-nos deuses que vão adiante de nós" (Êxodo 32:1). O ouro vira um bezerro de fundição (Êxodo 32:4). Moisés desce, quebra as tábuas, e a narrativa mostra que o pecado trouxe consequências duras.
-- **A intercessão.** Moisés ora pelo povo, chega a pedir "risca-me, peço-te, do teu livro" (Êxodo 32:32), e Deus desiste do castigo que tinha anunciado (Êxodo 32:14).
+- **A intercessão.** Moisés intercede, e Deus desiste do castigo que tinha anunciado (Êxodo 32:14). Mais tarde, Moisés chega a pedir: "risca-me, peço-te, do teu livro" (Êxodo 32:32).
 - **A glória e as novas tábuas.** Moisés pede: "Rogo-te que me mostres a tua glória" (Êxodo 33:18). Deus manda lavrar duas tábuas novas (Êxodo 34:1), passa diante dele e proclama o seu nome. Quando Moisés desce, a pele do seu rosto resplandece (Êxodo 34:29).
 
 ## Uma palavra hebraica: chesed
 
 Quando Deus passa diante de Moisés, ele proclama: "Jeová, o Senhor, Deus misericordioso e piedoso, tardio em iras e grande em beneficência e verdade" (Êxodo 34:6). A palavra traduzida por "beneficência" é *chesed* (חֶסֶד).
 
-*Chesed* é o amor leal, a bondade de quem é fiel a uma aliança mesmo quando o outro falhou. Não é um sentimento passageiro: é compromisso. A tradição judaica chama esta passagem de "os treze atributos de misericórdia" e a recita nas orações de perdão, sobretudo nos dias que vão do Ano Novo judaico ao Dia da Expiação.
+*Chesed* é o amor leal, a bondade de quem é fiel a uma aliança mesmo quando o outro falhou. Não é um sentimento passageiro: é compromisso. A tradição judaica, já no Talmude (Rosh Hashaná 17b), chama esta passagem de "os treze atributos de misericórdia" e a recita nas orações de perdão, sobretudo nos dias que vão do Ano Novo judaico ao Dia da Expiação.
 
 Repare no momento em que Deus revela o seu nome desse jeito: logo depois do bezerro de ouro. O povo tinha quebrado a aliança, e a resposta de Deus é mostrar quem ele é.
 
@@ -35,7 +35,7 @@ Repare no momento em que Deus revela o seu nome desse jeito: logo depois do beze
 
 O Evangelho de João descreve Jesus com palavras que lembram Êxodo 34: "E o Verbo se fez carne e habitou entre nós, e vimos a sua glória, como a glória do Unigênito do Pai, cheio de graça e de verdade" (João 1:14). Muitos estudiosos veem em "graça e verdade" um eco de "beneficência e verdade", e logo depois João cita Moisés: "a lei foi dada por Moisés; a graça e a verdade vieram por Jesus Cristo" (João 1:17).
 
-Moisés pediu para ver a glória de Deus; para a fé cristã, essa glória é vista no rosto de Jesus. Paulo retoma o rosto resplandecente de Moisés e diz que todos nós, "com cara descoberta, refletindo, como um espelho, a glória do Senhor, somos transformados de glória em glória" (2 Coríntios 3:18). É uma leitura cristã do texto, que não precisa diminuir Moisés: ela parte dele.
+Moisés pediu para ver a glória de Deus; para a fé cristã, essa glória é vista "na face de Jesus Cristo" (2 Coríntios 4:6). Paulo retoma o rosto resplandecente de Moisés e diz que todos nós, "com cara descoberta, refletindo, como um espelho, a glória do Senhor, somos transformados de glória em glória" (2 Coríntios 3:18). É uma leitura cristã do texto, que não precisa diminuir Moisés: ela parte dele.
 
 ## Para a vida
 
@@ -65,7 +65,7 @@ Para continuar: leia [o que a Bíblia diz sobre perdão](/blog/o-que-a-biblia-di
 ## Referências
 
 - Êxodo 30:11 a 34:35
-- Êxodo 30:12-13; 31:3; 31:13; 32:1; 32:4; 32:14; 32:19; 32:32; 33:18; 34:1; 34:6-7; 34:29
+- Êxodo 30:12-13; 30:15; 31:3; 31:13; 32:1; 32:4; 32:14; 32:19; 32:32; 33:18; 34:1; 34:6-7; 34:29
 - 1 Reis 18:1-39
 - João 1:14; 1:17
-- 2 Coríntios 3:18
+- 2 Coríntios 3:18; 4:6

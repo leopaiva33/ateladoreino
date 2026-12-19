@@ -18,23 +18,23 @@ Esta é a série **A parashá da semana em 5 minutos**: toda sexta-feira, a por�
 
 Depois das leis da aliança, a Torá muda de assunto: agora é uma obra de construção, com medidas, materiais e peças.
 
-- **Uma oferta do coração.** "Fala aos filhos de Israel que me tragam uma oferta alçada; de todo homem cujo coração se mover voluntariamente, dele tomareis a minha oferta alçada" (Êxodo 25:2). Ouro, prata, bronze, tecidos, peles, azeite e pedras.
+- **Uma oferta do coração.** "Fala aos filhos de Israel que me tragam uma oferta alçada; de todo homem cujo coração se mover voluntariamente, dele tomareis a minha oferta alçada" (Êxodo 25:2). Ouro, prata, cobre, tecidos, peles, azeite e pedras.
 - **O motivo de tudo.** "E me farão um santuário, e habitarei no meio deles" (Êxodo 25:8).
 - **A arca e o propiciatório.** Uma caixa de madeira coberta de ouro, com a tampa chamada propiciatório e dois querubins. É ali que Deus diz: "virei a ti e falarei contigo" (Êxodo 25:22).
 - **A mesa e o castiçal.** Sobre a mesa ficam os pães "perante a minha face continuamente" (Êxodo 25:30), e o castiçal de ouro batido ilumina o lugar (Êxodo 25:31).
-- **A tenda e o átrio.** Cortinas de linho, tábuas, o altar de bronze e o pátio em volta (Êxodo 26 e 27).
+- **A tenda e o átrio.** Cortinas de linho, tábuas, o altar de cobre e o pátio em volta (Êxodo 26 e 27).
 
 ## Uma palavra hebraica: teruma
 
 A ARC traduz *teruma* por "oferta alçada". A palavra vem de uma raiz hebraica que quer dizer "levantar": é aquilo que a pessoa separa e eleva para Deus.
 
-E repare na condição: só de quem tiver o coração disposto. O primeiro lugar de habitação de Deus no meio do povo foi construído com doações voluntárias, nenhuma delas cobrada. Mais tarde, Paulo escreve no mesmo espírito: "Cada um contribua segundo propôs no seu coração, não com tristeza ou por necessidade; porque Deus ama ao que dá com alegria" (2 Coríntios 9:7).
+E repare na condição: só de quem tiver o coração disposto. As ofertas pedidas em Teruma eram voluntárias: só de quem tivesse o coração disposto. Mais tarde, Paulo escreve no mesmo espírito: "Cada um contribua segundo propôs no seu coração, não com tristeza ou por necessidade; porque Deus ama ao que dá com alegria" (2 Coríntios 9:7).
 
 ## Onde Jesus aparece nesta história
 
 O centro da porção é a frase "habitarei no meio deles". O Evangelho de João a retoma ao falar de Jesus: "E o Verbo se fez carne e habitou entre nós, e vimos a sua glória" (João 1:14). No grego, o verbo traduzido por "habitou" vem da palavra "tenda": literalmente, ele "armou a sua tenda" entre nós. Muitos leitores veem aqui um eco do tabernáculo.
 
-A carta aos Hebreus também lê o tabernáculo como "exemplar e sombra das coisas celestiais" e lembra a ordem dada a Moisés: "faze tudo conforme o modelo que, no monte, se te mostrou" (Hebreus 8:5). Para a fé cristã, a tenda do deserto aponta para Jesus; o judaísmo, por sua vez, lê o tabernáculo como sinal da presença de Deus com Israel, a *Shechiná*.
+A carta aos Hebreus também lê o tabernáculo como "exemplar e sombra das coisas celestiais" e lembra a ordem dada a Moisés: "faze tudo conforme o modelo que, no monte, se te mostrou" (Hebreus 8:5). Para a fé cristã, a tenda do deserto aponta para Jesus; o judaísmo, por sua vez, lê o tabernáculo como sinal da presença de Deus com Israel, a *Shechiná*, termo da tradição rabínica, da mesma raiz de "habitarei" (*veshachanti*, Êxodo 25:8).
 
 ## Para a vida
 

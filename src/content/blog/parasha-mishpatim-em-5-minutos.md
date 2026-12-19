@@ -30,11 +30,11 @@ Depois do trovão do Sinai, a Torá desce aos detalhes da vida comum: trabalho, 
 
 Repare na razão que a porção dá para cuidar do estrangeiro: "vós conheceis o coração do estrangeiro, pois fostes estrangeiros na terra do Egito" (Êxodo 23:9). A memória da escravidão vira compaixão.
 
-A resposta do povo também chama a atenção. Em hebraico, "faremos e obedeceremos" é *na'aseh venishma*, literalmente "faremos e ouviremos". A tradição judaica gosta de comentar a ordem: primeiro o compromisso de fazer, depois o entendimento.
+A resposta do povo também chama a atenção. Em hebraico, "faremos e obedeceremos" é *na'aseh venishma*, literalmente "faremos e ouviremos". O Talmude (Shabat 88a), compilado séculos depois, comenta a ordem: primeiro o compromisso de fazer, depois o entendimento.
 
 ## Onde Jesus aparece nesta história
 
-A porção tem a famosa frase "olho por olho, dente por dente" (Êxodo 21:24). No contexto, ela limita a vingança: a pena não pode passar do dano. Séculos depois, o Talmude registra a leitura dos rabinos de que ela se cumpria com uma compensação em dinheiro. Jesus cita a frase e vai além: "Ouvistes que foi dito: Olho por olho e dente por dente. Eu, porém, vos digo que não resistais ao mal" (Mateus 5:38-39).
+A porção tem a famosa frase "olho por olho, dente por dente" (Êxodo 21:24). No contexto, ela limita a vingança: a pena não pode passar do dano. Séculos depois, a Mishná (Bava Kamma 8:1) e o Talmude (Bava Kamma 83b-84a) registram a leitura dos rabinos de que ela se cumpria com uma compensação em dinheiro. Jesus cita a frase e vai além: "Ouvistes que foi dito: Olho por olho e dente por dente. Eu, porém, vos digo que não resistais ao mal" (Mateus 5:38-39).
 
 A outra ligação está no fim da porção. Na última ceia, Jesus toma o cálice e usa palavras que lembram o Sinai: "isto é o meu sangue, o sangue do Novo Testamento, que é derramado por muitos, para remissão dos pecados" (Mateus 26:28). A carta aos Hebreus faz a mesma ponte com Êxodo 24 (Hebreus 9:19-20). Essa é uma leitura cristã do texto: a aliança do Sinai aponta para a nova aliança em Jesus.
 
@@ -55,7 +55,7 @@ Significa "juízos" ou "estatutos", as leis da aliança que vêm logo depois dos
 Não. No contexto, é um limite para a punição, que não pode ser maior que o dano. A tradição judaica posterior a aplicou como indenização, e Jesus ensinou a não revidar (Mateus 5:38-39).
 
 **Por que a numeração de Êxodo 22 muda?**
-Na Bíblia hebraica, o último versículo de Êxodo 21 nas traduções em português (22:1 na ARC) é contado como 21:37. Por isso, o capítulo 22 fica um número atrás. O texto é o mesmo.
+O versículo que a ARC numera como Êxodo 22:1 é, na Bíblia hebraica, o último do capítulo 21 (21:37). Por isso, no capítulo 22 a numeração hebraica fica um número atrás da ARC (22:21 na ARC = 22:20 no hebraico). O texto é o mesmo.
 
 ## Para ir mais fundo
 

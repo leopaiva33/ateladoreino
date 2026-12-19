@@ -10,7 +10,7 @@ tags: ["parashá da semana", "Torá", "contexto judaico", "oração"]
 
 **A parashá desta semana é Tetsave, Êxodo 27:20 a 30:10, lida nas sinagogas no sábado, 20 de fevereiro de 2027: a lâmpada que não se apaga, as vestes de Arão, o sumo sacerdote, e o altar do incenso.**
 
-*Tetsave* (תְּצַוֶּה) quer dizer "ordenarás", a primeira palavra da porção: "Tu, pois, ordenarás aos filhos de Israel que te tragam azeite puro de oliveiras" (Êxodo 27:20). A leitura dos profetas é Ezequiel 43:10-27, sobre o altar do templo que o profeta viu em visão.
+*Tetsave* (תְּצַוֶּה) quer dizer "ordenarás", a palavra que dá nome à porção, no seu primeiro versículo: "Tu, pois, ordenarás aos filhos de Israel que te tragam azeite puro de oliveiras" (Êxodo 27:20). A leitura dos profetas é Ezequiel 43:10-27, sobre o altar do templo que o profeta viu em visão.
 
 Esta é a série **A parashá da semana em 5 minutos**: toda sexta-feira, a porção da Torá que os judeus leem no sábado, com uma palavra hebraica e a ligação com Jesus.
 
@@ -24,7 +24,7 @@ Na semana passada, Deus deu o modelo do tabernáculo. Agora, ele fala de quem va
 - **Santidade ao Senhor.** Na testa, uma lâmina de ouro com a inscrição "Santidade ao Senhor" (Êxodo 28:36).
 - **A consagração e o incenso.** Os sacerdotes são consagrados por sete dias (Êxodo 29), e um altar de incenso fica diante do véu, aceso de manhã e à tarde (Êxodo 30:1-8).
 
-Um detalhe que a tradição judaica sempre comenta: o nome de Moisés não aparece nesta porção. Deus fala com ele o tempo todo ("tu farás", "tu ordenarás"), mas o nome dele não é citado. Alguns comentaristas ligam isso ao pedido que Moisés fará na semana seguinte: "risca-me, peço-te, do teu livro" (Êxodo 32:32).
+Um detalhe que comentaristas judeus, sobretudo da Idade Média, costumam notar: o nome de Moisés não aparece nesta porção. Deus fala com ele o tempo todo ("tu farás", "tu ordenarás"), mas o nome dele não é citado. Alguns comentaristas ligam isso ao pedido que Moisés fará na semana seguinte: "risca-me, peço-te, do teu livro" (Êxodo 32:32).
 
 ## Uma palavra hebraica: tamid
 
@@ -51,7 +51,7 @@ Nesta semana, escreva os nomes de três pessoas que você quer levar diante de D
 ## Perguntas frequentes
 
 **O que significa Tetsave?**
-Significa "ordenarás", a primeira palavra da porção, quando Deus manda trazer azeite puro para a lâmpada (Êxodo 27:20).
+Significa "ordenarás", a palavra que dá nome à porção, no primeiro versículo, quando Deus manda trazer azeite puro para a lâmpada (Êxodo 27:20).
 
 **O que era o peitoral do sumo sacerdote?**
 Era uma peça presa ao éfode, sobre o peito de Arão, com doze pedras gravadas com os nomes das tribos de Israel (Êxodo 28:15-21, 28:29).
