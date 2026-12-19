@@ -20,7 +20,7 @@ Duração prevista: cerca de 7 minutos e meio (a ~140 palavras por minuto, com 2
 **Narração:**
 O ano está acabando, e a cabeça já está cheia de metas, promessas e listas. Mas você já conversou com Deus sobre tudo isso? Neste vídeo, você vai ver o que a Bíblia diz sobre começar um ano, um roteiro de oração em quatro passos, uma oração pronta para a virada e como levar essa conversa para o resto do ano. Eu sou Leonardo Paiva, da A Tela do Reino. Oração de Ano Novo não é fórmula: é uma conversa honesta com Deus.
 
-**Na tela:** foto de abertura (primeiro sol do ano entre colinas). Texto grande: "ORAÇÃO DE ANO NOVO". Legenda: "4 passos bíblicos". Logo no canto. Depois, o texto "Uma conversa honesta, não uma fórmula."
+**Na tela:** foto de abertura (píer sobre o mar no primeiro sol do ano). Texto grande: "ORAÇÃO DE ANO NOVO". Legenda: "4 passos bíblicos". Logo no canto. Depois, o texto "Uma conversa honesta, não uma fórmula."
 
 ### 2. O que a Bíblia diz sobre começar um ano (0:36 a 1:56)
 
@@ -117,7 +117,7 @@ Oração: como orar e orações para o dia a dia (em `youtube-canal.json`; acres
 
 ## Ideia de miniatura
 
-- **Imagem:** a foto de abertura (primeiro sol do ano entre colinas), recortada para 16:9, com o sol à direita.
+- **Imagem:** a foto de abertura (píer sobre o mar no primeiro sol do ano), recortada para 16:9, com o píer levando o olhar ao horizonte.
 - **Texto curto:** "ORAÇÃO DE ANO NOVO" em letras grandes e, embaixo, menor, "4 passos bíblicos".
 - **Cores:** texto creme (`#fff7e8`) com contorno vinho (`#7a1f2b`).
 - **Sem rostos.**
