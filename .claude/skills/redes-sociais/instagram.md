@@ -9,9 +9,46 @@ bio (`ateladoreino.com/links`) e o adesivo de link nos Stories.
 - Salvamentos e compartilhamentos da semana: mostram se o conteúdo é útil o bastante
   para ser distribuído.
 - Alcance dos Reels × carrosséis: qual formato a conta deve priorizar no mês.
+- Alcance de quem **não segue** e visitas ao perfil: mostram se o conteúdo chega a gente
+  nova. Novos seguidores vêm depois.
+- Qual série e qual pilar tiveram mais salvamentos no mês: orienta a pauta seguinte.
+- Curtidas sozinhas não orientam decisão. Dado que o relatório não traz fica como
+  "sem dado", nunca estimado.
+
+## Linha editorial
+O perfil existe para **ensinar a Bíblia no seu contexto** (veja "Posicionamento" e
+"Pilares editoriais" no guia da marca). Toda peça deve deixar a pessoa sabendo algo que não
+sabia sobre o texto; frase solta e mensagem motivacional sem contexto não entram.
+
+**Séries fixas** (nome da série no selo da capa ou na primeira linha da legenda, para o
+seguidor reconhecer e voltar):
+
+| Série | Pilar | O que entrega |
+|---|---|---|
+| Entendendo a Torá | Torá e raízes judaicas | A parashá da semana (skill `parasha-da-semana`) |
+| O Mundo de Jesus | Jesus e o NT | Costume, lugar ou grupo do século I que muda a leitura de um texto |
+| A Bíblia em Profundidade | Estudos e contexto | Uma passagem explicada em passos |
+| Você Sabia? Na Bíblia | Estudos e contexto | Uma palavra hebraica ou grega, um detalhe histórico (alcance) |
+| Profecias em Contexto | Profecias | O texto no seu tempo, as leituras principais, sem datas nem alarme |
+| Palavra para a Vida | Vida cristã | Oração e aplicação, sempre apoiadas num texto com contexto |
+
+**Semana-padrão** (o volume atual; só aumente depois de 4 semanas com salvamentos e
+compartilhamentos subindo no relatório):
+
+| Quando | Peça | Série |
+|---|---|---|
+| Segunda (artigo novo) | Carrossel + Reel do artigo (automático) | A do pilar do artigo |
+| Sexta (parashá) | Carrossel + Reel da parashá (automático) | Entendendo a Torá |
+| Fim de semana | Reel com voz (skill `reel-com-voz`, à mão) | O Mundo de Jesus ou Palavra para a Vida |
+| Durante a semana | Stories (abaixo) | Você Sabia? e caixa de perguntas |
+
+No plano do mês, confira se as peças publicadas seguem os pesos dos pilares; se um pilar
+ficou 2 semanas sem nada, sugira o próximo artigo ou Reel nele (skill `pauta-seo`).
+Os Reels e carrosséis automáticos não mostram rosto; o rosto ou a voz do Leonardo só
+aparecem no Reel com voz, que ele decide gravar.
 
 ## Perfil (revise uma vez por mês)
-- **Nome:** "A Tela do Reino | Bíblia e oração" (o campo nome entra na busca do Instagram).
+- **Nome:** "A Tela do Reino | Bíblia em contexto" (o campo nome entra na busca do Instagram).
 - **Bio, em 3 linhas:** o que a pessoa ganha ("A Bíblia no contexto judaico de Jesus,
   explicada de forma simples"), a frequência ("Estudo novo toda semana") e o pedido
   ("👇 Guia grátis: <oferta do guia em destaque>"). O link da bio é sempre

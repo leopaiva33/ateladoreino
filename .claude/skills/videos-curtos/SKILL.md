@@ -9,6 +9,11 @@ citação, aviso em temas sensíveis, nenhuma promessa de cura ou prosperidade e
 nenhum relato pessoal ou testemunho inventado. Os 3 vídeos devem tratar de
 pontos **diferentes** do artigo, sem repetir o mesmo gancho.
 
+Pelo menos um dos 3 vídeos traz um **contexto** do artigo (costume judaico, palavra
+original, lugar ou época) que muda a leitura do versículo: é o diferencial da marca (veja
+"Posicionamento" no guia). Indique a série de cada vídeo (tabela "Linha editorial" em
+`.claude/skills/redes-sociais/instagram.md`).
+
 Entregue em `conteudo-social/<slug-do-artigo>/curtos.md`, para cada um dos 3
 vídeos:
 - Gancho em letras grandes para os 3 primeiros segundos.

@@ -12,7 +12,10 @@ Leia antes: `.claude/guia-da-marca.md` e o episódio da semana da skill `parasha
 
 ## Formato (até 45 segundos, cerca de 100 palavras faladas)
 1. **Gancho (0 a 3 s):** uma pergunta ou frase curta que para o dedo. Nada de "olá, pessoal".
-2. **O ponto (3 a 20 s):** uma ideia só, da porção ou do artigo, em linguagem de conversa.
+2. **O ponto (3 a 20 s):** uma ideia só, da porção ou do artigo, em linguagem de conversa,
+   de preferência um contexto (costume, palavra hebraica, lugar) que ajuda a entender o texto.
+   Alterne as séries "O Mundo de Jesus" e "Palavra para a Vida" entre as semanas (veja
+   `.claude/skills/redes-sociais/instagram.md`).
 3. **A Bíblia (20 a 30 s):** um versículo curto na ARC, com a referência dita em voz alta.
    Se não tiver certeza da redação, diga com as próprias palavras e cite a referência.
 4. **Para a vida (30 a 40 s):** uma aplicação concreta para a semana.
