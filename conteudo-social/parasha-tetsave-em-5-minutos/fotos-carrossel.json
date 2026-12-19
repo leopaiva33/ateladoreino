@@ -1,6 +1,6 @@
 {
   "2": {
-    "busca": "oil lamp flame dark",
+    "busca": "ancient clay oil lamp flame",
     "candidatas": [
       {
         "id": "pixabay-574504",
@@ -12,6 +12,15 @@
         "miniatura": "https://cdn.pixabay.com/photo/2014/12/20/22/35/kerosene-lamp-574504_640.jpg"
       },
       {
+        "id": "pixabay-203959",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lamp-flame-glass-bottle-flacon-203959/",
+        "fotografo": "stux",
+        "tags": "oil-lamp, flame, lamp, wick, glass-bottle, fire, burning, fuel, light, heat, orange, yellow, close-up, isolated, black-background, glass, reflection, illuminated, lantern, still-life",
+        "src": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_640.jpg"
+      },
+      {
         "id": "pixabay-3819905",
         "banco": "Pixabay",
         "pagina": "https://pixabay.com/photos/diya-flame-india-deepawali-lamp-3819905/",
@@ -21,22 +30,13 @@
         "miniatura": "https://cdn.pixabay.com/photo/2018/11/16/17/38/diya-3819905_640.jpg"
       },
       {
-        "id": "pixabay-2865412",
+        "id": "pixabay-10100389",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/happy-diwali-diya-deepavali-2865412/",
-        "fotografo": "ask2sam",
-        "tags": "diwali, deepavali, diya, lamp, oil-lamp, flame, candlelight, festival, celebration, tradition, india, indian, light, glow, bokeh, dark, warm, orange, copy-space, night",
-        "src": "https://cdn.pixabay.com/photo/2017/10/18/20/36/happy-diwali-2865412_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/10/18/20/36/happy-diwali-2865412_640.jpg"
-      },
-      {
-        "id": "pixabay-3819887",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/diya-flame-india-deepawali-lamp-3819887/",
-        "fotografo": "shantanukashyap",
-        "tags": "diya, lamp, oil-lamp, flame, fire, light, glowing, festival, diwali, deepawali, hindu, hinduism, traditional, spiritual, celebration, india, indian, dark, orange, metal",
-        "src": "https://cdn.pixabay.com/photo/2018/11/16/17/26/diya-3819887_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2018/11/16/17/26/diya-3819887_640.jpg"
+        "pagina": "https://pixabay.com/photos/background-beautiful-celebrate-10100389/",
+        "fotografo": "kumarsu6745_",
+        "tags": "background, beautiful, celebrate, celebration, cultural, decoration, deepak, deepavali, deepawali, dipawali, diwali, diya, festival, beautiful wallpaper, festive, fire, hindu, india, indian, lamp, occasion, pooja, religion, spiritual, traditional, worship",
+        "src": "https://cdn.pixabay.com/photo/2026/02/02/04/27/background-10100389_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/02/02/04/27/background-10100389_640.jpg"
       },
       {
         "id": "pixabay-166490",
@@ -48,31 +48,31 @@
         "miniatura": "https://cdn.pixabay.com/photo/2013/07/23/23/24/lamp-166490_640.jpg"
       },
       {
-        "id": "pixabay-3178133",
+        "id": "pixabay-2950463",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/night-dark-light-lighting-lantern-3178133/",
-        "fotografo": "Bru-nO",
-        "tags": "lantern, hurricane-lamp, oil-lamp, light, glow, night, darkness, illumination, flame, camping, outdoor, rustic, vintage, hanging, silhouette, warm, moody, hope, guidance, survival",
-        "src": "https://cdn.pixabay.com/photo/2018/02/24/13/57/night-3178133_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2018/02/24/13/57/night-3178133_640.jpg"
+        "pagina": "https://pixabay.com/photos/kerosene-lamp-lamp-old-wire-mesh-2950463/",
+        "fotografo": "Momentmal",
+        "tags": "kerosene-lamp, oil-lamp, lantern, vintage, antique, rusty, metal, glass, flame, wick, light, illumination, nostalgia, weathered, old, isolated, black, orange, retro, closeup",
+        "src": "https://cdn.pixabay.com/photo/2017/11/15/01/30/kerosene-lamp-2950463_1280.png",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/11/15/01/30/kerosene-lamp-2950463_640.png"
       },
       {
-        "id": "pixabay-185365",
+        "id": "pixabay-2572573",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/flame-temple-lamp-oil-lamp-oil-185365/",
-        "fotografo": "nuzree",
-        "tags": "flame, oil-lamp, lamp, wick, light, fire, glow, reflection, dark, low-light, closeup, candlelight, temple, meditation, spiritual, warm, black, metal, burning, devotion",
-        "src": "https://cdn.pixabay.com/photo/2013/09/23/17/37/flame-185365_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2013/09/23/17/37/flame-185365_640.jpg"
+        "pagina": "https://pixabay.com/photos/kerosene-lamp-lamp-light-lantern-2572573/",
+        "fotografo": "Momentmal",
+        "tags": "kerosene-lamp, lantern, oil-lamp, vintage, antique, metal, glass, flame, wick, illuminated, isolated, cutout, rustic, old-fashioned, portable, lighting, bronze, retro, fuel, camping",
+        "src": "https://cdn.pixabay.com/photo/2017/08/02/17/36/kerosene-lamp-2572573_1280.png",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/08/02/17/36/kerosene-lamp-2572573_640.png"
       },
       {
-        "id": "pixabay-1415327",
+        "id": "pixabay-2950812",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/oil-lamp-wick-flame-illuminate-oil-1415327/",
-        "fotografo": "sandrapetersen",
-        "tags": "oil-lamp, lamp, lantern, flame, fire, light, glow, wick, glass, fuel, burning, illuminated, dark, black-background, warm, amber, vintage, kerosene, closeup, still-life",
-        "src": "https://cdn.pixabay.com/photo/2016/05/25/16/41/oil-lamp-1415327_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2016/05/25/16/41/oil-lamp-1415327_640.jpg"
+        "pagina": "https://pixabay.com/photos/kerosene-lamp-lamp-old-wire-mesh-2950812/",
+        "fotografo": "Momentmal",
+        "tags": "kerosene-lamp, hurricane-lantern, lantern, oil-lamp, wick, flame, light, metal, silver, vintage, antique, retro, old, rustic, isolated, cutout, glass, fuel, illumination, nostalgia",
+        "src": "https://cdn.pixabay.com/photo/2017/11/15/04/49/kerosene-lamp-2950812_1280.png",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/11/15/04/49/kerosene-lamp-2950812_640.png"
       }
     ]
   },
@@ -231,85 +231,112 @@
     ]
   },
   "6": {
-    "busca": "candle window evening",
+    "busca": "lamp flame window dusk",
     "candidatas": [
       {
-        "id": "pixabay-10505991",
+        "id": "pixabay-574504",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/",
-        "fotografo": "ahmetyuksek",
-        "tags": "living-room, rustic, interior, wooden-wall, sofa, cushion, curtain, window, candle, coffee-table, cozy, home, warm, natural-light, cabin, lounge, plant, reading, evening, corner",
-        "src": "https://cdn.pixabay.com/photo/2026/10/04/03/06/03-06-06-788_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2026/10/04/03/06/03-06-06-788_640.jpg"
+        "pagina": "https://pixabay.com/photos/kerosene-lamp-lamp-light-lighting-574504/",
+        "fotografo": "Bergadder",
+        "tags": "kerosene-lamp, oil-lamp, lantern, lamp, flame, glass, wick, antique, vintage, retro, nostalgia, illumination, light, fuel, kerosene, amber, dark, isolated, close-up, still-life",
+        "src": "https://cdn.pixabay.com/photo/2014/12/20/22/35/kerosene-lamp-574504_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2014/12/20/22/35/kerosene-lamp-574504_640.jpg"
       },
       {
-        "id": "pixabay-7736494",
+        "id": "pixabay-203959",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/dinner-food-date-couple-love-7736494/",
-        "fotografo": "ShuttrJake",
-        "tags": "dinner, food, date, nature, couple, love, holiday, beach",
-        "src": "https://cdn.pixabay.com/photo/2023/01/22/14/10/dinner-7736494_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2023/01/22/14/10/dinner-7736494_640.jpg"
+        "pagina": "https://pixabay.com/photos/lamp-flame-glass-bottle-flacon-203959/",
+        "fotografo": "stux",
+        "tags": "oil-lamp, flame, lamp, wick, glass-bottle, fire, burning, fuel, light, heat, orange, yellow, close-up, isolated, black-background, glass, reflection, illuminated, lantern, still-life",
+        "src": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2013/11/01/14/17/lamp-203959_640.jpg"
       },
       {
-        "id": "pixabay-10321791",
+        "id": "pixabay-791942",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/",
-        "fotografo": "Couleur",
-        "tags": "candle, votive candle, flame, glass holder, prayer, worship, spirituality, faith, reflection, meditation, memorial, remembrance, devotion, light, warm glow, darkness, solemn, sanctuary, hope, religion",
-        "src": "https://cdn.pixabay.com/photo/2026/06/09/07/41/07-41-28-589_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2026/06/09/07/41/07-41-28-589_640.jpg"
+        "pagina": "https://pixabay.com/photos/vintage-restaurant-window-lamps-791942/",
+        "fotografo": "olkbp",
+        "tags": "cafe, restaurant, interior, window, industrial, vintage, lamp, hanging-lamp, brick, loft, table, chair, people, conversation, silhouette, cozy, design, decor, urban, daylight",
+        "src": "https://cdn.pixabay.com/photo/2015/05/31/14/24/vintage-791942_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2015/05/31/14/24/vintage-791942_640.jpg"
       },
       {
-        "id": "pixabay-2692556",
+        "id": "pixabay-2441776",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/tea-light-light-worships-2692556/",
-        "fotografo": "pixel2013",
-        "tags": "candle, votive-candle, tealight, flame, candlelight, glow, warm, memorial, remembrance, prayer, meditation, devotion, spiritual, church, mourning, comfort, peaceful, dark, wax, glass",
-        "src": "https://cdn.pixabay.com/photo/2017/08/29/09/22/tealight-2692556_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/08/29/09/22/tealight-2692556_640.jpg"
+        "pagina": "https://pixabay.com/photos/sunset-street-lamp-light-warmth-2441776/",
+        "fotografo": "manolofranco",
+        "tags": "street-lamp, lamppost, lantern, glowing, illuminated, park, pathway, dusk, twilight, evening, sunset, urban, cityscape, tree, silhouette, outdoor, historic, architecture, sky, warm-light",
+        "src": "https://cdn.pixabay.com/photo/2017/06/25/19/50/sunset-2441776_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/06/25/19/50/sunset-2441776_640.jpg"
       },
       {
-        "id": "pixabay-7708551",
+        "id": "pixabay-7131604",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/italy-alley-street-shopping-7708551/",
-        "fotografo": "GPoulsen",
-        "tags": "italy, alley, street, shopping, nature, cobblestone, town, sunset",
-        "src": "https://cdn.pixabay.com/photo/2023/01/10/00/17/italy-7708551_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2023/01/10/00/17/italy-7708551_640.jpg"
+        "pagina": "https://pixabay.com/photos/vintage-aesthetic-vintage-fashion-7131604/",
+        "fotografo": "umvtyildiz",
+        "tags": "vintage aesthetic, vintage fashion, restaurant, interior, vintage interior, restaurant, restaurant, restaurant, restaurant, restaurant, interior",
+        "src": "https://cdn.pixabay.com/photo/2022/04/14/04/45/vintage-aesthetic-7131604_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/04/14/04/45/vintage-aesthetic-7131604_640.jpg"
       },
       {
-        "id": "pixabay-8057248",
+        "id": "pixabay-6999284",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/smartphone-screen-room-wall-sunset-8057248/",
-        "fotografo": "Mahavir-Shah",
-        "tags": "smartphone, nature, screen, room, wall, sunset, aesthetic, home",
-        "src": "https://cdn.pixabay.com/photo/2023/06/12/00/11/smartphone-8057248_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2023/06/12/00/11/smartphone-8057248_640.jpg"
+        "pagina": "https://pixabay.com/photos/street-road-haze-sundown-sunset-6999284/",
+        "fotografo": "enesersahin",
+        "tags": "street, road, nature, haze, sundown, sunset",
+        "src": "https://cdn.pixabay.com/photo/2022/02/07/12/17/street-6999284_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/02/07/12/17/street-6999284_640.jpg"
       },
       {
-        "id": "pixabay-7304948",
+        "id": "pixabay-4226020",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/candles-massage-spa-relaxation-7304948/",
-        "fotografo": "Darya-Greengrey",
-        "tags": "candles, massage, spa, relaxation, candlelight, candles, candles, spa, spa, spa, spa, spa",
-        "src": "https://cdn.pixabay.com/photo/2022/07/06/12/04/candles-7304948_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/07/06/12/04/candles-7304948_640.jpg"
+        "pagina": "https://pixabay.com/photos/interior-room-couch-window-4226020/",
+        "fotografo": "atanaspaskalev",
+        "tags": "interior, living-room, sofa, window, bookshelf, lamp, cushion, blanket, cabinet, home, apartment, modern, cozy, bright, sunlight, white, minimal, workspace, reading-nook, real-estate",
+        "src": "https://cdn.pixabay.com/photo/2019/05/24/11/00/interior-4226020_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/05/24/11/00/interior-4226020_640.jpg"
       },
       {
-        "id": "pixabay-7063830",
+        "id": "pixabay-10115390",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/woman-car-sunset-portrait-model-7063830/",
+        "pagina": "https://pixabay.com/photos/vietnamese-girl-asian-woman-oil-lamp-10115390/",
         "fotografo": "Jupilu",
-        "tags": "woman, nature, car, car wallpapers, sunset, portrait, model, fashion",
-        "src": "https://cdn.pixabay.com/photo/2022/03/12/09/36/woman-7063830_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/03/12/09/36/woman-7063830_640.jpg"
+        "tags": "woman, red-veil, veil, red-dress, lantern, kerosene-lantern, flame, river, riverside, water, dusk, twilight, night, portrait, outdoors, tree, forest, blue, warm-light, cinematic",
+        "src": "https://cdn.pixabay.com/photo/2026/02/10/11/06/jupilu-vietnamese-girl-10115390_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/02/10/11/06/jupilu-vietnamese-girl-10115390_640.jpg"
       }
     ]
   },
   "7": {
-    "busca": "olive trees sunrise",
+    "busca": "olive grove sunrise warm light",
     "candidatas": [
+      {
+        "id": "pixabay-2441776",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sunset-street-lamp-light-warmth-2441776/",
+        "fotografo": "manolofranco",
+        "tags": "street-lamp, lamppost, lantern, glowing, illuminated, park, pathway, dusk, twilight, evening, sunset, urban, cityscape, tree, silhouette, outdoor, historic, architecture, sky, warm-light",
+        "src": "https://cdn.pixabay.com/photo/2017/06/25/19/50/sunset-2441776_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/06/25/19/50/sunset-2441776_640.jpg"
+      },
+      {
+        "id": "pixabay-10115390",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/vietnamese-girl-asian-woman-oil-lamp-10115390/",
+        "fotografo": "Jupilu",
+        "tags": "woman, red-veil, veil, red-dress, lantern, kerosene-lantern, flame, river, riverside, water, dusk, twilight, night, portrait, outdoors, tree, forest, blue, warm-light, cinematic",
+        "src": "https://cdn.pixabay.com/photo/2026/02/10/11/06/jupilu-vietnamese-girl-10115390_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/02/10/11/06/jupilu-vietnamese-girl-10115390_640.jpg"
+      },
+      {
+        "id": "pixabay-4605423",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/olives-country-agriculture-olive-4605423/",
+        "fotografo": "giulioperricone",
+        "tags": "olives, country, agriculture, olive, tree, nature, mediterranean, branch, child, curly",
+        "src": "https://cdn.pixabay.com/photo/2019/11/06/07/35/olives-4605423_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/11/06/07/35/olives-4605423_640.jpg"
+      },
       {
         "id": "pixabay-1867229",
         "banco": "Pixabay",
@@ -320,67 +347,40 @@
         "miniatura": "https://cdn.pixabay.com/photo/2016/11/29/04/06/olive-oil-1867229_640.jpg"
       },
       {
-        "id": "pixabay-7486984",
+        "id": "pixabay-1117664",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/olive-green-olives-green-7486984/",
-        "fotografo": "Van3ssa_",
-        "tags": "olive, green olives, green, olive branch, tree, olea europea, mediterranean, fruits, healthy, organic, harvest, plant, food, olive oil, kitchen, nutrition, agriculture, farming, nature, olive, olive, olive, olive, olive, green olives, olive branch, olive branch, olive branch, mediterranean",
-        "src": "https://cdn.pixabay.com/photo/2022/09/29/09/35/olive-7486984_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/09/29/09/35/olive-7486984_640.jpg"
+        "pagina": "https://pixabay.com/photos/tribe-gnarled-old-olive-tree-1117664/",
+        "fotografo": "Hans",
+        "tags": "olive-tree, tree-trunk, gnarled, old, olive-grove, olive-garden, agriculture, nature, landscape, meadow, grass, bark, trunk, tree, mediterranean, rural, field, grove, plant, wood",
+        "src": "https://cdn.pixabay.com/photo/2016/01/02/02/07/tribe-1117664_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/01/02/02/07/tribe-1117664_640.jpg"
       },
       {
-        "id": "pixabay-2600954",
+        "id": "pixabay-9403330",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/table-cloth-fork-food-fruits-2600954/",
-        "fotografo": "StockSnap",
-        "tags": "charcuterie, platter, breakfast, brunch, grape, fig, olive, cheese, prosciutto, egg, coffee, almond, cracker, fork, plate, linen, rustic, gourmet, appetizer, still-life",
-        "src": "https://cdn.pixabay.com/photo/2017/08/07/07/18/table-2600954_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/08/07/07/18/table-2600954_640.jpg"
+        "pagina": "https://pixabay.com/photos/girl-fashion-model-pose-young-9403330/",
+        "fotografo": "thisismasud",
+        "tags": "girl, fashion, model, pose, young, female, outdoors, dress, modeling, love, sunset, dusk, landscape, sky, sun, sunrise, people, nature, person, portrait",
+        "src": "https://cdn.pixabay.com/photo/2025/02/13/09/00/girl-9403330_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2025/02/13/09/00/girl-9403330_640.jpg"
       },
       {
-        "id": "pixabay-2589575",
+        "id": "pixabay-1919870",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/pizza-vegan-pizza-vegetarian-pizza-2589575/",
-        "fotografo": "HoaLuu",
-        "tags": "pizza, slice, vegetarian, homemade, baked, cheese, tomato, cherry-tomato, olive, onion, garlic, basil, mozzarella, crust, italian, meal, dinner, savory, rustic, food",
-        "src": "https://cdn.pixabay.com/photo/2017/08/06/06/43/pizza-2589575_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/08/06/06/43/pizza-2589575_640.jpg"
+        "pagina": "https://pixabay.com/photos/olive-agriculture-oil-tree-1919870/",
+        "fotografo": "AhmedWassim",
+        "tags": "olive, olive-tree, olive-branch, olive-fruit, fruit, agriculture, farming, grove, leaf, foliage, green, ripe, fresh, natural, mediterranean, botanical, plant, harvest, closeup, outdoor",
+        "src": "https://cdn.pixabay.com/photo/2016/12/20/08/11/olive-1919870_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/12/20/08/11/olive-1919870_640.jpg"
       },
       {
-        "id": "pixabay-7927829",
+        "id": "pixabay-1549770",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/bird-sunbird-olive-backed-sunbird-7927829/",
-        "fotografo": "xiSerge",
-        "tags": "bird, flower wallpaper, beautiful flowers, flower background, sunbird, olive-backed sunbird, flower, grass, garden, nature, ornithology, animal, singapore, yellow-bellied sunbird, yellow, red",
-        "src": "https://cdn.pixabay.com/photo/2023/04/15/14/21/bird-7927829_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2023/04/15/14/21/bird-7927829_640.jpg"
-      },
-      {
-        "id": "pixabay-7008088",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/cheese-bread-food-breakfast-snack-7008088/",
-        "fotografo": "NadinShlyueva",
-        "tags": "cheese, bread, food, breakfast, snack, baguette, pear, honey, wheat, dish, meal, cuisine, delicious, tasty, nutrition, flat lay, cheese, cheese, cheese, cheese, cheese, bread, food, baguette, baguette, baguette, honey, wheat",
-        "src": "https://cdn.pixabay.com/photo/2022/02/11/21/41/cheese-7008088_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/02/11/21/41/cheese-7008088_640.jpg"
-      },
-      {
-        "id": "pixabay-6385808",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/olives-fruit-pick-hand-olive-tree-6385808/",
-        "fotografo": "steph161280",
-        "tags": "olives, fruit, pick, hand, olive tree, tree, leaves, plant, nature, closeup",
-        "src": "https://cdn.pixabay.com/photo/2021/07/04/09/16/olives-6385808_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2021/07/04/09/16/olives-6385808_640.jpg"
-      },
-      {
-        "id": "pixabay-6479150",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/mountains-forest-landscape-trees-6479150/",
-        "fotografo": "DoniShala",
-        "tags": "mountains, forest, landscape, trees, field, nature, meadow, woods, scenic, sunset, sunrise, forest, forest, field, field, field, field, field, meadow, sunrise",
-        "src": "https://cdn.pixabay.com/photo/2021/07/19/22/07/mountains-6479150_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2021/07/19/22/07/mountains-6479150_640.jpg"
+        "pagina": "https://pixabay.com/photos/olives-olive-tree-sicily-oil-fruit-1549770/",
+        "fotografo": "FF16",
+        "tags": "olive, olive-tree, olive-branch, green, fruit, leaf, foliage, mediterranean, agriculture, orchard, botany, plant, nature, fresh, organic, closeup, sunlight, grove, ripening, branch",
+        "src": "https://cdn.pixabay.com/photo/2016/07/28/21/28/olives-1549770_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2016/07/28/21/28/olives-1549770_640.jpg"
       }
     ]
   }

@@ -154,17 +154,8 @@
     ]
   },
   "5": {
-    "busca": "bread wine cup table",
+    "busca": "rustic bread clay cup wooden table dark",
     "candidatas": [
-      {
-        "id": "pixabay-4801581",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/food-table-omelette-brunch-4801581/",
-        "fotografo": "mymieu",
-        "tags": "brunch, breakfast, table, shared, meal, omelet, egg, toast, sausage, salad, tomato, bread, champagne, sparkling-wine, restaurant, overhead, gourmet, plate, coffee, dining",
-        "src": "https://cdn.pixabay.com/photo/2020/01/29/04/48/food-4801581_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2020/01/29/04/48/food-4801581_640.jpg"
-      },
       {
         "id": "pixabay-5080266",
         "banco": "Pixabay",
@@ -175,22 +166,31 @@
         "miniatura": "https://cdn.pixabay.com/photo/2020/04/22/22/08/cafe-5080266_640.jpg"
       },
       {
-        "id": "pixabay-8949009",
+        "id": "pixabay-5495609",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/wine-wedding-party-vinery-8949009/",
-        "fotografo": "Max_Dormann",
-        "tags": "wine, wedding, party, vinery, white wine, long table, table, dinner, glass, pouring, drinks, people",
-        "src": "https://cdn.pixabay.com/photo/2024/08/06/10/43/wine-8949009_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2024/08/06/10/43/wine-8949009_640.jpg"
+        "pagina": "https://pixabay.com/photos/coffee-drink-cup-beverage-5495609/",
+        "fotografo": "errordistrict666",
+        "tags": "coffee, drink, cup, beverage, cup of coffee, cappuccino, latte, latte art, coffee cup, table, caffeine, cafe, coffee shop",
+        "src": "https://cdn.pixabay.com/photo/2020/08/17/14/37/coffee-5495609_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/08/17/14/37/coffee-5495609_640.jpg"
       },
       {
-        "id": "pixabay-850337",
+        "id": "pixabay-5290444",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/wine-glass-pour-red-wine-bottle-850337/",
-        "fotografo": "pau_noia0",
-        "tags": "red-wine, wine, wineglass, pouring, bottle, beverage, alcohol, drink, dinner, restaurant, meal, glassware, cabernet, merlot, closeup, indoors, gourmet, table, elegant, dark",
-        "src": "https://cdn.pixabay.com/photo/2015/07/18/13/14/wine-850337_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2015/07/18/13/14/wine-850337_640.jpg"
+        "pagina": "https://pixabay.com/photos/flour-bread-dough-bake-bakery-5290444/",
+        "fotografo": "a_blsv",
+        "tags": "flour, bread, dough, bake, bakery, fresh, baguette, crisp, bakery products, homemade, rolling pin, sieve, bread, bread, bread, bread, bakery, bakery, bakery, bakery, bakery",
+        "src": "https://cdn.pixabay.com/photo/2020/06/12/13/56/flour-5290444_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/06/12/13/56/flour-5290444_640.jpg"
+      },
+      {
+        "id": "pixabay-2619216",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cup-mug-steaming-smoke-coffee-tea-2619216/",
+        "fotografo": "StockSnap",
+        "tags": "cup, mug, steaming, smoke, coffee, tea, drink, beverage, tea cup, black wallpaper, coffee cup, black",
+        "src": "https://cdn.pixabay.com/photo/2017/08/10/06/58/cup-2619216_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/08/10/06/58/cup-2619216_640.jpg"
       },
       {
         "id": "pixabay-5323009",
@@ -202,90 +202,45 @@
         "miniatura": "https://cdn.pixabay.com/photo/2020/06/21/02/31/wine-5323009_640.jpg"
       },
       {
-        "id": "pixabay-7046276",
+        "id": "pixabay-7008088",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/wine-pizza-food-wine-glass-drink-7046276/",
+        "pagina": "https://pixabay.com/photos/cheese-bread-food-breakfast-snack-7008088/",
         "fotografo": "NadinShlyueva",
-        "tags": "wine, pizza, food, wine glass, drink, alcohol, rolls, sushi, hand, girl, meal, restaurant, wine, wine, wine, wine, wine, pizza, pizza, pizza, pizza, food, sushi, sushi, sushi, restaurant, restaurant, restaurant, restaurant",
-        "src": "https://cdn.pixabay.com/photo/2022/03/04/00/47/wine-7046276_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2022/03/04/00/47/wine-7046276_640.jpg"
+        "tags": "cheese, bread, food, breakfast, snack, baguette, pear, honey, wheat, dish, meal, cuisine, delicious, tasty, nutrition, flat lay, cheese, cheese, cheese, cheese, cheese, bread, food, baguette, baguette, baguette, honey, wheat",
+        "src": "https://cdn.pixabay.com/photo/2022/02/11/21/41/cheese-7008088_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/02/11/21/41/cheese-7008088_640.jpg"
       },
       {
-        "id": "pixabay-2295052",
+        "id": "pixabay-2044035",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/people-joy-smile-holiday-friends-2295052/",
-        "fotografo": "StarFlames",
-        "tags": "outdoor, dinner, toast, celebration, party, friend, family, table, glass, drink, wine, cocktail, meal, garden, spring, summer, smile, happy, festive, gathering",
-        "src": "https://cdn.pixabay.com/photo/2017/05/08/10/43/people-2295052_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/05/08/10/43/people-2295052_640.jpg"
+        "pagina": "https://pixabay.com/photos/samovar-breakfast-table-tea-2044035/",
+        "fotografo": "Daria-Yakovleva",
+        "tags": "samovar, tea, breakfast, jam, bread, apple, cup, pouring, hand, table, rustic, still-life, home, morning, sunlight, wooden, traditional, cozy, kitchen, food",
+        "src": "https://cdn.pixabay.com/photo/2017/02/06/19/37/samovar-2044035_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/02/06/19/37/samovar-2044035_640.jpg"
       },
       {
-        "id": "pixabay-2178693",
+        "id": "pixabay-3727673",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/beer-celebration-cheese-delicious-2178693/",
-        "fotografo": "Pexels",
-        "tags": "pasta, bolognese, wine, red-wine, dinner, meal, restaurant, table, bread, glass, bottle, italian, cuisine, gourmet, dining, fork, basil, candle, indoor, food",
-        "src": "https://cdn.pixabay.com/photo/2017/03/27/13/22/beer-2178693_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/03/27/13/22/beer-2178693_640.jpg"
+        "pagina": "https://pixabay.com/photos/coffee-cappuccino-latte-drink-cafe-3727673/",
+        "fotografo": "inekehuizing",
+        "tags": "coffee, cappuccino, latte, drink, cafe, beverage, caffeine, coffee, coffee, coffee, coffee, coffee, cafe",
+        "src": "https://cdn.pixabay.com/photo/2018/10/06/11/22/coffee-3727673_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2018/10/06/11/22/coffee-3727673_640.jpg"
       }
     ]
   },
   "6": {
-    "busca": "open book window light",
+    "busca": "open book table soft morning light",
     "candidatas": [
       {
-        "id": "pixabay-4455195",
+        "id": "pixabay-4597415",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/space-cyberpunk-reading-fantasy-4455195/",
-        "fotografo": "ryypurnama",
-        "tags": "space, cyberpunk, reading, fantasy, sit on the window, bedroom, blue fantasy, blue reading, blue window, blue bedroom, cyberpunk, cyberpunk, cyberpunk, cyberpunk, cyberpunk",
-        "src": "https://cdn.pixabay.com/photo/2019/09/05/23/27/space-4455195_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2019/09/05/23/27/space-4455195_640.jpg"
-      },
-      {
-        "id": "pixabay-6076321",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/flowers-books-window-table-6076321/",
-        "fotografo": "phamquanghuy27",
-        "tags": "flowers, flower wallpaper, books, window, table, nature, flower vase, flower background, vase, decorative, decoration, indoors, beautiful flowers, home, house",
-        "src": "https://cdn.pixabay.com/photo/2021/03/07/14/07/flowers-6076321_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2021/03/07/14/07/flowers-6076321_640.jpg"
-      },
-      {
-        "id": "pixabay-8531593",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/woman-book-study-to-read-reading-8531593/",
-        "fotografo": "Sunriseforever",
-        "tags": "woman, book, study, to read, reading, education, literature",
-        "src": "https://cdn.pixabay.com/photo/2024/01/25/10/57/woman-8531593_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2024/01/25/10/57/woman-8531593_640.jpg"
-      },
-      {
-        "id": "pixabay-2564685",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/window-glass-shield-book-2564685/",
-        "fotografo": "StockSnap",
-        "tags": "window, glass, book, open-book, windowsill, reading, interior, home, cozy, calm, quiet, sunset, evening, tree, building, blur, natural-light, reflection, stillness, vintage",
-        "src": "https://cdn.pixabay.com/photo/2017/08/01/11/52/window-2564685_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2017/08/01/11/52/window-2564685_640.jpg"
-      },
-      {
-        "id": "pixabay-6893063",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/interior-design-kitchen-indoors-6893063/",
-        "fotografo": "23555986",
-        "tags": "interior design, kitchen, indoors, dining table, real estate, modern, apartment, real estate, real estate, real estate, real estate, real estate",
-        "src": "https://cdn.pixabay.com/photo/2021/12/25/13/09/interior-design-6893063_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2021/12/25/13/09/interior-design-6893063_640.jpg"
-      },
-      {
-        "id": "pixabay-10283354",
-        "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/coffee-cup-spoon-reading-book-10283354/",
-        "fotografo": "ahuanzuishuai111",
-        "tags": "coffee, cup, spoon, stirring, beverage, hot drink, saucer, book, hardcover, hand, brown clothing, cozy, lifestyle, indoors, window, morning, caffeine, close-up, warm light, natural light",
-        "src": "https://cdn.pixabay.com/photo/2026/05/16/16/46/16-46-18-599_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2026/05/16/16/46/16-46-18-599_640.jpg"
+        "pagina": "https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/",
+        "fotografo": "fotografierende",
+        "tags": "camera, book, candle, read, cozy, bed, lamp, bokeh, light, home, comfort, reading, cold, camera, book, book, book, candle, candle, candle, candle, cozy, cozy, cozy, cozy, cozy, bed, bed, bed, home, home, home, comfort, reading, reading",
+        "src": "https://cdn.pixabay.com/photo/2019/11/02/20/50/camera-4597415_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/11/02/20/50/camera-4597415_640.jpg"
       },
       {
         "id": "pixabay-3964050",
@@ -297,13 +252,58 @@
         "miniatura": "https://cdn.pixabay.com/photo/2019/01/30/08/30/book-3964050_640.jpg"
       },
       {
-        "id": "pixabay-8205187",
+        "id": "pixabay-5174879",
         "banco": "Pixabay",
-        "pagina": "https://pixabay.com/photos/woman-book-reading-education-8205187/",
-        "fotografo": "_badun",
-        "tags": "woman, book, reading, education, university, school, girl, lady, young, beautiful, indoor, hobby, leisure, portrait, woman, woman, woman, woman, education, university, girl, lady, lady, lady, lady, lady, hobby, hobby, leisure",
-        "src": "https://cdn.pixabay.com/photo/2023/08/21/23/11/woman-8205187_1280.jpg",
-        "miniatura": "https://cdn.pixabay.com/photo/2023/08/21/23/11/woman-8205187_640.jpg"
+        "pagina": "https://pixabay.com/photos/book-game-of-thrones-imagination-5174879/",
+        "fotografo": "PetraSolajova",
+        "tags": "book, novel, fantasy, reading, literature, dried-flower, pressed-flower, bookmark, still-life, moody, dark, soft-light, close-up, page, cover, indoors, aesthetic, atmospheric, selective-focus, table",
+        "src": "https://cdn.pixabay.com/photo/2020/05/15/19/37/book-5174879_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2020/05/15/19/37/book-5174879_640.jpg"
+      },
+      {
+        "id": "pixabay-7098130",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/spring-coffee-flowers-flat-lay-7098130/",
+        "fotografo": "ioanamtc",
+        "tags": "spring, coffee, flower wallpaper, flowers, flower background, beautiful flowers, nature, flat lay, book, breakfast",
+        "src": "https://cdn.pixabay.com/photo/2022/03/28/18/41/spring-7098130_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/03/28/18/41/spring-7098130_640.jpg"
+      },
+      {
+        "id": "pixabay-10283354",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/coffee-cup-spoon-reading-book-10283354/",
+        "fotografo": "ahuanzuishuai111",
+        "tags": "coffee, cup, spoon, stirring, beverage, hot drink, saucer, book, hardcover, hand, brown clothing, cozy, lifestyle, indoors, window, morning, caffeine, close-up, warm light, natural light",
+        "src": "https://cdn.pixabay.com/photo/2026/05/16/16/46/16-46-18-599_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2026/05/16/16/46/16-46-18-599_640.jpg"
+      },
+      {
+        "id": "pixabay-2609317",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/still-items-things-interior-home-2609317/",
+        "fotografo": "StockSnap",
+        "tags": "still-life, flower, wildflower, vase, glass, water, book, open-book, yarn, twine, burlap, table, wooden, interior, home-decor, minimal, rustic, arrangement, botanical, soft-light",
+        "src": "https://cdn.pixabay.com/photo/2017/08/07/23/50/still-2609317_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2017/08/07/23/50/still-2609317_640.jpg"
+      },
+      {
+        "id": "pixabay-4250077",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/eggs-toast-breakfast-4250077/",
+        "fotografo": "almapapi",
+        "tags": "eggs, toast, breakfast, healthy breakfast, healthy meal, boiled eggs, food, meal, eggs, eggs, toast, toast, breakfast, breakfast, breakfast, breakfast, breakfast, boiled eggs",
+        "src": "https://cdn.pixabay.com/photo/2019/06/03/22/06/eggs-4250077_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2019/06/03/22/06/eggs-4250077_640.jpg"
+      },
+      {
+        "id": "pixabay-7644257",
+        "banco": "Pixabay",
+        "pagina": "https://pixabay.com/photos/autumn-nature-book-reading-park-7644257/",
+        "fotografo": "Vassilis-Lappas",
+        "tags": "autumn, nature, book, reading, park, foliage, romance, vassilis lappas, forest, calm, relaxation",
+        "src": "https://cdn.pixabay.com/photo/2022/12/09/00/47/autumn-7644257_1280.jpg",
+        "miniatura": "https://cdn.pixabay.com/photo/2022/12/09/00/47/autumn-7644257_640.jpg"
       }
     ]
   },
