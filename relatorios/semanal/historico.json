@@ -227,5 +227,98 @@
         "viewsReelsSemana": 2
       }
     }
+  },
+  {
+    "data": "2026-12-15",
+    "dados": {
+      "site": {
+        "dias": 7,
+        "usuarios": 3,
+        "novos": 1,
+        "sessoes": 4,
+        "visualizacoes": 6,
+        "origem": {
+          "google": 1,
+          "instagram": 0,
+          "youtube": 0,
+          "facebook": 0,
+          "newsletter": 1,
+          "pinterest": 0,
+          "whatsapp": 0,
+          "threads": 0,
+          "direto": 2
+        },
+        "paginaTopo": {
+          "pagina": "/",
+          "visualizacoes": 2
+        },
+        "adsense": null,
+        "inscricoes": {
+          "total": 0,
+          "porIsca": {}
+        }
+      },
+      "google": {
+        "dias": 28,
+        "cliques": 18,
+        "impressoes": 1122,
+        "ctr": 0.016042780748663103,
+        "posicao": 26.98752228163993,
+        "buscaTopo": {
+          "busca": "advento em familia 2026",
+          "cliques": 1,
+          "impressoes": 1
+        }
+      },
+      "leads": {
+        "dias": 7,
+        "inscritos": 2,
+        "novos": 0,
+        "descadastrados": 0,
+        "edicao": {
+          "data": "2026-12-14",
+          "assunto": "Parábolas de Jesus explicadas: 6 histórias e significados (e mais 4 reflexões)",
+          "entregues": 2,
+          "aberturas": 1,
+          "cliques": 1,
+          "descadastros": 0,
+          "taxaAbertura": 0.5,
+          "taxaCliques": 0.5,
+          "taxaCliquesPct": 50
+        }
+      },
+      "youtube": {
+        "inscritos": 24,
+        "visualizacoes": 4468,
+        "videos": 54,
+        "publicadosSemana": 11,
+        "melhorRecente": {
+          "titulo": "Advento: como se preparar para o Natal em 4 semanas",
+          "views": 270
+        }
+      },
+      "instagram": {
+        "seguidores": 359,
+        "seguindo": 1720,
+        "alcance28": 111,
+        "toquesLink28": 0,
+        "postsSemana": 1,
+        "alcanceSemana": 2,
+        "salvamentosSemana": 0,
+        "compartilhamentosSemana": 0,
+        "melhorPost": {
+          "legenda": "6 versículos de força, com contexto.",
+          "tipo": "Carrossel",
+          "alcance": 2,
+          "link": "https://www.instagram.com/p/DgtN1HOF_tq/"
+        }
+      },
+      "facebook": {
+        "seguidores": 6,
+        "curtidas": 6,
+        "reelsSemana": 0,
+        "viewsReelsSemana": 0
+      }
+    }
   }
 ]

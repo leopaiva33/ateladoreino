@@ -4,6 +4,7 @@ description: "O que a Bíblia ensina sobre perdão: o perdão de Deus, o que sig
 pubDate: 2026-12-07T07:00:00-03:00
 image: "/images/posts/o-que-a-biblia-diz-sobre-perdao.png"
 imageAlt: "Ilustração de duas mãos se aproximando sob um céu de amanhecer, com uma corrente quebrada caindo no chão e um raio de luz dourada ao centro"
+video: "aTyVMkxgXq0"
 category: "Vida cristã"
 tags: ["perdão", "reconciliação", "vida cristã", "saúde emocional"]
 ---
