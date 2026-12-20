@@ -55,6 +55,8 @@ O sentido da palavra é discutido. Uma leitura antiga entende "aquele a quem per
 
 ## Para ir mais fundo
 
+Para estudar a porção com calma, em grupo ou sozinho, leia o [estudo completo de Vayechi](/estudos/vayechi/), com perguntas para discussão e PDF para baixar.
+
 Acompanhe as porções semanais no [plano de leitura da Torá](/plano-de-leitura-tora/) e veja o episódio anterior da série, [Vayigash em 5 minutos](/blog/parasha-vayigash-em-5-minutos/).
 
 Para começar 2027: veja o [plano de leitura da Bíblia 2027](/blog/plano-de-leitura-da-biblia-2027/) e o calendário das [festas bíblicas em 2027](/blog/festas-biblicas-2027/).
