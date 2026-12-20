@@ -123,9 +123,8 @@ velho.
 
 - **A porção "fechada".** Num rolo da Torá, as porções costumam ser separadas
   por um espaço. Vayechi começa quase colada à porção anterior. O Midrash
-  (*Bereshit Rabá* 96:1), seguido por Rashi (França, séc. XI, sobre 47:28),
-  pergunta por quê e dá três respostas, e Rashi repete as duas primeiras:
-  quando Jacó morreu, os olhos e o
+  (*Bereshit Rabá* 96:1) pergunta por quê e dá três respostas; Rashi (França,
+  séc. XI, sobre 47:28) repete as duas primeiras: quando Jacó morreu, os olhos e o
   coração de Israel se "fecharam" com o começo da escravidão; Jacó quis
   revelar aos filhos o fim dos tempos, e isso lhe foi "fechado"; e Deus o
   protegeu, nesses dezessete anos, das angústias que ele tinha vivido.
@@ -135,7 +134,7 @@ velho.
   sociedades judaicas que preparam os mortos para o sepultamento chamam esse
   serviço de *chesed shel emet*.
 - **Deus junto à cama.** Sobre "inclinou-se sobre a cabeceira da cama"
-  (47:31), Rashi, seguindo o Midrash Tanchuma, diz que Jacó se voltou para a
+  (47:31), Rashi, citando o Midrash Tanchuma, diz que Jacó se voltou para a
   presença de Deus. E liga este versículo a um ensino do Talmude (*Shabbat*
   12b) sobre visitar doentes: quem visita não se senta na cama, porque a
   presença de Deus está acima da cabeça do enfermo. O Talmude tira esse ensino
@@ -156,8 +155,8 @@ velho.
   filhos de José e de Asenate, filha de um sacerdote de Om (Gênesis 41:50).
   Cresceram na corte, com nomes hebraicos e vida egípcia. Ao dizer "são meus",
   Jacó os traz de volta para a família da promessa.
-- **A adoção.** Estudiosos comparam a cena com textos legais do Oriente Próximo antigo conhecem a adoção de
-  netos e a escolha do herdeiro pelo pai. Em Gênesis, isso dá a José a porção
+- **A adoção.** Estudiosos comparam a cena com textos legais do Oriente Próximo antigo que tratam da adoção de
+  netos e da escolha do herdeiro pelo pai. Em Gênesis, isso dá a José a porção
   dobrada: os filhos dele viram duas tribos de Israel.
 - **O mais novo na frente.** A escolha do mais novo é um padrão de Gênesis:
   Abel e não Caim, Isaque e não Ismael, Jacó e não Esaú, José e não Rúben. A
@@ -298,7 +297,7 @@ promessas para outros; a Judá, ele promete o cetro "até que venha Siló".
   sobre o futuro das tribos.
 - **O que é Siló?** As leituras principais são quatro: (1) a cidade de Siló,
   onde ficou o Tabernáculo (Josué 18:1); (2) "o que lhe está reservado", como
-  traduz a tradução grega antiga, que os cristãos, mais tarde, leram como
+  diz a tradução grega antiga, que os cristãos, mais tarde, leram como
   referência ao Messias; (3) "tributo para ele", como no Midrash citado por Rashi; (4) o
   próprio Messias, como no Targum e em Rashi. A ARC mantém o nome "Siló" e
   deixa a questão aberta.
