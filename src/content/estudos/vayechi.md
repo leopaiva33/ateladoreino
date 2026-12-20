@@ -1,7 +1,7 @@
 ---
 title: "Vayechi: as bênçãos de Jacó e o fim de Gênesis"
 description: "Estudo da porção Vayechi: Efraim e Manassés, as bênçãos das tribos, o perdão de José, a despedida de Davi e a viva esperança de 1 Pedro."
-pubDate: 2026-12-22T07:00:00-03:00
+pubDate: 2026-12-20T07:00:00-03:00
 parasha: "Vayechi"
 significado: "E viveu"
 numero: 12
