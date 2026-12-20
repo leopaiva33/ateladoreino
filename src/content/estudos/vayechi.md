@@ -51,7 +51,7 @@ contam os versículos do mesmo jeito:
 O plano da semana resume a porção em cinco palavras: **bênção, tribos, perdão,
 força e esperança**. Jacó, já velho e quase cego, reúne a família para se
 despedir. José, depois da morte do pai, tranquiliza os irmãos com uma das
-frases mais conhecidas da Bíblia. E Gênesis, que começou com "No princípio",
+frases mais conhecidas da Bíblia. E Gênesis, que começou com "No princípio" (Gênesis 1:1),
 termina com um caixão no Egito. Leve esta pergunta durante o estudo: **o que
 deixamos para quem vem depois de nós?**
 
@@ -124,7 +124,8 @@ velho.
 - **A porção "fechada".** Num rolo da Torá, as porções costumam ser separadas
   por um espaço. Vayechi começa quase colada à porção anterior. O Midrash
   (*Bereshit Rabá* 96:1), seguido por Rashi (França, séc. XI, sobre 47:28),
-  pergunta por quê e dá três respostas: quando Jacó morreu, os olhos e o
+  pergunta por quê e dá três respostas, e Rashi repete as duas primeiras:
+  quando Jacó morreu, os olhos e o
   coração de Israel se "fecharam" com o começo da escravidão; Jacó quis
   revelar aos filhos o fim dos tempos, e isso lhe foi "fechado"; e Deus o
   protegeu, nesses dezessete anos, das angústias que ele tinha vivido.
@@ -134,11 +135,13 @@ velho.
   sociedades judaicas que preparam os mortos para o sepultamento chamam esse
   serviço de *chesed shel emet*.
 - **Deus junto à cama.** Sobre "inclinou-se sobre a cabeceira da cama"
-  (47:31), Rashi diz que Jacó se voltou para a presença de Deus. O Talmude
-  (*Shabbat* 12b) tira daí um ensino sobre visitar doentes: quem visita não se
-  senta na cama, porque a presença de Deus está acima da cabeça do enfermo. E
-  cita o Salmo: "O Senhor o sustentará no leito da enfermidade" (Salmos 41:3,
-  na ARC). É o salmo indicado para esta semana no plano de leitura.
+  (47:31), Rashi, seguindo o Midrash Tanchuma, diz que Jacó se voltou para a
+  presença de Deus. E liga este versículo a um ensino do Talmude (*Shabbat*
+  12b) sobre visitar doentes: quem visita não se senta na cama, porque a
+  presença de Deus está acima da cabeça do enfermo. O Talmude tira esse ensino
+  do Salmo: "O Senhor o sustentará no leito da enfermidade" (Salmos 41:3, na
+  ARC). É o salmo indicado para esta semana no
+  [plano de leitura da Torá](/plano-de-leitura-tora/).
 - **A bênção das sextas-feiras.** Rashi (sobre 48:20) diz que, quando um pai
   quer abençoar o filho, usa as palavras de Jacó: Deus te ponha como a Efraim e
   como a Manassés. Muitas famílias judaicas fazem isso até hoje, na mesa do
@@ -153,7 +156,7 @@ velho.
   filhos de José e de Asenate, filha de um sacerdote de Om (Gênesis 41:50).
   Cresceram na corte, com nomes hebraicos e vida egípcia. Ao dizer "são meus",
   Jacó os traz de volta para a família da promessa.
-- **A adoção.** Textos legais do Oriente Próximo antigo conhecem a adoção de
+- **A adoção.** Estudiosos comparam a cena com textos legais do Oriente Próximo antigo conhecem a adoção de
   netos e a escolha do herdeiro pelo pai. Em Gênesis, isso dá a José a porção
   dobrada: os filhos dele viram duas tribos de Israel.
 - **O mais novo na frente.** A escolha do mais novo é um padrão de Gênesis:
@@ -180,8 +183,8 @@ próprias palavras, o que Deus fez.
 1. Jacó pede "beneficência e verdade" a José (47:29). A tradição chama o
    cuidado com os mortos de "amor verdadeiro". Que gestos de amor não esperam
    retribuição?
-2. O Talmude tira de 47:31 um ensino sobre visitar doentes. Como visitar
-   alguém doente com respeito e sem pressa?
+2. Rashi liga 47:31 ao ensino do Talmude sobre visitar doentes (*Shabbat*
+   12b). Como visitar alguém doente com respeito e sem pressa?
 3. Jacó cruza as mãos de propósito (48:14), e José não gosta. Por que é difícil
    aceitar quando Deus não segue a ordem que esperamos?
 4. Jacó chama Deus de "o Deus que me sustentou" e "o Anjo que me livrou"
@@ -220,7 +223,7 @@ promessas para outros; a Judá, ele promete o cetro "até que venha Siló".
   atacado e vencedor; Aser, de pão abundante; Naftali, "uma cerva solta"
   (49:21). No meio dessa lista, Jacó interrompe tudo com uma oração: "A tua
   salvação espero, ó Senhor!" (49:18).
-- **José e Benjamim (49:22-27).** José é "um ramo frutífero junto à fonte"
+- **José e Benjamim (49:22-27).** José é "um ramo frutífero, ramo frutífero junto à fonte"
   (49:22). Os flecheiros o feriram, mas os braços dele foram fortalecidos
   "pelas mãos do Valente de Jacó (donde é o Pastor e a Pedra de Israel)"
   (49:24). Benjamim é "lobo que despedaça" (49:27).
@@ -249,7 +252,7 @@ promessas para outros; a Judá, ele promete o cetro "até que venha Siló".
   Rabá* 98:2), diz que Jacó quis revelar aos filhos quando terminaria o exílio
   de Israel, mas a presença de Deus se afastou dele, e ele passou a falar de
   outras coisas.
-- **O primeiro Shemá.** O Talmude (*Pesachim* 56a) continua a história: Jacó
+- **O primeiro Shemá.** O Talmude (*Pesachim* 56a) conta, como tradição, que Jacó
   temeu que algum dos filhos fosse indigno, como Ismael na família de Abraão e
   Esaú na de Isaque. Os filhos responderam: Ouve, Israel — quer dizer, ouve,
   nosso pai Israel —, o Senhor é o nosso Deus, o Senhor é um. Assim como só há
@@ -264,11 +267,11 @@ promessas para outros; a Judá, ele promete o cetro "até que venha Siló".
 - **A oração no meio da lista.** Rashi (sobre 49:18) diz que, ao falar de Dã,
   Jacó viu Sansão, da tribo de Dã, cego e preso pelos filisteus, pedindo força
   a Deus pela última vez (Juízes 16:28). Por isso orou: a tua salvação espero.
-- **"Jacó não morreu."** O texto diz que Jacó expirou e foi congregado ao seu
-  povo, mas não usa o verbo hebraico comum para "morrer". O Talmude (*Taanit*
-  5b) registra uma frase de Rabi Yochanan: "Jacó, nosso pai, não morreu". Os
-  colegas estranham, porque ele foi embalsamado e sepultado. A resposta é uma
-  leitura de Jeremias 30:10: assim como a descendência de Jacó vive, ele também
+- **"Jacó não morreu."** Em 49:33, o texto diz que Jacó expirou e foi congregado
+  ao seu povo, mas não usa o verbo hebraico comum para "morrer". O Talmude (*Taanit*
+  5b) registra uma frase de Rabi Yochanan, citada por Rabi Yitzchak: "Jacó, nosso pai, não morreu".
+  Rav Nachman estranha, porque ele foi embalsamado e sepultado. A resposta é
+  uma leitura de Jeremias 30:10: assim como a descendência de Jacó vive, ele também
   vive nela.
 
 ### No contexto histórico
@@ -283,8 +286,8 @@ promessas para outros; a Judá, ele promete o cetro "até que venha Siló".
   a cerca é da época de Herodes, o Grande (séc. I a.C.).
 - **Um gênero conhecido.** Despedidas de um patriarca que fala a cada filho
   aparecem em outros textos judaicos antigos, como o *Testamento dos Doze
-  Patriarcas*, escrito muito depois de Gênesis, em grego. É uma imitação deste
-  capítulo, e a sua data e origem são discutidas.
+  Patriarcas*, escrito muito depois de Gênesis, conhecido em grego. Parece inspirar-se
+  neste capítulo, e a sua data e origem são discutidas.
 
 ### Onde há debate
 
@@ -294,14 +297,14 @@ promessas para outros; a Judá, ele promete o cetro "até que venha Siló".
   com amor também é bênção; outros, que o capítulo junta bênçãos e profecias
   sobre o futuro das tribos.
 - **O que é Siló?** As leituras principais são quatro: (1) a cidade de Siló,
-  onde ficou o Tabernáculo (Josué 18:1); (2) "aquele a quem pertence", como
-  entende a tradução grega antiga e, mais tarde, os cristãos, que leem aí o
-  Messias; (3) "tributo para ele", como no Midrash citado por Rashi; (4) o
+  onde ficou o Tabernáculo (Josué 18:1); (2) "o que lhe está reservado", como
+  traduz a tradução grega antiga, que os cristãos, mais tarde, leram como
+  referência ao Messias; (3) "tributo para ele", como no Midrash citado por Rashi; (4) o
   próprio Messias, como no Targum e em Rashi. A ARC mantém o nome "Siló" e
   deixa a questão aberta.
 - **O cetro "se arredou"?** Justino Mártir, escritor cristão do séc. II
   (*Diálogo com Trifão*, cap. 52), argumentou com um judeu que o cetro de Judá
-  durou até a vinda de Jesus. Rashi responde de outro modo: o cetro continuou
+  durou até a vinda de Jesus. Séculos depois, Rashi lê de outro modo: o cetro continuou
   com os líderes do exílio na Babilônia e com os mestres da Torá. O mesmo
   versículo sustenta as duas leituras, e é bom conhecer as duas.
 
@@ -355,7 +358,7 @@ morrer, pede que os seus ossos sejam levados quando Deus visitar o povo.
 - **O enterro em Canaã (50:4-14).** O faraó autoriza a viagem. Sobem com José
   os servos do faraó, os anciãos do Egito, a família e uma grande escolta. Na
   "eira do espinhal", além do Jordão, fazem um pranto de sete dias; os
-  cananeus chamam o lugar de Abel-Mizraim, "o pranto dos egípcios" (50:10-11).
+  cananeus chamam o lugar de Abel-Mizraim, *pranto dos egípcios* (50:10-11).
   Os filhos sepultam Jacó na cova de Macpela (50:13).
 - **O medo dos irmãos (50:15-18).** Com o pai morto, os irmãos temem: "nos
   aborrecerá José e nos pagará certamente todo o mal que lhe fizemos" (50:15).
@@ -378,14 +381,14 @@ morrer, pede que os seus ossos sejam levados quando Deus visitar o povo.
 ### Palavras-chave
 
 - **Chashav** (חָשַׁב, 50:20) — "intentar, pensar, planejar". O versículo usa o
-  mesmo verbo duas vezes: vós "pensastes" mal, Deus "pensou" para o bem
+  mesmo verbo duas vezes: vós *pensastes* mal, Deus *pensou* para o bem
   (*chashavah le-tovah*). O mal é real, mas não tem a última palavra.
 - **Ha-tachat Elohim ani?** (הֲתַחַת אֱלֹהִים אָנִי, 50:19) — "estou eu em
   lugar de Deus?". José se recusa a ocupar o lugar de juiz que pertence a
   Deus.
 - **Pakod yifkod** (פָּקֹד יִפְקֹד, 50:24-25) — "certamente visitará". Visitar,
-  aqui, é intervir para salvar. Moisés usará exatamente essa palavra quando
-  Deus vier libertar o povo (Êxodo 3:16; 13:19).
+  aqui, é intervir para salvar. A mesma raiz e a mesma construção voltam
+  quando Deus vem libertar o povo (Êxodo 3:16; 13:19).
 - **Aron** (אָרוֹן, 50:26) — "caixão". É a mesma palavra que mais tarde vai
   nomear a Arca da Aliança. Gênesis termina com um *aron* no Egito; o Êxodo vai
   levá-lo de volta.
@@ -414,10 +417,10 @@ morrer, pede que os seus ossos sejam levados quando Deus visitar o povo.
 
 ### No contexto histórico
 
-- **O embalsamamento.** O Egito era o único lugar do mundo antigo onde se
-  embalsamava assim. Os quarenta dias de preparação e os setenta de luto
-  (50:3) se aproximam do que escreveu o historiador grego Heródoto, no séc. V
-  a.C., sobre os embalsamadores egípcios.
+- **O embalsamamento.** O Egito era famoso pelo embalsamamento. Os
+  quarenta dias de preparação e os setenta dias de choro (50:3) lembram o
+  relato do historiador grego Heródoto, no séc. V a.C., sobre os
+  embalsamadores egípcios, que também fala em setenta dias.
 - **Cento e dez anos.** Em textos egípcios, cento e dez anos aparecem como a
   vida ideal de um homem sábio. Estudiosos observam que José, governador do
   Egito, morre exatamente com essa idade (50:22, 26).
@@ -454,9 +457,9 @@ julgamento com Deus e escolher sustentar quem nos feriu.
 **Para refletir sozinho**
 
 - Há alguém que ainda tem medo de você por causa de algo antigo? O que você
-  poderia dizer para "falar segundo o coração" dessa pessoa?
-- Que parte da sua história você ainda não consegue ver como Deus "tornando em
-  bem"?
+  poderia dizer para falar segundo o coração dessa pessoa (50:21)?
+- Que parte da sua história você ainda não consegue ver como Deus tornando em
+  bem (50:20)?
 
 **Para conversar em grupo**
 
@@ -515,10 +518,11 @@ inimigos do reino.
 
 ### Na tradição judaica
 
-- **Jacó e Davi.** Rashi (sobre Gênesis 47:29), com o Midrash, observa que a
-  Bíblia diz "aproximaram-se os dias da morte" de quem não chegou à idade dos
-  pais: Jacó viveu menos que Isaque, e Davi, menos que Jessé. E cita
-  justamente Davi. A haftará e a porção se espelham: dois pais que, ao morrer,
+- **Jacó e Davi.** O Midrash (*Bereshit Rabá* 96:4), seguido por Rashi (sobre
+  Gênesis 47:29), observa que a Bíblia diz que "se aproximaram" os dias da
+  morte de quem não chegou à idade dos pais: Jacó viveu menos que Isaque. E o
+  Midrash cita justamente Davi (1 Reis 2:1), que viveu setenta anos, bem menos
+  que os seus antepassados. A haftará e a porção se espelham: dois pais que, ao morrer,
   falam ao filho que vai continuar a história.
 - **"Chazak, chazak."** Quando a leitura de um livro da Torá termina, a
   congregação se levanta e diz em hebraico: "Sê forte, sê forte, e sejamos
@@ -534,13 +538,13 @@ inimigos do reino.
 ### No contexto histórico
 
 - **Uma sucessão tensa.** Salomão chega ao trono depois de uma disputa com o
-  irmão Adonias, apoiado por Joabe (1 Reis 1). As instruções de Davi sobre
+  irmão Adonias, que tinha o apoio de Joabe (1 Reis 1). As instruções de Davi sobre
   Joabe e Simei (2:5-9) têm a ver com a segurança do novo rei.
 - **Joabe.** Comandante do exército e sobrinho de Davi, Joabe matou Abner (2
   Samuel 3) e Amasa (2 Samuel 20), dois generais, fora de batalha. Davi nunca o
   puniu.
 - **Barzilai e Simei.** Quando Davi fugiu de Absalão, Barzilai o sustentou e
-  Simei o amaldiçoou (2 Samuel 16 e 19). Davi havia jurado não matar Simei.
+  Simei o amaldiçoou (2 Samuel 16, 17 e 19). Davi havia jurado não matar Simei.
 - **A data.** A morte de Davi é colocada, de modo aproximado, por volta de 970
   a.C. Os quarenta anos de reinado (2:11) também aparecem como número redondo
   em outros reinados da Bíblia.
@@ -578,8 +582,8 @@ não está.
    morte com serenidade, sem medo e sem pressa?
 2. Para Davi, ser homem é guardar a Lei de Deus (2:2-3). Como o grupo descreve
    a força espiritual que essa frase pede?
-3. A haftará foi escolhida porque Jacó e Davi "se aproximam da morte" com a
-   mesma expressão. Que semelhanças e diferenças o grupo vê entre as duas
+3. Uma explicação comum é que a haftará foi escolhida porque Jacó e Davi se
+   aproximam da morte com a mesma expressão (Gênesis 47:29; 1 Reis 2:1). Que semelhanças e diferenças o grupo vê entre as duas
    despedidas?
 4. Davi pede bondade para os filhos de Barzilai (2:7). Por que a gratidão
    também é uma herança?
@@ -625,7 +629,7 @@ olhando para uma promessa ainda por vir.
 ### Como um judeu do séc. I ouviria estes textos
 
 - **"Bendito seja Deus."** Pedro abre com a forma de uma bênção judaica,
-  *barukh*, "bendito", como nas orações da sinagoga. Ele louva o Deus de Israel
+  *barukh*, "bendito", como nos Salmos (Salmos 66:20). Ele louva o Deus de Israel
   e o chama de Pai de Jesus.
 - **Herança e tribos.** Para um judeu, "herança" (em hebraico, *nachalá*)
   lembrava a terra repartida entre as tribos — a mesma que Jacó prometeu a
@@ -636,9 +640,10 @@ olhando para uma promessa ainda por vir.
   terra de Israel.
 - **Os profetas que procuraram o tempo.** Pedro diz que os profetas
   investigaram "que tempo ou que ocasião de tempo" o Espírito indicava (1:11).
-  Lembre-se do Talmude: Jacó quis revelar o fim, e isso lhe foi fechado
-  (*Pesachim* 56a). Para Pedro, o que foi fechado aos pais foi anunciado na
-  ressurreição de Jesus (1:12).
+  Uma tradição judaica posterior, registrada no Talmude (*Pesachim* 56a, com
+  ensino atribuído a um mestre do séc. III), conta que Jacó quis revelar o fim
+  e não pôde. Lida ao lado de Pedro, ela ajuda a perceber o contraste: para
+  Pedro, os profetas ministravam "não para si mesmos, mas para nós" (1:12).
 
 ### Os judeus nazarenos e estes textos
 
@@ -743,14 +748,13 @@ ouvir bem vale mais do que concluir depressa.
 
 **Para refletir sozinho**
 
-- Que palavra de bênção, de perdão ou de esperança você precisa dizer a alguém
-  antes que o ano termine?
+- De que mágoa antiga você precisa se despedir antes que o ano termine?
 - Olhando para trás, em que momento você pode dizer, como José: o que foi feito
   para o mal, Deus tornou em bem?
 
 **Para conversar em grupo**
 
-1. Gênesis começa com "No princípio" e termina com "um caixão no Egito". Como o
+1. Gênesis começa com "No princípio" e termina com um caixão no Egito (50:26). Como o
    grupo resume a caminhada desse livro?
 2. Jacó, José e Davi falam aos que ficam antes de morrer. O que essas três
    despedidas ensinam sobre como viver hoje?
@@ -758,18 +762,18 @@ ouvir bem vale mais do que concluir depressa.
    na ressurreição ilumina esse contraste?
 4. Perdão (José) e justiça adiada (Davi) aparecem lado a lado nesta semana.
    Como o grupo conversa sobre os dois sem simplificar?
-5. Se tivéssemos de resumir o estudo em uma frase para alguém de fora, qual
-   seria?
+5. A palavra que atravessa o estudo é herança. Que herança espiritual o
+   grupo recebeu e quer passar adiante?
 
 ### Oração
 
 > *Senhor, Deus de Abraão, de Isaque e de Jacó, o Deus que nos sustentou desde
 > que nascemos até este dia: obrigado pela herança que recebemos. Dá-nos a
 > sabedoria de Jacó para abençoar os mais novos, o coração de José para
-> perdoar e consolar, e a força que pediste a Salomão para guardar a tua
+> perdoar e consolar, e a força que Davi pediu a Salomão para guardar a tua
 > Palavra. Quando a nossa história parecer terminar num caixão no Egito,
 > lembra-nos de que tu certamente nos visitarás. Pela viva esperança da
-> ressurreição de Jesus, sê forte em nós, e seremos fortalecidos. Amém.*
+> ressurreição de Jesus, fortalece-nos, e seremos fortalecidos. Amém.*
 
 ---
 
@@ -808,6 +812,7 @@ lida no trecho indicado, em tradução inglesa.
   da cabeça do enfermo.
 - [Shabbat 30a](https://www.sefaria.org/Shabbat.30a) e
   [30b](https://www.sefaria.org/Shabbat.30b) — Davi e a morte num Shabat.
+- [Meguilá 16b](https://www.sefaria.org/Megillah.16b) — dez luzes e uma luz.
 - [Yevamot 65b](https://www.sefaria.org/Yevamot.65b) — os irmãos mudam a
   verdade pela paz.
 - [Mishná Sotá 1:9](https://www.sefaria.org/Mishnah_Sotah.1.9) — José sepulta o
@@ -818,6 +823,12 @@ lida no trecho indicado, em tradução inglesa.
 **Midrash**
 - [Bereshit Rabá 96:1](https://www.sefaria.org/Bereshit_Rabbah.96.1) — por que
   a porção é "fechada".
+- [Bereshit Rabá 96:4](https://www.sefaria.org/Bereshit_Rabbah.96.4) — "aproximaram-se
+  os dias": Jacó e Davi.
+- [Bereshit Rabá 96:5](https://www.sefaria.org/Bereshit_Rabbah.96.5) — o "amor
+  de verdade" com os mortos.
+- [Bereshit Rabá 98:2](https://www.sefaria.org/Bereshit_Rabbah.98.2) — Jacó quis
+  revelar o fim.
 
 **Comentaristas, Targum e Código**
 - Rashi sobre Gênesis
