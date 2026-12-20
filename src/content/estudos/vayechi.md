@@ -123,11 +123,11 @@ velho.
 
 - **A porção "fechada".** Num rolo da Torá, as porções costumam ser separadas
   por um espaço. Vayechi começa quase colada à porção anterior. O Midrash
-  (*Bereshit Rabá* 96:1) pergunta por quê e dá três respostas; Rashi (França,
-  séc. XI, sobre 47:28) repete as duas primeiras: quando Jacó morreu, os olhos e o
-  coração de Israel se "fecharam" com o começo da escravidão; Jacó quis
-  revelar aos filhos o fim dos tempos, e isso lhe foi "fechado"; e Deus o
-  protegeu, nesses dezessete anos, das angústias que ele tinha vivido.
+  (*Bereshit Rabá* 96:1) pergunta por quê e dá três respostas: quando Jacó
+  morreu, os olhos e o coração de Israel se "fecharam" com o começo da
+  escravidão; Jacó quis revelar aos filhos o fim dos tempos, e isso lhe foi
+  "fechado"; e Deus o protegeu, nesses dezessete anos, das angústias que ele
+  tinha vivido. Rashi (França, séc. XI, sobre 47:28) repete as duas primeiras.
 - **O amor verdadeiro.** Rashi (sobre 47:29), com o Midrash (*Bereshit Rabá*
   96:5), explica "beneficência e verdade": o bem que se faz a um morto é o
   "amor de verdade", porque ninguém espera retribuição. Por isso, até hoje, as
