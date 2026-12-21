@@ -1,8 +1,8 @@
 {
-  "geradoEm": "2026-12-15T06:40:09.988Z",
+  "geradoEm": "2026-12-21T18:58:07.491Z",
   "periodo": {
-    "inicio": "2026-11-16",
-    "fim": "2026-12-13"
+    "inicio": "2026-11-22",
+    "fim": "2026-12-19"
   },
   "site": "https://ateladoreino.com/",
   "oportunidades": [
@@ -10,50 +10,60 @@
       "pagina": "/blog/o-que-e-avivamento-espiritual/",
       "busca": "avivamento espiritual",
       "cliques": 0,
-      "impressoes": 42,
+      "impressoes": 93,
       "ctr": 0,
-      "posicao": 27,
+      "posicao": 21.2,
       "tipo": "lacuna",
-      "ganho": 1.3
+      "ganho": 2.8
     },
     {
       "pagina": "/blog/o-que-e-avivamento-espiritual/",
       "busca": "avivamento",
       "cliques": 0,
-      "impressoes": 41,
+      "impressoes": 53,
       "ctr": 0,
-      "posicao": 64.1,
+      "posicao": 62.2,
       "tipo": "lacuna",
-      "ganho": 1.2
-    },
-    {
-      "pagina": "/blog/o-que-e-avivamento-espiritual/",
-      "busca": "aviva nos senhor versículo",
-      "cliques": 0,
-      "impressoes": 24,
-      "ctr": 0,
-      "posicao": 64.1,
-      "tipo": "lacuna",
-      "ganho": 0.7
-    },
-    {
-      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
-      "busca": "qual salmo ler antes de dormir",
-      "cliques": 0,
-      "impressoes": 15,
-      "ctr": 0,
-      "posicao": 12.7,
-      "tipo": "quase",
-      "ganho": 0.4
+      "ganho": 1.6
     },
     {
       "pagina": "/blog/confiar-em-deus-nos-tempos-dificeis/",
       "busca": "como fortalecer a fé",
       "cliques": 0,
-      "impressoes": 12,
+      "impressoes": 22,
       "ctr": 0,
-      "posicao": 68.3,
+      "posicao": 68.5,
       "tipo": "lacuna",
+      "ganho": 0.7
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "aviva nos senhor versículo",
+      "cliques": 0,
+      "impressoes": 13,
+      "ctr": 0,
+      "posicao": 62.8,
+      "tipo": "lacuna",
+      "ganho": 0.4
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "o que significa avivamento espiritual",
+      "cliques": 0,
+      "impressoes": 13,
+      "ctr": 0,
+      "posicao": 8.8,
+      "tipo": "ctr",
+      "ganho": 0.4
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "avivamento espiritual significado",
+      "cliques": 0,
+      "impressoes": 5,
+      "ctr": 0,
+      "posicao": 5,
+      "tipo": "ctr",
       "ganho": 0.4
     },
     {
@@ -62,7 +72,7 @@
       "cliques": 0,
       "impressoes": 11,
       "ctr": 0,
-      "posicao": 7.9,
+      "posicao": 8.4,
       "tipo": "ctr",
       "ganho": 0.3
     },
@@ -77,16 +87,6 @@
       "ganho": 0.3
     },
     {
-      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
-      "busca": "qual melhor salmo para ler antes de dormir",
-      "cliques": 0,
-      "impressoes": 9,
-      "ctr": 0,
-      "posicao": 9.4,
-      "tipo": "ctr",
-      "ganho": 0.3
-    },
-    {
       "pagina": "/blog/confiar-em-deus-nos-tempos-dificeis/",
       "busca": "como ter fé em deus",
       "cliques": 0,
@@ -97,43 +97,13 @@
       "ganho": 0.2
     },
     {
-      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
-      "busca": "salmos para ler antes de dormir",
+      "pagina": "/blog/o-que-e-intimidade-com-deus/",
+      "busca": "o que é intimidade com deus",
       "cliques": 0,
-      "impressoes": 8,
+      "impressoes": 7,
       "ctr": 0,
-      "posicao": 19.5,
+      "posicao": 18,
       "tipo": "quase",
-      "ganho": 0.2
-    },
-    {
-      "pagina": "/blog/o-que-e-avivamento-espiritual/",
-      "busca": "o que significa avivamento espiritual",
-      "cliques": 0,
-      "impressoes": 7,
-      "ctr": 0,
-      "posicao": 6.9,
-      "tipo": "ctr",
-      "ganho": 0.2
-    },
-    {
-      "pagina": "/blog/o-que-e-avivamento-espiritual/",
-      "busca": "o que é o avivamento espiritual",
-      "cliques": 0,
-      "impressoes": 7,
-      "ctr": 0,
-      "posicao": 7,
-      "tipo": "ctr",
-      "ganho": 0.2
-    },
-    {
-      "pagina": "/blog/salmos-para-ler-antes-de-dormir/",
-      "busca": "qual o melhor salmo para ler antes de dormir",
-      "cliques": 0,
-      "impressoes": 7,
-      "ctr": 0,
-      "posicao": 10,
-      "tipo": "ctr",
       "ganho": 0.2
     },
     {
@@ -157,6 +127,16 @@
       "ganho": 0.1
     },
     {
+      "pagina": "/blog/como-orar/",
+      "busca": "como orar",
+      "cliques": 0,
+      "impressoes": 5,
+      "ctr": 0,
+      "posicao": 56.6,
+      "tipo": "lacuna",
+      "ganho": 0.1
+    },
+    {
       "pagina": "/blog/o-que-e-avivamento-espiritual/",
       "busca": "o que e avivamento espiritual",
       "cliques": 0,
@@ -164,6 +144,26 @@
       "ctr": 0,
       "posicao": 16.6,
       "tipo": "quase",
+      "ganho": 0.1
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "o que é o avivamento espiritual",
+      "cliques": 0,
+      "impressoes": 5,
+      "ctr": 0,
+      "posicao": 9,
+      "tipo": "ctr",
+      "ganho": 0.1
+    },
+    {
+      "pagina": "/blog/o-que-e-avivamento-espiritual/",
+      "busca": "o que é um avivamento espiritual",
+      "cliques": 0,
+      "impressoes": 5,
+      "ctr": 0,
+      "posicao": 8,
+      "tipo": "ctr",
       "ganho": 0.1
     }
   ]
