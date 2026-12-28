@@ -413,5 +413,98 @@
         "viewsReelsSemana": 2
       }
     }
+  },
+  {
+    "data": "2026-12-28",
+    "dados": {
+      "site": {
+        "dias": 7,
+        "usuarios": 3,
+        "novos": 3,
+        "sessoes": 5,
+        "visualizacoes": 14,
+        "origem": {
+          "google": 4,
+          "instagram": 0,
+          "youtube": 0,
+          "facebook": 0,
+          "newsletter": 0,
+          "pinterest": 0,
+          "whatsapp": 0,
+          "threads": 0,
+          "direto": 1
+        },
+        "paginaTopo": {
+          "pagina": "/blog/o-que-e-intimidade-com-deus/",
+          "visualizacoes": 3
+        },
+        "adsense": null,
+        "inscricoes": {
+          "total": 0,
+          "porIsca": {}
+        }
+      },
+      "google": {
+        "dias": 28,
+        "cliques": 10,
+        "impressoes": 1323,
+        "ctr": 0.007558578987150416,
+        "posicao": 36.7535903250189,
+        "buscaTopo": {
+          "busca": "avivamento espiritual na bíblia",
+          "cliques": 1,
+          "impressoes": 4
+        }
+      },
+      "leads": {
+        "dias": 7,
+        "inscritos": 2,
+        "novos": 0,
+        "descadastrados": 0,
+        "edicao": {
+          "data": "2026-12-28",
+          "assunto": "Festas bíblicas em 2027: datas e o que cada uma significa (e mais 1 reflexão)",
+          "entregues": 2,
+          "aberturas": 0,
+          "cliques": 0,
+          "descadastros": 0,
+          "taxaAbertura": 0,
+          "taxaCliques": 0,
+          "taxaCliquesPct": 0
+        }
+      },
+      "youtube": {
+        "inscritos": 25,
+        "visualizacoes": 4921,
+        "videos": 61,
+        "publicadosSemana": 4,
+        "melhorRecente": {
+          "titulo": "Como manter a fé e confiar em Deus nos tempos difíceis #Shorts",
+          "views": 161
+        }
+      },
+      "instagram": {
+        "seguidores": 358,
+        "seguindo": 1716,
+        "alcance28": 154,
+        "toquesLink28": 0,
+        "postsSemana": 10,
+        "alcanceSemana": 58,
+        "salvamentosSemana": 0,
+        "compartilhamentosSemana": 0,
+        "melhorPost": {
+          "legenda": "Comece o dia com Deus.",
+          "tipo": "Reel",
+          "alcance": 14,
+          "link": "https://www.instagram.com/reel/DhdPnVdutlM/"
+        }
+      },
+      "facebook": {
+        "seguidores": 8,
+        "curtidas": 8,
+        "reelsSemana": 6,
+        "viewsReelsSemana": 3
+      }
+    }
   }
 ]
