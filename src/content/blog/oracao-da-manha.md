@@ -4,6 +4,7 @@ description: "Como fazer a oração da manhã em poucos minutos: por que orar ce
 pubDate: 2026-12-05T07:00:00-03:00
 image: "/images/posts/oracao-da-manha.png"
 imageAlt: "Ilustração de um nascer do sol dourado sobre colinas, com uma janela aberta em primeiro plano e uma xícara fumegante sobre o parapeito"
+video: "zzs1Ms8Eg3I"
 category: "Oração"
 tags: ["oração", "manhã", "rotina", "vida cristã"]
 ---
