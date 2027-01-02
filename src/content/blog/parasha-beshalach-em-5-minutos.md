@@ -4,7 +4,7 @@ description: "A parashá Beshalach (Êxodo 13:17 a 17:16) em 5 minutos: a traves
 pubDate: 2027-01-22T07:00:00-03:00
 image: "/images/posts/parasha-da-semana.png"
 imageAlt: "Ilustração de um rolo de pergaminho aberto sobre um suporte de madeira, ao amanhecer, com o sol nascendo atrás de colinas"
-category: "Vida cristã"
+category: "Torá"
 tags: ["parashá da semana", "Torá", "contexto judaico", "estudo bíblico"]
 ---
 

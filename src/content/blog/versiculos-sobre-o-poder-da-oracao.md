@@ -5,7 +5,7 @@ pubDate: 2026-11-24T07:00:00-03:00
 image: "/images/posts/versiculos-sobre-o-poder-da-oracao.png"
 imageAlt: "Ilustração de raios de luz atravessando as nuvens sobre montanhas, com uma pessoa orando de joelhos numa colina"
 video: "GwJOLqBmNuE"
-category: "Oração"
+category: "Salmos e versículos"
 tags: ["versículos", "oração", "poder da oração", "Bíblia"]
 ---
 

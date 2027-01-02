@@ -4,7 +4,7 @@ description: "A vida de Jesus em ordem: nascimento, infância, batismo, ministé
 pubDate: 2026-11-30T07:00:00-03:00
 image: "/images/posts/cronologia-da-vida-de-jesus.png"
 imageAlt: "Ilustração de um caminho de pedras que atravessa colinas da Galileia, com uma estrela no início e o nascer do sol no fim"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["vida de jesus", "cronologia", "evangelhos", "estudo bíblico"]
 ---
 

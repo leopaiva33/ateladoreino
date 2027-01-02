@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { NOMES_CATEGORIAS } from './data/categorias';
 
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
@@ -18,7 +19,8 @@ const blog = defineCollection({
       .string()
       .regex(/^[\w-]{11}$/)
       .optional(),
-    category: z.string(),
+    /** Tema do artigo: um dos nomes de src/data/categorias.ts. */
+    category: z.enum(NOMES_CATEGORIAS),
     tags: z.array(z.string()).default([]),
     /** Isca (guia em PDF) do fim do artigo, um nome de src/data/iscas.json. Sem ela, vale a de tag em comum. */
     isca: z.string().optional(),

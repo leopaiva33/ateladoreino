@@ -4,7 +4,7 @@ description: "O que é Pentecostes: a festa judaica de Shavuot, o que aconteceu 
 pubDate: 2027-04-26T07:00:00-03:00
 image: "/images/posts/o-que-e-pentecostes.png"
 imageAlt: "Ilustração de espigas de trigo sobre colinas ao entardecer, com pequenas chamas de fogo e traços de vento no céu, diante de um brilho dourado"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["festas bíblicas", "contexto judaico", "Jesus", "estudo bíblico"]
 ---
 

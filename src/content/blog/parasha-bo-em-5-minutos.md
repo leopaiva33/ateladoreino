@@ -4,7 +4,7 @@ description: "A parashá Bo (Êxodo 10:1 a 13:16) em 5 minutos: as últimas prag
 pubDate: 2027-01-15T07:00:00-03:00
 image: "/images/posts/parasha-da-semana.png"
 imageAlt: "Ilustração de um rolo de pergaminho aberto sobre um suporte de madeira, ao amanhecer, com o sol nascendo atrás de colinas"
-category: "Vida cristã"
+category: "Torá"
 tags: ["parashá da semana", "Torá", "contexto judaico", "festas bíblicas"]
 ---
 

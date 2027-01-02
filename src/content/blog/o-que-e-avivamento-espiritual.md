@@ -4,7 +4,7 @@ description: "O que a Bíblia chama de avivamento, os sinais que aparecem nas Es
 pubDate: 2026-11-18T07:00:00-03:00
 image: "/images/posts/o-que-e-avivamento-espiritual.png"
 imageAlt: "Ilustração de uma pequena chama acesa sobre brasas, iluminando a noite com luz dourada"
-category: "Vida cristã"
+category: "Avivamentos"
 tags: ["avivamento", "avivamento espiritual", "oração", "arrependimento", "vida cristã"]
 ---
 

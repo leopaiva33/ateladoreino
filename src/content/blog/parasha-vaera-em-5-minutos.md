@@ -4,7 +4,7 @@ description: "A parashá Vaera (Êxodo 6:2 a 9:35) em 5 minutos: as quatro prome
 pubDate: 2027-01-08T07:00:00-03:00
 image: "/images/posts/parasha-da-semana.png"
 imageAlt: "Ilustração de um rolo de pergaminho aberto sobre um suporte de madeira, ao amanhecer, com o sol nascendo atrás de colinas"
-category: "Vida cristã"
+category: "Torá"
 tags: ["parashá da semana", "Torá", "contexto judaico", "estudo bíblico"]
 ---
 

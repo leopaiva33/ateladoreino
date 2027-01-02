@@ -6,7 +6,7 @@ updatedDate: 2026-11-25T07:00:00-03:00
 image: "/images/posts/advento-como-se-preparar-para-o-natal.png"
 imageAlt: "Ilustração de uma coroa de Advento com quatro velas, sendo a primeira acesa"
 video: "SfsF5e8OcsQ"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["advento", "natal", "esperança", "plano de leitura"]
 ---
 

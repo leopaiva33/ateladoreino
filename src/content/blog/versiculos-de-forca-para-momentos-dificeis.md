@@ -4,7 +4,7 @@ description: "Seis versículos de força para momentos difíceis, com o contexto
 pubDate: 2026-12-01T07:00:00-03:00
 image: "/images/posts/versiculos-de-forca-para-momentos-dificeis.png"
 imageAlt: "Ilustração de uma árvore firme sobre uma colina batida pelo vento, sob um céu de tempestade que começa a abrir com um raio de luz dourada"
-category: "Esperança"
+category: "Salmos e versículos"
 tags: ["versículos", "força", "esperança", "provações"]
 ---
 

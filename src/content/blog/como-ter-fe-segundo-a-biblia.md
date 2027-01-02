@@ -5,7 +5,7 @@ pubDate: 2026-11-14T07:00:00-03:00
 image: "/images/posts/como-ter-fe-segundo-a-biblia.png"
 imageAlt: "Ilustração de um pequeno broto crescendo na terra sob a luz do sol nascente"
 video: "NdJQAWUsy5Y"
-category: "Esperança"
+category: "Vida cristã"
 tags: ["fé", "confiança em Deus", "Bíblia", "vida cristã"]
 ---
 

@@ -14,6 +14,8 @@ import { getPublishedPosts, getRelatedPosts, formatDate } from '../../utils/post
 import { jsonLdArtigo, jsonLdTrilha } from '../../utils/jsonld';
 import { versaoWebp } from '../../utils/imagens';
 import { escolherIsca } from '../../utils/iscas';
+import { linkCategoria } from '../../data/categorias';
+import Indice from '../../components/Indice.astro';
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
@@ -21,7 +23,7 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 const relacionados = await getRelatedPosts(post, 3);
 const { title, description, pubDate, updatedDate, category, tags, image, imageAlt, video } = post.data;
 const caminho = `/blog/${post.id}/`;
@@ -36,7 +38,11 @@ const jsonLd = jsonLdArtigo({
   publicado: pubDate,
   atualizado: updatedDate,
   body: post.body,
-}).concat(jsonLdTrilha([{ nome: 'Reflexões', caminho: '/blog/' }, { nome: title, caminho }]));
+}).concat(jsonLdTrilha([
+  { nome: 'Reflexões', caminho: '/blog/' },
+  { nome: category, caminho: linkCategoria(category) },
+  { nome: title, caminho },
+]));
 ---
 
 <BaseLayout
@@ -48,10 +54,10 @@ const jsonLd = jsonLdArtigo({
   image={image}
   jsonLd={jsonLd}
 >
-  <article class="artigo container">
+  <article class="artigo">
     <header>
       <p class="meta">
-        <span class="tag">{category}</span>
+        <a class="tag" href={linkCategoria(category)}>{category}</a>
         Publicado em <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>
         {
           updatedDate && (
@@ -85,6 +91,8 @@ const jsonLd = jsonLdArtigo({
     }
 
     <AdSlot slot={SITE.adsense.slots.topo} />
+
+    <Indice headings={headings} />
 
     <div class="corpo">
       <Content />

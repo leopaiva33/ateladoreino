@@ -4,7 +4,7 @@ description: "Sim, Jesus era judeu: circuncidado, frequentava a sinagoga e as fe
 pubDate: 2026-12-09T07:00:00-03:00
 image: "/images/posts/jesus-era-judeu.png"
 imageAlt: "Ilustração de uma estrada de pedra que sobe entre colinas em direção a uma cidade murada, ao entardecer, com uma lâmpada a óleo acesa em primeiro plano"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["Jesus", "contexto judaico", "evangelhos", "estudo bíblico"]
 ---
 

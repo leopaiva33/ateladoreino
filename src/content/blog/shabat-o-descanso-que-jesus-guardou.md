@@ -4,7 +4,7 @@ description: "O que é o Shabat, de onde vem o descanso do sétimo dia, como Jes
 pubDate: 2027-01-11T07:00:00-03:00
 image: "/images/posts/shabat-o-descanso-que-jesus-guardou.png"
 imageAlt: "Mesa posta ao entardecer, com duas velas acesas, um pão coberto por um pano e uma janela que mostra o sol se pondo atrás de colinas"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["contexto judaico", "Jesus", "descanso", "Torá"]
 ---
 

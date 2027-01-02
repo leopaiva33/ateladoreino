@@ -9,7 +9,7 @@ const links = [
   { href: '/contato/', label: 'Contato' },
 ];
 const isCurrent = (href: string) =>
-  href === '/' ? path === '/' : path === href || path.startsWith(href.endsWith('/') ? href : `${href}/`);
+  href === '/' ? path === '/' : path === href.replace(/\/$/, '') || path.startsWith(href.endsWith('/') ? href : `${href}/`);
 ---
 
 <header class="site-header">

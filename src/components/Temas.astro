@@ -1,0 +1,38 @@
+---
+/** Links para as páginas de tema que já têm artigo publicado. `atual` é o nome do tema aberto. */
+import { CATEGORIAS, linkCategoria } from '../data/categorias';
+import { getPublishedPosts } from '../utils/posts';
+
+interface Props {
+  atual?: string;
+  /** Mostra também o link "Todos". */
+  comTodos?: boolean;
+}
+const { atual, comTodos = false } = Astro.props;
+const posts = await getPublishedPosts();
+const temas = CATEGORIAS.map((c) => ({
+  nome: c.nome,
+  total: posts.filter((p) => p.data.category === c.nome).length,
+})).filter((c) => c.total > 0);
+---
+
+<nav class="temas" aria-label="Temas">
+  <ul>
+    {
+      comTodos && (
+        <li>
+          <a href="/blog/" aria-current={atual ? undefined : 'page'}>Todos</a>
+        </li>
+      )
+    }
+    {
+      temas.map((t) => (
+        <li>
+          <a href={linkCategoria(t.nome)} aria-current={t.nome === atual ? 'page' : undefined}>
+            {t.nome} <span class="temas-total">{t.total}<span class="sr-only"> {t.total === 1 ? 'texto' : 'textos'}</span></span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

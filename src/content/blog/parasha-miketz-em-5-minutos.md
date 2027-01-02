@@ -4,7 +4,7 @@ description: "A parashá Miketz (Gênesis 41:1 a 44:17) em 5 minutos: os sonhos 
 pubDate: 2026-12-11T07:00:00-03:00
 image: "/images/posts/parasha-da-semana.png"
 imageAlt: "Ilustração de um rolo de pergaminho aberto sobre um suporte de madeira, ao amanhecer, com o sol nascendo atrás de colinas"
-category: "Vida cristã"
+category: "Torá"
 tags: ["parashá da semana", "Torá", "contexto judaico", "estudo bíblico"]
 ---
 

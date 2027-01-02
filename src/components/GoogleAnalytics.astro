@@ -1,12 +1,16 @@
 ---
 /**
- * Google Analytics 4 com aviso de cookies (LGPD).
+ * Aviso de cookies (LGPD) e Google Analytics 4. Uma só escolha vale para o GA e para os anúncios
+ * personalizados do AdSense, e fica em localStorage na chave `consentimento-cookies`.
  * - Só é incluído quando SITE.googleAnalytics tem um ID (G-XXXXXXXXXX).
  * - O script do GA (gtag.js, ~100–150 KB) só é baixado depois do "Aceitar": quem recusa ou ignora
  *   o aviso não carrega nada do Google Analytics (página mais leve e nenhum dado enviado).
  *   O modo de consentimento continua declarado (analytics_storage) por segurança. A escolha fica
  *   salva no navegador e pode ser mudada pelo link "Preferências de cookies" no rodapé.
- * - Não altera os sinais de anúncios (AdSense continua como está).
+ * - Anúncios: sem o "Aceitar", o AdSense recebe requestNonPersonalizedAds = 1 (o valor inicial é
+ *   definido no <head>, em BaseLayout.astro). O script do AdSense continua em todas as páginas.
+ * - Quem aceitou o aviso antigo (`consentimento-analytics`, só do GA) vê o novo aviso, porque a
+ *   finalidade mudou; até escolher, vale o que já tinha aceitado para o GA.
  */
 import { SITE } from '../config';
 const id = SITE.googleAnalytics;
@@ -22,7 +26,8 @@ const id = SITE.googleAnalytics;
         };
         var escolha = null;
         try {
-          escolha = localStorage.getItem('consentimento-analytics');
+          escolha =
+            localStorage.getItem('consentimento-cookies') || localStorage.getItem('consentimento-analytics');
         } catch (e) {}
         window.gtag('consent', 'default', {
           analytics_storage: escolha === 'aceito' ? 'granted' : 'denied',
@@ -46,8 +51,8 @@ const id = SITE.googleAnalytics;
 
       <div id="aviso-cookies" class="aviso-cookies" role="region" aria-label="Aviso de cookies" hidden>
         <p>
-          Usamos cookies do Google Analytics para entender como o site é lido e melhorar o conteúdo.
-          Veja a <a href="/privacidade/">política de privacidade</a>.
+          Com a sua permissão, usamos cookies do Google para medir as visitas (Analytics) e mostrar
+          anúncios personalizados (AdSense). Se recusar, os anúncios não usam o seu histórico. Veja a <a href="/privacidade/">política de privacidade</a>.
         </p>
         <div class="aviso-cookies-botoes">
           <button type="button" data-consentimento="recusado">Recusar</button>
@@ -61,7 +66,7 @@ const id = SITE.googleAnalytics;
           if (!aviso) return;
           var salvo = null;
           try {
-            salvo = localStorage.getItem('consentimento-analytics');
+            salvo = localStorage.getItem('consentimento-cookies');
           } catch (e) {}
           // Enquanto o aviso está aberto, a rolagem (inclusive a do foco pelo teclado) deixa um
           // espaço embaixo do tamanho dele, para que ele não cubra o elemento focado.
@@ -82,8 +87,10 @@ const id = SITE.googleAnalytics;
             if (!botao) return;
             var valor = botao.getAttribute('data-consentimento');
             try {
-              localStorage.setItem('consentimento-analytics', valor);
+              localStorage.setItem('consentimento-cookies', valor);
+              localStorage.removeItem('consentimento-analytics');
             } catch (e) {}
+            (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = valor === 'aceito' ? 0 : 1;
             window.gtag('consent', 'update', { analytics_storage: valor === 'aceito' ? 'granted' : 'denied' });
             if (valor === 'aceito') window.carregarAnalytics();
             aviso.hidden = true;

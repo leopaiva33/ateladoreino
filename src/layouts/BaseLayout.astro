@@ -91,6 +91,16 @@ const ogImage = new URL(image ?? SITE.ogImage, SITE.url).href;
       ))
     }
 
+    {/* Anúncios personalizados só depois do "Aceitar" (LGPD). Precisa vir antes do script do AdSense. */}
+    <script is:inline>
+      (function () {
+        var aceito = false;
+        try {
+          aceito = localStorage.getItem('consentimento-cookies') === 'aceito';
+        } catch (e) {}
+        (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = aceito ? 0 : 1;
+      })();
+    </script>
     <script
       is:inline
       async

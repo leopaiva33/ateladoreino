@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE } from '../config';
 import PostList from '../components/PostList.astro';
+import Temas from '../components/Temas.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import { getPublishedPosts, formatDate } from '../utils/posts';
 import { jsonLdSite } from '../utils/jsonld';
 import { versaoWebp } from '../utils/imagens';
+import { linkCategoria } from '../data/categorias';
 
 const publicados = await getPublishedPosts();
 const [destaque, ...outros] = publicados.slice(0, 6);
@@ -30,8 +31,8 @@ const destaqueWebp = versaoWebp(destaque?.data.image);
 
 <BaseLayout jsonLd={jsonLdSite()}>
   <section class="hero">
-    <h1>A Tela do Reino</h1>
-    <p>{SITE.slogan}.</p>
+    <h1>A Bíblia no contexto judaico de Jesus</h1>
+    <p>Devocionais, orações e estudos da Torá, explicados de forma simples.</p>
   </section>
 
   {
@@ -55,7 +56,7 @@ const destaqueWebp = versaoWebp(destaque?.data.image);
         )}
         <div class="destaque-texto">
           <span class="meta">
-            <span class="tag">{destaque.data.category}</span> {formatDate(destaque.data.pubDate)}
+            <a class="tag" href={linkCategoria(destaque.data.category)}>{destaque.data.category}</a> {formatDate(destaque.data.pubDate)}
           </span>
           <h2>
             <a href={hrefDestaque}>{destaque.data.title}</a>
@@ -90,7 +91,10 @@ const destaqueWebp = versaoWebp(destaque?.data.image);
 
   <h2>Mais reflexões</h2>
   <PostList posts={outros} />
+  <p class="ver-todas"><a href="/blog/">Ver todas as reflexões →</a></p>
+
+  <h2>Leia por tema</h2>
+  <Temas />
 
   <NewsletterForm />
-  <p><a href="/blog/">Ver todas as reflexões →</a></p>
 </BaseLayout>

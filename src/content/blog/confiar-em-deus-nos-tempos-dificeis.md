@@ -6,7 +6,7 @@ updatedDate: 2026-11-25T07:00:00-03:00
 image: "/images/posts/confiar-em-deus-nos-tempos-dificeis.png"
 video: "-mmuJefCvZs"
 imageAlt: "Ilustração de um farol no meio do mar à noite, com feixes de luz atravessando o céu escuro"
-category: "Esperança"
+category: "Vida cristã"
 tags: ["fé", "confiança", "provações"]
 ---
 

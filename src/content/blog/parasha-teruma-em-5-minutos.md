@@ -4,7 +4,7 @@ description: "A parashá Teruma (Êxodo 25:1 a 27:19) em 5 minutos: a oferta vol
 pubDate: 2027-02-12T07:00:00-03:00
 image: "/images/posts/parasha-da-semana.png"
 imageAlt: "Ilustração de um rolo de pergaminho aberto sobre um suporte de madeira, ao amanhecer, com o sol nascendo atrás de colinas"
-category: "Vida cristã"
+category: "Torá"
 tags: ["parashá da semana", "Torá", "contexto judaico", "estudo bíblico"]
 ---
 

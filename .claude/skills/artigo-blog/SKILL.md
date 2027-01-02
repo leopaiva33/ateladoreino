@@ -97,8 +97,9 @@ tags: ["tag 1", "tag 2", "tag 3"]
   livre às 07:00 depois do último post agendado (veja `README.md`, seção
   "Publicação agendada"). Se o usuário pedir para publicar já, use a data e a
   hora atuais. `draft: true` mantém o post fora do site.
-- `category`: use uma das existentes: "Oração", "Esperança", "Saúde emocional",
-  "Vida cristã" (crie outra só se nenhuma servir).
+- `category`: um dos temas de `src/data/categorias.ts`: "Torá", "Jesus e os Evangelhos",
+  "Festas e datas", "Oração", "Salmos e versículos", "Vida cristã" ou "Avivamentos". O build
+  falha com outro nome; para criar um tema, acrescente-o nesse arquivo.
 - `tags`: 3 a 5, em minúsculas.
 - `updatedDate`: só em atualização real do texto.
 - O nome do arquivo é o slug: `src/content/blog/<slug>.md`, curto e sem acento.
