@@ -4,7 +4,7 @@ description: "A Semana Santa dia a dia, do Domingo de Ramos à ressurreição: o
 pubDate: 2027-03-01T07:00:00-03:00
 image: "/images/posts/semana-santa-dia-a-dia.png"
 imageAlt: "Ilustração de um sepulcro escavado na rocha com a entrada iluminada e a pedra removida ao lado, ao amanhecer, com ramos de palmeira no chão, dos dois lados do caminho"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["festas bíblicas", "evangelhos", "Jesus", "estudo bíblico"]
 ---
 

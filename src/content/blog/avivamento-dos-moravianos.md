@@ -5,7 +5,7 @@ pubDate: 2026-11-22T07:00:00-03:00
 updatedDate: 2026-11-25T07:00:00-03:00
 image: "/images/posts/avivamento-dos-moravianos.png"
 imageAlt: "Ilustração de uma pequena vila no alto de uma colina à noite, com uma janela iluminada e uma lamparina acesa"
-category: "Vida cristã"
+category: "Avivamentos"
 tags: ["avivamento", "morávios", "história da igreja", "oração", "missões"]
 ---
 

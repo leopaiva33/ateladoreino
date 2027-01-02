@@ -4,7 +4,7 @@ description: "Quem eram os fariseus, no que acreditavam e por que Jesus os criti
 pubDate: 2026-12-28T07:00:00-03:00
 image: "/images/posts/quem-eram-os-fariseus.png"
 imageAlt: "Ilustração de um pátio de pedra com colunas e uma escada que leva a um portão iluminado, ao entardecer, com dois bancos vazios diante dele"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["contexto judaico", "evangelhos", "Jesus", "estudo bíblico"]
 ---
 

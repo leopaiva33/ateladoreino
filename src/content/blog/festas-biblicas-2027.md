@@ -4,7 +4,7 @@ description: "Calendário das festas bíblicas de 2027 (Páscoa, Pentecostes, Tr
 pubDate: 2026-12-21T07:00:00-03:00
 image: "/images/posts/festas-biblicas-2027.png"
 imageAlt: "Tenda de ramos sob o céu do entardecer, com uma pequena lâmpada acesa dentro, a lua cheia sobre colinas e um feixe de trigo ao lado"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["festas bíblicas", "contexto judaico", "estudo bíblico", "Jesus"]
 ---
 

@@ -6,7 +6,7 @@ updatedDate: 2026-11-05
 image: "/images/posts/encontrar-paz-em-meio-a-ansiedade.png"
 imageAlt: "Ilustração de um nascer do sol sobre o mar calmo, com um pequeno veleiro e gaivotas"
 video: "tQ59rG8q8o0"
-category: "Saúde emocional"
+category: "Vida cristã"
 tags: ["ansiedade", "paz", "oração", "esperança"]
 ---
 

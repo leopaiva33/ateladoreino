@@ -1,5 +1,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
+/** Artigos em cada página da lista de reflexões. */
+export const POSTS_POR_PAGINA = 12;
+
 /**
  * Posts publicados: sem rascunho e com data de publicação já vencida (agendamento).
  * Um post com `pubDate` no futuro só entra no site no primeiro build feito depois da data.

@@ -5,7 +5,7 @@ pubDate: 2026-12-10T07:00:00-03:00
 image: "/images/posts/quem-foram-os-12-apostolos.png"
 imageAlt: "Ilustração de doze figuras em silhueta caminhando em fila por um caminho de terra ao amanhecer, com um lago ao fundo e um sol dourado"
 video: "629YJBp8ABc"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["apóstolos", "discípulos", "Jesus", "bíblia"]
 ---
 

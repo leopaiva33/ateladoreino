@@ -4,7 +4,7 @@ description: "Amém, aleluia, hosana, Messias, Aba, maranata: veja o que as pala
 pubDate: 2026-12-14T07:00:00-03:00
 image: "/images/posts/palavras-hebraicas-no-novo-testamento.png"
 imageAlt: "Ilustração de um rolo de pergaminho aberto sobre uma mesa, ao lado de um tinteiro com uma pena de junco, diante de uma janela em arco com o sol se pondo"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["contexto judaico", "hebraico", "evangelhos", "estudo bíblico"]
 ---
 

@@ -5,7 +5,7 @@ pubDate: 2026-11-17T07:00:00-03:00
 image: "/images/posts/significado-do-natal-cristao.png"
 imageAlt: "Ilustração de uma estrela brilhante sobre um pequeno estábulo iluminado numa noite de colinas"
 video: "o36OhKpE2OY"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["natal", "nascimento de Jesus", "Belém", "advento"]
 ---
 

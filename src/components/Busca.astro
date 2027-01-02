@@ -1,0 +1,94 @@
+---
+/**
+ * Busca nos artigos, feita no navegador: o índice (/blog/busca.json) só é baixado quando a pessoa
+ * usa o campo. Sem JavaScript, o campo não aparece.
+ */
+---
+
+<form class="busca" role="search" data-busca hidden>
+  <label for="busca-campo">Buscar nas reflexões</label>
+  <input id="busca-campo" type="search" placeholder="Ex.: Salmo 23, perdão, Hanucá" autocomplete="off" />
+  <p class="busca-status meta" role="status" aria-live="polite"></p>
+  <ul class="busca-resultados"></ul>
+</form>
+
+<script>
+  interface Item {
+    t: string;
+    d: string;
+    c: string;
+    k: string;
+    u: string;
+  }
+  const form = document.querySelector<HTMLFormElement>('[data-busca]');
+  if (form) {
+    form.hidden = false;
+    const campo = form.querySelector('input')!;
+    const status = form.querySelector<HTMLElement>('.busca-status')!;
+    const lista = form.querySelector<HTMLElement>('.busca-resultados')!;
+    const normal = (s: string) =>
+      s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    let indice: Promise<Item[]> | undefined;
+    const carregar = () =>
+      (indice ??= fetch('/blog/busca.json')
+        .then((r) => (r.ok ? r.json() : Promise.reject()))
+        .catch((e) => {
+          indice = undefined;
+          throw e;
+        }));
+
+    const buscar = async () => {
+      const pedido = campo.value;
+      const termos = normal(pedido).split(/\s+/).filter(Boolean);
+      if (normal(pedido).trim().length < 2) {
+        status.textContent = '';
+        lista.replaceChildren();
+        return;
+      }
+      let itens: Item[];
+      try {
+        itens = await carregar();
+      } catch {
+        status.textContent = 'Não foi possível buscar agora. Tente de novo em instantes.';
+        return;
+      }
+      if (campo.value !== pedido) return;
+      const achados = itens
+        .map((i) => {
+          const titulo = normal(i.t);
+          const tudo = `${titulo} ${normal(`${i.c} ${i.k} ${i.d}`)}`;
+          const serve = termos.every((t) => tudo.includes(t));
+          return { i, pontos: serve ? 1 + termos.filter((t) => titulo.includes(t)).length : 0 };
+        })
+        .filter((a) => a.pontos > 0)
+        .sort((a, b) => b.pontos - a.pontos)
+        .slice(0, 10);
+      status.textContent = achados.length
+        ? `${achados.length} ${achados.length === 1 ? 'resultado' : 'resultados'}`
+        : 'Nada encontrado. Tente outra palavra ou escolha um tema.';
+      lista.replaceChildren(
+        ...achados.map(({ i }) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = i.u;
+          a.textContent = i.t;
+          const tema = document.createElement('span');
+          tema.className = 'meta';
+          tema.textContent = i.c;
+          li.append(a, tema);
+          return li;
+        }),
+      );
+    };
+    let espera: ReturnType<typeof setTimeout>;
+    campo.addEventListener('focus', () => void carregar().catch(() => {}));
+    campo.addEventListener('input', () => {
+      clearTimeout(espera);
+      espera = setTimeout(buscar, 150);
+    });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      buscar();
+    });
+  }
+</script>

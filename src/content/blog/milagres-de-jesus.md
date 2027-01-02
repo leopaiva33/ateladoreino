@@ -4,7 +4,7 @@ description: "Os principais milagres de Jesus explicados: os sete sinais do Evan
 pubDate: 2027-02-15T07:00:00-03:00
 image: "/images/posts/milagres-de-jesus.png"
 imageAlt: "Ilustração de seis talhas de pedra enfileiradas num pátio iluminado, com vinho na boca de cada uma e um jarro no chão, lembrando as bodas de Caná"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["Jesus", "evangelhos", "estudo bíblico", "contexto judaico"]
 ---
 

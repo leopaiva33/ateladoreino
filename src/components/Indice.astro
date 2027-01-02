@@ -1,0 +1,24 @@
+---
+/** Índice do artigo, fechado por padrão. Só aparece em textos com 5 seções ou mais. */
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  headings: MarkdownHeading[];
+}
+const secoes = Astro.props.headings.filter((h) => h.depth === 2 && h.text !== 'Referências');
+---
+
+{
+  secoes.length >= 5 && (
+    <details class="indice">
+      <summary>Neste artigo</summary>
+      <ul>
+        {secoes.map((h) => (
+          <li>
+            <a href={`#${h.slug}`}>{h.text}</a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+}

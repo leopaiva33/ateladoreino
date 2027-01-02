@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PostList from '../../../components/PostList.astro';
+import Temas from '../../../components/Temas.astro';
+import { CATEGORIAS } from '../../../data/categorias';
+import { getPublishedPosts } from '../../../utils/posts';
+import { jsonLdColecao, jsonLdTrilha } from '../../../utils/jsonld';
+
+/** Só os temas que já têm artigo publicado. */
+export async function getStaticPaths() {
+  const todos = await getPublishedPosts();
+  return CATEGORIAS.map((tema) => ({
+    params: { tema: tema.slug },
+    props: { tema, posts: todos.filter((p) => p.data.category === tema.nome) },
+  })).filter(({ props }) => props.posts.length > 0);
+}
+
+const { tema, posts } = Astro.props;
+const caminho = `/blog/tema/${tema.slug}/`;
+const jsonLd = [
+  jsonLdColecao({
+    nome: tema.nome,
+    descricao: tema.descricao,
+    caminho,
+    itens: posts.map((p) => ({ nome: p.data.title, caminho: `/blog/${p.id}/` })),
+  }),
+  jsonLdTrilha([{ nome: 'Reflexões', caminho: '/blog/' }, { nome: tema.nome, caminho }]),
+];
+---
+
+<BaseLayout title={tema.nome} description={tema.descricao} jsonLd={jsonLd}>
+  <h1>{tema.nome}</h1>
+  <p class="meta">{tema.descricao}</p>
+  <Temas atual={tema.nome} comTodos />
+  <PostList posts={posts} />
+</BaseLayout>

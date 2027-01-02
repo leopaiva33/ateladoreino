@@ -4,7 +4,7 @@ description: "Seis parábolas de Jesus explicadas com contexto: o semeador, o bo
 pubDate: 2026-12-08T07:00:00-03:00
 image: "/images/posts/parabolas-de-jesus-explicadas.png"
 imageAlt: "Ilustração de um semeador distante espalhando sementes em um campo ao entardecer, com um caminho de terra, pássaros no céu e uma luz dourada sobre as colinas"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["parábolas", "Jesus", "estudo bíblico", "evangelhos"]
 ---
 

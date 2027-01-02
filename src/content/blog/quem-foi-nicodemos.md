@@ -4,7 +4,7 @@ description: "Quem foi Nicodemos, o que significa nascer de novo e como ele pass
 pubDate: 2026-12-30T07:00:00-03:00
 image: "/images/posts/quem-foi-nicodemos.png"
 imageAlt: "Ilustração de um terraço de pedra à noite, com uma lamparina de barro acesa ao lado de um rolo das Escrituras, a lua crescente e os telhados de Jerusalém ao fundo"
-category: "Vida cristã"
+category: "Jesus e os Evangelhos"
 tags: ["evangelhos", "contexto judaico", "Jesus", "estudo bíblico"]
 ---
 

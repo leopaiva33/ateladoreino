@@ -30,7 +30,7 @@ episódio-modelo `src/content/blog/parasha-vayishlach-em-5-minutos.md`.
 - `description`: 120 a 155 caracteres, com a porção, as referências e o que o leitor leva.
 - `image: "/images/posts/parasha-da-semana.png"` (ilustração da série, a mesma em todos os
   episódios) e o `imageAlt` dela (copie do episódio-modelo).
-- `category: "Vida cristã"`; `tags`: `["parashá da semana", "Torá", "contexto judaico", ...]`
+- `category: "Torá"`; `tags`: `["parashá da semana", "Torá", "contexto judaico", ...]`
   (3 a 5, minúsculas, reaproveitando as existentes).
 - Estrutura, com estes H2:
   1. Abertura (sem H2): a frase principal em **negrito** com a porção, as referências e o

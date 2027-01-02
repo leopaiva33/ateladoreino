@@ -4,7 +4,7 @@ description: "Hanucá 2026 vai de 4 a 12 de dezembro. Entenda a festa da Dedica�
 pubDate: 2026-11-25T07:00:00-03:00
 image: "/images/posts/hanuca-e-jesus.png"
 imageAlt: "Ilustração de um pórtico de colunas de pedra sob um céu de inverno à noite, com uma lâmpada a óleo acesa e um halo dourado no centro"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["Jesus", "evangelhos", "estudo bíblico", "hanucá"]
 ---
 

@@ -6,7 +6,7 @@ updatedDate: 2026-11-28T12:00:00-03:00
 image: "/images/posts/salmo-23-significado.png"
 imageAlt: "Ilustração de colinas verdes ao amanhecer, com um curso de água claro, três ovelhas e um cajado de pastor sob a luz dourada do sol"
 video: "4eYq_HctLmo"
-category: "Esperança"
+category: "Salmos e versículos"
 tags: ["Salmo 23", "salmos", "confiança em Deus", "oração"]
 ---
 

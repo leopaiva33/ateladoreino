@@ -4,7 +4,7 @@ description: "Versículos sobre família explicados: o contexto de cada passagem
 pubDate: 2027-02-01T07:00:00-03:00
 image: "/images/posts/versiculos-sobre-familia.png"
 imageAlt: "Ilustração de uma casa de pedra com janelas e porta iluminadas ao anoitecer, com uma árvore ao lado e a luz da porta no caminho"
-category: "Vida cristã"
+category: "Salmos e versículos"
 tags: ["versículos", "família", "fé em família", "Bíblia"]
 ---
 

@@ -197,3 +197,29 @@ main:focus{outline:none}
 .epoca-rotulo{font-family:var(--fonte-interface);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cor-texto-suave)}
 .epoca ul{margin:0;padding-left:1.2em}
 @media print{.mais-fundo,.epoca{display:none!important}}
+
+/* Temas, busca, paginação e índice do artigo */
+a.tag:hover{text-decoration:underline}
+.temas{margin:20px 0 8px;font-family:var(--fonte-interface);font-size:.95rem}
+.temas ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.temas a{display:inline-block;padding:8px 14px;border:1px solid var(--cor-borda);border-radius:var(--raio-pilula);color:var(--cor-texto);line-height:1.5;text-decoration:none}
+.temas a:hover{background:var(--cor-destaque-claro)}
+.temas a[aria-current=page]{border-color:var(--cor-destaque);background:var(--cor-destaque);color:var(--cor-fundo)}
+.temas-total{font-size:.8rem;opacity:.8}
+.busca{margin:24px 0 0}
+.busca[hidden]{display:none}
+.busca label{display:block;margin:0 0 6px;font-family:var(--fonte-interface);font-size:.9rem;font-weight:600}
+.busca input{width:100%;padding:12px 18px;border:1px solid var(--cor-borda-campo);border-radius:var(--raio-pilula);background:var(--cor-fundo);color:var(--cor-texto);font-family:var(--fonte-interface);font-size:1rem}
+.busca-status{margin:10px 0 0}
+.busca-status:empty{display:none}
+.busca-resultados{list-style:none;margin:4px 0 0;padding:0}
+.busca-resultados li{padding:10px 0;border-bottom:1px solid var(--cor-borda);line-height:1.4}
+.busca-resultados a{display:block;font-weight:700}
+.paginacao{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:28px 0 0;font-family:var(--fonte-interface);font-size:.95rem}
+.paginacao a{padding:10px 0;font-weight:600}
+.ver-todas{margin:24px 0 0}
+.indice{margin:0 0 28px;padding:0 20px;border:1px solid var(--cor-borda);border-radius:var(--raio);font-family:var(--fonte-interface);font-size:1rem;line-height:1.5}
+.indice summary{padding:12px 0;font-weight:600;cursor:pointer}
+.indice ul{list-style:none;margin:0;padding:0 0 12px}
+.indice li a{display:block;padding:7px 0}
+@media print{.temas,.busca,.paginacao,.indice{display:none!important}}

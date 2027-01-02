@@ -1,0 +1,41 @@
+---
+/** Uma página da lista de reflexões. Usada por /blog/ (página 1) e por /blog/pagina/<n>/. */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from './PostList.astro';
+import Busca from './Busca.astro';
+import Temas from './Temas.astro';
+import Paginacao from './Paginacao.astro';
+import { getPublishedPosts, POSTS_POR_PAGINA } from '../utils/posts';
+import { jsonLdColecao, jsonLdTrilha } from '../utils/jsonld';
+
+interface Props {
+  pagina: number;
+}
+const { pagina } = Astro.props;
+const todos = await getPublishedPosts();
+const total = Math.max(1, Math.ceil(todos.length / POSTS_POR_PAGINA));
+const posts = todos.slice((pagina - 1) * POSTS_POR_PAGINA, pagina * POSTS_POR_PAGINA);
+const titulo = pagina === 1 ? 'Reflexões' : `Reflexões, página ${pagina}`;
+const caminho = pagina === 1 ? '/blog/' : `/blog/pagina/${pagina}/`;
+const descricao =
+  'Devocionais e reflexões bíblicas sobre fé, oração, esperança e vida cristã.' +
+  (pagina === 1 ? '' : ` Página ${pagina} de ${total}.`);
+const jsonLd = [
+  jsonLdColecao({
+    nome: titulo,
+    descricao,
+    caminho,
+    itens: posts.map((p) => ({ nome: p.data.title, caminho: `/blog/${p.id}/` })),
+  }),
+  jsonLdTrilha([{ nome: 'Reflexões', caminho: '/blog/' }]),
+];
+---
+
+<BaseLayout title={titulo} description={descricao} jsonLd={jsonLd}>
+  <h1>{titulo}</h1>
+  <p class="meta">Textos para meditar na Palavra e fortalecer sua caminhada com Deus.</p>
+  <Busca />
+  <Temas comTodos />
+  <PostList posts={posts} />
+  <Paginacao atual={pagina} total={total} />
+</BaseLayout>

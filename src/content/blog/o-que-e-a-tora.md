@@ -4,7 +4,7 @@ description: "O que é a Torá, o que a palavra significa, quais são os cinco l
 pubDate: 2027-01-04T07:00:00-03:00
 image: "/images/posts/o-que-e-a-tora.png"
 imageAlt: "Caminho que sobe entre colinas até um monte de pedra iluminado pelo sol nascente, com cinco marcos de pedras empilhadas ao longo da estrada"
-category: "Vida cristã"
+category: "Torá"
 tags: ["Torá", "contexto judaico", "estudo bíblico", "Jesus"]
 ---
 

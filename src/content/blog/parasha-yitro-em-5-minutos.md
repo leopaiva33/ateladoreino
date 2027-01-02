@@ -4,7 +4,7 @@ description: "A parashá Yitro (Êxodo 18:1 a 20:26) em 5 minutos: o conselho de
 pubDate: 2027-01-29T07:00:00-03:00
 image: "/images/posts/parasha-da-semana.png"
 imageAlt: "Ilustração de um rolo de pergaminho aberto sobre um suporte de madeira, ao amanhecer, com o sol nascendo atrás de colinas"
-category: "Vida cristã"
+category: "Torá"
 tags: ["parashá da semana", "Torá", "contexto judaico", "estudo bíblico"]
 ---
 

@@ -1,0 +1,21 @@
+---
+/** Navegação entre as páginas da lista de reflexões: /blog/, /blog/pagina/2/, ... */
+interface Props {
+  atual: number;
+  total: number;
+}
+const { atual, total } = Astro.props;
+const link = (n: number) => (n === 1 ? '/blog/' : `/blog/pagina/${n}/`);
+---
+
+{
+  total > 1 && (
+    <nav class="paginacao" aria-label="Páginas de reflexões">
+      {atual > 1 ? <a href={link(atual - 1)} rel="prev">← Mais recentes</a> : <span />}
+      <span class="meta">
+        Página {atual} de {total}
+      </span>
+      {atual < total ? <a href={link(atual + 1)} rel="next">Mais antigas →</a> : <span />}
+    </nav>
+  )
+}

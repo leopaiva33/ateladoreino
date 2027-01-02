@@ -4,7 +4,7 @@ description: "Como a Santa Ceia nasceu na Páscoa judaica: o pão sem fermento, 
 pubDate: 2027-01-18T07:00:00-03:00
 image: "/images/posts/santa-ceia-e-pascoa-judaica.png"
 imageAlt: "Mesa simples ao ar livre com pão achatado, um cálice e uma lamparina acesa, diante das colinas sob a lua cheia"
-category: "Vida cristã"
+category: "Festas e datas"
 tags: ["contexto judaico", "Jesus", "festas bíblicas", "evangelhos"]
 ---
 

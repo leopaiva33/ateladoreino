@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { formatDate } from '../utils/posts';
+import { linkCategoria } from '../data/categorias';
 
 interface Props {
   posts: CollectionEntry<'blog'>[];
@@ -33,7 +34,7 @@ const thumbOf = (image?: string) =>
           )}
           <div class="post-texto">
             <span class="meta">
-              <span class="tag">{post.data.category}</span> {formatDate(post.data.pubDate)}
+              <a class="tag" href={linkCategoria(post.data.category)}>{post.data.category}</a> {formatDate(post.data.pubDate)}
             </span>
             <h2>
               <a href={href}>{post.data.title}</a>
